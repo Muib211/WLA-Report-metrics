@@ -7,8 +7,8 @@
       "top_country": "Ivory Coast",
       "top_country_count": 997,
       "sample_method": "full_census",
-      "sample_total_views": 23806,
-      "top_viewed_max_views": 2525,
+      "sample_total_views": 0,
+      "top_viewed_max_views": 0,
       "contributors_count": 865,
       "usage_total": 5673,
       "files_used_percentage": 23.41,
@@ -20,7 +20,7 @@
       "returning_contributors_percentage": 0.0,
       "winners_count": 9,
       "generated_at": "2026-09-20T20:03:49.507414+00:00",
-      "views_refreshed_at": "2026-10-01T13:05:40.858621+00:00"
+      "views_refreshed_at": "2026-11-01T13:22:15.151054+00:00"
     },
     {
       "year": 2015,
@@ -42,7 +42,7 @@
       "returning_contributors_percentage": 5.1,
       "winners_count": 4,
       "generated_at": "2026-08-22T03:01:32.460069+00:00",
-      "views_refreshed_at": "2026-10-01T13:06:03.295724+00:00"
+      "views_refreshed_at": "2026-11-01T13:22:37.538530+00:00"
     },
     {
       "year": 2016,
@@ -64,7 +64,7 @@
       "returning_contributors_percentage": 7.6,
       "winners_count": 4,
       "generated_at": "2026-08-24T22:36:12.274485+00:00",
-      "views_refreshed_at": "2026-10-01T13:06:27.649797+00:00"
+      "views_refreshed_at": "2026-11-01T13:23:01.868483+00:00"
     },
     {
       "year": 2025,
@@ -86,64 +86,64 @@
       "returning_contributors_percentage": 2.2,
       "winners_count": 6,
       "generated_at": "2026-08-22T07:08:19.099682+00:00",
-      "views_refreshed_at": "2026-10-01T13:08:04.712555+00:00"
+      "views_refreshed_at": "2026-11-01T13:24:38.745166+00:00"
     },
     {
       "year": 2026,
-      "total_submissions": 43647,
-      "countries_count": 43,
+      "total_submissions": 43154,
+      "countries_count": 42,
       "top_country": "Nigeria",
-      "top_country_count": 17108,
+      "top_country_count": 17107,
       "sample_method": "full_census",
-      "sample_total_views": 10880663,
-      "top_viewed_max_views": 1059062,
-      "contributors_count": 899,
-      "usage_total": 1108,
-      "files_used_percentage": 1.62,
-      "new_account_before_campaign_count": 481,
-      "new_account_before_campaign_percentage": 53.5,
-      "new_contributors_count": 716,
-      "new_contributors_percentage": 79.6,
-      "returning_contributors_count": 183,
-      "returning_contributors_percentage": 20.4,
-      "winners_count": 2,
-      "generated_at": "2026-10-01T13:05:19.729799+00:00",
+      "sample_total_views": 10962558,
+      "top_viewed_max_views": 1076994,
+      "contributors_count": 876,
+      "usage_total": 1099,
+      "files_used_percentage": 1.6,
+      "new_account_before_campaign_count": 476,
+      "new_account_before_campaign_percentage": 54.34,
+      "new_contributors_count": 704,
+      "new_contributors_percentage": 80.4,
+      "returning_contributors_count": 172,
+      "returning_contributors_percentage": 19.6,
+      "winners_count": 3,
+      "generated_at": "2026-11-01T13:21:53.922297+00:00",
       "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 10904469,
-  "grand_total_unique_contributors": 3885,
-  "grand_total_usage_entries": 17194,
+  "grand_total_sample_views": 10962558,
+  "grand_total_unique_contributors": 3873,
+  "grand_total_usage_entries": 17185,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 3321,
-      "percentage": 19.31
+      "count": 3297,
+      "percentage": 19.19
     },
     {
       "wiki": "en.wikipedia.org",
-      "count": 1860,
-      "percentage": 10.82
+      "count": 1861,
+      "percentage": 10.83
     },
     {
       "wiki": "meta.wikimedia.org",
-      "count": 1405,
-      "percentage": 8.17
+      "count": 1425,
+      "percentage": 8.29
     },
     {
       "wiki": "ar.wikipedia.org",
-      "count": 900,
+      "count": 899,
       "percentage": 5.23
     },
     {
       "wiki": "www.wikidata.org",
-      "count": 792,
-      "percentage": 4.61
+      "count": 790,
+      "percentage": 4.6
     },
     {
       "wiki": "ha.wikipedia.org",
-      "count": 527,
-      "percentage": 3.07
+      "count": 524,
+      "percentage": 3.05
     },
     {
       "wiki": "es.wikipedia.org",
@@ -151,24 +151,24 @@
       "percentage": 2.23
     },
     {
-      "wiki": "ru.wikipedia.org",
-      "count": 311,
-      "percentage": 1.81
-    },
-    {
       "wiki": "ko.wikipedia.org",
       "count": 308,
       "percentage": 1.79
     },
     {
+      "wiki": "ru.wikipedia.org",
+      "count": 307,
+      "percentage": 1.79
+    },
+    {
       "wiki": "de.wikipedia.org",
-      "count": 277,
+      "count": 276,
       "percentage": 1.61
     },
     {
       "wiki": "ig.wikipedia.org",
-      "count": 263,
-      "percentage": 1.53
+      "count": 262,
+      "percentage": 1.52
     },
     {
       "wiki": "arz.wikipedia.org",
@@ -182,8 +182,8 @@
     },
     {
       "wiki": "incubator.wikimedia.org",
-      "count": 243,
-      "percentage": 1.41
+      "count": 244,
+      "percentage": 1.42
     },
     {
       "wiki": "dga.wikipedia.org",
@@ -192,23 +192,28 @@
     },
     {
       "wiki": "it.wikipedia.org",
-      "count": 187,
-      "percentage": 1.09
+      "count": 186,
+      "percentage": 1.08
     },
     {
       "wiki": "pt.wikipedia.org",
-      "count": 143,
-      "percentage": 0.83
-    },
-    {
-      "wiki": "yo.wikipedia.org",
-      "count": 138,
-      "percentage": 0.8
+      "count": 144,
+      "percentage": 0.84
     },
     {
       "wiki": "sw.wikipedia.org",
-      "count": 136,
-      "percentage": 0.79
+      "count": 139,
+      "percentage": 0.81
+    },
+    {
+      "wiki": "yo.wikipedia.org",
+      "count": 137,
+      "percentage": 0.8
+    },
+    {
+      "wiki": "fa.wikipedia.org",
+      "count": 134,
+      "percentage": 0.78
     },
     {
       "wiki": "ja.wikipedia.org",
@@ -216,22 +221,22 @@
       "percentage": 0.78
     },
     {
-      "wiki": "fa.wikipedia.org",
-      "count": 133,
-      "percentage": 0.77
-    },
-    {
       "wiki": "en.wikivoyage.org",
-      "count": 129,
-      "percentage": 0.75
+      "count": 128,
+      "percentage": 0.74
     },
     {
       "wiki": "id.wikipedia.org",
-      "count": 122,
-      "percentage": 0.71
+      "count": 119,
+      "percentage": 0.69
     },
     {
       "wiki": "he.wikipedia.org",
+      "count": 118,
+      "percentage": 0.69
+    },
+    {
+      "wiki": "rw.wikipedia.org",
       "count": 118,
       "percentage": 0.69
     },
@@ -242,13 +247,8 @@
     },
     {
       "wiki": "en.wiktionary.org",
-      "count": 114,
-      "percentage": 0.66
-    },
-    {
-      "wiki": "rw.wikipedia.org",
-      "count": 113,
-      "percentage": 0.66
+      "count": 115,
+      "percentage": 0.67
     },
     {
       "wiki": "ca.wikipedia.org",
@@ -257,8 +257,8 @@
     },
     {
       "wiki": "nl.wikipedia.org",
-      "count": 96,
-      "percentage": 0.56
+      "count": 98,
+      "percentage": 0.57
     },
     {
       "wiki": "jv.wikipedia.org",
@@ -282,8 +282,8 @@
     },
     {
       "wiki": "fr.wiktionary.org",
-      "count": 81,
-      "percentage": 0.47
+      "count": 82,
+      "percentage": 0.48
     },
     {
       "wiki": "eo.wikipedia.org",
@@ -296,18 +296,18 @@
       "percentage": 0.43
     },
     {
-      "wiki": "lt.wikipedia.org",
-      "count": 74,
-      "percentage": 0.43
-    },
-    {
       "wiki": "vi.wikipedia.org",
       "count": 72,
       "percentage": 0.42
     },
     {
       "wiki": "cs.wikipedia.org",
-      "count": 71,
+      "count": 70,
+      "percentage": 0.41
+    },
+    {
+      "wiki": "lt.wikipedia.org",
+      "count": 70,
       "percentage": 0.41
     },
     {
@@ -371,24 +371,24 @@
       "percentage": 0.3
     },
     {
+      "wiki": "af.wikipedia.org",
+      "count": 51,
+      "percentage": 0.3
+    },
+    {
+      "wiki": "lg.wikipedia.org",
+      "count": 51,
+      "percentage": 0.3
+    },
+    {
       "wiki": "de.wikivoyage.org",
       "count": 50,
       "percentage": 0.29
     },
     {
-      "wiki": "lg.wikipedia.org",
-      "count": 50,
-      "percentage": 0.29
-    },
-    {
-      "wiki": "af.wikipedia.org",
-      "count": 49,
-      "percentage": 0.28
-    },
-    {
       "wiki": "pl.wiktionary.org",
       "count": 49,
-      "percentage": 0.28
+      "percentage": 0.29
     },
     {
       "wiki": "hu.wikipedia.org",
@@ -441,11 +441,6 @@
       "percentage": 0.22
     },
     {
-      "wiki": "az.wikipedia.org",
-      "count": 37,
-      "percentage": 0.22
-    },
-    {
       "wiki": "fr.wikivoyage.org",
       "count": 37,
       "percentage": 0.22
@@ -459,6 +454,11 @@
       "wiki": "gpe.wikipedia.org",
       "count": 34,
       "percentage": 0.2
+    },
+    {
+      "wiki": "az.wikipedia.org",
+      "count": 33,
+      "percentage": 0.19
     },
     {
       "wiki": "no.wikipedia.org",
@@ -531,17 +531,17 @@
       "percentage": 0.15
     },
     {
-      "wiki": "igl.wikipedia.org",
-      "count": 26,
-      "percentage": 0.15
-    },
-    {
       "wiki": "ur.wikipedia.org",
       "count": 26,
       "percentage": 0.15
     },
     {
       "wiki": "avk.wikipedia.org",
+      "count": 25,
+      "percentage": 0.15
+    },
+    {
+      "wiki": "igl.wikipedia.org",
       "count": 25,
       "percentage": 0.15
     },
@@ -581,12 +581,12 @@
       "percentage": 0.12
     },
     {
-      "wiki": "tum.wikipedia.org",
-      "count": 20,
+      "wiki": "tt.wikipedia.org",
+      "count": 21,
       "percentage": 0.12
     },
     {
-      "wiki": "tt.wikipedia.org",
+      "wiki": "tum.wikipedia.org",
       "count": 20,
       "percentage": 0.12
     },
@@ -641,12 +641,12 @@
       "percentage": 0.1
     },
     {
-      "wiki": "uz.wikipedia.org",
-      "count": 17,
-      "percentage": 0.1
+      "wiki": "fon.wikipedia.org",
+      "count": 16,
+      "percentage": 0.09
     },
     {
-      "wiki": "fon.wikipedia.org",
+      "wiki": "uz.wikipedia.org",
       "count": 16,
       "percentage": 0.09
     },
@@ -661,12 +661,12 @@
       "percentage": 0.09
     },
     {
-      "wiki": "ast.wikipedia.org",
-      "count": 14,
-      "percentage": 0.08
+      "wiki": "sd.wikipedia.org",
+      "count": 15,
+      "percentage": 0.09
     },
     {
-      "wiki": "sd.wikipedia.org",
+      "wiki": "ast.wikipedia.org",
       "count": 14,
       "percentage": 0.08
     },
@@ -692,6 +692,11 @@
     },
     {
       "wiki": "gur.wikipedia.org",
+      "count": 12,
+      "percentage": 0.07
+    },
+    {
+      "wiki": "th.wikipedia.org",
       "count": 12,
       "percentage": 0.07
     },
@@ -737,11 +742,6 @@
     },
     {
       "wiki": "es.wiktionary.org",
-      "count": 10,
-      "percentage": 0.06
-    },
-    {
-      "wiki": "th.wikipedia.org",
       "count": 10,
       "percentage": 0.06
     },
@@ -1809,12 +1809,17 @@
       "wiki": "cs.wikiquote.org",
       "count": 1,
       "percentage": 0.01
+    },
+    {
+      "wiki": "pt.wiktionary.org",
+      "count": 1,
+      "percentage": 0.01
     }
   ],
   "grand_countries": [
     {
       "name": "Nigeria",
-      "count": 26596
+      "count": 26595
     },
     {
       "name": "Kenya",
@@ -1822,7 +1827,7 @@
     },
     {
       "name": "Senegal",
-      "count": 6427
+      "count": 5927
     },
     {
       "name": "Ghana",
@@ -1838,7 +1843,7 @@
     },
     {
       "name": "Egypt",
-      "count": 4720
+      "count": 4723
     },
     {
       "name": "Togo",
@@ -1906,7 +1911,7 @@
     },
     {
       "name": "Angola",
-      "count": 775
+      "count": 780
     },
     {
       "name": "Botswana",
@@ -2040,23 +2045,23 @@
   "contributor_retention": [
     {
       "min_years": 1,
-      "count": 3885,
+      "count": 3873,
       "percentage": 100.0
     },
     {
       "min_years": 2,
-      "count": 258,
-      "percentage": 6.6
+      "count": 248,
+      "percentage": 6.4
     },
     {
       "min_years": 3,
       "count": 33,
-      "percentage": 0.8
+      "percentage": 0.9
     },
     {
       "min_years": 4,
-      "count": 10,
-      "percentage": 0.3
+      "count": 9,
+      "percentage": 0.2
     },
     {
       "min_years": 5,
@@ -2068,201 +2073,201 @@
     {
       "title": "File:Easter Fire Ritual 05.jpg",
       "country": "Cameroon",
-      "views": 50,
-      "reuse_views": 1059012,
-      "commons_views": 50,
-      "total_views": 1059062,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Easter_Fire_Ritual_05.jpg/500px-Easter_Fire_Ritual_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 69,
+      "reuse_views": 1076925,
+      "commons_views": 69,
+      "total_views": 1076994,
+      "thumb": "",
       "year": 2026
     },
     {
-      "title": "File:Kakaki Sound.ogg",
+      "title": "File:Igba nkwu ceremony 01.jpg",
       "country": "Nigeria",
-      "views": 193,
-      "reuse_views": 771458,
-      "commons_views": 193,
-      "total_views": 771651,
-      "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-      "year": 2026
-    },
-    {
-      "title": "File:King Oyo wearing the crown (cropped).jpg",
-      "country": "Uganda",
-      "views": 253,
-      "reuse_views": 491695,
-      "commons_views": 253,
-      "total_views": 491948,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/King_Oyo_wearing_the_crown_%28cropped%29.jpg/500px-King_Oyo_wearing_the_crown_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 516277,
+      "commons_views": 0,
+      "total_views": 516277,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Igba nkwu ceremony 11.jpg",
       "country": "Nigeria",
       "views": 0,
-      "reuse_views": 456406,
+      "reuse_views": 509077,
       "commons_views": 0,
-      "total_views": 456406,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Igba_nkwu_ceremony_11.jpg/500px-Igba_nkwu_ceremony_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "total_views": 509077,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Igba nkwụ, an Igbo traditional marriage ceremony.webm",
       "country": "Nigeria",
-      "views": 186,
-      "reuse_views": 455956,
-      "commons_views": 186,
-      "total_views": 456142,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Igba_nkw%E1%BB%A5%2C_an_Igbo_traditional_marriage_ceremony.webm/500px--Igba_nkw%E1%BB%A5%2C_an_Igbo_traditional_marriage_ceremony.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "year": 2026
-    },
-    {
-      "title": "File:King Oyo Nyimba Kabamba Iguru Rukidi IV blessing the royal spear presented to him.jpg",
-      "country": "Uganda",
-      "views": 185,
-      "reuse_views": 414351,
-      "commons_views": 185,
-      "total_views": 414536,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/King_Oyo_Nyimba_Kabamba_Iguru_Rukidi_IV_blessing_the_royal_spear_presented_to_him.jpg/500px-King_Oyo_Nyimba_Kabamba_Iguru_Rukidi_IV_blessing_the_royal_spear_presented_to_him.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 248,
+      "reuse_views": 508647,
+      "commons_views": 248,
+      "total_views": 508895,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:How to process Locust beans cake by using soya beans.webm",
       "country": "Nigeria",
-      "views": 680,
-      "reuse_views": 406756,
-      "commons_views": 680,
-      "total_views": 407436,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/How_to_process_Locust_beans_cake_by_using_soya_beans.webm/500px--How_to_process_Locust_beans_cake_by_using_soya_beans.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "views": 712,
+      "reuse_views": 445616,
+      "commons_views": 712,
+      "total_views": 446328,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Lake Victoria View.jpg",
       "country": "Tanzania",
-      "views": 93,
-      "reuse_views": 283620,
-      "commons_views": 93,
-      "total_views": 283713,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lake_Victoria_View.jpg/500px-Lake_Victoria_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 106,
+      "reuse_views": 314249,
+      "commons_views": 106,
+      "total_views": 314355,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Decoration in a mombasa wedding.jpg",
       "country": "Kenya",
-      "views": 39,
-      "reuse_views": 277921,
-      "commons_views": 39,
-      "total_views": 277960,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Decoration_in_a_mombasa_wedding.jpg/500px-Decoration_in_a_mombasa_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 49,
+      "reuse_views": 298347,
+      "commons_views": 49,
+      "total_views": 298396,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:The public garden next to Abi al-Junud Mosque during sunset, Fes. (77503).jpg",
       "country": "Morocco",
-      "views": 0,
-      "reuse_views": 204527,
-      "commons_views": 0,
-      "total_views": 204527,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_public_garden_next_to_Abi_al-Junud_Mosque_during_sunset%2C_Fes._%2877503%29.jpg/500px-The_public_garden_next_to_Abi_al-Junud_Mosque_during_sunset%2C_Fes._%2877503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 32,
+      "reuse_views": 225886,
+      "commons_views": 32,
+      "total_views": 225918,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Ethiopian Epiphany Celebration - choirs.jpg",
       "country": "Ethiopia",
-      "views": 42,
-      "reuse_views": 194233,
-      "commons_views": 42,
-      "total_views": 194275,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ethiopian_Epiphany_Celebration_-_choirs.jpg/500px-Ethiopian_Epiphany_Celebration_-_choirs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:Le jour de la mariée est un moment de joie et de bonheur.jpg",
-      "country": "Burundi",
-      "views": 53,
-      "reuse_views": 189477,
-      "commons_views": 53,
-      "total_views": 189530,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Le_jour_de_la_mari%C3%A9e_est_un_moment_de_joie_et_de_bonheur.jpg/500px-Le_jour_de_la_mari%C3%A9e_est_un_moment_de_joie_et_de_bonheur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 199443,
+      "commons_views": 0,
+      "total_views": 199443,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:A narrative video on Men’s haircutting.ogg",
       "country": "Nigeria",
-      "views": 0,
-      "reuse_views": 137732,
-      "commons_views": 0,
-      "total_views": 137732,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/A_narrative_video_on_Men%E2%80%99s_haircutting.ogg/500px--A_narrative_video_on_Men%E2%80%99s_haircutting.ogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "views": 235,
+      "reuse_views": 153336,
+      "commons_views": 235,
+      "total_views": 153571,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 07. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 104,
+      "reuse_views": 125920,
+      "commons_views": 104,
+      "total_views": 126024,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 01. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 94,
+      "reuse_views": 125920,
+      "commons_views": 94,
+      "total_views": 126014,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 02. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 79,
+      "reuse_views": 125920,
+      "commons_views": 79,
+      "total_views": 125999,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 05. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 65,
+      "reuse_views": 125920,
+      "commons_views": 65,
+      "total_views": 125985,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 04. Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 62,
+      "reuse_views": 125920,
+      "commons_views": 62,
+      "total_views": 125982,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Autorité Régional.jpg",
       "country": "Niger",
-      "views": 111,
-      "reuse_views": 117865,
-      "commons_views": 111,
-      "total_views": 117976,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Autorit%C3%A9_R%C3%A9gional.jpg/500px-Autorit%C3%A9_R%C3%A9gional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 119,
+      "reuse_views": 122623,
+      "commons_views": 119,
+      "total_views": 122742,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:طقوس ما قبل العيد (صالون القرية المحلى).jpg",
       "country": "Sudan",
-      "views": 48,
-      "reuse_views": 108918,
-      "commons_views": 48,
-      "total_views": 108966,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D8%B7%D9%82%D9%88%D8%B3_%D9%85%D8%A7_%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%28%D8%B5%D8%A7%D9%84%D9%88%D9%86_%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%89%29.jpg/500px-%D8%B7%D9%82%D9%88%D8%B3_%D9%85%D8%A7_%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%28%D8%B5%D8%A7%D9%84%D9%88%D9%86_%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%89%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 52,
+      "reuse_views": 110875,
+      "commons_views": 52,
+      "total_views": 110927,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:ثقافة لا تندثر.jpg",
       "country": "Egypt",
-      "views": 44,
-      "reuse_views": 94860,
-      "commons_views": 44,
-      "total_views": 94904,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%D8%AB%D9%82%D8%A7%D9%81%D8%A9_%D9%84%D8%A7_%D8%AA%D9%86%D8%AF%D8%AB%D8%B1.jpg/500px-%D8%AB%D9%82%D8%A7%D9%81%D8%A9_%D9%84%D8%A7_%D8%AA%D9%86%D8%AF%D8%AB%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:صلاة التراويح بجامع الازهر 19.jpg",
-      "country": "Egypt",
-      "views": 28,
-      "reuse_views": 84975,
-      "commons_views": 28,
-      "total_views": 85003,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD_%D8%A8%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1_19.jpg/500px-%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD_%D8%A8%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 48,
+      "reuse_views": 95965,
+      "commons_views": 48,
+      "total_views": 96013,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:A Bura-Pabir (Babur) woman in a traditional attire.jpg",
       "country": "Nigeria",
-      "views": 339,
-      "reuse_views": 84025,
-      "commons_views": 339,
-      "total_views": 84364,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A_Bura-Pabir_%28Babur%29_woman_in_a_traditional_attire.jpg/500px-A_Bura-Pabir_%28Babur%29_woman_in_a_traditional_attire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 92195,
+      "commons_views": 0,
+      "total_views": 92195,
+      "thumb": "",
       "year": 2026
     },
     {
-      "title": "File:Colier Abouré.jpg",
-      "country": "Ivory Coast",
-      "views": 51,
-      "reuse_views": 73745,
-      "commons_views": 51,
-      "total_views": 73796,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Colier_Abour%C3%A9.jpg/500px-Colier_Abour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:L'adepte et la divinité.jpg",
-      "country": "Benin",
-      "views": 61,
-      "reuse_views": 57793,
-      "commons_views": 61,
-      "total_views": 57854,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/L%27adepte_et_la_divinit%C3%A9.jpg/500px-L%27adepte_et_la_divinit%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:صلاة التراويح بجامع الازهر 19.jpg",
+      "country": "Egypt",
+      "views": 33,
+      "reuse_views": 86813,
+      "commons_views": 33,
+      "total_views": 86846,
+      "thumb": "",
       "year": 2026
     }
   ],
@@ -2270,201 +2275,201 @@
     {
       "title": "File:Easter Fire Ritual 05.jpg",
       "country": "Cameroon",
-      "views": 50,
-      "reuse_views": 1059012,
-      "commons_views": 50,
-      "total_views": 1059062,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Easter_Fire_Ritual_05.jpg/500px-Easter_Fire_Ritual_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 69,
+      "reuse_views": 1076925,
+      "commons_views": 69,
+      "total_views": 1076994,
+      "thumb": "",
       "year": 2026
     },
     {
-      "title": "File:Kakaki Sound.ogg",
+      "title": "File:Igba nkwu ceremony 01.jpg",
       "country": "Nigeria",
-      "views": 193,
-      "reuse_views": 771458,
-      "commons_views": 193,
-      "total_views": 771651,
-      "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-      "year": 2026
-    },
-    {
-      "title": "File:King Oyo wearing the crown (cropped).jpg",
-      "country": "Uganda",
-      "views": 253,
-      "reuse_views": 491695,
-      "commons_views": 253,
-      "total_views": 491948,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/King_Oyo_wearing_the_crown_%28cropped%29.jpg/500px-King_Oyo_wearing_the_crown_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 516277,
+      "commons_views": 0,
+      "total_views": 516277,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Igba nkwu ceremony 11.jpg",
       "country": "Nigeria",
       "views": 0,
-      "reuse_views": 456406,
+      "reuse_views": 509077,
       "commons_views": 0,
-      "total_views": 456406,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Igba_nkwu_ceremony_11.jpg/500px-Igba_nkwu_ceremony_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "total_views": 509077,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Igba nkwụ, an Igbo traditional marriage ceremony.webm",
       "country": "Nigeria",
-      "views": 186,
-      "reuse_views": 455956,
-      "commons_views": 186,
-      "total_views": 456142,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Igba_nkw%E1%BB%A5%2C_an_Igbo_traditional_marriage_ceremony.webm/500px--Igba_nkw%E1%BB%A5%2C_an_Igbo_traditional_marriage_ceremony.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-      "year": 2026
-    },
-    {
-      "title": "File:King Oyo Nyimba Kabamba Iguru Rukidi IV blessing the royal spear presented to him.jpg",
-      "country": "Uganda",
-      "views": 185,
-      "reuse_views": 414351,
-      "commons_views": 185,
-      "total_views": 414536,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/King_Oyo_Nyimba_Kabamba_Iguru_Rukidi_IV_blessing_the_royal_spear_presented_to_him.jpg/500px-King_Oyo_Nyimba_Kabamba_Iguru_Rukidi_IV_blessing_the_royal_spear_presented_to_him.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 248,
+      "reuse_views": 508647,
+      "commons_views": 248,
+      "total_views": 508895,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:How to process Locust beans cake by using soya beans.webm",
       "country": "Nigeria",
-      "views": 680,
-      "reuse_views": 406756,
-      "commons_views": 680,
-      "total_views": 407436,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/How_to_process_Locust_beans_cake_by_using_soya_beans.webm/500px--How_to_process_Locust_beans_cake_by_using_soya_beans.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "views": 712,
+      "reuse_views": 445616,
+      "commons_views": 712,
+      "total_views": 446328,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Lake Victoria View.jpg",
       "country": "Tanzania",
-      "views": 93,
-      "reuse_views": 283620,
-      "commons_views": 93,
-      "total_views": 283713,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lake_Victoria_View.jpg/500px-Lake_Victoria_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 106,
+      "reuse_views": 314249,
+      "commons_views": 106,
+      "total_views": 314355,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Decoration in a mombasa wedding.jpg",
       "country": "Kenya",
-      "views": 39,
-      "reuse_views": 277921,
-      "commons_views": 39,
-      "total_views": 277960,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Decoration_in_a_mombasa_wedding.jpg/500px-Decoration_in_a_mombasa_wedding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 49,
+      "reuse_views": 298347,
+      "commons_views": 49,
+      "total_views": 298396,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:The public garden next to Abi al-Junud Mosque during sunset, Fes. (77503).jpg",
       "country": "Morocco",
-      "views": 0,
-      "reuse_views": 204527,
-      "commons_views": 0,
-      "total_views": 204527,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_public_garden_next_to_Abi_al-Junud_Mosque_during_sunset%2C_Fes._%2877503%29.jpg/500px-The_public_garden_next_to_Abi_al-Junud_Mosque_during_sunset%2C_Fes._%2877503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 32,
+      "reuse_views": 225886,
+      "commons_views": 32,
+      "total_views": 225918,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Ethiopian Epiphany Celebration - choirs.jpg",
       "country": "Ethiopia",
-      "views": 42,
-      "reuse_views": 194233,
-      "commons_views": 42,
-      "total_views": 194275,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ethiopian_Epiphany_Celebration_-_choirs.jpg/500px-Ethiopian_Epiphany_Celebration_-_choirs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:Le jour de la mariée est un moment de joie et de bonheur.jpg",
-      "country": "Burundi",
-      "views": 53,
-      "reuse_views": 189477,
-      "commons_views": 53,
-      "total_views": 189530,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Le_jour_de_la_mari%C3%A9e_est_un_moment_de_joie_et_de_bonheur.jpg/500px-Le_jour_de_la_mari%C3%A9e_est_un_moment_de_joie_et_de_bonheur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 199443,
+      "commons_views": 0,
+      "total_views": 199443,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:A narrative video on Men’s haircutting.ogg",
       "country": "Nigeria",
-      "views": 0,
-      "reuse_views": 137732,
-      "commons_views": 0,
-      "total_views": 137732,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/A_narrative_video_on_Men%E2%80%99s_haircutting.ogg/500px--A_narrative_video_on_Men%E2%80%99s_haircutting.ogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "views": 235,
+      "reuse_views": 153336,
+      "commons_views": 235,
+      "total_views": 153571,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 07. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 104,
+      "reuse_views": 125920,
+      "commons_views": 104,
+      "total_views": 126024,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 01. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 94,
+      "reuse_views": 125920,
+      "commons_views": 94,
+      "total_views": 126014,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 02. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 79,
+      "reuse_views": 125920,
+      "commons_views": 79,
+      "total_views": 125999,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 05. By Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 65,
+      "reuse_views": 125920,
+      "commons_views": 65,
+      "total_views": 125985,
+      "thumb": "",
+      "year": 2026
+    },
+    {
+      "title": "File:THE WANZAM AND CIRCUMCISION, UVULA AND HAIR REMOVAL 04. Sani Maikatanga.jpg",
+      "country": "Nigeria",
+      "views": 62,
+      "reuse_views": 125920,
+      "commons_views": 62,
+      "total_views": 125982,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:Autorité Régional.jpg",
       "country": "Niger",
-      "views": 111,
-      "reuse_views": 117865,
-      "commons_views": 111,
-      "total_views": 117976,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Autorit%C3%A9_R%C3%A9gional.jpg/500px-Autorit%C3%A9_R%C3%A9gional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 119,
+      "reuse_views": 122623,
+      "commons_views": 119,
+      "total_views": 122742,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:طقوس ما قبل العيد (صالون القرية المحلى).jpg",
       "country": "Sudan",
-      "views": 48,
-      "reuse_views": 108918,
-      "commons_views": 48,
-      "total_views": 108966,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D8%B7%D9%82%D9%88%D8%B3_%D9%85%D8%A7_%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%28%D8%B5%D8%A7%D9%84%D9%88%D9%86_%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%89%29.jpg/500px-%D8%B7%D9%82%D9%88%D8%B3_%D9%85%D8%A7_%D9%82%D8%A8%D9%84_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%28%D8%B5%D8%A7%D9%84%D9%88%D9%86_%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%89%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 52,
+      "reuse_views": 110875,
+      "commons_views": 52,
+      "total_views": 110927,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:ثقافة لا تندثر.jpg",
       "country": "Egypt",
-      "views": 44,
-      "reuse_views": 94860,
-      "commons_views": 44,
-      "total_views": 94904,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%D8%AB%D9%82%D8%A7%D9%81%D8%A9_%D9%84%D8%A7_%D8%AA%D9%86%D8%AF%D8%AB%D8%B1.jpg/500px-%D8%AB%D9%82%D8%A7%D9%81%D8%A9_%D9%84%D8%A7_%D8%AA%D9%86%D8%AF%D8%AB%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:صلاة التراويح بجامع الازهر 19.jpg",
-      "country": "Egypt",
-      "views": 28,
-      "reuse_views": 84975,
-      "commons_views": 28,
-      "total_views": 85003,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD_%D8%A8%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1_19.jpg/500px-%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD_%D8%A8%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 48,
+      "reuse_views": 95965,
+      "commons_views": 48,
+      "total_views": 96013,
+      "thumb": "",
       "year": 2026
     },
     {
       "title": "File:A Bura-Pabir (Babur) woman in a traditional attire.jpg",
       "country": "Nigeria",
-      "views": 339,
-      "reuse_views": 84025,
-      "commons_views": 339,
-      "total_views": 84364,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A_Bura-Pabir_%28Babur%29_woman_in_a_traditional_attire.jpg/500px-A_Bura-Pabir_%28Babur%29_woman_in_a_traditional_attire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "views": 0,
+      "reuse_views": 92195,
+      "commons_views": 0,
+      "total_views": 92195,
+      "thumb": "",
       "year": 2026
     },
     {
-      "title": "File:Colier Abouré.jpg",
-      "country": "Ivory Coast",
-      "views": 51,
-      "reuse_views": 73745,
-      "commons_views": 51,
-      "total_views": 73796,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Colier_Abour%C3%A9.jpg/500px-Colier_Abour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "year": 2026
-    },
-    {
-      "title": "File:L'adepte et la divinité.jpg",
-      "country": "Benin",
-      "views": 61,
-      "reuse_views": 57793,
-      "commons_views": 61,
-      "total_views": 57854,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/L%27adepte_et_la_divinit%C3%A9.jpg/500px-L%27adepte_et_la_divinit%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:صلاة التراويح بجامع الازهر 19.jpg",
+      "country": "Egypt",
+      "views": 33,
+      "reuse_views": 86813,
+      "commons_views": 33,
+      "total_views": 86846,
+      "thumb": "",
       "year": 2026
     }
   ],
@@ -6434,6 +6439,21 @@
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82_37.jpg/500px-%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [],
       "core_usage_count": 0
+    },
+    {
+      "title": "File:فتاة تصلي صلاة التراويح.jpg",
+      "uploader": "Ibrahim Kandil 44",
+      "country": "Egypt",
+      "year": 2026,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%D9%81%D8%AA%D8%A7%D8%A9_%D8%AA%D8%B5%D9%84%D9%8A_%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.jpg/500px-%D9%81%D8%AA%D8%A7%D8%A9_%D8%AA%D8%B5%D9%84%D9%8A_%D8%B5%D9%84%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2027/Communication/Thirteen_Years_of_Wiki_Loves_Africa"
+        }
+      ],
+      "core_usage_count": 1
     }
   ],
   "note": "sample_total_views figures use full totals for full-census years and sums over a sample otherwise — check each year's sample_method. Views combine Commons-page visits with real reuse pageviews on other Wikimedia projects. contributors_count and grand_total_unique_contributors are exact. Usage figures come from Commons' GlobalUsage data. Retention and new-vs-returning figures only reflect years with a snapshot generated so far."
