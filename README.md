@@ -1,4 +1,4 @@
-# State of Wiki Loves Africa — snapshot pipeline
+# WLA Impact Dashboard Pipeline
 
 Turns the Wiki Loves Africa category tree on Commons into yearly JSON
 snapshots (submissions per country, most-viewed images), and a static
