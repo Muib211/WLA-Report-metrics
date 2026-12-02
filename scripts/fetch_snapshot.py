@@ -3,14 +3,13 @@
 fetch_snapshot.py — Build a "State of Wiki Loves Africa" snapshot for one year.
 
 Walks the Commons category tree for a given WLA year, counts real (deduplicated)
-submissions per country, measures cumulative pageviews (Commons + real reuse on
-other Wikimedia projects), fetches contributor usernames and account-age info,
+submissions per country, measures cumulative human file-page views on Commons, fetches contributor usernames and account-age info,
 and pulls real jury-selected winners with license and usage data.
 
 Usage:
-    python scripts/fetch_snapshot.py --year 2025
-    python scripts/fetch_snapshot.py --year 2025 --sample-cap 40   # faster, for testing
-    python scripts/fetch_snapshot.py --year 2025 --full-census     # slow, exact (no sampling)
+    python scripts/fetch_snapshot.py --year 2025                   # FULL CENSUS (default, exact, resumable)
+    python scripts/fetch_snapshot.py --year 2025 --sample          # fast approximate run, for testing
+    python scripts/fetch_snapshot.py --year 2025 --fresh           # discard resume cache, re-measure everything
     python scripts/fetch_snapshot.py --year 2025 --out-dir docs/data
 
 Output:
@@ -32,7 +31,7 @@ import aiohttp
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 PAGEVIEWS_API = (
     "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
-    "commons.wikimedia.org/all-access/all-agents/{title}/monthly/{start}/{end}"
+    "commons.wikimedia.org/all-access/user/{title}/monthly/{start}/{end}"
 )
 USER_AGENT = "WikiAfroDemics-WLAReport/1.0 (https://github.com/muib211; muibshefiu@gmail.com)"
 
@@ -115,16 +114,32 @@ def parse_mw_timestamp(s):
 
 
 class CommonsClient:
-    def __init__(self, session: aiohttp.ClientSession, concurrency: int = 3):
+    def __init__(self, session: aiohttp.ClientSession, concurrency: int = 3, cache_path=None):
         self.session = session
         self.sem = asyncio.Semaphore(concurrency)
+        # Disk cache so a full census (hours long) can resume after a crash or
+        # Ctrl-C instead of starting over. Only successful lookups are cached;
+        # real failures are retried on the next pass / next run.
+        self.cache_path = cache_path
+        self.cache = {}
+        if cache_path and cache_path.exists():
+            try:
+                self.cache = json.loads(cache_path.read_text(encoding="utf-8"))
+                print(f"  resumed {len(self.cache)} cached pageview lookups from {cache_path}", file=sys.stderr)
+            except Exception:
+                self.cache = {}
+        self.failed_commons = set()
         self.pageview_failures = 0  # real request failures, not legitimate zero-view files
         self.commons_failure_samples = []
-        self.reuse_failure_samples = []
+
+    def save_cache(self):
+        if self.cache_path:
+            self.cache_path.parent.mkdir(parents=True, exist_ok=True)
+            self.cache_path.write_text(json.dumps(self.cache), encoding="utf-8")
 
     def _record_pageview_failure(self, phase, reason):
         self.pageview_failures += 1
-        sample_list = self.commons_failure_samples if phase == "commons" else self.reuse_failure_samples
+        sample_list = self.commons_failure_samples
         if len(sample_list) < 15:
             sample_list.append(reason)
 
@@ -317,43 +332,15 @@ class CommonsClient:
                 return f"{wiki_code[:-len(suffix)]}.{domain}"
         return None
 
-    async def pageviews_on_page(self, wiki_code, page_title, year):
-        """Real views of a specific page on a specific wiki — measures actual reuse, not just Commons visits."""
-        domain = self.dbname_to_domain(wiki_code)
-        if not domain:
-            print(f"  warning: unrecognized wiki code '{wiki_code}' — reuse views for this page couldn't be counted", file=sys.stderr)
-            return 0
-        encoded = quote((page_title or "").replace(" ", "_"), safe="")
-        end = datetime.now(timezone.utc).strftime("%Y%m%d00")
-        start = max(f"{year}010100", PAGEVIEWS_DATA_FLOOR + "00")
-        url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{domain}/all-access/all-agents/{encoded}/monthly/{start}/{end}"
-        last_reason = "unknown"
-        async with self.sem:
-            for attempt in range(3):
-                try:
-                    async with self.session.get(url, headers=HEADERS, timeout=20) as resp:
-                        if resp.status == 200:
-                            data = await resp.json()
-                            return sum(item.get("views", 0) for item in data.get("items", []))
-                        if resp.status == 404:
-                            return 0  # genuinely never viewed — not a failure
-                        last_reason = f"HTTP {resp.status}"
-                        await asyncio.sleep(1.0 * (attempt + 1))
-                except asyncio.TimeoutError:
-                    last_reason = "timeout"
-                    await asyncio.sleep(1.0 * (attempt + 1))
-                except aiohttp.ClientError as e:
-                    last_reason = f"{type(e).__name__}: {e}"
-                    await asyncio.sleep(1.0 * (attempt + 1))
-        self._record_pageview_failure("reuse", last_reason)
-        return 0
-
     async def pageviews(self, file_title: str, year: int) -> int:
         """Cumulative Commons-page views from Jan 1 of `year` through today."""
         encoded = quote(file_title.replace(" ", "_"), safe="")
         end = datetime.now(timezone.utc).strftime("%Y%m%d00")
         start = max(f"{year}010100", PAGEVIEWS_DATA_FLOOR + "00")
         url = PAGEVIEWS_API.format(title=encoded, start=start, end=end)
+        ckey = f"u|{file_title}"
+        if ckey in self.cache:
+            return self.cache[ckey]
         last_reason = "unknown"
         async with self.sem:
             for attempt in range(3):
@@ -361,8 +348,13 @@ class CommonsClient:
                     async with self.session.get(url, headers=HEADERS, timeout=20) as resp:
                         if resp.status == 200:
                             data = await resp.json()
-                            return sum(item.get("views", 0) for item in data.get("items", []))
+                            total = sum(item.get("views", 0) for item in data.get("items", []))
+                            self.cache[ckey] = total
+                            self.failed_commons.discard(file_title)
+                            return total
                         if resp.status == 404:
+                            self.cache[ckey] = 0
+                            self.failed_commons.discard(file_title)
                             return 0  # genuinely never viewed — not a failure
                         last_reason = f"HTTP {resp.status}"
                         await asyncio.sleep(1.0 * (attempt + 1))
@@ -372,16 +364,20 @@ class CommonsClient:
                 except aiohttp.ClientError as e:
                     last_reason = f"{type(e).__name__}: {e}"
                     await asyncio.sleep(1.0 * (attempt + 1))
+        self.failed_commons.add(file_title)
         self._record_pageview_failure("commons", last_reason)
         return 0
 
 
-async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path):
+async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path, concurrency: int = 3, fresh: bool = False):
     root = f"Category:Images from Wiki Loves Africa {year}"
     started = time.time()
 
     async with aiohttp.ClientSession() as session:
-        client = CommonsClient(session)
+        cache_path = out_dir / ".cache" / f"{year}_pageviews.json"
+        if fresh and cache_path.exists():
+            cache_path.unlink()
+        client = CommonsClient(session, concurrency=concurrency, cache_path=cache_path)
 
         print(f"[{year}] discovering subcategories of {root}...", file=sys.stderr)
         top_subcats = await client.category_members(root, "subcat")
@@ -549,12 +545,30 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             views = await asyncio.gather(*[client.pageviews(title, year) for title, _ in chunk])
             for (title, country), v in zip(chunk, views):
                 results.append({"title": title, "country": country, "views": v})
+            client.save_cache()  # checkpoint so an interrupted run can resume
             print(f"  ...{min(i + CHUNK, len(pool))}/{len(pool)}", file=sys.stderr)
 
-        if client.pageview_failures > 0:
-            print(f"[{year}] WARNING: {client.pageview_failures} Commons pageview request(s) actually failed (network/API error, not just zero views) — some view counts below may be undercounted or wrongly zero. Consider re-running if this number is large relative to {len(pool)}.", file=sys.stderr)
-            print(f"[{year}]   sample failure reasons: {client.commons_failure_samples}", file=sys.stderr)
-        commons_failures_seen = client.pageview_failures
+        # Retry passes: anything that genuinely failed (not zero views) gets
+        # up to 3 more rounds, with a cool-down in between, before we give up.
+        by_title = {r["title"]: r for r in results}
+        for round_no in range(1, 4):
+            if not client.failed_commons:
+                break
+            retry = sorted(client.failed_commons)
+            print(f"[{year}] retry round {round_no}: {len(retry)} Commons pageview lookup(s) failed — cooling down 30s then retrying...", file=sys.stderr)
+            await asyncio.sleep(30)
+            for i in range(0, len(retry), CHUNK):
+                part = retry[i:i + CHUNK]
+                vals = await asyncio.gather(*[client.pageviews(t, year) for t in part])
+                for t, v in zip(part, vals):
+                    if t not in client.failed_commons and t in by_title:
+                        by_title[t]["views"] = v
+            client.save_cache()
+
+        if client.failed_commons:
+            print(f"[{year}] WARNING: {len(client.failed_commons)} Commons pageview lookup(s) still failing after retries — they are counted as 0, so totals are slightly undercounted. Re-run the same command to resume and retry only these (successful lookups are cached). Sample reasons: {client.commons_failure_samples}", file=sys.stderr)
+        else:
+            print(f"[{year}] all Commons pageview lookups succeeded.", file=sys.stderr)
 
         seen_titles = set()
         deduped_results = []
@@ -565,35 +579,15 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         if len(deduped_results) < len(results):
             print(f"[{year}] removed {len(results) - len(deduped_results)} duplicate file(s) before ranking", file=sys.stderr)
 
-        reuse_pairs = []
-        for r in deduped_results:
-            for e in usage_map_detailed.get(r["title"], []):
-                reuse_pairs.append((r, e))
-        if client.pageview_failures > 5:
-            print(f"[{year}] pausing 30s before the next phase, in case the pageviews API is rate-limiting us...", file=sys.stderr)
-            await asyncio.sleep(30)
-
-        print(f"[{year}] measuring real reuse views across {len(reuse_pairs)} usage(s) on other Wikimedia pages...", file=sys.stderr)
-        reuse_view_counts = []
-        REUSE_CHUNK = 200
-        for i in range(0, len(reuse_pairs), REUSE_CHUNK):
-            chunk = reuse_pairs[i:i + REUSE_CHUNK]
-            chunk_results = await asyncio.gather(*[client.pageviews_on_page(e["wiki"], e["title"], year) for _, e in chunk])
-            reuse_view_counts.extend(chunk_results)
-            if len(reuse_pairs) > REUSE_CHUNK:
-                print(f"  ...{min(i + REUSE_CHUNK, len(reuse_pairs))}/{len(reuse_pairs)}", file=sys.stderr)
-        for (r, _), v in zip(reuse_pairs, reuse_view_counts):
-            r["reuse_views"] = r.get("reuse_views", 0) + v
-
-        reuse_failures = client.pageview_failures - commons_failures_seen
-        if reuse_failures > 0:
-            print(f"[{year}] WARNING: {reuse_failures} reuse-pageview request(s) actually failed — some reuse view counts may be undercounted or wrongly zero.", file=sys.stderr)
-            print(f"[{year}]   sample failure reasons: {client.reuse_failure_samples}", file=sys.stderr)
-
+        # "Views" = human visits to the file's own Commons page, i.e. the same
+        # figure the Pageviews tool reports for the file. Traffic of the ARTICLES
+        # that embed the image is deliberately NOT added in: a photo placed on a
+        # busy page (e.g. a wiki Main Page) would be credited with that whole
+        # page's traffic, inflating its views by orders of magnitude.
         for r in deduped_results:
             r["commons_views"] = r["views"]
-            r["reuse_views"] = r.get("reuse_views", 0)
-            r["total_views"] = r["commons_views"] + r["reuse_views"]
+            r["total_views"] = r["views"]
+            r["used_on_count"] = len(usage_map_detailed.get(r["title"], []))
 
         ranked = sorted(deduped_results, key=lambda r: r["total_views"], reverse=True)
         top_ranked = ranked[:20]
@@ -601,7 +595,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         # A genuinely independent ranking, not a filter of the "Most Seen" list —
         # only files with real reuse are even in the running, so a highly-viewed
         # but never-reused file can't crowd out a less-viewed but genuinely used one.
-        useful_pool = [r for r in deduped_results if r.get("reuse_views", 0) > 0]
+        useful_pool = [r for r in deduped_results if r.get("used_on_count", 0) > 0]
         ranked_useful = sorted(useful_pool, key=lambda r: r["total_views"], reverse=True)
         top_useful = ranked_useful[:20]
 
@@ -638,7 +632,10 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             },
             "winners": winners,
             "winners_source_category": winners_category_used,
+            # Always stored: refresh_views.py re-measures views from this list without re-crawling Commons.
             "sample_pool": [{"title": r["title"], "country": r["country"]} for r in results],
+            "pageview_lookups_failed": len(client.failed_commons),
+            "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
             "elapsed_seconds": round(time.time() - started, 1),
         }
 
@@ -652,12 +649,18 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--year", type=int, required=True)
-    ap.add_argument("--sample-cap", type=int, default=25)
-    ap.add_argument("--full-census", action="store_true")
+    ap.add_argument("--sample", action="store_true",
+                    help="Fast, approximate run: only measure views for the first --sample-cap files per country. "
+                         "Default is a FULL CENSUS (every file measured).")
+    ap.add_argument("--sample-cap", type=int, default=25, help="Files per country when --sample is used")
+    ap.add_argument("--full-census", action="store_true", help="Kept for backwards compatibility; full census is now the default")
+    ap.add_argument("--concurrency", type=int, default=3, help="Parallel API requests (raise carefully; too high triggers rate limits)")
+    ap.add_argument("--fresh", action="store_true", help="Ignore and delete the resume cache, re-measuring every file")
     ap.add_argument("--out-dir", type=Path, default=Path("data"))
     args = ap.parse_args()
 
-    asyncio.run(build_snapshot(args.year, args.sample_cap, args.full_census, args.out_dir))
+    full_census = not args.sample
+    asyncio.run(build_snapshot(args.year, args.sample_cap, full_census, args.out_dir, args.concurrency, args.fresh))
 
 
 if __name__ == "__main__":
