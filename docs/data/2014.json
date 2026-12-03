@@ -1,6 +1,6 @@
 {
   "year": 2014,
-  "generated_at": "2026-09-20T20:03:49.507414+00:00",
+  "generated_at": "2026-12-03T13:15:08.295291+00:00",
   "total_submissions": 6407,
   "root_category_direct_file_count": 5854,
   "sample_method": "full_census",
@@ -198,169 +198,370 @@
   "pending_uncategorized": 0,
   "top_viewed": [
     {
-      "title": "File:Beignet dans un plateau.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 13254,
-      "reuse_views": 0,
-      "total_views": 13254,
-      "thumb": ""
+      "title": "File:Egyptian food Koshary.jpg",
+      "country": "Egypt",
+      "views": 18985,
+      "commons_views": 18985,
+      "total_views": 18985,
+      "used_on_count": 191,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco au poulet braisé.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 2578,
-      "reuse_views": 0,
-      "total_views": 2578,
-      "thumb": ""
+      "title": "File:Kisra maker.jpeg",
+      "country": "Sudan",
+      "views": 14526,
+      "commons_views": 14526,
+      "total_views": 14526,
+      "used_on_count": 284,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kisra_maker.jpeg/500px-Kisra_maker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Aubergine au carrefour de Lakota.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1811,
-      "reuse_views": 0,
-      "total_views": 1811,
-      "thumb": ""
+      "title": "File:سمك المناني، تونس.jpg",
+      "country": "Tunisia",
+      "views": 13010,
+      "commons_views": 13010,
+      "total_views": 13010,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco poisson sosso.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1790,
-      "reuse_views": 0,
-      "total_views": 1790,
-      "thumb": ""
+      "title": "File:How to make \"Tella\", an Ethiopian drink.JPG",
+      "country": "Ethiopia",
+      "views": 8576,
+      "commons_views": 8576,
+      "total_views": 8576,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/How_to_make_%22Tella%22%2C_an_Ethiopian_drink.JPG/500px-How_to_make_%22Tella%22%2C_an_Ethiopian_drink.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Baigné de mil grillé.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1771,
-      "reuse_views": 0,
-      "total_views": 1771,
-      "thumb": ""
+      "title": "File:Mazhanje or Sugar Fruit.jpg",
+      "country": "Zimbabwe",
+      "views": 7784,
+      "commons_views": 7784,
+      "total_views": 7784,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Attieke sauce claire.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1660,
-      "reuse_views": 0,
-      "total_views": 1660,
-      "thumb": ""
+      "title": "File:Num num berry.JPG",
+      "country": "South Africa",
+      "views": 7488,
+      "commons_views": 7488,
+      "total_views": 7488,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Attiéké Poisson Fumé.jpg",
+      "title": "File:Selling Banana in Abidjan in Côte d'Ivoire (2).JPG",
       "country": "Ivory Coast",
-      "commons_views": 1622,
-      "reuse_views": 0,
-      "total_views": 1622,
-      "thumb": ""
+      "views": 6898,
+      "commons_views": 6898,
+      "total_views": 6898,
+      "used_on_count": 3,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG/500px-Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Attiéké-poisson.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1570,
-      "reuse_views": 0,
-      "total_views": 1570,
-      "thumb": ""
+      "title": "File:Tajines in a pottery shop in Morocco.jpg",
+      "country": "Morocco",
+      "views": 6161,
+      "commons_views": 6161,
+      "total_views": 6161,
+      "used_on_count": 23,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/500px-Tajines_in_a_pottery_shop_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco Poisson braisé.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1408,
-      "reuse_views": 0,
-      "total_views": 1408,
-      "thumb": ""
+      "title": "File:!يا لها من فاكهة.jpg",
+      "country": "Egypt",
+      "views": 5834,
+      "commons_views": 5834,
+      "total_views": 5834,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%21%D9%8A%D8%A7_%D9%84%D9%87%D8%A7_%D9%85%D9%86_%D9%81%D8%A7%D9%83%D9%87%D8%A9.jpg/500px-%21%D9%8A%D8%A7_%D9%84%D9%87%D8%A7_%D9%85%D9%86_%D9%81%D8%A7%D9%83%D9%87%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Balai traditionnel.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1368,
-      "reuse_views": 0,
-      "total_views": 1368,
-      "thumb": ""
+      "title": "File:Earthenware bowl and a pestle..jpg",
+      "country": "Ghana",
+      "views": 4763,
+      "commons_views": 4763,
+      "total_views": 4763,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earthenware_bowl_and_a_pestle..jpg/500px-Earthenware_bowl_and_a_pestle..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Attiéké, alloco, poulet.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1360,
-      "reuse_views": 0,
-      "total_views": 1360,
-      "thumb": ""
+      "title": "File:Ngumbi, fried ants from Malawi 02.jpg",
+      "country": "Malawi",
+      "views": 4693,
+      "commons_views": 4693,
+      "total_views": 4693,
+      "used_on_count": 2,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ngumbi%2C_fried_ants_from_Malawi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
     },
     {
-      "title": "File:Alloco poisson oeuf.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1337,
-      "reuse_views": 0,
-      "total_views": 1337,
-      "thumb": ""
+      "title": "File:Entula.jpg",
+      "country": "Uganda",
+      "views": 4637,
+      "commons_views": 4637,
+      "total_views": 4637,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Entula.jpg/500px-Entula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Attieke poisson in Abidjan Côte d'Ivoire.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1320,
-      "reuse_views": 0,
-      "total_views": 1320,
-      "thumb": ""
+      "title": "File:Bouteille de gaz pétrole liquifié Agilgaz, Tunisie 2014.jpg",
+      "country": "Tunisia",
+      "views": 4040,
+      "commons_views": 4040,
+      "total_views": 4040,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg/500px-Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Abidjan Alloco.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1279,
-      "reuse_views": 0,
-      "total_views": 1279,
-      "thumb": ""
+      "title": "File:Plams.jpg",
+      "country": "Uganda",
+      "views": 3980,
+      "commons_views": 3980,
+      "total_views": 3980,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Plams.jpg/500px-Plams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloko au huile rouge.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1244,
-      "reuse_views": 0,
-      "total_views": 1244,
-      "thumb": ""
+      "title": "File:Liberia bitter balls ketele.jpg",
+      "country": "Liberia",
+      "views": 3431,
+      "commons_views": 3431,
+      "total_views": 3431,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Liberia_bitter_balls_ketele.jpg/500px-Liberia_bitter_balls_ketele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco et oeuf bouilli.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1239,
-      "reuse_views": 0,
-      "total_views": 1239,
-      "thumb": ""
+      "title": "File:Chambo (tilapia) fish, Blantyre market, Malawi.jpg",
+      "country": "Malawi",
+      "views": 3360,
+      "commons_views": 3360,
+      "total_views": 3360,
+      "used_on_count": 3,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg/500px-Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco piment.png",
-      "country": "Ivory Coast",
-      "commons_views": 1233,
-      "reuse_views": 0,
-      "total_views": 1233,
-      "thumb": ""
+      "title": "File:Egyptian Food.jpg",
+      "country": "Egypt",
+      "views": 3321,
+      "commons_views": 3321,
+      "total_views": 3321,
+      "used_on_count": 11,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Egyptian_Food.jpg/500px-Egyptian_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Alloco, attiéké, sauce.jpg",
-      "country": "Ivory Coast",
-      "commons_views": 1224,
-      "reuse_views": 0,
-      "total_views": 1224,
-      "thumb": ""
+      "title": "File:Egyptian Grains.jpg",
+      "country": "Egypt",
+      "views": 3292,
+      "commons_views": 3292,
+      "total_views": 3292,
+      "used_on_count": 75,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Accompagnement, Riz et Foutou - banane plantain pilée-.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1196,
-      "reuse_views": 0,
-      "total_views": 1196,
-      "thumb": ""
+      "title": "File:Katkout Restaurant, Omdurman - مطعم كتكوت , امدرمان.JPG",
+      "country": "Sudan",
+      "views": 3220,
+      "commons_views": 3220,
+      "total_views": 3220,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Katkout_Restaurant%2C_Omdurman_-_%D9%85%D8%B7%D8%B9%D9%85_%D9%83%D8%AA%D9%83%D9%88%D8%AA_%2C_%D8%A7%D9%85%D8%AF%D8%B1%D9%85%D8%A7%D9%86.JPG/500px-Katkout_Restaurant%2C_Omdurman_-_%D9%85%D8%B7%D8%B9%D9%85_%D9%83%D8%AA%D9%83%D9%88%D8%AA_%2C_%D8%A7%D9%85%D8%AF%D8%B1%D9%85%D8%A7%D9%86.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "title": "File:Assiette d'alloco chaud.JPG",
-      "country": "Ivory Coast",
-      "commons_views": 1111,
-      "reuse_views": 0,
-      "total_views": 1111,
-      "thumb": ""
+      "title": "File:طريقه عصيدة بملاح التقليه السودانيه.jpg",
+      "country": "Sudan",
+      "views": 3164,
+      "commons_views": 3164,
+      "total_views": 3164,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg/500px-%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   ],
-  "top_viewed_useful": [],
-  "sample_total_views": 97329,
-  "contributors_count": 865,
+  "top_viewed_useful": [
+    {
+      "title": "File:Egyptian food Koshary.jpg",
+      "country": "Egypt",
+      "views": 18985,
+      "commons_views": 18985,
+      "total_views": 18985,
+      "used_on_count": 191,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Kisra maker.jpeg",
+      "country": "Sudan",
+      "views": 14526,
+      "commons_views": 14526,
+      "total_views": 14526,
+      "used_on_count": 284,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kisra_maker.jpeg/500px-Kisra_maker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:سمك المناني، تونس.jpg",
+      "country": "Tunisia",
+      "views": 13010,
+      "commons_views": 13010,
+      "total_views": 13010,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Mazhanje or Sugar Fruit.jpg",
+      "country": "Zimbabwe",
+      "views": 7784,
+      "commons_views": 7784,
+      "total_views": 7784,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Num num berry.JPG",
+      "country": "South Africa",
+      "views": 7488,
+      "commons_views": 7488,
+      "total_views": 7488,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Selling Banana in Abidjan in Côte d'Ivoire (2).JPG",
+      "country": "Ivory Coast",
+      "views": 6898,
+      "commons_views": 6898,
+      "total_views": 6898,
+      "used_on_count": 3,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG/500px-Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Tajines in a pottery shop in Morocco.jpg",
+      "country": "Morocco",
+      "views": 6161,
+      "commons_views": 6161,
+      "total_views": 6161,
+      "used_on_count": 23,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/500px-Tajines_in_a_pottery_shop_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Earthenware bowl and a pestle..jpg",
+      "country": "Ghana",
+      "views": 4763,
+      "commons_views": 4763,
+      "total_views": 4763,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earthenware_bowl_and_a_pestle..jpg/500px-Earthenware_bowl_and_a_pestle..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Ngumbi, fried ants from Malawi 02.jpg",
+      "country": "Malawi",
+      "views": 4693,
+      "commons_views": 4693,
+      "total_views": 4693,
+      "used_on_count": 2,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ngumbi%2C_fried_ants_from_Malawi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "File:Chambo (tilapia) fish, Blantyre market, Malawi.jpg",
+      "country": "Malawi",
+      "views": 3360,
+      "commons_views": 3360,
+      "total_views": 3360,
+      "used_on_count": 3,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg/500px-Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Egyptian Food.jpg",
+      "country": "Egypt",
+      "views": 3321,
+      "commons_views": 3321,
+      "total_views": 3321,
+      "used_on_count": 11,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Egyptian_Food.jpg/500px-Egyptian_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Egyptian Grains.jpg",
+      "country": "Egypt",
+      "views": 3292,
+      "commons_views": 3292,
+      "total_views": 3292,
+      "used_on_count": 75,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:طريقه عصيدة بملاح التقليه السودانيه.jpg",
+      "country": "Sudan",
+      "views": 3164,
+      "commons_views": 3164,
+      "total_views": 3164,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg/500px-%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Nutmeg ready.jpg",
+      "country": "Tanzania",
+      "views": 3066,
+      "commons_views": 3066,
+      "total_views": 3066,
+      "used_on_count": 24,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nutmeg_ready.jpg/500px-Nutmeg_ready.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Ngumbi.jpg",
+      "country": "Mozambique",
+      "views": 2980,
+      "commons_views": 2980,
+      "total_views": 2980,
+      "used_on_count": 19,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ngumbi.jpg/500px-Ngumbi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:People eating in Tunisia1.JPG",
+      "country": "Tunisia",
+      "views": 2890,
+      "commons_views": 2890,
+      "total_views": 2890,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/People_eating_in_Tunisia1.JPG/500px-People_eating_in_Tunisia1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Cooking in 3 legged pot.jpg",
+      "country": "Botswana",
+      "views": 2875,
+      "commons_views": 2875,
+      "total_views": 2875,
+      "used_on_count": 4,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cooking_in_3_legged_pot.jpg/500px-Cooking_in_3_legged_pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Wanke, Ghanan meal.jpg",
+      "country": "Nigeria",
+      "views": 2815,
+      "commons_views": 2815,
+      "total_views": 2815,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wanke%2C_Ghanan_meal.jpg/500px-Wanke%2C_Ghanan_meal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:AFRICAN BOY.jpg",
+      "country": "Tanzania",
+      "views": 2340,
+      "commons_views": 2340,
+      "total_views": 2340,
+      "used_on_count": 1,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/AFRICAN_BOY.jpg/500px-AFRICAN_BOY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "File:Egyptian Olives.jpg",
+      "country": "Egypt",
+      "views": 2332,
+      "commons_views": 2332,
+      "total_views": 2332,
+      "used_on_count": 14,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Egyptian_Olives.jpg/500px-Egyptian_Olives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ],
+  "sample_total_views": 1202162,
+  "contributors_count": 878,
   "contributors": [
     "1qfoodplatter",
     "4littlewords",
@@ -393,6 +594,7 @@
     "Afdal22",
     "Afeleus",
     "African Hope",
+    "Africi",
     "Afriqianos",
     "Afrodijo",
     "Afrofoodie",
@@ -487,6 +689,7 @@
     "Bli",
     "BluesyPete",
     "Bnnsz384",
+    "Bobbynicholson23",
     "Bobbyshabangu",
     "Bonita.matthee",
     "Bonnahjnr",
@@ -552,6 +755,7 @@
     "Deedarling",
     "Deemayjee",
     "Denniss",
+    "Denniz Bitz",
     "Descamps",
     "Dexxenj",
     "Dezedien",
@@ -673,6 +877,7 @@
     "Hoodstarr'",
     "Hoppy T",
     "Hosary",
+    "Hotaadil",
     "Houda tabet",
     "Hussein el akaber",
     "Hussein.gd",
@@ -725,6 +930,7 @@
     "Jnjungei",
     "Joalbertine",
     "Joannekinginaddis",
+    "Joe.wanjohi",
     "Joe990",
     "JoeNyams",
     "Joel ace",
@@ -810,6 +1016,7 @@
     "Lepedago",
     "Leturk",
     "Leul Eth",
+    "Lghazaouivlad",
     "Lichinga-niassa",
     "LifeinMombasa",
     "Likikouet Raïssa",
@@ -833,6 +1040,7 @@
     "Ludger001",
     "Lukoshiute",
     "Lydia lili",
+    "M Manyere",
     "M wassim salah",
     "MBABALI DENIS JORUM",
     "MELEDJE ELIAM CLOTAIRE",
@@ -878,6 +1086,7 @@
     "Mercenaryxxx",
     "Meria z Geoian",
     "Meriemou",
+    "Meryam zenagui",
     "Mewaketgueu",
     "Mfon Edet",
     "Mia1967",
@@ -898,11 +1107,13 @@
     "Mmatiashe",
     "Mo7ellayali",
     "Mochtarhan",
+    "Moe Zain",
     "Mohamad Radwan",
     "Mohamed Amine Aouina",
     "Mohamed Ouda",
     "Mohamed ben ali tatawi",
     "Mohamed kamal 1984",
+    "Mohamedabualgait",
     "Mohanad5ayman",
     "Mohatatou",
     "Mojtba moawia",
@@ -1084,6 +1295,7 @@
     "Sayhi2kojotutu",
     "Scudsvlad",
     "Sebastian Wallroth",
+    "Seedeblay",
     "Segawa Ephraim",
     "Segunfamisa",
     "Semevobenin",
@@ -1099,6 +1311,7 @@
     "Shyqo",
     "Siddiqueblue",
     "Siegfried.kitching",
+    "Sihem SALHI",
     "Simoariri1",
     "Simz711",
     "Smilebocy",
@@ -1127,6 +1340,7 @@
     "Tesfayebelaynesh",
     "TessCook57",
     "Tewodroswondimu",
+    "Themohma",
     "Thepetermorgan",
     "Thesupermat",
     "Thomas Erwin von Arx",
@@ -1228,193 +1442,196 @@
     "وقع المطر",
     "ولاء"
   ],
-  "campaign_start_estimate": "2014-10-01T06:24:05",
-  "new_account_before_campaign_count": 738,
-  "new_account_before_campaign_percentage": 85.32,
+  "campaign_start_estimate": "2014-10-01T00:00:00",
+  "campaign_start": "2014-10-01",
+  "campaign_end": "2014-11-30",
+  "campaign_window_source": "official",
+  "new_account_before_campaign_count": 711,
+  "new_account_before_campaign_percentage": 80.98,
   "usage": {
-    "total_usage_entries": 5673,
-    "files_used_count": 1500,
-    "files_used_percentage": 23.41,
+    "total_usage_entries": 5744,
+    "files_used_count": 1513,
+    "files_used_percentage": 23.61,
     "by_wiki": [
       {
         "wiki": "fr.wikipedia.org",
         "count": 584,
-        "percentage": 10.29
+        "percentage": 10.17
       },
       {
         "wiki": "meta.wikimedia.org",
-        "count": 481,
-        "percentage": 8.48
+        "count": 482,
+        "percentage": 8.39
       },
       {
         "wiki": "en.wikipedia.org",
-        "count": 430,
-        "percentage": 7.58
+        "count": 435,
+        "percentage": 7.57
       },
       {
         "wiki": "ar.wikipedia.org",
-        "count": 286,
-        "percentage": 5.04
+        "count": 287,
+        "percentage": 5.0
       },
       {
         "wiki": "ko.wikipedia.org",
-        "count": 273,
-        "percentage": 4.81
+        "count": 274,
+        "percentage": 4.77
       },
       {
         "wiki": "www.wikidata.org",
-        "count": 197,
-        "percentage": 3.47
+        "count": 201,
+        "percentage": 3.5
       },
       {
         "wiki": "ha.wikipedia.org",
-        "count": 171,
+        "count": 173,
         "percentage": 3.01
       },
       {
         "wiki": "es.wikipedia.org",
         "count": 157,
-        "percentage": 2.77
+        "percentage": 2.73
       },
       {
         "wiki": "arz.wikipedia.org",
-        "count": 141,
+        "count": 143,
         "percentage": 2.49
       },
       {
         "wiki": "uk.wikipedia.org",
-        "count": 123,
-        "percentage": 2.17
+        "count": 126,
+        "percentage": 2.19
       },
       {
         "wiki": "ig.wikipedia.org",
         "count": 121,
-        "percentage": 2.13
+        "percentage": 2.11
       },
       {
         "wiki": "incubator.wikimedia.org",
-        "count": 111,
-        "percentage": 1.96
+        "count": 115,
+        "percentage": 2.0
       },
       {
         "wiki": "en.wikibooks.org",
         "count": 98,
-        "percentage": 1.73
+        "percentage": 1.71
       },
       {
         "wiki": "dga.wikipedia.org",
-        "count": 93,
-        "percentage": 1.64
+        "count": 91,
+        "percentage": 1.58
       },
       {
         "wiki": "ru.wikipedia.org",
-        "count": 84,
-        "percentage": 1.48
+        "count": 83,
+        "percentage": 1.44
       },
       {
         "wiki": "it.wikipedia.org",
         "count": 81,
-        "percentage": 1.43
+        "percentage": 1.41
       },
       {
         "wiki": "fa.wikipedia.org",
         "count": 78,
-        "percentage": 1.37
+        "percentage": 1.36
       },
       {
         "wiki": "jv.wikipedia.org",
         "count": 75,
-        "percentage": 1.32
+        "percentage": 1.31
       },
       {
         "wiki": "yo.wikipedia.org",
-        "count": 69,
-        "percentage": 1.22
+        "count": 71,
+        "percentage": 1.24
       },
       {
         "wiki": "de.wikipedia.org",
         "count": 68,
-        "percentage": 1.2
+        "percentage": 1.18
+      },
+      {
+        "wiki": "pt.wikipedia.org",
+        "count": 62,
+        "percentage": 1.08
       },
       {
         "wiki": "sw.wikipedia.org",
-        "count": 60,
+        "count": 61,
         "percentage": 1.06
       },
       {
         "wiki": "wa.wikipedia.org",
         "count": 59,
-        "percentage": 1.04
-      },
-      {
-        "wiki": "pt.wikipedia.org",
-        "count": 58,
-        "percentage": 1.02
+        "percentage": 1.03
       },
       {
         "wiki": "ja.wikipedia.org",
-        "count": 52,
+        "count": 54,
+        "percentage": 0.94
+      },
+      {
+        "wiki": "bn.wikipedia.org",
+        "count": 53,
         "percentage": 0.92
       },
       {
         "wiki": "en.wiktionary.org",
-        "count": 49,
-        "percentage": 0.86
+        "count": 50,
+        "percentage": 0.87
       },
       {
-        "wiki": "bn.wikipedia.org",
-        "count": 49,
-        "percentage": 0.86
+        "wiki": "cs.wikipedia.org",
+        "count": 48,
+        "percentage": 0.84
       },
       {
         "wiki": "wa.wiktionary.org",
         "count": 48,
-        "percentage": 0.85
+        "percentage": 0.84
+      },
+      {
+        "wiki": "fr.wiktionary.org",
+        "count": 45,
+        "percentage": 0.78
       },
       {
         "wiki": "he.wikipedia.org",
-        "count": 46,
-        "percentage": 0.81
+        "count": 45,
+        "percentage": 0.78
       },
       {
         "wiki": "fr.wikibooks.org",
         "count": 44,
-        "percentage": 0.78
-      },
-      {
-        "wiki": "cs.wikipedia.org",
-        "count": 43,
-        "percentage": 0.76
-      },
-      {
-        "wiki": "zh.wikipedia.org",
-        "count": 42,
-        "percentage": 0.74
+        "percentage": 0.77
       },
       {
         "wiki": "id.wikipedia.org",
-        "count": 40,
-        "percentage": 0.71
-      },
-      {
-        "wiki": "fr.wiktionary.org",
-        "count": 40,
-        "percentage": 0.71
+        "count": 43,
+        "percentage": 0.75
       },
       {
         "wiki": "hy.wikipedia.org",
         "count": 39,
-        "percentage": 0.69
+        "percentage": 0.68
+      },
+      {
+        "wiki": "zh.wikipedia.org",
+        "count": 38,
+        "percentage": 0.66
       },
       {
         "wiki": "rw.wikipedia.org",
         "count": 38,
-        "percentage": 0.67
+        "percentage": 0.66
       },
       {
         "wiki": "dag.wikipedia.org",
         "count": 33,
-        "percentage": 0.58
+        "percentage": 0.57
       },
       {
         "wiki": "simple.wikipedia.org",
@@ -1422,34 +1639,39 @@
         "percentage": 0.56
       },
       {
+        "wiki": "vi.wikipedia.org",
+        "count": 31,
+        "percentage": 0.54
+      },
+      {
         "wiki": "en.wikivoyage.org",
         "count": 31,
-        "percentage": 0.55
-      },
-      {
-        "wiki": "vi.wikipedia.org",
-        "count": 30,
-        "percentage": 0.53
-      },
-      {
-        "wiki": "nl.wikipedia.org",
-        "count": 30,
-        "percentage": 0.53
+        "percentage": 0.54
       },
       {
         "wiki": "eu.wikipedia.org",
         "count": 29,
-        "percentage": 0.51
+        "percentage": 0.5
+      },
+      {
+        "wiki": "nl.wikipedia.org",
+        "count": 29,
+        "percentage": 0.5
+      },
+      {
+        "wiki": "af.wikipedia.org",
+        "count": 28,
+        "percentage": 0.49
       },
       {
         "wiki": "sr.wikipedia.org",
         "count": 27,
-        "percentage": 0.48
+        "percentage": 0.47
       },
       {
         "wiki": "outreach.wikimedia.org",
         "count": 27,
-        "percentage": 0.48
+        "percentage": 0.47
       },
       {
         "wiki": "ca.wikipedia.org",
@@ -1459,22 +1681,27 @@
       {
         "wiki": "de.wikivoyage.org",
         "count": 23,
-        "percentage": 0.41
+        "percentage": 0.4
       },
       {
         "wiki": "ms.wikipedia.org",
         "count": 23,
-        "percentage": 0.41
+        "percentage": 0.4
       },
       {
         "wiki": "nn.wikipedia.org",
         "count": 23,
-        "percentage": 0.41
+        "percentage": 0.4
       },
       {
         "wiki": "ka.wikipedia.org",
         "count": 23,
-        "percentage": 0.41
+        "percentage": 0.4
+      },
+      {
+        "wiki": "eo.wikipedia.org",
+        "count": 21,
+        "percentage": 0.37
       },
       {
         "wiki": "avk.wikipedia.org",
@@ -1487,12 +1714,12 @@
         "percentage": 0.37
       },
       {
-        "wiki": "af.wikipedia.org",
-        "count": 21,
-        "percentage": 0.37
+        "wiki": "pl.wikipedia.org",
+        "count": 20,
+        "percentage": 0.35
       },
       {
-        "wiki": "pl.wikipedia.org",
+        "wiki": "tr.wikipedia.org",
         "count": 20,
         "percentage": 0.35
       },
@@ -1502,32 +1729,27 @@
         "percentage": 0.35
       },
       {
-        "wiki": "eo.wikipedia.org",
-        "count": 19,
-        "percentage": 0.33
+        "wiki": "pl.wiktionary.org",
+        "count": 18,
+        "percentage": 0.31
+      },
+      {
+        "wiki": "bn.wikivoyage.org",
+        "count": 18,
+        "percentage": 0.31
+      },
+      {
+        "wiki": "lg.wikipedia.org",
+        "count": 18,
+        "percentage": 0.31
       },
       {
         "wiki": "it.wikivoyage.org",
         "count": 18,
-        "percentage": 0.32
+        "percentage": 0.31
       },
       {
         "wiki": "hu.wikipedia.org",
-        "count": 17,
-        "percentage": 0.3
-      },
-      {
-        "wiki": "pl.wiktionary.org",
-        "count": 17,
-        "percentage": 0.3
-      },
-      {
-        "wiki": "tr.wikipedia.org",
-        "count": 17,
-        "percentage": 0.3
-      },
-      {
-        "wiki": "lg.wikipedia.org",
         "count": 17,
         "percentage": 0.3
       },
@@ -1542,19 +1764,19 @@
         "percentage": 0.26
       },
       {
-        "wiki": "bn.wikivoyage.org",
-        "count": 15,
-        "percentage": 0.26
+        "wiki": "mk.wikipedia.org",
+        "count": 14,
+        "percentage": 0.24
+      },
+      {
+        "wiki": "tn.wikipedia.org",
+        "count": 14,
+        "percentage": 0.24
       },
       {
         "wiki": "sl.wikipedia.org",
-        "count": 15,
-        "percentage": 0.26
-      },
-      {
-        "wiki": "mk.wikipedia.org",
         "count": 14,
-        "percentage": 0.25
+        "percentage": 0.24
       },
       {
         "wiki": "igl.wikipedia.org",
@@ -1565,6 +1787,11 @@
         "wiki": "ro.wikipedia.org",
         "count": 13,
         "percentage": 0.23
+      },
+      {
+        "wiki": "sv.wikipedia.org",
+        "count": 12,
+        "percentage": 0.21
       },
       {
         "wiki": "gpe.wikipedia.org",
@@ -1597,19 +1824,9 @@
         "percentage": 0.19
       },
       {
-        "wiki": "sv.wikipedia.org",
-        "count": 11,
-        "percentage": 0.19
-      },
-      {
         "wiki": "ary.wikipedia.org",
         "count": 10,
-        "percentage": 0.18
-      },
-      {
-        "wiki": "tn.wikipedia.org",
-        "count": 10,
-        "percentage": 0.18
+        "percentage": 0.17
       },
       {
         "wiki": "oc.wikipedia.org",
@@ -1623,6 +1840,16 @@
       },
       {
         "wiki": "no.wikipedia.org",
+        "count": 9,
+        "percentage": 0.16
+      },
+      {
+        "wiki": "tum.wikipedia.org",
+        "count": 9,
+        "percentage": 0.16
+      },
+      {
+        "wiki": "ee.wikipedia.org",
         "count": 9,
         "percentage": 0.16
       },
@@ -1657,11 +1884,6 @@
         "percentage": 0.14
       },
       {
-        "wiki": "ee.wikipedia.org",
-        "count": 8,
-        "percentage": 0.14
-      },
-      {
         "wiki": "da.wikipedia.org",
         "count": 7,
         "percentage": 0.12
@@ -1679,57 +1901,52 @@
       {
         "wiki": "la.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
+      },
+      {
+        "wiki": "es.wikivoyage.org",
+        "count": 6,
+        "percentage": 0.1
       },
       {
         "wiki": "ast.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "et.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "bg.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
-      },
-      {
-        "wiki": "zu.wikipedia.org",
-        "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "nl.wikibooks.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "lt.wiktionary.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "hr.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "si.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
-      },
-      {
-        "wiki": "tum.wikipedia.org",
-        "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "ml.wikipedia.org",
         "count": 6,
-        "percentage": 0.11
+        "percentage": 0.1
       },
       {
         "wiki": "zh.wiktionary.org",
@@ -1742,12 +1959,12 @@
         "percentage": 0.09
       },
       {
-        "wiki": "es.wikivoyage.org",
+        "wiki": "xh.wikipedia.org",
         "count": 5,
         "percentage": 0.09
       },
       {
-        "wiki": "xh.wikipedia.org",
+        "wiki": "zu.wikipedia.org",
         "count": 5,
         "percentage": 0.09
       },
@@ -1822,6 +2039,11 @@
         "percentage": 0.07
       },
       {
+        "wiki": "sh.wikipedia.org",
+        "count": 4,
+        "percentage": 0.07
+      },
+      {
         "wiki": "ce.wikipedia.org",
         "count": 4,
         "percentage": 0.07
@@ -1848,6 +2070,11 @@
       },
       {
         "wiki": "hi.wikipedia.org",
+        "count": 4,
+        "percentage": 0.07
+      },
+      {
+        "wiki": "be.wikipedia.org",
         "count": 4,
         "percentage": 0.07
       },
@@ -1937,11 +2164,6 @@
         "percentage": 0.05
       },
       {
-        "wiki": "be.wikipedia.org",
-        "count": 3,
-        "percentage": 0.05
-      },
-      {
         "wiki": "uz.wikipedia.org",
         "count": 3,
         "percentage": 0.05
@@ -1974,157 +2196,157 @@
       {
         "wiki": "sc.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "simple.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ky.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "pcm.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ba.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ja.wikivoyage.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "wuu.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "sd.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "min.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "mad.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ts.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "fi.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "su.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "rn.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "bn.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "pl.wikibooks.org",
         "count": 2,
-        "percentage": 0.04
-      },
-      {
-        "wiki": "sh.wikipedia.org",
-        "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "am.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ta.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "als.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "oc.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ja.wiktionary.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "kw.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "mt.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "zh.wikivoyage.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "kg.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "ne.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "mi.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "nqo.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "nia.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
+      },
+      {
+        "wiki": "nia.wiktionary.org",
+        "count": 2,
+        "percentage": 0.03
       },
       {
         "wiki": "mdf.wikipedia.org",
         "count": 2,
-        "percentage": 0.04
+        "percentage": 0.03
       },
       {
         "wiki": "scn.wikipedia.org",
@@ -2328,11 +2550,6 @@
       },
       {
         "wiki": "ban.wikipedia.org",
-        "count": 1,
-        "percentage": 0.02
-      },
-      {
-        "wiki": "nia.wiktionary.org",
         "count": 1,
         "percentage": 0.02
       },
@@ -2839,6 +3056,10 @@
         {
           "wiki": "ca.wikipedia.org",
           "title": "Kisra"
+        },
+        {
+          "wiki": "cs.wikipedia.org",
+          "title": "Jižní_Súdán"
         },
         {
           "wiki": "cs.wikipedia.org",
@@ -3945,7 +4166,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 283
+      "core_usage_count": 284
     },
     {
       "title": "File:Nutmeg ready.jpg",
@@ -4024,6 +4245,10 @@
           "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
         },
         {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2027/Communication/Thirteen_Years_of_Wiki_Loves_Africa"
+        },
+        {
           "wiki": "nia.wikipedia.org",
           "title": "Falo"
         },
@@ -4048,7 +4273,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 23
+      "core_usage_count": 24
     },
     {
       "title": "File:Wiki Loves Africa 2014 Poster sm.png",
@@ -29762,6 +29987,8 @@
       "country": "the Gambia"
     }
   ],
-  "elapsed_seconds": 20699.7,
-  "views_refreshed_at": "2026-12-02T00:04:33.231755+00:00"
+  "pageview_lookups_failed": 0,
+  "api_requests_failed": 0,
+  "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
+  "elapsed_seconds": 111.8
 }

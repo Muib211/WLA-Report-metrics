@@ -1,6 +1,6 @@
 {
   "year": 2015,
-  "generated_at": "2026-12-03T12:57:50.848227+00:00",
+  "generated_at": "2026-12-03T13:24:38.637202+00:00",
   "total_submissions": 7179,
   "root_category_direct_file_count": 7205,
   "sample_method": "full_census",
@@ -1287,9 +1287,12 @@
     "ديفيد عادل وهبة خليل 2",
     "ولاء"
   ],
-  "campaign_start_estimate": "2015-09-17T16:44:38",
-  "new_account_before_campaign_count": 594,
-  "new_account_before_campaign_percentage": 82.16,
+  "campaign_start_estimate": "2015-10-01T00:00:00",
+  "campaign_start": "2015-10-01",
+  "campaign_end": "2015-11-30",
+  "campaign_window_source": "official",
+  "new_account_before_campaign_count": 575,
+  "new_account_before_campaign_percentage": 79.53,
   "usage": {
     "total_usage_entries": 3965,
     "files_used_count": 1124,
@@ -32400,5 +32403,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 2275.8
+  "elapsed_seconds": 126.7
 }
