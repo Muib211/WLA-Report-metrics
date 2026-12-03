@@ -242,9 +242,14 @@ function renderYearTabs() {
   wrap.innerHTML = "";
   const overviewBtn = document.createElement("button");
   overviewBtn.className = "year-tab" + (activeYearTab === "overview" ? " active" : "");
-  overviewBtn.textContent = "Overview";
+  overviewBtn.textContent = "Content overview";
   overviewBtn.onclick = () => switchYearTab("overview");
   wrap.appendChild(overviewBtn);
+  const contribBtn = document.createElement("button");
+  contribBtn.className = "year-tab" + (activeYearTab === "contrib" ? " active" : "");
+  contribBtn.textContent = "Contributions overview";
+  contribBtn.onclick = () => switchYearTab("contrib");
+  wrap.appendChild(contribBtn);
   trends.years.slice().reverse().forEach(y => {
     const btn = document.createElement("button");
     btn.className = "year-tab" + (activeYearTab === String(y.year) ? " active" : "");
@@ -260,6 +265,9 @@ function switchYearTab(tab) {
   if (tab === "overview") {
     document.getElementById("subnav").style.display = "none";
     renderOverview();
+  } else if (tab === "contrib") {
+    document.getElementById("subnav").style.display = "none";
+    renderContribOverview();
   } else {
     document.getElementById("subnav").style.display = "flex";
     showYear(parseInt(tab, 10));
@@ -343,7 +351,6 @@ function renderOverview() {
 
   let heroHtml = `<div class="stats-row">
     <div><div class="stat-num">${fmt(totalSubs)}</div><div class="stat-label">Submissions, all years</div></div>
-    <div><div class="stat-num">${fmt(trends.grand_total_unique_contributors)}</div><div class="stat-label">Unique contributors</div></div>
     <div><div class="stat-num">${fmt(trends.grand_total_sample_views)}</div><div class="stat-label">File-page views, all years (approx.)</div></div>
     <div><div class="stat-num">${fmt(trends.grand_total_usage_entries)}</div><div class="stat-label">Uses on WMF projects</div></div>
   </div>`;
@@ -377,18 +384,9 @@ function renderOverview() {
           <div class="gap-line-title">Submissions</div>
           ${submissionsChart}
         </div>
-        <div>
-          <div class="gap-line-title">Contributors</div>
-          ${contributorsChart}
-        </div>
       </div>
     </div>
 
-    <div class="section">
-      <div class="section-head"><h2 class="section-title">Contributor retention</h2></div>
-      <p class="section-note">How many contributors have taken part across multiple years, out of ${fmt(trends.grand_total_unique_contributors)} unique contributors on record.</p>
-      <div class="retention-bars">${retentionHtml}</div>
-    </div>
 
     <div class="subnav" id="overview-subnav" style="padding: 18px 0 0; max-width: none; margin: 0 28px;"></div>
     <div id="overview-subpanel"></div>
@@ -534,6 +532,71 @@ function renderOverviewSubPanel() {
     </div>`;
     return;
   }
+}
+
+function buildStackedChart(rows) {
+  const w = 640, h = 320, padL = 8, padB = 30, padT = 26;
+  const step = (w - padL * 2) / rows.length;
+  const bw = Math.min(48, step * 0.66);
+  const max = Math.max(...rows.map(r => r.first_time + r.returning + r.loyal), 1);
+  const cols = ["#ffda27", "#08ad9d", "#045f56"];
+  let out = "";
+  rows.forEach((r, i) => {
+    const x = padL + i * step + (step - bw) / 2;
+    const total = r.first_time + r.returning + r.loyal;
+    let y = h - padB;
+    [["First-time", r.first_time], ["Returning (2nd–4th contest)", r.returning], ["Loyal (5th contest or more)", r.loyal]].forEach(([label, v], c) => {
+      const bh = (v / max) * (h - padB - padT);
+      y -= bh;
+      if (v > 0) out += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${cols[c]}"><title>${r.year} · ${label}: ${fmt(v)} (${Math.round(v / total * 100)}%)</title></rect>`;
+    });
+    out += `<text x="${x + bw / 2}" y="${y - 6}" font-family="IBM Plex Mono" font-size="11" font-weight="600" fill="#000" text-anchor="middle">${fmt(total)}</text>`;
+    out += `<text x="${x + bw / 2}" y="${h - 10}" font-family="IBM Plex Mono" font-size="10" fill="#000" text-anchor="middle">${r.year}</text>`;
+  });
+  return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:340px; display:block;">${out}</svg>`;
+}
+
+function renderContribOverview() {
+  const years = trends.years;
+  const rows = trends.retention_by_year || [];
+  const latest = years[years.length - 1] || {};
+  const r2 = (trends.contributor_retention || []).find(r => r.min_years === 2);
+  document.getElementById("hero-stats-slot").innerHTML = `<div class="stats-row">
+    <div><div class="stat-num">${fmt(trends.grand_total_unique_contributors)}</div><div class="stat-label">Unique contributors, all years</div></div>
+    <div><div class="stat-num">${fmt(latest.contributors_count)}</div><div class="stat-label">Contributors, latest contest</div></div>
+    <div><div class="stat-num">${r2 ? r2.percentage + "%" : "–"}</div><div class="stat-label">Took part in 2+ contests</div></div>
+  </div>`;
+
+  const contributorsChart = buildLineChart(years.map(y => y.year), years.map(y => y.contributors_count), "#08ad9d");
+  const legend = [["#ffda27", "First-time"], ["#08ad9d", "Returning (2nd–4th contest)"], ["#045f56", "Loyal (5th contest or more)"]]
+    .map(([c, t]) => `<span style="display:inline-flex; align-items:center; gap:6px; margin-right:16px; font-size:12.5px;"><span style="width:12px; height:12px; background:${c}; border-radius:2px; display:inline-block;"></span>${t}</span>`).join("");
+  const stacked = rows.length
+    ? buildStackedChart(rows)
+    : `<div class="empty-note">Rebuild data/trends.json with the latest build_trends.py to see this chart.</div>`;
+
+  const cards = years.map(y => `<div class="gap-item">
+      <div class="gy">${y.year}</div>
+      <div class="gv">${fmt(y.contributors_count)}</div>
+      <div class="gd pos">${y.new_contributors_percentage || 0}% first-time</div>
+      <div class="gd">${y.new_account_before_campaign_percentage || 0}% opened account near the contest</div>
+    </div>`).join("");
+
+  document.getElementById("panels").innerHTML = `
+    <div class="section">
+      <div class="section-head"><h2 class="section-title">Contributors per contest</h2></div>
+      ${contributorsChart}
+    </div>
+    <div class="section">
+      <div class="section-head"><h2 class="section-title">Who is taking part</h2><span class="section-sub">newcomers and loyalty</span></div>
+      <p class="section-note">Each column is one contest, split by how many contests each person has taken part in, counting that one. Hover a segment for exact figures.</p>
+      <div style="margin-bottom:10px;">${legend}</div>
+      ${stacked}
+    </div>
+    <div class="section" style="border-bottom:none;">
+      <div class="section-head"><h2 class="section-title">Newcomers by contest</h2></div>
+      <p class="section-note">“First-time” means the person had not contributed to an earlier contest on record. “Opened account near the contest” means the account was registered between one month before the contest started and the day it ended.</p>
+      <div class="gap-items">${cards}</div>
+    </div>`;
 }
 
 async function showYear(year) {
