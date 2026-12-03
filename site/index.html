@@ -115,6 +115,15 @@ a.card-link { text-decoration:none; color:inherit; display:block; }
 .winner-usage-list a:hover { color: var(--yellow); border-bottom-color: var(--yellow); }
 .winner-not-used { font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:#ffffff; opacity:0.6; font-style:italic; margin-top:8px; }
 
+.grid-winners { grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); }
+.wu-proj { margin-top:4px; }
+.wu-proj > summary { cursor:pointer; font-size:11px; color:#fff; list-style:none; padding:3px 0; border-bottom:1px dotted rgba(255,255,255,.3); }
+.wu-proj > summary::-webkit-details-marker { display:none; }
+.wu-proj > summary::before { content:"\25B8  "; color: var(--yellow); }
+.wu-proj[open] > summary::before { content:"\25BE  "; }
+.wu-proj > summary b { color: var(--yellow); margin-left:4px; }
+.wu-proj .winner-usage-list { margin:6px 0 8px 12px; }
+.wu-other { margin-top:10px; opacity:.85; }
 .gap-line { margin: 6px 0 22px; }
 .gap-line-title { font-family:'IBM Plex Mono',monospace; font-size:11px; color: var(--coral-deep); text-transform:uppercase; letter-spacing:.05em; margin-bottom:8px; }
 .gap-items { display:flex; gap:16px; flex-wrap:wrap; }
@@ -204,38 +213,95 @@ const WIKI_LANG_NAMES = {
   pl: "Polish", fa: "Persian", hi: "Hindi", so: "Somali", rw: "Kinyarwanda", zu: "Zulu",
   xh: "Xhosa", af: "Afrikaans", sn: "Shona", ff: "Fulah", wo: "Wolof", ln: "Lingala",
   ny: "Chichewa", mg: "Malagasy", ti: "Tigrinya", om: "Oromo",
+  bol: "Bole", guw: "Gun", arz: "Egyptian Arabic", "zh-min-nan": "Minnan", "be-tarask": "Belarusian (Taraskievica)", ary: "Moroccan Arabic", kab: "Kabyle", bm: "Bambara", tw: "Twi", ee: "Ewe", lg: "Luganda", ak: "Akan", kg: "Kongo", ki: "Kikuyu", rn: "Kirundi", st: "Southern Sotho", tn: "Tswana", ts: "Tsonga", ve: "Venda", ss: "Swati", fon: "Fon", din: "Dinka", pcm: "Nigerian Pidgin",
 };
-function wikiFriendlyName(wikiCode) {
-  if (!wikiCode) return "Unknown wiki";
-  if (WIKI_SPECIAL_NAMES[wikiCode]) return WIKI_SPECIAL_NAMES[wikiCode];
-  for (const [suffix, projectName] of WIKI_PROJECT_SUFFIXES) {
-    if (wikiCode.endsWith(suffix)) {
-      const lang = wikiCode.slice(0, -suffix.length);
-      return `${WIKI_LANG_NAMES[lang] || lang.toUpperCase()} ${projectName}`;
-    }
+const WIKI_FAMILIES = {
+  wikipedia: "Wikipedia", wiktionary: "Wiktionary", wikibooks: "Wikibooks", wikinews: "Wikinews",
+  wikiquote: "Wikiquote", wikisource: "Wikisource", wikiversity: "Wikiversity", wikivoyage: "Wikivoyage",
+};
+const WIKI_DOMAIN_NAMES = {
+  "commons.wikimedia.org": "Wikimedia Commons", "www.wikidata.org": "Wikidata", "meta.wikimedia.org": "Meta-Wiki",
+  "species.wikimedia.org": "Wikispecies", "incubator.wikimedia.org": "Wikimedia Incubator",
+  "www.mediawiki.org": "MediaWiki.org", "foundation.wikimedia.org": "Wikimedia Foundation wiki",
+  "outreach.wikimedia.org": "Outreach Wiki", "strategy.wikimedia.org": "Strategy wiki",
+  "wikimania.wikimedia.org": "Wikimania wiki", "wikitech.wikimedia.org": "Wikitech",
+};
+// Project spaces, newsletters and test wikis: real pages, but not "someone reading an article with this image".
+const WIKI_NON_ARTICLE = new Set(["meta.wikimedia.org", "outreach.wikimedia.org", "incubator.wikimedia.org",
+  "foundation.wikimedia.org", "strategy.wikimedia.org", "wikimania.wikimedia.org", "wikitech.wikimedia.org"]);
+
+// Normalise either form the data can carry: a domain ("ar.wikipedia.org") or a short code ("arwiki").
+function wikiDomain(code) {
+  if (!code) return null;
+  if (code.includes(".")) return code.toLowerCase();
+  const dbSpecial = { commonswiki: "commons.wikimedia.org", wikidatawiki: "www.wikidata.org", metawiki: "meta.wikimedia.org",
+    specieswiki: "species.wikimedia.org", incubatorwiki: "incubator.wikimedia.org", mediawikiwiki: "www.mediawiki.org",
+    foundationwiki: "foundation.wikimedia.org", outreachwiki: "outreach.wikimedia.org" };
+  if (dbSpecial[code]) return dbSpecial[code];
+  for (const fam of ["wiktionary", "wikibooks", "wikinews", "wikiquote", "wikisource", "wikiversity", "wikivoyage"]) {
+    if (code.endsWith(fam)) return `${code.slice(0, -fam.length).replace(/_/g, "-")}.${fam}.org`;
   }
-  return wikiCode;
-}
-function wikiPageUrl(wikiCode, pageTitle) {
-  const special = {
-    commonswiki: "commons.wikimedia.org", wikidatawiki: "www.wikidata.org",
-    metawiki: "meta.wikimedia.org", specieswiki: "species.wikimedia.org",
-    incubatorwiki: "incubator.wikimedia.org", mediawikiwiki: "www.mediawiki.org",
-    foundationwiki: "foundation.wikimedia.org",
-  };
-  const encoded = encodeURIComponent((pageTitle || "").replace(/ /g, "_"));
-  if (special[wikiCode]) return `https://${special[wikiCode]}/wiki/${encoded}`;
-  const suffixes = [
-    ["wiktionary", "wiktionary.org"], ["wikibooks", "wikibooks.org"], ["wikinews", "wikinews.org"],
-    ["wikiquote", "wikiquote.org"], ["wikisource", "wikisource.org"], ["wikiversity", "wikiversity.org"],
-    ["wikivoyage", "wikivoyage.org"], ["wiki", "wikipedia.org"],
-  ];
-  for (const [suffix, domain] of suffixes) {
-    if (wikiCode && wikiCode.endsWith(suffix)) {
-      return `https://${wikiCode.slice(0, -suffix.length)}.${domain}/wiki/${encoded}`;
-    }
-  }
+  if (code.endsWith("wiki")) return `${code.slice(0, -4).replace(/_/g, "-")}.wikipedia.org`;
   return null;
+}
+function wikiLangName(code) {
+  if (WIKI_LANG_NAMES[code]) return WIKI_LANG_NAMES[code];
+  try {
+    const n = new Intl.DisplayNames(["en"], { type: "language" }).of(code);
+    if (n && n !== code) return n;
+  } catch (e) {}
+  return code.toUpperCase();
+}
+function wikiInfo(code) {
+  const d = wikiDomain(code);
+  if (!d) return { domain: null, label: code || "Unknown wiki", lang: null, family: null, kind: "other" };
+  if (WIKI_DOMAIN_NAMES[d]) return { domain: d, label: WIKI_DOMAIN_NAMES[d], lang: null, family: null, kind: WIKI_NON_ARTICLE.has(d) ? "other" : "article" };
+  const m = d.match(/^([a-z0-9-]+)\.(wikipedia|wiktionary|wikibooks|wikinews|wikiquote|wikisource|wikiversity|wikivoyage)\.org$/);
+  if (m) return { domain: d, label: `${wikiLangName(m[1])} ${WIKI_FAMILIES[m[2]]}`, lang: m[1], family: m[2], kind: "article" };
+  return { domain: d, label: d, lang: null, family: null, kind: "other" };
+}
+function wikiFriendlyName(wikiCode) { return wikiInfo(wikiCode).label; }
+function wikiPageUrl(wikiCode, pageTitle) {
+  const d = wikiDomain(wikiCode);
+  if (!d) return null;
+  const t = encodeURIComponent((pageTitle || "").replace(/ /g, "_")).replace(/%3A/gi, ":").replace(/%2F/gi, "/");
+  return `https://${d}/wiki/${t}`;
+}
+
+// The redesigned "where is this winner used" block.
+function winnerUsageHtml(w) {
+  const groups = {};
+  (w.usage || []).forEach(u => {
+    const info = wikiInfo(u.wiki);
+    const key = info.domain || u.wiki || "unknown";
+    (groups[key] = groups[key] || { info, pages: new Set() }).pages.add((u.title || "").replace(/_/g, " "));
+  });
+  const list = Object.values(groups);
+  const art = list.filter(g => g.info.kind === "article").sort((a, b) => b.pages.size - a.pages.size || a.info.label.localeCompare(b.info.label));
+  const oth = list.filter(g => g.info.kind !== "article").sort((a, b) => b.pages.size - a.pages.size);
+  const nPages = art.reduce((n, g) => n + g.pages.size, 0);
+  const langs = new Set(art.filter(g => g.info.lang).map(g => g.info.lang)).size;
+  const block = g => {
+    const titles = [...g.pages].sort((a, b) => a.localeCompare(b));
+    const shown = titles.slice(0, 12).map(t => {
+      const url = wikiPageUrl(g.info.domain, t);
+      return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(t)}</a>` : `<span>${esc(t)}</span>`;
+    }).join("");
+    const more = titles.length > 12 ? `<span style="opacity:.7;">+ ${fmt(titles.length - 12)} more</span>` : "";
+    return `<details class="wu-proj"><summary>${esc(g.info.label)} <b>${fmt(g.pages.size)}</b></summary><div class="winner-usage-list">${shown}${more}</div></details>`;
+  };
+  let html;
+  if (!art.length) {
+    html = `<div class="winner-not-used">Not yet used in an article on another Wikimedia project</div>`;
+  } else {
+    html = `<div class="winner-field"><b>Used on:</b> ${fmt(nPages)} page${nPages === 1 ? "" : "s"} &middot; ${fmt(art.length)} project${art.length === 1 ? "" : "s"}${langs ? " &middot; " + fmt(langs) + " language" + (langs === 1 ? "" : "s") : ""}</div>
+      <div style="margin-top:6px;">${art.map(block).join("")}</div>`;
+  }
+  if (oth.length) {
+    const nOther = oth.reduce((n, g) => n + g.pages.size, 0);
+    html += `<details class="wu-proj wu-other"><summary>Also on Meta, Outreach and similar <b>${fmt(nOther)}</b> <span style="opacity:.6;">(not counted)</span></summary>${oth.map(block).join("")}</details>`;
+  }
+  return html;
 }
 
 let trends = { years: [] };
@@ -518,18 +584,7 @@ function renderOverviewSubPanel() {
       winners.forEach((w) => {
         const shortTitle = w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
         const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
-        const coreUsage = (w.usage || []).filter(u => u.wiki !== "metawiki");
-        let usageHtml;
-        if (coreUsage.length) {
-          const links = coreUsage.slice(0, 8).map(u => {
-            const url = wikiPageUrl(u.wiki, u.title);
-            const cleanTitle = (u.title || "").replace(/_/g, " ");
-            return url ? `<a href="${url}" target="_blank" rel="noopener">${cleanTitle}</a>` : `<span>${cleanTitle}</span>`;
-          }).join("");
-          usageHtml = `<div class="winner-usage-list">${links}</div>`;
-        } else {
-          usageHtml = `<div class="winner-not-used">Not yet used on any core Wikimedia project</div>`;
-        }
+        const usageHtml = winnerUsageHtml(w);
         html += `<div class="card">
           <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${w.thumb || ''}" alt="${shortTitle}" loading="lazy"></a></div>
           <div class="card-info">
@@ -537,7 +592,6 @@ function renderOverviewSubPanel() {
             <div class="winner-field"><b>Country:</b> ${w.country || "unknown"}</div>
             <div class="winner-field"><b>Year:</b> ${w.year}</div>
             <div class="winner-field"><b>License:</b> ${w.license || "Unknown"}</div>
-            <div class="winner-field"><b>Core usage:</b> ${fmt(w.core_usage_count)} page(s)</div>
             ${usageHtml}
           </div>
         </div>`;
@@ -545,8 +599,8 @@ function renderOverviewSubPanel() {
     }
     wrap.innerHTML = `<div class="section" style="border-bottom:none;">
       <div class="section-head"><h2 class="section-title">All winning pictures</h2><span class="section-sub">${winners.length} winners &middot; JPG only</span></div>
-      <p class="section-note">Every jury-selected winner across every year, restricted to JPG files. "Core usage" counts every Wikimedia project except Meta-Wiki.</p>
-      <div class="grid">${html}</div>
+      <p class="section-note">Every jury-selected winner across every year, restricted to JPG files. Usage links are grouped by project and language edition and open the page that uses the image. Pages on Meta-Wiki, Outreach and similar project spaces (newsletters, reports) are listed separately and are not counted.</p>
+      <div class="grid grid-winners">${html}</div>
     </div>`;
     return;
   }
@@ -774,18 +828,7 @@ function renderYearPanels(data) {
       winners.forEach((w) => {
         const shortTitle = w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
         const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
-        const coreUsage = (w.usage || []).filter(u => u.wiki !== "metawiki");
-        let usageHtml;
-        if (coreUsage.length) {
-          const links = coreUsage.slice(0, 8).map(u => {
-            const url = wikiPageUrl(u.wiki, u.title);
-            const cleanTitle = (u.title || "").replace(/_/g, " ");
-            return url ? `<a href="${url}" target="_blank" rel="noopener">${cleanTitle}</a>` : `<span>${cleanTitle}</span>`;
-          }).join("");
-          usageHtml = `<div class="winner-usage-list">${links}</div>`;
-        } else {
-          usageHtml = `<div class="winner-not-used">Not yet used on any core Wikimedia project</div>`;
-        }
+        const usageHtml = winnerUsageHtml(w);
         html += `<div class="card">
           <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${w.thumb || ''}" alt="${shortTitle}" loading="lazy"></a></div>
           <div class="card-info">
@@ -793,7 +836,6 @@ function renderYearPanels(data) {
             <div class="winner-field"><b>Country:</b> ${w.country || "unknown"}</div>
             <div class="winner-field"><b>Year:</b> ${w.year}</div>
             <div class="winner-field"><b>License:</b> ${w.license || "Unknown"}</div>
-            <div class="winner-field"><b>Core usage:</b> ${fmt(w.core_usage_count)} page(s)</div>
             ${usageHtml}
           </div>
         </div>`;
@@ -801,8 +843,8 @@ function renderYearPanels(data) {
     }
     panels.innerHTML = `<div class="section" style="border-bottom:none;">
       <div class="section-head"><h2 class="section-title">Contest winners</h2><span class="section-sub">${winners.length} winners</span></div>
-      <p class="section-note">The jury-selected winning images for this year, from Commons' own winners category. "Core usage" counts every Wikimedia project except Meta-Wiki.</p>
-      <div class="grid">${html}</div>
+      <p class="section-note">The jury-selected winning images for this year, from Commons' own winners category. Usage links are grouped by project and language edition and open the page that uses the image. Pages on Meta-Wiki, Outreach and similar project spaces (newsletters, reports) are listed separately and are not counted.</p>
+      <div class="grid grid-winners">${html}</div>
     </div>`;
     return;
   }

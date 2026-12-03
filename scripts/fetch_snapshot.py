@@ -96,6 +96,20 @@ KNOWN_COUNTRIES = [
 KNOWN_COUNTRIES.sort(key=len, reverse=True)
 
 
+# Pages on these wikis are project spaces / newsletters / test wikis, not articles.
+NON_CORE_WIKIS = {
+    "metawiki", "outreachwiki", "incubatorwiki", "foundationwiki", "strategywiki", "wikimaniawiki", "wikitechwiki",
+    "meta.wikimedia.org", "outreach.wikimedia.org", "incubator.wikimedia.org", "foundation.wikimedia.org",
+    "strategy.wikimedia.org", "wikimania.wikimedia.org", "wikitech.wikimedia.org",
+}
+
+
+def is_core_wiki(wiki_code) -> bool:
+    """True if a usage on this wiki counts as real article use. Globalusage returns domains
+    ('meta.wikimedia.org') while older code compared against 'metawiki', so accept both."""
+    return bool(wiki_code) and wiki_code.lower() not in NON_CORE_WIKIS
+
+
 def canonical_country_name(label: str) -> str:
     """Map any cleaned branch name to the real country it refers to, so
     variant branches for the same country always merge together."""
@@ -624,7 +638,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             w_licenses = await client.license_bulk(winner_titles)
             for t in winner_titles:
                 usage_entries = w_usage.get(t, [])
-                core_usage = [e for e in usage_entries if e.get("wiki") != "metawiki"]
+                core_usage = [e for e in usage_entries if is_core_wiki(e.get("wiki"))]
                 winners.append({
                     "title": t,
                     "uploader": (w_uploaders.get(t) or {}).get("user"),
