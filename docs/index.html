@@ -132,6 +132,22 @@ a.card-link { text-decoration:none; color:inherit; display:block; }
 .retention-fill { height:100%; background:linear-gradient(90deg, var(--teal), var(--teal-deep)); }
 .retention-pct { font-family:'IBM Plex Mono',monospace; font-size:12px; text-align:right; color: var(--text-strong); font-weight:600; }
 
+.ctable-head, .ctable-row { display:grid; grid-template-columns: minmax(120px,1.6fr) repeat(6, minmax(58px,1fr)); gap:8px; align-items:center; padding:9px 4px; font-size:13px; }
+.ctable-head { font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color: var(--coral-deep); border-bottom:2px solid var(--line); }
+.ctable-row { cursor:pointer; list-style:none; border-bottom:1px solid var(--line); }
+.ctable-row::-webkit-details-marker { display:none; }
+.ctable-row .num { font-family:'IBM Plex Mono',monospace; text-align:right; }
+.ctable-head span:not(:first-child) { text-align:right; }
+details.ctable-item[open] > .ctable-row { background: var(--paper-warm); }
+.ctable-row .cname::before { content:"\25B8  "; color: var(--teal-deep); }
+details[open] > .ctable-row .cname::before { content:"\25BE  "; }
+.ctable-overall .ctable-row { font-weight:600; }
+.user-list { padding: 6px 4px 14px 22px; }
+.user-row { display:grid; grid-template-columns: minmax(140px,2fr) 70px 110px 90px; gap:8px; padding:5px 0; font-size:12.5px; border-bottom:1px dotted var(--line); align-items:center; }
+.user-row a { color: var(--teal-deep); text-decoration:none; }
+.user-row a:hover { text-decoration:underline; }
+.user-row .num { font-family:'IBM Plex Mono',monospace; text-align:right; }
+.badge-new { background: var(--yellow); color:#000; font-family:'IBM Plex Mono',monospace; font-size:10px; font-weight:600; padding:1px 6px; border-radius:3px; justify-self:start; }
 .empty-note { font-size: 13px; color: var(--text-strong); opacity:0.7; padding: 20px 0; }
 .footer { padding: 20px 28px 34px; font-size:12px; color: var(--text-strong); opacity:0.75; line-height:1.6; max-width: var(--max-width); margin:0 auto; }
 .footer a { color: var(--coral-deep); }
@@ -280,6 +296,7 @@ function renderSubnav() {
     ["country", "Submissions by country"],
     ["topviewed", "Top viewed images"],
     ["usage", "Usage on Wikimedia projects"],
+    ["contributors", "Contributors by country"],
     ["winners", "Contest winners"],
   ];
   wrap.innerHTML = "";
@@ -534,6 +551,28 @@ function renderOverviewSubPanel() {
   }
 }
 
+const esc = t => String(t == null ? "" : t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function contributorsTableHtml(stats) {
+  const row = (c, isOverall) => {
+    const users = (c.users || []).map(u => `<div class="user-row">
+        <a href="https://commons.wikimedia.org/wiki/User:${encodeURIComponent(String(u.user).replace(/ /g, "_"))}" target="_blank" rel="noopener">${esc(u.user)}</a>
+        <span class="num">${fmt(u.uploads)}</span>
+        <span>${u.registered ? esc(u.registered) : "–"}</span>
+        <span>${u.newcomer ? '<span class="badge-new">NEWCOMER</span>' : ""}</span>
+      </div>`).join("");
+    const userHead = `<div class="user-row" style="font-family:'IBM Plex Mono',monospace; font-size:10px; text-transform:uppercase; color:var(--coral-deep);"><span>Uploader</span><span style="text-align:right;">Uploads</span><span>Account opened</span><span></span></div>`;
+    return `<details class="ctable-item"><summary class="ctable-row">
+        <span class="cname">${esc(isOverall ? "All countries" : c.name)}</span>
+        <span class="num">${fmt(c.uploaders)}</span><span class="num">${fmt(c.uploads)}</span>
+        <span class="num">${c.newcomer_percentage}%</span><span class="num">${c.median_per_uploader}</span>
+        <span class="num">${c.top_uploader_share}%</span><span class="num">${c.gini}</span>
+      </summary><div class="user-list">${userHead}${users}</div></details>`;
+  };
+  const head = `<div class="ctable-head"><span>Country</span><span>Uploaders</span><span>Uploads</span><span>Newcomers</span><span>Median / person</span><span>Top person</span><span>Gini</span></div>`;
+  return head + `<div class="ctable-overall">${row(stats.overall, true)}</div>` + (stats.countries || []).map(c => row(c, false)).join("");
+}
+
 function buildStackedChart(rows) {
   const w = 640, h = 320, padL = 8, padB = 30, padT = 26;
   const step = (w - padL * 2) / rows.length;
@@ -579,6 +618,7 @@ function renderContribOverview() {
       <div class="gv">${fmt(y.contributors_count)}</div>
       <div class="gd pos">${y.new_contributors_percentage || 0}% first-time</div>
       <div class="gd">${y.new_account_before_campaign_percentage || 0}% opened account near the contest</div>
+      ${y.gini != null ? `<div class="gd">Median ${y.median_per_uploader} files / person &middot; Gini ${y.gini}</div>` : ""}
     </div>`).join("");
 
   document.getElementById("panels").innerHTML = `
@@ -680,6 +720,21 @@ function renderYearPanels(data) {
       <p class="section-note">Ranked by human visits to the file's own Commons page (bots excluded). Traffic of the articles that use the image is not counted.</p>
       ${topViewedToggleHtml("setTopViewedMode")}
       <div class="grid">${html || '<div class="empty-note">No images match this filter.</div>'}</div>
+    </div>`;
+    return;
+  }
+
+  if (activeSubTab === "contributors") {
+    const st = data.uploader_stats;
+    if (!st) {
+      panels.innerHTML = `<div class="section" style="border-bottom:none;"><div class="section-head"><h2 class="section-title">Contributors by country</h2></div>
+        <div class="empty-note">This snapshot was generated before per-country contributor data existed. Re-run fetch_snapshot.py for this year.</div></div>`;
+      return;
+    }
+    panels.innerHTML = `<div class="section" style="border-bottom:none;">
+      <div class="section-head"><h2 class="section-title">Contributors by country</h2><span class="section-sub">${(st.countries || []).length} countries</span></div>
+      <p class="section-note">Who uploaded, and how evenly. Click a country to see its uploaders. <b>Newcomers</b>: accounts opened from one month before the contest start to its end${data.campaign_start ? " (" + esc(data.campaign_start) + " to " + esc(data.campaign_end) + ")" : ""}. <b>Median / person</b>: the typical uploader's number of files. <b>Top person</b>: share of the country's files from its single biggest uploader. <b>Gini</b>: 0 means everyone uploaded the same amount; close to 1 means a few people uploaded almost everything. A person who uploaded for several countries appears in each.</p>
+      ${contributorsTableHtml(st)}
     </div>`;
     return;
   }

@@ -401,6 +401,73 @@ class CommonsClient:
         return 0
 
 
+def _gini(values):
+    """0 = everyone uploaded the same amount, 1 = one person uploaded everything."""
+    v = sorted(values)
+    n, total = len(v), sum(v)
+    if n == 0 or total == 0:
+        return 0.0
+    cum = sum((i + 1) * x for i, x in enumerate(v))
+    return round((2 * cum) / (n * total) - (n + 1) / n, 3)
+
+
+def _spread(counts, newcomers, n_uploads):
+    """Summary of how contribution is spread across a group of uploaders."""
+    vals = sorted(counts.values(), reverse=True)
+    n = len(vals)
+    if not n:
+        return {"uploaders": 0, "uploads": 0, "newcomers": 0, "newcomer_percentage": 0,
+                "mean_per_uploader": 0, "median_per_uploader": 0, "max_per_uploader": 0,
+                "top_uploader_share": 0, "single_upload_uploaders": 0, "gini": 0}
+    mid = n // 2
+    median = vals[mid] if n % 2 else (vals[mid - 1] + vals[mid]) / 2
+    return {
+        "uploaders": n,
+        "uploads": n_uploads,
+        "newcomers": len(newcomers),
+        "newcomer_percentage": round(len(newcomers) / n * 100, 1),
+        "mean_per_uploader": round(n_uploads / n, 1),
+        "median_per_uploader": median,
+        "max_per_uploader": vals[0],
+        "top_uploader_share": round(vals[0] / n_uploads * 100, 1) if n_uploads else 0,
+        "single_upload_uploaders": sum(1 for x in vals if x == 1),
+        "gini": _gini(vals),
+    }
+
+
+def build_uploader_stats(country_files, upload_info, newcomer_users, registrations):
+    """Per-country (and overall) uploader table plus spread statistics.
+
+    country_files: {country: set(file titles)}; upload_info: {title: {"user", "timestamp"}};
+    newcomer_users: set of usernames flagged as newcomers; registrations: {user: mw timestamp}.
+    A person who uploaded to several countries appears in each country's table."""
+    def reg_date(u):
+        d = parse_mw_timestamp(registrations.get(u))
+        return d.date().isoformat() if d else None
+
+    def summarise(files):
+        counts = {}
+        for f in files:
+            u = (upload_info.get(f) or {}).get("user")
+            if u:
+                counts[u] = counts.get(u, 0) + 1
+        new = {u for u in counts if u in newcomer_users}
+        stats = _spread(counts, new, sum(counts.values()))
+        users = [{"user": u, "uploads": c, "newcomer": u in newcomer_users, "registered": reg_date(u)}
+                 for u, c in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+        return stats, users
+
+    countries = []
+    for name, files in sorted(country_files.items(), key=lambda kv: len(kv[1]), reverse=True):
+        if not files:
+            continue
+        stats, users = summarise(files)
+        countries.append({"name": name, **stats, "users": users})
+    all_files = set().union(*country_files.values()) if country_files else set()
+    g_stats, g_users = summarise(all_files)
+    return {"overall": {**g_stats, "users": g_users}, "countries": countries}
+
+
 async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path, concurrency: int = 3, fresh: bool = False):
     root = f"Category:Images from Wiki Loves Africa {year}"
     started = time.time()
@@ -480,6 +547,8 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         campaign_source = None
         new_account_count = 0
         new_account_percentage = 0
+        flagged_set = set()
+        registrations = {}
         official = CAMPAIGN_DATES.get(year)
         if official:
             campaign_start = datetime.strptime(official[0], "%Y-%m-%d")
@@ -503,6 +572,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
                 reg_dt = parse_mw_timestamp(reg)
                 if reg_dt and cutoff_start <= reg_dt <= campaign_end:
                     flagged.append(user)
+            flagged_set = set(flagged)
             new_account_count = len(flagged)
             new_account_percentage = round(new_account_count / len(contributors) * 100, 2) if contributors else 0
             print(f"[{year}] {new_account_count} contributors ({new_account_percentage}%) opened their account within ~1 month before or during the campaign", file=sys.stderr)
@@ -673,6 +743,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
                 "files_used_percentage": files_used_percentage,
                 "by_wiki": usage_by_wiki,
             },
+            "uploader_stats": build_uploader_stats(country_files, upload_info, flagged_set, registrations),
             "winners": winners,
             "winners_source_category": winners_category_used,
             # Always stored: refresh_views.py re-measures views from this list without re-crawling Commons.

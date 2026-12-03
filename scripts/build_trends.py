@@ -63,6 +63,9 @@ def main():
             "returning_contributors_count": len(returning_this_year),
             "returning_contributors_percentage": round(len(returning_this_year) / total_this_year * 100, 1) if total_this_year else 0,
             "winners_count": len(snap.get("winners", [])),
+            "median_per_uploader": (snap.get("uploader_stats") or {}).get("overall", {}).get("median_per_uploader"),
+            "gini": (snap.get("uploader_stats") or {}).get("overall", {}).get("gini"),
+            "top_uploader_share": (snap.get("uploader_stats") or {}).get("overall", {}).get("top_uploader_share"),
             "generated_at": snap.get("generated_at"),
             "views_refreshed_at": snap.get("views_refreshed_at"),
         })
