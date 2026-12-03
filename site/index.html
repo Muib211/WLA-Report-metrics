@@ -243,6 +243,7 @@ let yearDataCache = {};
 let activeYearTab = "overview";
 let activeSubTab = "country";
 let overviewSubTab = "country";
+let retentionMode = "percent"; // "percent" | "count"
 let topViewedMode = "seen"; // "seen" | "useful"
 
 async function loadJson(path) {
@@ -573,11 +574,14 @@ function contributorsTableHtml(stats) {
   return head + `<div class="ctable-overall">${row(stats.overall, true)}</div>` + (stats.countries || []).map(c => row(c, false)).join("");
 }
 
-function buildStackedChart(rows) {
+function setRetentionMode(mode) { retentionMode = mode; renderContribOverview(); }
+
+function buildStackedChart(rows, mode) {
+  const pct = mode === "percent";
   const w = 640, h = 320, padL = 8, padB = 30, padT = 26;
   const step = (w - padL * 2) / rows.length;
   const bw = Math.min(48, step * 0.66);
-  const max = Math.max(...rows.map(r => r.first_time + r.returning + r.loyal), 1);
+  const max = pct ? 100 : Math.max(...rows.map(r => r.first_time + r.returning + r.loyal), 1);
   const cols = ["#ffda27", "#08ad9d", "#045f56"];
   let out = "";
   rows.forEach((r, i) => {
@@ -585,11 +589,18 @@ function buildStackedChart(rows) {
     const total = r.first_time + r.returning + r.loyal;
     let y = h - padB;
     [["First-time", r.first_time], ["Returning (2nd–4th contest)", r.returning], ["Loyal (5th contest or more)", r.loyal]].forEach(([label, v], c) => {
-      const bh = (v / max) * (h - padB - padT);
+      const share = total ? v / total * 100 : 0;
+      const bh = ((pct ? share : v) / max) * (h - padB - padT);
       y -= bh;
-      if (v > 0) out += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${cols[c]}"><title>${r.year} · ${label}: ${fmt(v)} (${Math.round(v / total * 100)}%)</title></rect>`;
+      if (v > 0) {
+        const shown = pct ? (share < 10 ? Math.round(share * 10) / 10 : Math.round(share)) + "%" : fmt(v);
+        out += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${cols[c]}"><title>${r.year} · ${label}: ${fmt(v)} of ${fmt(total)} contributors (${Math.round(share * 10) / 10}%)</title></rect>`;
+        const txtCol = c === 2 ? "#fff" : "#000";
+        if (bh >= 16) out += `<text x="${x + bw / 2}" y="${y + bh / 2 + 4}" font-family="IBM Plex Mono" font-size="10.5" font-weight="600" fill="${txtCol}" text-anchor="middle">${shown}</text>`;
+        else out += `<text x="${x + bw + 5}" y="${y + bh / 2 + 4}" font-family="IBM Plex Mono" font-size="10.5" font-weight="600" fill="#000">${shown}</text>`;
+      }
     });
-    out += `<text x="${x + bw / 2}" y="${y - 6}" font-family="IBM Plex Mono" font-size="11" font-weight="600" fill="#000" text-anchor="middle">${fmt(total)}</text>`;
+    out += `<text x="${x + bw / 2}" y="${y - 6}" font-family="IBM Plex Mono" font-size="11" font-weight="600" fill="#000" text-anchor="middle">${pct ? fmt(total) : fmt(total)}</text>`;
     out += `<text x="${x + bw / 2}" y="${h - 10}" font-family="IBM Plex Mono" font-size="10" fill="#000" text-anchor="middle">${r.year}</text>`;
   });
   return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:340px; display:block;">${out}</svg>`;
@@ -610,16 +621,27 @@ function renderContribOverview() {
   const legend = [["#ffda27", "First-time"], ["#08ad9d", "Returning (2nd–4th contest)"], ["#045f56", "Loyal (5th contest or more)"]]
     .map(([c, t]) => `<span style="display:inline-flex; align-items:center; gap:6px; margin-right:16px; font-size:12.5px;"><span style="width:12px; height:12px; background:${c}; border-radius:2px; display:inline-block;"></span>${t}</span>`).join("");
   const stacked = rows.length
-    ? buildStackedChart(rows)
+    ? buildStackedChart(rows, retentionMode)
     : `<div class="empty-note">Rebuild data/trends.json with the latest build_trends.py to see this chart.</div>`;
 
-  const cards = years.map(y => `<div class="gap-item">
+  const p1 = (n, d) => d ? (Math.round(n / d * 1000) / 10).toFixed(1) + "%" : "–";
+  const cards = years.map(y => {
+    const tot = y.contributors_count || 0;
+    const ret = y.returning_contributors_count || 0;
+    const firstT = y.new_contributors_count || 0;
+    const fresh = Math.min(y.new_account_before_campaign_count || 0, firstT);   // new accounts are always first-time
+    const est = Math.max(firstT - fresh, 0);                                      // older accounts, first contest
+    const seg = (n, c) => n ? `<span style="display:block; width:${n / tot * 100}%; background:${c};"></span>` : "";
+    return `<div class="gap-item" style="min-width:210px; flex:1 1 210px;">
       <div class="gy">${y.year}</div>
-      <div class="gv">${fmt(y.contributors_count)}</div>
-      <div class="gd pos">${y.new_contributors_percentage || 0}% first-time</div>
-      <div class="gd">${y.new_account_before_campaign_percentage || 0}% opened account near the contest</div>
-      ${y.gini != null ? `<div class="gd">Median ${y.median_per_uploader} files / person &middot; Gini ${y.gini}</div>` : ""}
-    </div>`).join("");
+      <div class="gv">${fmt(tot)} <span style="font-size:12px; font-weight:400;">contributors</span></div>
+      <div style="display:flex; height:8px; border-radius:4px; overflow:hidden; margin:8px 0; background:rgba(0,0,0,.08);">${seg(fresh, "#ffda27")}${seg(est, "#08ad9d")}${seg(ret, "#045f56")}</div>
+      <div class="gd" style="color:#000;"><span style="color:#b8960a;">&#9632;</span> New Wikimedians <b>${p1(fresh, tot)}</b> (${fmt(fresh)})</div>
+      <div class="gd" style="color:#000;"><span style="color:#08ad9d;">&#9632;</span> Established editors, first contest <b>${p1(est, tot)}</b> (${fmt(est)})</div>
+      <div class="gd" style="color:#000;"><span style="color:#045f56;">&#9632;</span> Returning contributors <b>${p1(ret, tot)}</b> (${fmt(ret)})</div>
+      <div class="gd" style="opacity:.65; margin-top:4px;">First-time overall: ${p1(firstT, tot)}</div>
+    </div>`;
+  }).join("");
 
   document.getElementById("panels").innerHTML = `
     <div class="section">
@@ -628,13 +650,17 @@ function renderContribOverview() {
     </div>
     <div class="section">
       <div class="section-head"><h2 class="section-title">Who is taking part</h2><span class="section-sub">newcomers and loyalty</span></div>
-      <p class="section-note">Each column is one contest, split by how many contests each person has taken part in, counting that one. Hover a segment for exact figures.</p>
-      <div style="margin-bottom:10px;">${legend}</div>
+      <p class="section-note">Each column is one contest, split by how many contests each person has taken part in, counting that one. ${retentionMode === "percent" ? "Columns show shares of that contest's contributors; the number on top is the contributor count." : "Columns show head-counts."} Hover a segment for exact figures.</p>
+      <div class="view-toggle">
+        <button class="view-toggle-btn${retentionMode === "percent" ? " active" : ""}" onclick="setRetentionMode('percent')">Percentages</button>
+        <button class="view-toggle-btn${retentionMode === "count" ? " active" : ""}" onclick="setRetentionMode('count')">Numbers</button>
+      </div>
+      <div style="margin:8px 0 10px;">${legend}</div>
       ${stacked}
     </div>
     <div class="section" style="border-bottom:none;">
       <div class="section-head"><h2 class="section-title">Newcomers by contest</h2></div>
-      <p class="section-note">“First-time” means the person had not contributed to an earlier contest on record. “Opened account near the contest” means the account was registered between one month before the contest started and the day it ended.</p>
+      <p class="section-note">Every contributor falls in exactly one group. <b>New Wikimedians</b> opened their account between one month before the contest started and the day it ended. <b>Established editors</b> had an older account but had not taken part in an earlier contest on record. <b>Returning</b> contributors took part in at least one earlier contest.</p>
       <div class="gap-items">${cards}</div>
     </div>`;
 }
