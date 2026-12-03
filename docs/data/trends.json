@@ -2079,6 +2079,38 @@
       "percentage": 0.0
     }
   ],
+  "retention_by_year": [
+    {
+      "year": 2014,
+      "first_time": 878,
+      "returning": 0,
+      "loyal": 0
+    },
+    {
+      "year": 2015,
+      "first_time": 686,
+      "returning": 37,
+      "loyal": 0
+    },
+    {
+      "year": 2016,
+      "first_time": 767,
+      "returning": 63,
+      "loyal": 0
+    },
+    {
+      "year": 2025,
+      "first_time": 851,
+      "returning": 19,
+      "loyal": 0
+    },
+    {
+      "year": 2026,
+      "first_time": 716,
+      "returning": 174,
+      "loyal": 1
+    }
+  ],
   "grand_top_viewed": [
     {
       "title": "File:Easter Fire Ritual 05.jpg",
