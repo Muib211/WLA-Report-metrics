@@ -110,6 +110,61 @@ def is_core_wiki(wiki_code) -> bool:
     return bool(wiki_code) and wiki_code.lower() not in NON_CORE_WIKIS
 
 
+def load_winners_config(path, year):
+    """The hand-written winners list for one year, or None if there isn't one.
+
+    Format of the file (config/winners_config.json):
+      { "2015": {
+          "international": [ "Category:...", "File:Example.jpg", {"file": "File:X.jpg", "prize": "1st prize"} ],
+          "national": { "Ghana": [ "Category:...", "File:..." ], "Kenya": [ ... ] } } }
+    Each entry is a Category (all files under it count) or a single File; an entry may be an
+    object with a "category" or "file" key and an optional "prize" label."""
+    if not path or not Path(path).exists():
+        return None
+    try:
+        cfg = json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"[{year}] WARNING: could not read winners config {path}: {e}", file=sys.stderr)
+        return None
+    return cfg.get(str(year))
+
+
+def _normalise_winner_entry(entry):
+    if isinstance(entry, str):
+        source, prize = entry.strip(), None
+    else:
+        source = (entry.get("category") or entry.get("file") or "").strip()
+        prize = entry.get("prize")
+    if source and not source.startswith(("Category:", "File:")):
+        source = "File:" + source
+    return source, prize
+
+
+async def resolve_configured_winners(client, cfg):
+    """Turn the config into [{title, scope, prize_country, prize}] (categories are expanded to
+    their files). Also returns the sources that turned out to hold no files."""
+    records, seen, empty = [], set(), []
+
+    async def add(entries, scope, prize_country):
+        for entry in entries or []:
+            source, prize = _normalise_winner_entry(entry)
+            if not source:
+                continue
+            titles = sorted(await client.walk_files_recursive(source)) if source.startswith("Category:") else [source]
+            if not titles:
+                empty.append(source)
+            for t in titles:
+                key = (t, scope, prize_country)
+                if key not in seen:
+                    seen.add(key)
+                    records.append({"title": t, "scope": scope, "prize_country": prize_country, "prize": prize})
+
+    await add(cfg.get("international"), "international", None)
+    for country, entries in (cfg.get("national") or {}).items():
+        await add(entries, "national", country)
+    return records, empty
+
+
 def canonical_country_name(label: str) -> str:
     """Map any cleaned branch name to the real country it refers to, so
     variant branches for the same country always merge together."""
@@ -482,7 +537,7 @@ def build_uploader_stats(country_files, upload_info, newcomer_users, registratio
     return {"overall": {**g_stats, "users": g_users}, "countries": countries}
 
 
-async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path, concurrency: int = 3, fresh: bool = False):
+async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path, concurrency: int = 3, fresh: bool = False, winners_config=None):
     root = f"Category:Images from Wiki Loves Africa {year}"
     started = time.time()
 
@@ -609,38 +664,54 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         files_used_percentage = round(files_used_count / total * 100, 2) if total else 0
         print(f"[{year}] {len(contributors)} contributors, {files_used_count} files used across {len(usage_by_wiki)} wikis ({total_usage_entries} total usages)", file=sys.stderr)
 
-        # Real jury-selected winners, from Commons' own winners category.
-        winners_category_candidates = [
-            f"Category:Wiki Loves Africa {year} winning pictures",
-            f"Category:Wiki Loves Africa {year} Winners",
-            f"Category:Wiki Loves Africa {year} winners",
-        ]
-        winner_titles = []
-        winners_category_used = None
-        for cat in winners_category_candidates:
-            members = await client.category_members(cat, "file")
-            if members:
-                winner_titles = [m["title"] for m in members]
-                winners_category_used = cat
-                break
-
+        # Winners. If the hand-written config lists this year, use it (international prizes vs.
+        # national community prizes). Otherwise fall back to guessing Commons' own winners category.
         file_to_country = {}
         for name, files in country_files.items():
             for f in files:
                 file_to_country[f] = name
 
+        winner_records = []
+        winners_category_used = None
+        cfg = load_winners_config(winners_config, year)
+        if cfg is not None:
+            winner_records, empty_sources = await resolve_configured_winners(client, cfg)
+            winners_category_used = str(winners_config)
+            for src in empty_sources:
+                print(f"[{year}] WARNING: winners config entry '{src}' holds no files (typo, or category empty).", file=sys.stderr)
+        else:
+            winners_category_candidates = [
+                f"Category:Wiki Loves Africa {year} winning pictures",
+                f"Category:Wiki Loves Africa {year} Winners",
+                f"Category:Wiki Loves Africa {year} winners",
+            ]
+            for cat in winners_category_candidates:
+                members = await client.category_members(cat, "file")
+                if members:
+                    winner_records = [{"title": m["title"], "scope": None, "prize_country": None, "prize": None} for m in members]
+                    winners_category_used = cat
+                    break
+
+        winner_titles = sorted({r["title"] for r in winner_records})
         winners = []
         if winner_titles:
-            print(f"[{year}] found {len(winner_titles)} winning pictures in {winners_category_used}, fetching details...", file=sys.stderr)
+            n_intl = sum(1 for r in winner_records if r["scope"] == "international")
+            n_nat = sum(1 for r in winner_records if r["scope"] == "national")
+            print(f"[{year}] {len(winner_records)} winner entries from {winners_category_used} "
+                  f"({n_intl} international, {n_nat} national), fetching details...", file=sys.stderr)
             w_uploaders = await client.uploaders_bulk(winner_titles)
             w_usage = await client.globalusage_detailed_bulk(winner_titles)
             w_thumbs = await client.thumbnails_bulk(winner_titles, width=500)
             w_licenses = await client.license_bulk(winner_titles)
-            for t in winner_titles:
+            for r in winner_records:
+                t = r["title"]
                 usage_entries = w_usage.get(t, [])
                 core_usage = [e for e in usage_entries if is_core_wiki(e.get("wiki"))]
                 winners.append({
                     "title": t,
+                    "scope": r["scope"],
+                    "prize_country": r["prize_country"],
+                    "prize": r["prize"],
                     "uploader": (w_uploaders.get(t) or {}).get("user"),
                     "country": file_to_country.get(t),
                     "year": year,
@@ -650,7 +721,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
                     "core_usage_count": len(core_usage),
                 })
         else:
-            print(f"[{year}] no winners category found under any known naming pattern — skipping winners.", file=sys.stderr)
+            print(f"[{year}] no winners found (no config entry for this year and no known winners category) — skipping winners.", file=sys.stderr)
 
         # Build the ranking pool for "top viewed" — full census means every file.
         pool = []
@@ -794,10 +865,12 @@ def main():
     ap.add_argument("--concurrency", type=int, default=3, help="Parallel API requests (raise carefully; too high triggers rate limits)")
     ap.add_argument("--fresh", action="store_true", help="Ignore and delete the resume cache, re-measuring every file")
     ap.add_argument("--out-dir", type=Path, default=Path("data"))
+    ap.add_argument("--winners-config", type=Path, default=Path("config/winners_config.json"),
+                    help="Hand-written list of international and national winners (see load_winners_config)")
     args = ap.parse_args()
 
     full_census = not args.sample
-    asyncio.run(build_snapshot(args.year, args.sample_cap, full_census, args.out_dir, args.concurrency, args.fresh))
+    asyncio.run(build_snapshot(args.year, args.sample_cap, full_census, args.out_dir, args.concurrency, args.fresh, args.winners_config))
 
 
 if __name__ == "__main__":

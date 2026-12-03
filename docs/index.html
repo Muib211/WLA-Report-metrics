@@ -115,6 +115,8 @@ a.card-link { text-decoration:none; color:inherit; display:block; }
 .winner-usage-list a:hover { color: var(--yellow); border-bottom-color: var(--yellow); }
 .winner-not-used { font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:#ffffff; opacity:0.6; font-style:italic; margin-top:8px; }
 
+.winner-country-head { font-family:'Fraunces',serif; font-weight:600; font-size:17px; margin:26px 0 0; color: var(--text-strong); }
+.winner-country-head span { font-family:'IBM Plex Mono',monospace; font-weight:400; font-size:11px; color: var(--coral-deep); margin-left:8px; text-transform:uppercase; letter-spacing:.05em; }
 .grid-winners { grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); }
 .wu-proj { margin-top:4px; }
 .wu-proj > summary { cursor:pointer; font-size:11px; color:#fff; list-style:none; padding:3px 0; border-bottom:1px dotted rgba(255,255,255,.3); }
@@ -309,6 +311,7 @@ let yearDataCache = {};
 let activeYearTab = "overview";
 let activeSubTab = "country";
 let overviewSubTab = "country";
+let winnersMode = "international"; // "international" | "national"
 let retentionMode = "percent"; // "percent" | "count"
 let topViewedMode = "seen"; // "seen" | "useful"
 
@@ -577,36 +580,68 @@ function renderOverviewSubPanel() {
 
   if (overviewSubTab === "winners") {
     const winners = (trends.grand_winners || []).filter(w => w.title.toLowerCase().endsWith(".jpg"));
-    let html = "";
-    if (!winners.length) {
-      html = `<div class="empty-note">No winners recorded yet.</div>`;
-    } else {
-      winners.forEach((w) => {
-        const shortTitle = w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
-        const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
-        const usageHtml = winnerUsageHtml(w);
-        html += `<div class="card">
-          <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${w.thumb || ''}" alt="${shortTitle}" loading="lazy"></a></div>
-          <div class="card-info">
-            <a href="${fileUrl}" target="_blank" rel="noopener" style="color:#fff; font-size:12px; font-weight:600; text-decoration:underline;">${shortTitle}</a>
-            <div class="winner-field"><b>Country:</b> ${w.country || "unknown"}</div>
-            <div class="winner-field"><b>Year:</b> ${w.year}</div>
-            <div class="winner-field"><b>License:</b> ${w.license || "Unknown"}</div>
-            ${usageHtml}
-          </div>
-        </div>`;
-      });
-    }
     wrap.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">All winning pictures</h2><span class="section-sub">${winners.length} winners &middot; JPG only</span></div>
-      <p class="section-note">Every jury-selected winner across every year, restricted to JPG files. Usage links are grouped by project and language edition and open the page that uses the image. Pages on Meta-Wiki, Outreach and similar project spaces (newsletters, reports) are listed separately and are not counted.</p>
-      <div class="grid grid-winners">${html}</div>
+      <div class="section-head"><h2 class="section-title">All winning pictures</h2><span class="section-sub">${winners.length} winning pictures &middot; JPG only</span></div>
+      ${winnersIntroHtml()}
+      ${winnersBodyHtml(winners)}
     </div>`;
     return;
   }
 }
 
 const esc = t => String(t == null ? "" : t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function setWinnersMode(mode) {
+  winnersMode = mode;
+  if (activeYearTab === "overview") renderOverviewSubPanel();
+  else renderYearPanels(yearDataCache[activeYearTab]);
+}
+
+function winnersIntroHtml() {
+  return `<p class="section-note"><b>International winners</b> are the images chosen by the international jury. <b>National prizes</b> are the Community National Prizes, awarded country by country. A photo can appear in both. Usage links are grouped by project and language edition and open the page that uses the image; pages on Meta-Wiki, Outreach and similar project spaces are listed separately and are not counted.</p>`;
+}
+
+function winnerCardHtml(w) {
+  const shortTitle = esc(w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, ""));
+  const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
+  return `<div class="card">
+    <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${esc(w.thumb || "")}" alt="${shortTitle}" loading="lazy"></a></div>
+    <div class="card-info">
+      <a href="${fileUrl}" target="_blank" rel="noopener" style="color:#fff; font-size:12px; font-weight:600; text-decoration:underline;">${shortTitle}</a>
+      ${w.prize ? `<div class="winner-field"><b>Prize:</b> ${esc(w.prize)}</div>` : ""}
+      <div class="winner-field"><b>Photo from:</b> ${esc(w.country || "unknown")}</div>
+      <div class="winner-field"><b>Year:</b> ${esc(w.year)}</div>
+      <div class="winner-field"><b>License:</b> ${esc(w.license || "Unknown")}</div>
+      ${winnerUsageHtml(w)}
+    </div>
+  </div>`;
+}
+
+function winnersBodyHtml(winners) {
+  const grid = list => `<div class="grid grid-winners">${list.map(winnerCardHtml).join("")}</div>`;
+  if (!winners.length) return `<div class="empty-note">No winners recorded yet.</div>`;
+  if (!winners.some(w => w.scope)) return grid(winners);   // older snapshots: no international/national split yet
+  const intl = winners.filter(w => w.scope === "international");
+  const nat = winners.filter(w => w.scope === "national");
+  const other = winners.filter(w => !w.scope);
+  const natPhotos = new Set(nat.map(w => w.title)).size;
+  const tog = (mode, label, n) => `<button class="view-toggle-btn${winnersMode === mode ? " active" : ""}" onclick="setWinnersMode('${mode}')">${label} (${fmt(n)})</button>`;
+  let body;
+  if (winnersMode === "international") {
+    body = intl.length ? grid(intl) : `<div class="empty-note">No international winners listed here yet.</div>`;
+  } else if (!nat.length) {
+    body = `<div class="empty-note">No national prizes listed here yet.</div>`;
+  } else {
+    const byCountry = {};
+    nat.forEach(w => (byCountry[w.prize_country || "Unspecified"] = byCountry[w.prize_country || "Unspecified"] || []).push(w));
+    body = Object.keys(byCountry).sort((a, b) => a.localeCompare(b)).map(c =>
+      `<h3 class="winner-country-head">${esc(c)} <span>${fmt(byCountry[c].length)} prize${byCountry[c].length === 1 ? "" : "s"}</span></h3>${grid(byCountry[c])}`).join("");
+  }
+  const rest = other.length ? `<h3 class="winner-country-head">Other winners <span>not yet classified</span></h3>${grid(other)}` : "";
+  return `<div class="view-toggle">${tog("international", "International winners", intl.length)}${tog("national", "National prizes", nat.length)}</div>
+    ${nat.length ? `<p class="view-toggle-hint">${fmt(natPhotos)} photo${natPhotos === 1 ? "" : "s"} across ${fmt(new Set(nat.map(w => w.prize_country)).size)} countr${new Set(nat.map(w => w.prize_country)).size === 1 ? "y" : "ies"}.</p>` : ""}
+    ${body}${rest}`;
+}
 
 function contributorsTableHtml(stats) {
   const row = (c, isOverall) => {
@@ -821,30 +856,10 @@ function renderYearPanels(data) {
 
   if (activeSubTab === "winners") {
     const winners = data.winners || [];
-    let html = "";
-    if (!winners.length) {
-      html = `<div class="empty-note">No winners category found for this year yet.</div>`;
-    } else {
-      winners.forEach((w) => {
-        const shortTitle = w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
-        const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
-        const usageHtml = winnerUsageHtml(w);
-        html += `<div class="card">
-          <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${w.thumb || ''}" alt="${shortTitle}" loading="lazy"></a></div>
-          <div class="card-info">
-            <a href="${fileUrl}" target="_blank" rel="noopener" style="color:#fff; font-size:12px; font-weight:600; text-decoration:underline;">${shortTitle}</a>
-            <div class="winner-field"><b>Country:</b> ${w.country || "unknown"}</div>
-            <div class="winner-field"><b>Year:</b> ${w.year}</div>
-            <div class="winner-field"><b>License:</b> ${w.license || "Unknown"}</div>
-            ${usageHtml}
-          </div>
-        </div>`;
-      });
-    }
     panels.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">Contest winners</h2><span class="section-sub">${winners.length} winners</span></div>
-      <p class="section-note">The jury-selected winning images for this year, from Commons' own winners category. Usage links are grouped by project and language edition and open the page that uses the image. Pages on Meta-Wiki, Outreach and similar project spaces (newsletters, reports) are listed separately and are not counted.</p>
-      <div class="grid grid-winners">${html}</div>
+      <div class="section-head"><h2 class="section-title">Contest winners</h2><span class="section-sub">${winners.length} winning pictures</span></div>
+      ${winnersIntroHtml()}
+      ${winnersBodyHtml(winners)}
     </div>`;
     return;
   }
