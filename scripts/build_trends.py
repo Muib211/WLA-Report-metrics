@@ -34,6 +34,7 @@ def main():
     grand_country_counts = {}
     years_active = {}  # username -> count of years they contributed
     seen_before = set()  # running set of everyone who's contributed in a prior year
+    retention_by_year = []  # per contest: first-time / returning (2nd-4th) / loyal (5th+)
 
     for snap in snapshots:
         usage = snap.get("usage", {})
@@ -65,6 +66,17 @@ def main():
             "generated_at": snap.get("generated_at"),
             "views_refreshed_at": snap.get("views_refreshed_at"),
         })
+
+        first_time = returning = loyal = 0
+        for c in contributors_this_year:
+            n = years_active.get(c, 0) + 1  # which contest this is for them
+            if n == 1:
+                first_time += 1
+            elif n <= 4:
+                returning += 1
+            else:
+                loyal += 1
+        retention_by_year.append({"year": snap["year"], "first_time": first_time, "returning": returning, "loyal": loyal})
 
         for c in contributors_this_year:
             years_active[c] = years_active.get(c, 0) + 1
@@ -136,6 +148,7 @@ def main():
         "grand_usage_by_wiki": grand_usage_by_wiki,
         "grand_countries": grand_countries,
         "contributor_retention": retention,
+        "retention_by_year": retention_by_year,
         "grand_top_viewed": grand_top_viewed,
         "grand_top_viewed_useful": grand_top_viewed_useful,
         "grand_winners": grand_winners,
