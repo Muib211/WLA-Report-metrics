@@ -1,6 +1,6 @@
 {
   "year": 2014,
-  "generated_at": "2026-12-03T13:15:08.295291+00:00",
+  "generated_at": "2026-12-03T19:20:14.921832+00:00",
   "total_submissions": 6407,
   "root_category_direct_file_count": 5854,
   "sample_method": "full_census",
@@ -29990,5 +29990,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 111.8
+  "elapsed_seconds": 80.6
 }
