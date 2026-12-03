@@ -41,6 +41,26 @@ USER_AGENT = "WikiAfroDemics-WLAReport/1.0 (https://github.com/muib211; muibshef
 # out on an out-of-range request rather than silently clamping it.
 PAGEVIEWS_DATA_FLOOR = "20150701"
 
+# Official contest dates (inclusive), supplied by Wiki In Africa. Used to define who
+# counts as a newcomer: an account registered from 30 days before the start through
+# the end date. Years missing here (e.g. 2018, no contest) fall back to an estimate
+# taken from the 5th-95th percentile of upload dates.
+CAMPAIGN_DATES = {
+    2014: ("2014-10-01", "2014-11-30"),
+    2015: ("2015-10-01", "2015-11-30"),
+    2016: ("2016-12-01", "2017-01-31"),
+    2017: ("2017-10-01", "2017-11-30"),
+    2019: ("2019-02-01", "2019-03-01"),
+    2020: ("2020-02-15", "2020-04-15"),  # originally to 2020-03-31, extended
+    2021: ("2021-02-15", "2021-04-15"),
+    2022: ("2022-02-15", "2022-04-15"),
+    2023: ("2023-03-01", "2023-04-30"),
+    2024: ("2024-03-01", "2024-04-30"),
+    2025: ("2025-03-01", "2025-04-30"),
+    2026: ("2026-03-01", "2026-04-30"),
+}
+NEWCOMER_LEAD_DAYS = 30  # accounts opened up to this long before the start also count
+
 SPECIAL_BUCKET_PATTERNS = ["to check", "with unknown country", "without categories", "unidentified"]
 IGNORED_INDEX_PATTERNS = ["by country", "by theme", "by year", "by type"]
 
@@ -129,6 +149,10 @@ class CommonsClient:
             except Exception:
                 self.cache = {}
         self.failed_commons = set()
+        # Commons API (non-pageview) requests that failed after every retry. These used to
+        # vanish silently as "no data", undercounting contributors/usage/licenses.
+        self.api_failures = 0
+        self.api_failure_samples = []
         self.pageview_failures = 0  # real request failures, not legitimate zero-view files
         self.commons_failure_samples = []
 
@@ -146,8 +170,9 @@ class CommonsClient:
     async def get_json(self, params: dict, base: str = COMMONS_API) -> dict:
         params = dict(params)
         params.setdefault("format", "json")
+        last_reason = "unknown"
         async with self.sem:
-            for attempt in range(4):
+            for attempt in range(6):
                 try:
                     async with self.session.get(base, params=params, headers=HEADERS, timeout=30) as resp:
                         if resp.status == 200:
@@ -157,11 +182,18 @@ class CommonsClient:
                                 # the real error is buried in the JSON body. Surface it instead
                                 # of silently returning nothing, so a broken query is visible.
                                 print(f"  API error for params {params}: {data['error']}", file=sys.stderr)
+                                self.api_failures += 1
+                                if len(self.api_failure_samples) < 10:
+                                    self.api_failure_samples.append(f"API error: {data['error']}")
                                 return {}
                             return data
-                        await asyncio.sleep(1.5 * (attempt + 1))
-                except (aiohttp.ClientError, asyncio.TimeoutError):
-                    await asyncio.sleep(1.5 * (attempt + 1))
+                        last_reason = f"HTTP {resp.status}"
+                except (aiohttp.ClientError, asyncio.TimeoutError) as e:
+                    last_reason = type(e).__name__
+                await asyncio.sleep(min(2 ** attempt, 20))  # 1,2,4,8,16,20s backoff (429s need real waiting)
+        self.api_failures += 1
+        if len(self.api_failure_samples) < 10:
+            self.api_failure_samples.append(f"{last_reason} for action={params.get('action')} prop={params.get('prop') or params.get('list')}")
         return {}
 
     async def category_members(self, cmtitle: str, cmtype: str) -> list:
@@ -445,16 +477,24 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         timestamps = sorted(t for t in (parse_mw_timestamp(v.get("timestamp")) for v in upload_info.values()) if t)
         campaign_start = None
         campaign_end = None
+        campaign_source = None
         new_account_count = 0
         new_account_percentage = 0
-        if timestamps:
-            skip = min(5, len(timestamps) - 1)
-            campaign_start = timestamps[skip]
-            campaign_end = timestamps[-(skip + 1)]
-            if campaign_end < campaign_start:
-                campaign_end = campaign_start
-            cutoff_start = campaign_start - timedelta(days=30)
-            print(f"[{year}] estimated campaign window: {campaign_start.date()} to {campaign_end.date()} (from upload data)", file=sys.stderr)
+        official = CAMPAIGN_DATES.get(year)
+        if official:
+            campaign_start = datetime.strptime(official[0], "%Y-%m-%d")
+            campaign_end = datetime.strptime(official[1], "%Y-%m-%d") + timedelta(days=1) - timedelta(seconds=1)
+            campaign_source = "official"
+        elif timestamps:
+            # No official dates: use the 5th-95th percentile of upload dates so a few
+            # stragglers (files re-categorised or re-uploaded years later) can't
+            # stretch the window across a decade.
+            campaign_start = timestamps[int(len(timestamps) * 0.05)]
+            campaign_end = timestamps[min(len(timestamps) - 1, int(len(timestamps) * 0.95))]
+            campaign_source = "estimated"
+        if campaign_start:
+            cutoff_start = campaign_start - timedelta(days=NEWCOMER_LEAD_DAYS)
+            print(f"[{year}] campaign window: {campaign_start.date()} to {campaign_end.date()} ({campaign_source})", file=sys.stderr)
 
             print(f"[{year}] checking account registration dates for {len(contributors)} contributors...", file=sys.stderr)
             registrations = await client.users_registration_bulk(contributors)
@@ -622,6 +662,9 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "contributors_count": len(contributors),
             "contributors": contributors,
             "campaign_start_estimate": campaign_start.isoformat() if campaign_start else None,
+            "campaign_start": campaign_start.date().isoformat() if campaign_start else None,
+            "campaign_end": campaign_end.date().isoformat() if campaign_end else None,
+            "campaign_window_source": campaign_source,
             "new_account_before_campaign_count": new_account_count,
             "new_account_before_campaign_percentage": new_account_percentage,
             "usage": {
@@ -635,9 +678,18 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             # Always stored: refresh_views.py re-measures views from this list without re-crawling Commons.
             "sample_pool": [{"title": r["title"], "country": r["country"]} for r in results],
             "pageview_lookups_failed": len(client.failed_commons),
+            "api_requests_failed": client.api_failures,
             "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
             "elapsed_seconds": round(time.time() - started, 1),
         }
+
+        if client.api_failures:
+            print(f"[{year}] WARNING: {client.api_failures} Commons API request(s) failed after all retries — "
+                  f"contributors, usage, licenses or thumbnails may be UNDERCOUNTED in this snapshot. "
+                  f"Re-run the same command and compare; do not trust this year until api_requests_failed is 0. "
+                  f"Samples: {client.api_failure_samples}", file=sys.stderr)
+        else:
+            print(f"[{year}] all Commons API requests succeeded.", file=sys.stderr)
 
         out_dir.mkdir(parents=True, exist_ok=True)
         out_path = out_dir / f"{year}.json"
