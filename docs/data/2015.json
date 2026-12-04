@@ -1,6 +1,6 @@
 {
   "year": 2015,
-  "generated_at": "2026-12-03T23:46:37.214397+00:00",
+  "generated_at": "2026-12-04T00:01:41.370339+00:00",
   "total_submissions": 7179,
   "root_category_direct_file_count": 7205,
   "sample_method": "full_census",
@@ -12353,7 +12353,7 @@
   "winners": [
     {
       "title": "File:Ak55-Busy afternoon.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Zuraj studio",
@@ -13439,7 +13439,7 @@
     },
     {
       "title": "File:Colors of africa.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Teemages",
@@ -13477,7 +13477,7 @@
     },
     {
       "title": "File:Djey.JPG",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Mariememissiaen",
@@ -13538,8 +13538,56 @@
       "core_usage_count": 9
     },
     {
+      "title": "File:Foule ghayta et derbouka.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Fayçal Rezkallah",
+      "country": null,
+      "year": 2015,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Foule_ghayta_et_derbouka.jpg/500px-Foule_ghayta_et_derbouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Nacera DOUAGUI.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Dezedien",
+      "country": null,
+      "year": 2015,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nacera_DOUAGUI.jpg/500px-Nacera_DOUAGUI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ar.wikipedia.org",
+          "title": "بندير"
+        },
+        {
+          "wiki": "arz.wikipedia.org",
+          "title": "بندير"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:North African Acoustic Guitar.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Metalix71",
+      "country": null,
+      "year": 2015,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/North_African_Acoustic_Guitar.jpg/500px-North_African_Acoustic_Guitar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
       "title": "File:Nº 3 HAÏK alt version.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Wilfredor",
@@ -13606,9 +13654,64 @@
         }
       ],
       "core_usage_count": 14
+    },
+    {
+      "title": "File:Ombre chinoise a taghit.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Hamdanmourad",
+      "country": null,
+      "year": 2015,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ombre_chinoise_a_taghit.jpg/500px-Ombre_chinoise_a_taghit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:دندنة.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "User-duck",
+      "country": null,
+      "year": 2015,
+      "license": "CC BY-SA 4.0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg/500px-%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ca.wikipedia.org",
+          "title": "Mandora"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Mandolin"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Algerian_mandole"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Mandore_(instrument)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Mandole_algérienne"
+        },
+        {
+          "wiki": "pt.wikipedia.org",
+          "title": "Bandolim"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q25091993"
+        }
+      ],
+      "core_usage_count": 7
     }
   ],
-  "winners_source_category": "Category:Wiki Loves Africa 2015 winning pictures",
+  "winners_source_category": "config\\winners_config.json",
   "sample_pool": [
     {
       "title": "File:\"Houta\".jpg",
@@ -42330,5 +42433,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 128.4
+  "elapsed_seconds": 106.6
 }
