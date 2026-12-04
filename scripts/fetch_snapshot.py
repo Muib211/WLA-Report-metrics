@@ -651,10 +651,12 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         print(f"[{year}] {len(country_branches)} country branches, {len(special_branches)} special buckets. Walking file trees...", file=sys.stderr)
 
         country_files: dict = {}
+        branch_titles: dict = {}  # cleaned branch name -> the real Commons category titles behind it
         for branch in country_branches:
             name = clean_country_name(branch["title"], year)
             files = await client.walk_files_recursive(branch["title"])
             country_files[name] = country_files.get(name, set()) | files
+            branch_titles.setdefault(name, []).append(branch["title"])
             print(f"  {name}: {len(files)} files", file=sys.stderr)
 
         pending_files = set()
@@ -663,11 +665,13 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 
         # Auto-merge variant branch names into the real country they refer to.
         merged_country_files: dict = {}
+        country_categories: dict = {}  # canonical country -> sorted Commons category titles
         for name, files in country_files.items():
             canonical = canonical_country_name(name)
             if canonical != name:
                 print(f"  merged '{name}' into '{canonical}'", file=sys.stderr)
             merged_country_files[canonical] = merged_country_files.get(canonical, set()) | files
+            country_categories.setdefault(canonical, set()).update(branch_titles.get(name, []))
         country_files = merged_country_files
 
         all_unique_files = set().union(*country_files.values()) if country_files else set()
@@ -882,7 +886,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "root_category_direct_file_count": root_direct_file_count,
             "sample_method": "full_census" if full_census else "sampled",
             "sample_size": len(pool),
-            "countries": [{"name": name, "count": len(files)} for name, files in countries_sorted],
+            "countries": [{"name": name, "count": len(files), "categories": sorted(country_categories.get(name, []))} for name, files in countries_sorted],
             "pending_uncategorized": len(pending_files - all_unique_files),
             "top_viewed": top_ranked,
             "top_viewed_useful": top_useful,

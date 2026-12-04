@@ -69,6 +69,7 @@ def main():
     grand_group_entries = {"article": 0, "incubator": 0, "docs": 0}
     grand_wiki_group = {}
     grand_country_counts = {}
+    grand_country_cats = {}
     years_active = {}  # username -> count of years they contributed
     seen_before = set()  # running set of everyone who's contributed in a prior year
     retention_by_year = []  # per contest: first-time / returning (2nd-4th) / loyal (5th+)
@@ -134,6 +135,8 @@ def main():
 
         for c in snap.get("countries", []):
             grand_country_counts[c["name"]] = grand_country_counts.get(c["name"], 0) + c["count"]
+            if c.get("categories"):
+                grand_country_cats.setdefault(c["name"], []).append({"year": snap["year"], "categories": c["categories"]})
 
     grand_total_sample_views = sum(y["sample_total_views"] for y in years)
 
@@ -144,7 +147,7 @@ def main():
     ]
 
     grand_countries = [
-        {"name": name, "count": count}
+        {"name": name, "count": count, **({"categories": grand_country_cats[name]} if name in grand_country_cats else {})}
         for name, count in sorted(grand_country_counts.items(), key=lambda kv: kv[1], reverse=True)
     ]
 

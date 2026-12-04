@@ -8,191 +8,332 @@
   "countries": [
     {
       "name": "Tunisia",
-      "count": 1237
+      "count": 1237,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Tunisia"
+      ]
     },
     {
       "name": "Ivory Coast",
-      "count": 1139
+      "count": 1139,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
+      ]
     },
     {
       "name": "Cameroon",
-      "count": 849
+      "count": 849,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Cameroon"
+      ]
     },
     {
       "name": "Uganda",
-      "count": 656
+      "count": 656,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Uganda"
+      ]
     },
     {
       "name": "Tanzania",
-      "count": 466
+      "count": 466,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Tanzania"
+      ]
     },
     {
       "name": "Egypt",
-      "count": 434
+      "count": 434,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Egypt"
+      ]
     },
     {
       "name": "Nigeria",
-      "count": 420
+      "count": 420,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Nigeria"
+      ]
     },
     {
       "name": "Kenya",
-      "count": 318
+      "count": 318,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Kenya"
+      ]
     },
     {
       "name": "Algeria",
-      "count": 273
+      "count": 273,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Algeria"
+      ]
     },
     {
       "name": "Ghana",
-      "count": 204
+      "count": 204,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ghana"
+      ]
     },
     {
       "name": "South Africa",
-      "count": 174
+      "count": 174,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in South Africa"
+      ]
     },
     {
       "name": "Morocco",
-      "count": 163
+      "count": 163,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Morocco"
+      ]
     },
     {
       "name": "Ethiopia",
-      "count": 99
+      "count": 99,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ethiopia"
+      ]
     },
     {
       "name": "Senegal",
-      "count": 81
+      "count": 81,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Senegal"
+      ]
     },
     {
       "name": "the Democratic Republic of the Congo",
-      "count": 76
+      "count": 76,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
+      ]
     },
     {
       "name": "the Central African Republic",
-      "count": 62
+      "count": 62,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
+      ]
     },
     {
       "name": "Benin",
-      "count": 50
+      "count": 50,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Benin"
+      ]
     },
     {
       "name": "Mali",
-      "count": 44
+      "count": 44,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mali"
+      ]
     },
     {
       "name": "Zambia",
-      "count": 44
+      "count": 44,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Zambia"
+      ]
     },
     {
       "name": "Mozambique",
-      "count": 40
+      "count": 40,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mozambique"
+      ]
     },
     {
       "name": "Gabon",
-      "count": 32
+      "count": 32,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Gabon"
+      ]
     },
     {
       "name": "Namibia",
-      "count": 32
+      "count": 32,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Namibia"
+      ]
     },
     {
       "name": "Togo",
-      "count": 30
+      "count": 30,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Togo"
+      ]
     },
     {
       "name": "Malawi",
-      "count": 28
+      "count": 28,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Malawi"
+      ]
     },
     {
       "name": "Rwanda",
-      "count": 24
+      "count": 24,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Rwanda"
+      ]
     },
     {
       "name": "Madagascar",
-      "count": 23
+      "count": 23,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Madagascar"
+      ]
     },
     {
       "name": "Guinea-Bissau",
-      "count": 22
+      "count": 22,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Guinea-Bissau"
+      ]
     },
     {
       "name": "Burkina Faso",
-      "count": 20
+      "count": 20,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
+      ]
     },
     {
       "name": "an unknown country",
-      "count": 19
+      "count": 19,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in an unknown country"
+      ]
     },
     {
       "name": "Zimbabwe",
-      "count": 16
+      "count": 16,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
+      ]
     },
     {
       "name": "France",
-      "count": 12
+      "count": 12,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in France"
+      ]
     },
     {
       "name": "Sudan",
-      "count": 11
+      "count": 11,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Sudan"
+      ]
     },
     {
       "name": "Eswatini",
-      "count": 10
+      "count": 10,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Eswatini"
+      ]
     },
     {
       "name": "Somalia",
-      "count": 10
+      "count": 10,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Somalia"
+      ]
     },
     {
       "name": "South Sudan",
-      "count": 9
+      "count": 9,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+      ]
     },
     {
       "name": "Djibouti",
-      "count": 8
+      "count": 8,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Djibouti"
+      ]
     },
     {
       "name": "Botswana",
-      "count": 7
+      "count": 7,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Botswana"
+      ]
     },
     {
       "name": "Réunion",
-      "count": 7
+      "count": 7,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Réunion"
+      ]
     },
     {
       "name": "Angola",
-      "count": 6
+      "count": 6,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Angola"
+      ]
     },
     {
       "name": "Guinea",
-      "count": 6
+      "count": 6,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Guinea"
+      ]
     },
     {
       "name": "Mauritania",
-      "count": 5
+      "count": 5,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mauritania"
+      ]
     },
     {
       "name": "the Comoros",
-      "count": 3
+      "count": 3,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Comoros"
+      ]
     },
     {
       "name": "Eritrea",
-      "count": 3
+      "count": 3,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Eritrea"
+      ]
     },
     {
       "name": "Chad",
-      "count": 2
+      "count": 2,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Chad"
+      ]
     },
     {
       "name": "Mauritius",
-      "count": 2
+      "count": 2,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mauritius"
+      ]
     },
     {
       "name": "Niger",
-      "count": 2
+      "count": 2,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Niger"
+      ]
     },
     {
       "name": "Liberia",
-      "count": 1
+      "count": 1,
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Liberia"
+      ]
     }
   ],
   "pending_uncategorized": 35,
