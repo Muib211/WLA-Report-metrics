@@ -295,6 +295,29 @@ svg rect[data-tip] { cursor: default; } svg rect[data-tip]:hover, svg rect[data-
 .hp-cap { position: absolute; inset: auto 0 0 0; padding: 26px 10px 8px; background: linear-gradient(transparent, rgba(0,0,0,.72)); color: #fff; font-size: 11px; line-height: 1.35; opacity: 0; transition: opacity .2s; }
 .hp:first-child .hp-cap, .hp:hover .hp-cap, .hp:focus-visible .hp-cap { opacity: 1; }
 .hp-cap b { display: block; font-size: 12px; }
+
+/* photo viewer */
+body.lb-open { overflow: hidden; }
+.lb { position: fixed; inset: 0; z-index: 300; background: rgba(6,12,16,.95); display: flex; align-items: center; justify-content: center; padding: var(--s4); }
+.lb[hidden] { display: none; }
+.lb-inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); width: min(1180px, 100%); max-height: 100%; }
+@media (min-width: 900px) { .lb-inner { grid-template-columns: minmax(0, 1fr) 320px; align-items: stretch; } }
+.lb-stage { position: relative; display: flex; align-items: center; justify-content: center; min-height: 200px; }
+.lb-stage img { max-width: 100%; max-height: 78vh; object-fit: contain; border-radius: var(--r-md); background: #0b1217; }
+.lb-panel { background: var(--surface); color: var(--ink); border-radius: var(--r-lg); padding: var(--s5); overflow: auto; max-height: 78vh; }
+.lb-panel h2 { font-size: var(--fs-lg); line-height: 1.25; margin: 0 0 var(--s3); letter-spacing: -.01em; overflow-wrap: anywhere; }
+.lb-panel .card-country, .lb-panel .card-views, .lb-panel .card-views-breakdown, .lb-panel .winner-field { color: var(--ink-2); }
+.lb-panel .card-title { display: none; }
+.lb-open-link { display: inline-block; margin-top: var(--s4); padding: 8px 14px; border-radius: var(--r-sm); background: var(--brand); color: var(--on-brand); font-weight: 600; font-size: var(--fs-sm); text-decoration: none; }
+.lb-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.16); color: #fff; font-size: 22px; cursor: pointer; backdrop-filter: blur(4px); }
+.lb-btn:hover { background: rgba(255,255,255,.3); }
+.lb-prev { left: var(--s2); } .lb-next { right: var(--s2); }
+.lb-close { position: fixed; top: var(--s3); right: var(--s3); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.16); color: #fff; font-size: 22px; cursor: pointer; z-index: 2; }
+.lb-close:hover { background: rgba(255,255,255,.3); }
+.lb-count { color: var(--ink-3); font-size: var(--fs-xs); margin-bottom: var(--s2); }
+.card-img-wrap a, a.card-link { cursor: zoom-in; }
+#toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: var(--fs-sm); z-index: 400; box-shadow: var(--shadow-2); }
+#toast[hidden] { display: none; }
 @media (max-width: 560px) { .hero-photos { aspect-ratio: 16 / 9; } .hp-cap { font-size: 10px; padding: 18px 8px 6px; } }
 
 /* sparklines in tiles */
@@ -354,7 +377,7 @@ svg rect[data-tip] { cursor: default; } svg rect[data-tip]:hover, svg rect[data-
   </div>
 </header>
 <nav class="tabbar" aria-label="Report sections"><div class="tabbar-in"><div class="year-tabs" id="year-tabs" role="tablist"></div>
-<div class="tools"><button type="button" class="tool-btn" id="theme-btn" aria-label="Switch to dark mode">&#9790;</button><button type="button" class="tool-btn" id="lang-btn" aria-label="Switch language">FR</button></div></div></nav>
+<div class="tools"><button type="button" class="tool-btn" id="link-btn" aria-label="Copy link to this view" title="Copy link to this view">&#128279;</button><button type="button" class="tool-btn" id="theme-btn" aria-label="Switch to dark mode">&#9790;</button><button type="button" class="tool-btn" id="lang-btn" aria-label="Switch language">FR</button></div></div></nav>
 
 <main id="main">
 <div class="subnav" id="subnav" style="display:none;"></div>
@@ -393,6 +416,7 @@ var FR = {
   "countries with at least one submission": "pays avec au moins une contribution",
   "of all submissions come from the top five countries": "de toutes les contributions viennent des cinq premiers pays",
   "views": "vues", "article uses": "utilisations dans des articles", "returning contributors": "contributeurs récurrents", "countries": "pays",
+  "Photo viewer": "Visionneuse de photos", "Close": "Fermer", "Previous": "Précédent", "Next": "Suivant", "Open on Commons": "Ouvrir sur Commons", "Link copied": "Lien copié", "Copy link to this view": "Copier le lien de cette vue",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -768,8 +792,21 @@ function renderYearTabs() {
   wrap.querySelectorAll(".year-tab").forEach(b => { b.setAttribute("role", "tab"); b.setAttribute("aria-selected", b.classList.contains("active") ? "true" : "false"); });
 }
 
+const SUB_YEAR = ["country", "topviewed", "usage", "contributors", "winners"], SUB_OVERVIEW = ["country", "usage", "topviewed", "winners"];
+function syncHash() {
+  let h = activeYearTab === "overview" ? "#overview/" + overviewSubTab : activeYearTab === "contrib" ? "#contrib" : "#" + activeYearTab + "/" + activeSubTab;
+  try { history.replaceState(null, "", h); } catch (e) {}
+}
+function applyHash() {
+  const [tab, sub] = (location.hash || "").replace(/^#/, "").split("/");
+  const years = (trends.years || []).map(y => String(y.year));
+  if (tab === "contrib") activeYearTab = "contrib";
+  else if (tab === "overview") { activeYearTab = "overview"; if (SUB_OVERVIEW.includes(sub)) overviewSubTab = sub; }
+  else if (years.includes(tab)) { activeYearTab = tab; if (SUB_YEAR.includes(sub)) activeSubTab = sub; }
+}
 function switchYearTab(tab) {
   activeYearTab = tab;
+  syncHash();
   renderYearTabs();
   if (tab === "overview") {
     document.getElementById("subnav").style.display = "none";
@@ -797,7 +834,7 @@ function renderSubnav() {
     const btn = document.createElement("button");
     btn.className = "subnav-btn" + (activeSubTab === key ? " active" : "");
     btn.textContent = label;
-    btn.onclick = () => { activeSubTab = key; renderSubnav(); renderYearPanels(yearDataCache[activeYearTab]); };
+    btn.onclick = () => { activeSubTab = key; syncHash(); renderSubnav(); renderYearPanels(yearDataCache[activeYearTab]); };
     wrap.appendChild(btn);
   });
 }
@@ -1022,7 +1059,7 @@ function renderOverviewSubnav() {
     const btn = document.createElement("button");
     btn.className = "subnav-btn" + (overviewSubTab === key ? " active" : "");
     btn.textContent = label;
-    btn.onclick = () => { overviewSubTab = key; renderOverviewSubnav(); renderOverviewSubPanel(); };
+    btn.onclick = () => { overviewSubTab = key; syncHash(); renderOverviewSubnav(); renderOverviewSubPanel(); };
     wrap.appendChild(btn);
   });
 }
@@ -1520,11 +1557,70 @@ async function main() {
     return;
   }
   renderHeroPhotos();
-  renderYearTabs();
-  renderOverview();
+  applyHash();
+  switchYearTab(activeYearTab);
 }
 
 main();
+
+(function initViewer() {
+  const lb = document.createElement("div");
+  lb.className = "lb"; lb.hidden = true; lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", T("Photo viewer"));
+  lb.innerHTML = `<button class="lb-close" type="button" aria-label="${esc(T("Close"))}">&times;</button>
+    <div class="lb-inner"><div class="lb-stage"><button class="lb-btn lb-prev" type="button" aria-label="${esc(T("Previous"))}">&#8249;</button><img alt=""><button class="lb-btn lb-next" type="button" aria-label="${esc(T("Next"))}">&#8250;</button></div>
+    <div class="lb-panel"><div class="lb-count"></div><h2></h2><div class="lb-meta"></div><a class="lb-open-link" target="_blank" rel="noopener">${esc(T("Open on Commons"))} &#8599;</a></div></div>`;
+  document.body.appendChild(lb);
+  const img = lb.querySelector(".lb-stage img"), h2 = lb.querySelector("h2"), meta = lb.querySelector(".lb-meta"), count = lb.querySelector(".lb-count"), link = lb.querySelector(".lb-open-link");
+  let cards = [], idx = 0, opener = null;
+  const itemOf = card => {
+    const a = card.querySelector("a[href*='/wiki/']"); const href = a ? a.href : "";
+    let file = ""; try { file = decodeURIComponent((href.split("/wiki/")[1] || "").split(/[?#]/)[0]); } catch (e) {}
+    const base = file.replace(/^File:/, ""), thumb = card.querySelector("img");
+    const info = card.querySelector(".card-info").cloneNode(true);
+    info.querySelectorAll(".wu-proj,.winner-usage-list,.wu-other,.winner-not-used,a").forEach(n => n.remove());
+    return { href, title: base.replace(/_/g, " ").replace(/\.(jpe?g|png|tiff?)$/i, ""), src: "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(base.replace(/ /g, "_")) + "?width=1400", thumb: thumb ? thumb.src : "", alt: thumb ? thumb.alt : "", info: info.innerHTML };
+  };
+  function show(i) {
+    idx = (i + cards.length) % cards.length;
+    const it = itemOf(cards[idx]);
+    img.onerror = () => { if (it.thumb && img.src !== it.thumb) img.src = it.thumb; };
+    img.src = it.src; img.alt = it.alt || it.title;
+    h2.textContent = it.title; meta.innerHTML = it.info; link.href = it.href;
+    count.textContent = (idx + 1) + " / " + cards.length;
+    lb.querySelectorAll(".lb-btn").forEach(b => b.style.display = cards.length > 1 ? "" : "none");
+    translateTree(lb);
+    const nx = cards[(idx + 1) % cards.length]; if (nx) { const n = itemOf(nx); const pre = new Image(); pre.src = n.src; }
+  }
+  function open(list, i, from) { cards = list; opener = from; lb.hidden = false; document.body.classList.add("lb-open"); show(i); lb.querySelector(".lb-close").focus(); }
+  function close() { lb.hidden = true; document.body.classList.remove("lb-open"); img.removeAttribute("src"); if (opener && opener.focus) opener.focus(); }
+  lb.querySelector(".lb-close").onclick = close;
+  lb.querySelector(".lb-prev").onclick = () => show(idx - 1);
+  lb.querySelector(".lb-next").onclick = () => show(idx + 1);
+  lb.addEventListener("click", e => { if (e.target === lb || e.target.classList.contains("lb-inner") || e.target.classList.contains("lb-stage")) close(); });
+  document.addEventListener("keydown", e => {
+    if (lb.hidden) return;
+    if (e.key === "Escape") close(); else if (e.key === "ArrowLeft") show(idx - 1); else if (e.key === "ArrowRight") show(idx + 1);
+    else if (e.key === "Tab") { const f = [...lb.querySelectorAll("button:not([style*='display: none']), a")]; const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+  });
+  let x0 = null; lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); });
+  document.addEventListener("click", e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest(".card-img-wrap a, a.card-link"); if (!a) return;
+    const card = a.closest(".card"); if (!card || !card.parentElement) return;
+    const list = [...card.parentElement.querySelectorAll(":scope > .card")];
+    e.preventDefault(); open(list, list.indexOf(card), a);
+  });
+  /* copy link */
+  const toast = document.createElement("div"); toast.id = "toast"; toast.hidden = true; toast.setAttribute("role", "status"); document.body.appendChild(toast);
+  const lbtn = document.getElementById("link-btn");
+  if (lbtn) lbtn.onclick = async () => {
+    const url = location.href; let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { try { const t = document.createElement("textarea"); t.value = url; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch (e2) {} }
+    toast.textContent = ok ? T("Link copied") : url; toast.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => { toast.hidden = true; }, 2600);
+  };
+})();
 </script>
 </body>
 </html>
