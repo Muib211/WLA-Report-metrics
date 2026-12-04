@@ -318,6 +318,10 @@ body.lb-open { overflow: hidden; }
 .card-img-wrap a, a.card-link { cursor: zoom-in; }
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: var(--fs-sm); z-index: 400; box-shadow: var(--shadow-2); }
 #toast[hidden] { display: none; }
+
+/* highlights strip */
+.hl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--s4); margin-top: var(--s2); }
+.hl-grid .card-rank { background: var(--brand); color: var(--on-brand); }
 @media (max-width: 560px) { .hero-photos { aspect-ratio: 16 / 9; } .hp-cap { font-size: 10px; padding: 18px 8px 6px; } }
 
 /* sparklines in tiles */
@@ -417,6 +421,10 @@ var FR = {
   "of all submissions come from the top five countries": "de toutes les contributions viennent des cinq premiers pays",
   "views": "vues", "article uses": "utilisations dans des articles", "returning contributors": "contributeurs récurrents", "countries": "pays",
   "Photo viewer": "Visionneuse de photos", "Close": "Fermer", "Previous": "Précédent", "Next": "Suivant", "Open on Commons": "Ouvrir sur Commons", "Link copied": "Lien copié", "Copy link to this view": "Copier le lien de cette vue",
+  "Highlights": "Points forts",
+  "Picked from the winning photos and from each year’s most-viewed photos, not from every photo submitted. Pages counts only articles on Wikimedia projects, as on the winner cards.": "Choisis parmi les photos primées et les photos les plus vues de chaque année, et non parmi toutes les photos soumises. Les pages ne comptent que les articles des projets Wikimedia, comme sur les fiches des lauréats.",
+  "Most widely used": "La plus utilisée", "Widest language reach": "Plus grande portée linguistique", "Most viewed": "La plus vue", "Most viewed and in use": "La plus vue et utilisée",
+  "article pages": "pages d’articles", "languages": "langues",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -992,6 +1000,40 @@ function renderHeroPhotos() {
   box.hidden = false;
 }
 
+
+function winnerArticleStats(w) {
+  const byWiki = {};
+  (w.usage || []).forEach(u => {
+    const info = wikiInfo(u.wiki);
+    if (info.kind !== "article") return;
+    const key = info.domain || u.wiki || "unknown";
+    (byWiki[key] = byWiki[key] || { info, pages: new Set() }).pages.add((u.title || "").replace(/_/g, " "));
+  });
+  const groups = Object.values(byWiki);
+  return { pages: groups.reduce((n, g) => n + g.pages.size, 0), projects: groups.length, langs: new Set(groups.filter(g => g.info.lang).map(g => g.info.lang)).size };
+}
+function highlightsHtml() {
+  const fileUrl = t => "https://commons.wikimedia.org/wiki/" + encodeURIComponent(t.replace(/ /g, "_"));
+  const nice = t => esc(t.replace(/^File:/, "").replace(/\.(jpe?g|png)$/i, "").replace(/_/g, " "));
+  const card = (badge, w, big, unit, line) => `<div class="card"><a class="card-link" href="${fileUrl(w.title)}" target="_blank" rel="noopener">
+      <div class="card-img-wrap"><div class="card-rank">${badge}</div><img src="${esc(w.thumb || "")}" alt="${nice(w.title)}" loading="lazy" crossorigin="anonymous"></div>
+      <div class="card-info"><div class="card-country">${esc(w.country || "")} &middot; ${esc(w.year)}</div><div class="card-views">${big}<span> ${unit}</span></div>${line ? `<div class="card-views-breakdown">${line}</div>` : ""}<div class="card-title">${nice(w.title)}</div></div></a></div>`;
+  const cards = [], used = new Set();
+  const winners = (trends.grand_winners || []).filter(w => w.thumb && /\.(jpe?g|png)$/i.test(w.title || "")).map(w => Object.assign({}, w, winnerArticleStats(w)));
+  const pick = (list, key) => list.filter(w => w[key] > 0 && !used.has(w.title)).sort((a, b) => b[key] - a[key] || b.year - a.year)[0];
+  const widest = pick(winners, "pages");
+  if (widest) { used.add(widest.title); cards.push(card("Most widely used", widest, fmt(widest.pages), "article pages", `${fmt(widest.pages)} pages &middot; ${fmt(widest.projects)} projects &middot; ${fmt(widest.langs)} languages`)); }
+  const reach = pick(winners, "langs");
+  if (reach) { used.add(reach.title); cards.push(card("Widest language reach", reach, fmt(reach.langs), "languages", `${fmt(reach.pages)} pages &middot; ${fmt(reach.projects)} projects &middot; ${fmt(reach.langs)} languages`)); }
+  const topSeen = (trends.grand_top_viewed || []).filter(i => i.thumb)[0];
+  if (topSeen) { used.add(topSeen.title); cards.push(card("Most viewed", { title: topSeen.title, thumb: topSeen.thumb, country: topSeen.country, year: topSeen.year }, fmt(topSeen.total_views), "file-page views", "")); }
+  const topUse = (trends.grand_top_viewed_useful || []).filter(i => i.thumb && !used.has(i.title))[0];
+  if (topUse) cards.push(card("Most viewed and in use", { title: topUse.title, thumb: topUse.thumb, country: topUse.country, year: topUse.year }, fmt(topUse.total_views), "file-page views", ""));
+  if (!cards.length) return "";
+  return `<div class="section"><div class="section-head"><h2 class="section-title">Highlights</h2></div>
+    <p class="section-note">Picked from the winning photos and from each year&rsquo;s most-viewed photos, not from every photo submitted. Pages counts only articles on Wikimedia projects, as on the winner cards.</p>
+    <div class="hl-grid">${cards.join("")}</div></div>`;
+}
 function renderOverview() {
   const panels = document.getElementById("panels");
   const years = trends.years;
@@ -1026,6 +1068,7 @@ function renderOverview() {
   }
 
   panels.innerHTML = `
+    ${highlightsHtml()}
     <div class="section">
       <div class="section-head"><h2 class="section-title">Year over year</h2></div>
       <div style="display:flex; flex-direction:column; gap:34px;">
