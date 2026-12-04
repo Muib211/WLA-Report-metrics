@@ -1,0 +1,109 @@
+[2014] international: Category:Wiki Loves Africa 2014 winning pictures (9 files directly in it)
+[2014] national: no 'National winners' page found - skipped
+[2015] international: Category:Wiki Loves Africa 2015 winning pictures (4 files directly in it)
+[2015] national: no 'National winners' page found - skipped
+[2016] international: Category:Wiki Loves Africa 2016 winning pictures (4 files directly in it)
+[2016] national: no 'National winners' page found - skipped
+[2017] international: Category:Wiki Loves Africa 2017 winning pictures (3 files directly in it)
+[2017] national: no 'National winners' page found - skipped
+[2018] international: no winners category found - skipped
+[2018] national: no 'National winners' page found - skipped
+[2019] international: Category:Wiki Loves Africa 2019 winning pictures (5 files directly in it)
+[2019] national: no 'National winners' page found - skipped
+[2020] international: no winners category found - skipped
+[2020] national: Commons:Wiki Loves Africa 2020/National winners -> 13 countries, 90 files
+        Benin: 3
+        Botswana: 10
+        Brazil: 10
+        Cameroon: 5
+        Egypt: 10
+        Ghana: 10
+        Guinea: 10
+        Nigeria: 10
+        Senegal: 3
+        Uganda: 4
+        Rwanda: 9
+        Sudan: 3
+        Zambia: 3
+[2021] international: Category:Wiki Loves Africa 2021 winning pictures (6 files directly in it)
+[2021] national: Commons:Wiki Loves Africa 2021/National winners -> 7 countries, 50 files
+        Botswana: 10
+        Cameroon: 10
+        Guinea: 10
+        Nigeria: 8
+        Senegal: 3
+        Uganda: 4
+        Rwanda: 5
+[2022] international: Category:Wiki Loves Africa 2022 winning pictures (22 files directly in it)
+[2022] national: Commons:Wiki Loves Africa 2022/National winners -> 8 countries, 40 files
+        Burundi: 3
+        Cameroon: 5
+        Democratic Republic of the Congo: 6
+        Guinea: 5
+        Nigeria: 5
+        Senegal: 3
+        Haiti: 3
+        Uganda: 10
+[2023] international: Category:Wiki Loves Africa 2023 winning pictures (6 files directly in it)
+[2023] national: Commons:Wiki Loves Africa 2023/National winners -> 1 countries, 48 files
+        Cameroon: 48
+[2024] international: Category:Wiki Loves Africa 2024 winning pictures (8 files directly in it)
+[2024] national: Commons:Wiki Loves Africa 2024/National winners -> 11 countries, 41 files
+        Igbo: 5   <-- not a recognised country: check
+        Zimbabwe: 3
+        Burundi: 4
+        Madagascar: 3
+        Namibia: 5
+        Republic of the Congo: 4
+        Nigeria: 4
+        Niger: 5
+        Ghana: 3
+        Togo: 3
+        Central African Republic: 2
+[2025] international: Category:Wiki Loves Africa 2025 winning pictures (6 files directly in it)
+[2025] national: Commons:Wiki Loves Africa 2025/National winners -> 22 countries, 84 files
+        Wiki For Senior Citizens Network: 5   <-- not a recognised country: check
+        Togo: 3
+        Niger: 3
+        Nigeria: 10
+        Botswana: 3
+        Igala Community Nigeria: 3   <-- not a recognised country: check
+        Niger Delta Community: 3   <-- not a recognised country: check
+        Libya: 3
+        Igbo Community: 5   <-- not a recognised country: check
+        Ivory Coast: 3
+        Zimbabwe: 3
+        Gabon: 3
+        Burkina Faso: 7
+        Tyap Community: 3   <-- not a recognised country: check
+        Fulfulde Community: 3   <-- not a recognised country: check
+        Egypt: 3
+        Sudan: 3
+        Rwanda: 6
+        Central African Republic: 3
+        Senegal: 3
+        Northern Nigeria: 3   <-- not a recognised country: check
+        Kenya: 3
+[2026] international: Category:Wiki Loves Africa 2026 winning pictures (7 files directly in it)
+[2026] national: Commons:Wiki Loves Africa 2026/National winners -> 21 countries, 125 files
+        Igbo: 4   <-- not a recognised country: check
+        Market and Riverine Rituals: 3   <-- not a recognised country: check
+        Guinea: 10
+        Wiki For Senior Citizens Network: 3   <-- not a recognised country: check
+        Rwanda: 12
+        Burundi: 4
+        Republic of the Congo: 3
+        Niger Delta Community: 5   <-- not a recognised country: check
+        Tanzania: 3
+        Wiki Niger Delta Heritage Collective: 3   <-- not a recognised country: check
+        Senegal: 10
+        Tyap User Group: 3   <-- not a recognised country: check
+        Uganda: 9
+        Igala: 3   <-- not a recognised country: check
+        Open Creatives Africa: 4   <-- not a recognised country: check
+        Nigeria: 10
+        Burkina Faso: 13
+        Niger: 4
+        Egypt: 6
+        Ghana: 10
+        Sudan: 3

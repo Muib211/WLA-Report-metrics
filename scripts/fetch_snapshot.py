@@ -104,10 +104,73 @@ NON_CORE_WIKIS = {
 }
 
 
+INCUBATOR_WIKIS = {"incubatorwiki", "incubator.wikimedia.org"}
+
+_ARTICLE_DOMAIN_RE = re.compile(r"^[a-z0-9-]+\.(wikipedia|wiktionary|wikibooks|wikinews|wikiquote|wikisource|wikiversity|wikivoyage)\.org$")
+_ARTICLE_SPECIAL = {"commons.wikimedia.org", "www.wikidata.org", "species.wikimedia.org", "www.mediawiki.org",
+                    "commonswiki", "wikidatawiki", "specieswiki", "mediawikiwiki"}
+_ARTICLE_DB_SUFFIXES = ("wiki", "wiktionary", "wikibooks", "wikinews", "wikiquote", "wikisource", "wikiversity", "wikivoyage")
+
+
+def _is_article_wiki(c: str) -> bool:
+    """Only a language edition of a Wikimedia content project, or Commons/Wikidata/Wikispecies/
+    MediaWiki, is article use. Conference wikis (wikimania2016...), chapter wikis (ru.wikimedia.org),
+    Meta, Outreach and the like are not."""
+    if c in _ARTICLE_SPECIAL:
+        return True
+    if "." in c:
+        return bool(_ARTICLE_DOMAIN_RE.match(c))
+    return c.endswith(_ARTICLE_DB_SUFFIXES)
+
+
+def usage_group(wiki_code) -> str:
+    """'article': real article use. 'incubator': new-language test wikis (shown separately, not counted).
+    'docs': Meta, Outreach, conference/chapter wikis and similar (not counted)."""
+    c = (wiki_code or "").lower()
+    if c in INCUBATOR_WIKIS:
+        return "incubator"
+    if c in NON_CORE_WIKIS:
+        return "docs"
+    return "article" if _is_article_wiki(c) else "docs"
+
+
+def summarise_usage(usage_map_detailed: dict, total_files: int) -> dict:
+    """Cross-wiki usage totals for a year, kept for all wikis and for article projects only."""
+    wiki_counts, group_entries = {}, {"article": 0, "incubator": 0, "docs": 0}
+    total_entries = files_used = files_used_article = 0
+    for entries in usage_map_detailed.values():
+        if not entries:
+            continue
+        files_used += 1
+        in_article = False
+        for e in entries:
+            wiki_counts[e["wiki"]] = wiki_counts.get(e["wiki"], 0) + 1
+            total_entries += 1
+            g = usage_group(e["wiki"])
+            group_entries[g] += 1
+            in_article = in_article or g == "article"
+        files_used_article += in_article
+    by_wiki = [
+        {"wiki": w, "count": c, "group": usage_group(w),
+         "percentage": round(c / total_entries * 100, 2) if total_entries else 0}
+        for w, c in sorted(wiki_counts.items(), key=lambda kv: kv[1], reverse=True)
+    ]
+    return {
+        "total_usage_entries": total_entries,
+        "files_used_count": files_used,
+        "files_used_percentage": round(files_used / total_files * 100, 2) if total_files else 0,
+        "article_usage_entries": group_entries["article"],
+        "incubator_usage_entries": group_entries["incubator"],
+        "docs_usage_entries": group_entries["docs"],
+        "files_used_article_count": files_used_article,
+        "files_used_article_percentage": round(files_used_article / total_files * 100, 2) if total_files else 0,
+        "by_wiki": by_wiki,
+    }
+
+
 def is_core_wiki(wiki_code) -> bool:
-    """True if a usage on this wiki counts as real article use. Globalusage returns domains
-    ('meta.wikimedia.org') while older code compared against 'metawiki', so accept both."""
-    return bool(wiki_code) and wiki_code.lower() not in NON_CORE_WIKIS
+    """True if a usage on this wiki counts as real article use (see usage_group)."""
+    return usage_group(wiki_code) == "article"
 
 
 def load_winners_config(path, year):
@@ -130,27 +193,42 @@ def load_winners_config(path, year):
 
 
 def _normalise_winner_entry(entry):
+    """Returns (source, prize, recursive). A plain Category string means its DIRECT files only."""
     if isinstance(entry, str):
-        source, prize = entry.strip(), None
+        source, prize, recursive = entry.strip(), None, False
     else:
         source = (entry.get("category") or entry.get("file") or "").strip()
         prize = entry.get("prize")
+        recursive = bool(entry.get("recursive", False))
     if source and not source.startswith(("Category:", "File:")):
         source = "File:" + source
-    return source, prize
+    return source, prize, recursive
 
 
 async def resolve_configured_winners(client, cfg):
-    """Turn the config into [{title, scope, prize_country, prize}] (categories are expanded to
-    their files). Also returns the sources that turned out to hold no files."""
-    records, seen, empty = [], set(), []
+    """Turn the config into [{title, scope, prize_country, prize}].
+
+    A Category entry contributes its DIRECT files only (winners categories often have
+    sub-categories holding other material). Use {"category": "...", "recursive": true} to take
+    everything below it, or list a sub-category as its own entry.
+    Returns (records, sources_with_no_files, [(category, skipped_subcategories)])."""
+    records, seen, empty, skipped = [], set(), [], []
 
     async def add(entries, scope, prize_country):
         for entry in entries or []:
-            source, prize = _normalise_winner_entry(entry)
+            source, prize, recursive = _normalise_winner_entry(entry)
             if not source:
                 continue
-            titles = sorted(await client.walk_files_recursive(source)) if source.startswith("Category:") else [source]
+            if source.startswith("Category:"):
+                if recursive:
+                    titles = sorted(await client.walk_files_recursive(source))
+                else:
+                    titles = sorted(m["title"] for m in await client.category_members(source, "file"))
+                    subs = [m["title"] for m in await client.category_members(source, "subcat")]
+                    if subs:
+                        skipped.append((source, subs))
+            else:
+                titles = [source]
             if not titles:
                 empty.append(source)
             for t in titles:
@@ -162,7 +240,7 @@ async def resolve_configured_winners(client, cfg):
     await add(cfg.get("international"), "international", None)
     for country, entries in (cfg.get("national") or {}).items():
         await add(entries, "national", country)
-    return records, empty
+    return records, empty, skipped
 
 
 def canonical_country_name(label: str) -> str:
@@ -648,20 +726,11 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 
         print(f"[{year}] fetching cross-wiki usage for {len(all_unique_files)} files...", file=sys.stderr)
         usage_map_detailed = await client.globalusage_detailed_bulk(sorted(all_unique_files))
-        wiki_counts: dict = {}
-        total_usage_entries = 0
-        files_used_count = 0
-        for title, entries in usage_map_detailed.items():
-            if entries:
-                files_used_count += 1
-                for e in entries:
-                    wiki_counts[e["wiki"]] = wiki_counts.get(e["wiki"], 0) + 1
-                    total_usage_entries += 1
-        usage_by_wiki = [
-            {"wiki": w, "count": c, "percentage": round(c / total_usage_entries * 100, 2) if total_usage_entries else 0}
-            for w, c in sorted(wiki_counts.items(), key=lambda kv: kv[1], reverse=True)
-        ]
-        files_used_percentage = round(files_used_count / total * 100, 2) if total else 0
+        usage_summary = summarise_usage(usage_map_detailed, total)
+        total_usage_entries = usage_summary["total_usage_entries"]
+        files_used_count = usage_summary["files_used_count"]
+        usage_by_wiki = usage_summary["by_wiki"]
+        files_used_percentage = usage_summary["files_used_percentage"]
         print(f"[{year}] {len(contributors)} contributors, {files_used_count} files used across {len(usage_by_wiki)} wikis ({total_usage_entries} total usages)", file=sys.stderr)
 
         # Winners. If the hand-written config lists this year, use it (international prizes vs.
@@ -675,8 +744,12 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         winners_category_used = None
         cfg = load_winners_config(winners_config, year)
         if cfg is not None:
-            winner_records, empty_sources = await resolve_configured_winners(client, cfg)
+            winner_records, empty_sources, skipped_subcats = await resolve_configured_winners(client, cfg)
             winners_category_used = str(winners_config)
+            for src, subs in skipped_subcats:
+                print(f"[{year}] NOTE: '{src}' has {len(subs)} sub-categor{'y' if len(subs) == 1 else 'ies'} NOT included: "
+                      f"{'; '.join(x.replace('Category:', '') for x in subs)}. List one as its own entry to include it, "
+                      f"or use recursive: true.", file=sys.stderr)
             for src in empty_sources:
                 print(f"[{year}] WARNING: winners config entry '{src}' holds no files (typo, or category empty).", file=sys.stderr)
         else:
@@ -822,12 +895,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "campaign_window_source": campaign_source,
             "new_account_before_campaign_count": new_account_count,
             "new_account_before_campaign_percentage": new_account_percentage,
-            "usage": {
-                "total_usage_entries": total_usage_entries,
-                "files_used_count": files_used_count,
-                "files_used_percentage": files_used_percentage,
-                "by_wiki": usage_by_wiki,
-            },
+            "usage": usage_summary,
             "uploader_stats": build_uploader_stats(country_files, upload_info, flagged_set, registrations),
             "winners": winners,
             "winners_source_category": winners_category_used,

@@ -1,6 +1,736 @@
 {
+  "2014": {
+    "international": [
+      "Category:Wiki Loves Africa 2014 winning pictures"
+    ]
+  },
   "2015": {
-    "international": ["Category:Wiki Loves Africa 2015 winning pictures"],
-    "national": {}
-  }
+    "international": [
+      "Category:Wiki Loves Africa 2015 winning pictures"
+    ],
+    "national": {
+      "Ghana": [],
+      "Kenya": []
+    }
+  },
+  "2016": {
+    "international": [
+      "Category:Wiki Loves Africa 2016 winning pictures"
+    ]
+  },
+  "2017": {
+    "international": [
+      "Category:Wiki Loves Africa 2017 winning pictures"
+    ]
+  },
+  "2019": {
+    "international": [
+      "Category:Wiki Loves Africa 2019 winning pictures"
+    ]
+  },
+  "2020": {
+    "national": {
+      "Benin": [
+        "File:DEGAN Gabin -( driving a canoe is just child's play for these natives of Ganvié.jpg",
+        "File:Mototaxi Kétoukpè.jpg",
+        "File:Traction animale avec âne à Tanguiéta.jpg"
+      ],
+      "Botswana": [
+        "File:He Longs The train ride.jpg",
+        "File:Shepherd on donkey on the move.jpg",
+        "File:Friends like this.jpg",
+        "File:Gabathuse.jpg",
+        "File:Air Botswana new ATR 72 at Kasane International Airport on a cloudy day.jpg",
+        "File:A man riding a bicycle doing business.jpg",
+        "File:Photo Submission by Aone Mokwena (2).jpg",
+        "File:Rail transportation.jpg",
+        "File:At Fanies Island.jpg",
+        "File:Main Mall Gaborone.jpg"
+      ],
+      "Brazil": [
+        "File:Mil grau.jpg",
+        "File:Aqui não é o Terminal!.jpg",
+        "File:Bruno Pompeu-4.jpg",
+        "File:Grau de Bike.jpg",
+        "File:Jovens no trem de São Paulo.jpg",
+        "File:Linha do Metrô Capão Redondo.jpg",
+        "File:Lucas Tiago -suor e labor II.jpg",
+        "File:Metalúrgica Charles Brown.jpg",
+        "File:Traquinos.jpg",
+        "File:Membro.jpg"
+      ],
+      "Cameroon": [
+        "File:Transport par charue.jpg",
+        "File:Together We Move.jpg",
+        "File:Transport de marchandises à Maroua.jpg",
+        "File:Voyageurs en partance pour l'ile de Jebale.jpg",
+        "File:Des déplacés accostant aux rives du fleuve Noun.png"
+      ],
+      "Egypt": [
+        "File:The Line.jpg",
+        "File:Row the boat B&W.jpg",
+        "File:Living Boat.jpg",
+        "File:Egyptian train.jpg",
+        "File:STOP !.jpg",
+        "File:Let it rain on me.jpg",
+        "File:As free as the birds.jpg",
+        "File:Surrounded by Green.jpg",
+        "File:السفر الي الجزيرة.jpg",
+        "File:Donkey-drawn cart in Aswan 2019 with a man and three children.jpg"
+      ],
+      "Ghana": [
+        "File:Africa's Coastal Transport Caption.jpg",
+        "File:Train In Accra 004.jpg",
+        "File:Transport hors gabarit.jpg",
+        "File:Ca0-11.jpg",
+        "File:Tetteh Quarshie Interchange (Accra).jpg",
+        "File:Bicycle 01.jpg",
+        "File:Tro Tro 05.jpg",
+        "File:Pontiac Performance Racing Team.jpg",
+        "File:Red Bus.jpg",
+        "File:Tricycle 12.jpg"
+      ],
+      "Guinée": [
+        "File:Locomotive de la CBG.jpg",
+        "File:No more parking.jpg",
+        "File:Un Wagons de la la société Cbk Guinée.jpg",
+        "File:Bateau au port Autonome de Conakry.jpg",
+        "File:Kataka Bleu.jpg",
+        "File:Marchant ambulant.jpg",
+        "File:Véhicules militaires.jpg",
+        "File:Jeune transportant des fagot de boie 25.jpg",
+        "File:Femme pasasant sur un pont de Taigbe 3.jpg",
+        "File:Bus de transport à Kamsar.jpg"
+      ],
+      "Nigeria": [
+        "File:Moving upstream.jpg",
+        "File:Ali converted his forefathers motor cycle to a tricycle to aid Santuraki Adamawa transportation in 2004.jpg",
+        "File:Tricycles in Kano.jpg",
+        "File:A broken down truck, A cart pusher, A tricycle and a bus in Lagos.jpg",
+        "File:A trailer transporting goods in Nigerian.jpg",
+        "File:Bicycle on the move.jpg",
+        "File:Train, Abeokuta ogun state.jpg",
+        "File:Father and Son riders.jpg",
+        "File:Aerial view of a canoe transporting a fisherman.jpg",
+        "File:Young girls rowing a canoe.jpg"
+      ],
+      "Senegal": [
+        "File:Aline Sitoe Diatta Dakar IMO 9383132.jpg",
+        "File:Trafic routier à Keur Massar (Sénégal).jpg",
+        "File:Une charrette transportant de l'eau.jpg"
+      ],
+      "Uganda": [
+        "File:A boy riding a bicycle through the rains.jpg",
+        "File:Train Transport 03.jpg",
+        "File:Location tagged 19.jpg",
+        "File:Transportation carrying transport.jpg"
+      ],
+      "Rwanda": [
+        "File:A bicycle rider carrying a passenger with crosses hustles his way through a flooded road in Kigali on 28 January 2020. Emmanuel Kwizera.jpg",
+        "File:THE HARVEST TRANSPORTER.jpg",
+        "File:Rwanda on the boat move.jpg",
+        "File:ICUGUTI-A WOODEN BIKE.jpg",
+        "File:Road to the Sabyinyo.jpg",
+        "File:High Angle View Of Kigali City Street on November 29, 2018. Emmanuel Kwizera.jpg",
+        "File:A Kivu belt Road in Rutsiro District, Western Province of Rwanda. Emmanuel Kwizera.jpg",
+        "File:A man with disability in a leg drives a wheelchair (2nd Left) to transport tyres for clients from the DR Congo to Rwanda on November 6, 2018. Emmanuel Kwizera.jpg",
+        "File:Boating on lake Kivu.jpg"
+      ],
+      "Sudan": [
+        "File:Passengers between the times in Sudan.jpg",
+        "File:Khartoum, Africa road tunnel.jpg",
+        "File:Above the ground near the clouds - فوق الارض قرب السحاب.jpg"
+      ],
+      "Zambia": [
+        "File:Girl on a bike.jpg",
+        "File:Zenith Mwape 01.jpg",
+        "File:Double Lanes-01.jpg"
+      ]
+    }
+  },
+  "2021": {
+    "international": [
+      "Category:Wiki Loves Africa 2021 winning pictures"
+    ],
+    "national": {
+      "Botswana": [
+        "File:Oldest Healing Dance.jpg",
+        "File:VIBRANT AS EVER.jpg",
+        "File:Oxygen! Everything and everyone needs it. Remember to breath, its the first privilege of Health life.jpg",
+        "File:Biker boy.jpg",
+        "File:Traditional wedding attendance.jpg",
+        "File:Play catch.jpg",
+        "File:Drying maize.jpg",
+        "File:Putting on a marsk to protect against the deadly COVID-19.jpg",
+        "File:Side Plank Yogi.jpg",
+        "File:Healing Dance.jpg"
+      ],
+      "Cameroon": [
+        "File:Bottle of LIFE.jpg",
+        "File:Consultation for women and babies.jpg",
+        "File:A la piscine ballon.jpg",
+        "File:Application de La goutte ophtalmique Pour Les Yeux A l'hôpital Laquintinie de Douala 13.jpg",
+        "File:Autre vue de la santé des ongles à Maroua.jpg",
+        "File:Grande joie.jpg",
+        "File:Samedi Sport Santé (SSS).jpg",
+        "File:Autre Echange autour d'une tasse de thé à Maroua.jpg",
+        "File:Homme Africain mangeant du Ndolè dans la rue à douala.jpg",
+        "File:Étal d'écorces.jpg"
+      ],
+      "Guinée": [
+        "File:Bakayoko Labé.jpg",
+        "File:Kamsar Guinée.jpg",
+        "File:Une voiture médical.jpg",
+        "File:Happy Bath Moment.jpg",
+        "File:Aisha jamil.jpg",
+        "File:Médicaments traditionnelle en Guinée.jpg",
+        "File:Des enfants aux puits pour l'eau.jpg",
+        "File:Un puit de commoyah.jpg",
+        "File:Un lit de malade à manquepas.jpg",
+        "File:Pédiatrie de Kindia hôpital.jpg"
+      ],
+      "Nigeria": [
+        "File:Supervising a young boy washing his hands.jpg",
+        "File:Sanitizer to live on.jpg",
+        "File:Basketball players 5.jpg",
+        "File:Blue Nosemask.jpg",
+        "File:Tour 1.jpg",
+        "File:20181015 114026 Inclusive children on handwashing.jpg",
+        "File:A display of Jumping Jack Cardio Exercise at Orji Flyover Owerri, Imo State.jpg",
+        "File:Wearing Nose Mask.jpg"
+      ],
+      "Senegal": [
+        "File:Heavenly Sight.jpg",
+        "File:Le sport et les enfants.jpg",
+        "File:Inside drugstore.jpg"
+      ],
+      "Uganda": [
+        "File:Uganda Corporate league.jpg",
+        "File:A touchless solid bar soap dispenser.jpg",
+        "File:SANITIZING.jpg",
+        "File:Children smiling.jpg"
+      ],
+      "Rwanda": [
+        "File:Aerial view of the kigali peace marathon.jpg",
+        "File:Younger man ready to have his HIV test results.jpg",
+        "File:The brotherhood's mates.jpg",
+        "File:Rwanda youth volunteer sanitizing people at rutonde bus station to fight against covid-19.jpg",
+        "File:African child sports.jpg"
+      ]
+    }
+  },
+  "2022": {
+    "international": [
+      "Category:Wiki Loves Africa 2022 winning pictures"
+    ],
+    "national": {
+      "Burundi": [
+        "File:A home at Musave.jpg",
+        "File:A cote de NTAHANGWA 2.jpg",
+        "File:Chambre 8.jpg"
+      ],
+      "Cameroon": [
+        "File:Symphonie de couleur Place de l'indépendance hypodrome Yaoundé (20).jpg",
+        "File:VILLAGE SOMIÉ 1.jpg",
+        "File:A pigsty.jpg",
+        "File:CAM--Adamaoua-Sur la route case.jpg",
+        "File:A repairman at work in his workshop in Cameroon.jpg"
+      ],
+      "DR Congo": [
+        "File:Bitobolo Village.jpg",
+        "File:Houses in Bukavu.jpg",
+        "File:B%C3%A2timent de la SNEL-Kisangani.jpg",
+        "File:House in DRC.jpg",
+        "File:Cow herders house.jpg",
+        "File:Cuisine du village.jpg"
+      ],
+      "Guinea": [
+        "File:Église de Kindia g.jpg",
+        "File:Les toits de Manquepas2.jpg",
+        "File:Case de Télimélé (Missidé lenguéwi).jpg",
+        "File:PAROISSE SAINT RAYMON DE FORECARIAH.jpg",
+        "File:DPE de Mali.jpg"
+      ],
+      "Nigeria": [
+        "File:Anthill 7.jpg",
+        "File:A palwine tapper home and shop.jpg",
+        "File:An African Woman, happily engaged in her palm oil processing 01.jpg",
+        "File:Man watering the lawn beside the huts on Almat farm.jpg",
+        "File:Ile Oodua - Directed by Adekolu Mojuba; Photographed by Adekunle Akapo.jpg"
+      ],
+      "Senegal": [
+        "File:Maison monumentale.jpg",
+        "File:NDAR, la Venice africaine 5.jpg",
+        "File:Bienvenue dans le Sénégal Oriental.jpg"
+      ],
+      "Haiti": [
+        "File:La douane du cap haïtien.jpg",
+        "File:Kafe peyi.jpg",
+        "File:Des femmes qui font de la lessive dans la rivière de Hinquite.jpg"
+      ],
+      "Uganda": [
+        "File:Homestead3.jpg",
+        "File:Up and playing.jpg",
+        "File:A white colubus monkey looks on while nestled in the tree. Their natural habitats are forests and they can be found in Kibale National Forest in Uganda.jpg",
+        "File:It%E2%80%99s just the beginning.jpg",
+        "File:A spider and its web.jpg",
+        "File:The Nile Crocodile.jpg",
+        "File:Cooking Place.jpg",
+        "File:Iteso Homestead2.jpg",
+        "File:Makerere, Kikoni.jpg",
+        "File:Home Stead.jpg"
+      ]
+    }
+  },
+  "2023": {
+    "international": [
+      "Category:Wiki Loves Africa 2023 winning pictures"
+    ],
+    "national": {
+      "Cameroon": [
+        "File:Des enfants rentrent des classes.png",
+        "File:Les parapluies envahissent la rue 05.jpg",
+        "File:Dans le sable.jpg",
+        "File:Eaux stagnantes suite aux pluies abondantes à Goma.jpg",
+        "File:PXL 20230331 124851528.jpg",
+        "File:Gauging rainfall in Kinshasa.jpg",
+        "File:Lac Kivu1.jpg",
+        "File:Pénurie d'eau suite au réchauffement climatique.jpg",
+        "File:PXL 20221231 113427087.jpg",
+        "File:Lac vert RDC.jpg",
+        "File:Congo River views.jpg",
+        "File:Overlooking the Brazzaville bridge from Kinshasa.jpg",
+        "File:Bukavu at Sunrise.jpg",
+        "File:Nyiragongo volcano.jpg",
+        "File:Borno Boy Canoeing in the River in Maiduguri (1).jpg",
+        "File:Beautiful clear blue sky.jpg",
+        "File:Fallen tree on hilltop.jpg",
+        "File:ANKOMAH 20221122-009.jpg",
+        "File:View of the Volta Lake on the Adomi Bridge.jpg",
+        "File:Early morning in Ghana at Labadi Beach Accra.jpg",
+        "File:Rained again 02.jpg",
+        "File:Setting sun 3.jpg",
+        "File:Sunset in veritas university boys hostel.jpg",
+        "File:Umbrellas on a mission.jpg",
+        "File:The Avis dam.jpg",
+        "File:The life-Giver by Fredrick Leica.jpg",
+        "File:Ponds covered with clouds and lilies in Northern Namibia.jpg",
+        "File:A river flowed here - Fredrick Leica.jpg",
+        "File:Cap clouds on the mountains of Windhoek.jpg",
+        "File:Rainy day at Avis Airport.jpg",
+        "File:Un véhicule embourbé.jpg",
+        "File:La grotte de Hyènes de Karou Gorou 06.jpg",
+        "File:Fleuve Niger à Niamey.jpg",
+        "File:Flood survival.jpg",
+        "File:Water harvest.jpg",
+        "File:Plastic sea 3.jpg",
+        "File:Des cocotiers sous le vent 03.jpg",
+        "File:Sunrise after the first rains.jpg",
+        "File:Malibu Glof Sud.jpg",
+        "File:A cloudy weather indicating rain.jpg",
+        "File:A photo of preserved environment from Climate change.jpg",
+        "File:DRYING WATER WAY.jpg",
+        "File:Home from a distance.jpg",
+        "File:Moment of a life saver at the right time.jpg",
+        "File:Irrigation Dam1.jpg",
+        "File:Flood over flow road.jpg",
+        "File:Photo of a laden lorry transporting woods.jpg",
+        "File:Waste Hill at Agbara.jpg"
+      ]
+    }
+  },
+  "2024": {
+    "international": [
+      "Category:Wiki Loves Africa 2024 winning pictures"
+    ],
+    "national": {
+      "Igbo Wikimedians": [
+        "File:Basket Making An Ancient Craft of Weaving Wonders.jpg",
+        "File:Nigerian Local Hand-woven Floor Mat for Sitting and Sleeping.jpg",
+        "File:Canoe making.png",
+        "File:A Lady Making a Basket Used for Carrying Goods.jpg",
+        "File:A Blacksmith at work.webm"
+      ],
+      "Zimbabwe": [
+        "File:Kuluka nsangwa.jpg",
+        "File:Recreation of a traditional homestead.jpg",
+        "File:SailMade Sun Visor.jpg"
+      ],
+      "Burundi": [
+        "File:Fabrication des marmites (Rango).jpg",
+        "File:Fabrication de pots.jpg",
+        "File:Un sculpteur.jpg",
+        "File:Ingene bajisha inkoko.jpg"
+      ],
+      "Madagascar": [
+        "File:CASSEUR DE PIERRE MANUELLEMENT.jpg",
+        "File:Art peinture.jpg",
+        "File:Ptii Ambalavao 1.jpg"
+      ],
+      "Namibia": [
+        "File:Weaving traditional baskets.jpg",
+        "File:Welding with precision 18.jpg",
+        "File:Cooking the traditional Mahangu porridge.jpg",
+        "File:Girls extracting Marula Juice out of Marula fruits.jpg",
+        "File:Cracking the Marula nuts hard shell inorder to extract the kernels.jpg"
+      ],
+      "Republic of Congo": [
+        "File:Créativité africaine congo 36.jpg",
+        "File:Sculpteur sur bois 4.jpg",
+        "File:Art afro 02.jpg",
+        "File:Chikuangue Congolais.webm"
+      ],
+      "Nigeria": [
+        "File:The Flower Vase Making.jpg",
+        "File:An experienced leather master.jpg",
+        "File:Sculpting in process.jpg",
+        "File:Local tannery 10.jpg"
+      ],
+      "Niger": [
+        "File:Bague en fer.jpg",
+        "File:Tannerie 1.jpg",
+        "File:Chaussure en cure.jpg",
+        "File:Conception de lit 04.jpg",
+        "File:Cuire 1.jpg"
+      ],
+      "Ghana": [
+        "File:A welder putting two metals together by welding.jpg",
+        "File:Gari preparation.jpg",
+        "File:Fixing of tricycle 03.jpg"
+      ],
+      "Togo": [
+        "File:Récolte de maïs jaune.jpg",
+        "File:Huile rouge 7.jpg",
+        "File:Tissage et couture des pagnes au togo 09.jpg"
+      ],
+      "Centrafrique": [
+        "File:Cire de miel.jpg",
+        "File:Four traditionnel 2.jpg"
+      ]
+    }
+  },
+  "2025": {
+    "international": [
+      "Category:Wiki Loves Africa 2025 winning pictures"
+    ],
+    "national": {
+      "Wiki For Senior Citizens Network": [
+        "File:SPICES BEING SOLD IN MARKET.jpg",
+        "File:Palm kernel in a drum heating with firewood.jpg",
+        "File:SELLING OF ONIONS IN MARKET.jpg",
+        "File:From Yam To Plate.webm",
+        "File:Green icon - Video.ZGH.png"
+      ],
+      "Wiki Loves Africa 2025 in Togo": [
+        "File:Assenite 1.jpg",
+        "File:Les crabs 03.jpg",
+        "File:Piment vert et oignon 03.jpg"
+      ],
+      "20px Niger": [
+        "File:Jardinage à Niamey 2025 13.jpg",
+        "File:Les plats ( prêt à consommer) 02.jpg",
+        "File:L'égrenage du mil au village. 11.jpg"
+      ],
+      "20px Nigeria": [
+        "File:Farmer at harvest.jpg",
+        "File:Farm to table 18.jpg",
+        "File:Women making garri.jpg",
+        "File:Abakaliki rice mill 47.jpg",
+        "File:The Rice Millers.jpg",
+        "File:Caterer staring Egusi soup.jpg",
+        "File:Sani maikatanga 3.jpg",
+        "File:Farm tractor.jpg",
+        "File:A woman extracting oil from the palm kernel. 01.jpg",
+        "File:Oil Palm 10.jpg"
+      ],
+      "Wiki Loves Africa 2025 winners from Botswana": [
+        "File:The journey of a meal begins with tradition.jpg",
+        "File:Watermelon on the ground in a farm.jpg",
+        "File:Rape vegetable farming.jpg"
+      ],
+      "Igala Community Nigeria": [
+        "File:Stewed beans, fried plantains and garri.jpg",
+        "File:A boy planting sweet potatoe.jpg",
+        "File:Groundnut stone.jpg"
+      ],
+      "Niger Delta Community": [
+        "File:Processing cassava to produce garri and fufu.jpg",
+        "File:Oil mill in Tai local government Rivers state.jpg",
+        "File:Oil Palm Fruit Bunch.jpg"
+      ],
+      "Wiki Loves Africa in Libya": [
+        "File:تمغضال، طبق أمازیغی.jpg",
+        "File:هريسة عربية درناوية.jpg",
+        "File:714A0211.jpg"
+      ],
+      "Igbo Community": [
+        "File:Young banana.jpg",
+        "File:Frying of the grinded cassava.jpg",
+        "File:Washing Scent leaf.jpg",
+        "File:Farm To Plate Nkwobi Video.webm",
+        "File:Green icon - Video.ZGH.png"
+      ],
+      "20px Côte d'Ivoire": [
+        "File:Crabe à Bonoua en 2025.jpg",
+        "File:Crabe %C3%A0 Bonoua en 2025.jpg",
+        "File:Tamarin noir.jpg"
+      ],
+      "Zimbabwe community": [
+        "File:Tilapia bream, beans, muboora and rice with peanut butter.jpg",
+        "File:Off layers.jpg",
+        "File:Fresh carrot (makorotsi).jpg"
+      ],
+      "20px Gabon": [
+        "File:Bananes vertes en formation sur la plante.Ferllyprince15.jpg",
+        "File:Panier de tubercule de manioc.jpg",
+        "File:Hannetons blanc ou rongeurs 03.jpg"
+      ],
+      "20px Burkina Faso": [
+        "File:Super Babenda.jpg",
+        "File:Du champ à la marmite.jpg",
+        "File:Chez la dolotière 01.jpg",
+        "File:Solidarité féminine.jpg",
+        "File:Le GONRÉ - L'assiette fière du BURKINA.webm",
+        "File:Green icon - Video.ZGH.png",
+        "File:Le GONR%C3%89 - L%27assiette fi%C3%A8re du BURKINA.webm"
+      ],
+      "Tyap Community": [
+        "File:Oranges arranged for sale by the seller 03.jpg",
+        "File:Bags of ball Peppers at Bakin Dogo Market in Kaduna for sale.jpg",
+        "File:Varieties of Beans at Bakin Dogo market Kaduna 02.jpg"
+      ],
+      "Fulfulde Community": [
+        "File:Snacks In Northern Nigeria food 4.jpg",
+        "File:Northern Nigeria traditional food.jpg",
+        "File:Marori.jpg"
+      ],
+      "Wiki Loves Africa 2025 in Egypt": [
+        "File:حصاد القمح بالفيوم 124.jpg",
+        "File:Harvesting prickly pear.jpg",
+        "File:ملوخيه مصرى.jpg"
+      ],
+      "Wiki Loves Africa 2025 in  Sudan": [
+        "File:مطحنة السوق.jpg",
+        "File:شية الصاج السودانية 21.jpg",
+        "File:كسرة سودانية (معمول من دقيق الذرة).jpg"
+      ],
+      "Wiki Loves Africa 2025 in  Rwanda": [
+        "File:A farmer on a farm.jpg",
+        "File:HO2A0221.jpg",
+        "File:Akarima k%27amashu.jpg",
+        "File:Tea harvesting 261224.jpg",
+        "File:HO2A0009.jpg",
+        "File:Amaronji.jpg"
+      ],
+      "Wiki Loves Africa 2025 in Central Africa Republic": [
+        "File:Wali so a vo kougbé ti kassa.jpg",
+        "File:Wiki Loves Africa 2025 (140).jpg",
+        "File:Wiki loves africa 2025 en Centrafrique (6).jpg"
+      ],
+      "Wiki Loves Africa 2025 in Sénégal": [
+        "File:Poudre de gingembre 01.jpg",
+        "File:TABLE DE LEGUMES.jpg",
+        "File:Sorghum as high as the elephant's eye.jpg"
+      ],
+      "Wiki Loves Africa 2025 in Northern Nigeria": [
+        "File:Gijinya.jpg",
+        "File:Business man selling Orange in the market.jpg",
+        "File:Rice field in Northern Nigeria.jpg"
+      ],
+      "Wiki Loves Africa 2025 in Kenya": [
+        "File:Vegetables and Spices for sale.jpg",
+        "File:Tea Harvesting 04.jpg",
+        "File:Fresh Spinach and Kale harvest at the farm.jpg"
+      ]
+    }
+  },
+  "2026": {
+    "international": [
+      "Category:Wiki Loves Africa 2026 winning pictures"
+    ],
+    "national": {
+      "Wikimedia Igbo": [
+        "File:Nwa Dibia (Chief Priests Assistant) and male Initiates.jpg",
+        "File:Dance troupe.jpg",
+        "File:Traditional Ncha Nchọ Game.jpg",
+        "File:Ekpere na asusu Igbo.ogg"
+      ],
+      "Market and Riverine Rituals": [
+        "File:Tomatoes and okro in a tray.jpg",
+        "File:A fisherman 2.jpg",
+        "File:Maize seed in big tray.jpg"
+      ],
+      "Wikimedia Guinée": [
+        "File:Dalamon 31.jpg",
+        "File:Les Orpailleurs du Quotidien 03.jpg",
+        "File:Mosquée dans un village de Dabola.jpg",
+        "File:Dalamon 19.jpg",
+        "File:Le forgeron du village kouroussa.jpg",
+        "File:Dalamon 15.jpg",
+        "File:Noix de cola 01.jpg",
+        "File:Mains du Rite.jpg",
+        "File:Djembé Forla 20.jpg",
+        "File:Les Dozos 03.jpg"
+      ],
+      "Wiki For Senior Citizens Network": [
+        "File:Ijakadi stageplay at Ijakadi festival 2025 08.jpg",
+        "File:Wiki for Senior Citizens Network Photowalk 51.jpg",
+        "File:Hairdresser at riverside market.jpg"
+      ],
+      "Wikimedia Rwanda": [
+        "File:Culture troupe from Rwanda.jpg",
+        "File:Banana juice making in Rwanda.jpg",
+        "File:Palm kernel in a drum heating with firewood.jpg",
+        "File:Rassemblant des haricots lors de la cérémonie d'Umuganura.jpg",
+        "File:0B3A0843.jpg",
+        "File:Grinding sorghum in Rwanda.jpg",
+        "File:Guterekera.jpg",
+        "File:Femmes portant des paniers au Rwanda.jpg",
+        "File:Dance Traditionnelle au Rwanda.jpg",
+        "File:Mumikino inyuranye dusanga m'umuco nyarwanda harimo gusimbuka urukiramende.jpg",
+        "File:Isoko.jpg",
+        "File:Dancing Ikinimba.jpg"
+      ],
+      "Wikimedia Burundi": [
+        "File:Comment le Guérisseur traditionnel appelle le pouvoir de faire soigner la population.jpg",
+        "File:Cérémonie d'Eid El Fitr à Rumonge.jpg",
+        "File:Les filles serveuses alignés dans la fête de marriage l'une avec un chapeau l'autre avec un panier dans les main.jpg",
+        "File:IIngene umugabo n'umugore basoma akuki.jpg"
+      ],
+      "Here are the three best winners.": [
+        "File:Rituel revenant 4.jpg",
+        "File:Madia ya bwala 04.jpg",
+        "File:Photo des traditions de la République du Congo 16.jpg"
+      ],
+      "Other high-quality images.": [
+        "File:Rites et Rituels en République du Congo 04.jpg",
+        "File:Dalamon 31.jpg",
+        "File:Rituels in Congolese.jpg",
+        "File:File:Rituels in Congolese.jpg",
+        "File:Rituel revenant 6.jpg",
+        "File:SANCTUAIRE CARDINAL EMILE BIAYENDA-5.jpg",
+        "File:Le forgeron du village kouroussa.jpg",
+        "File:Rites et Rituels en République du Congo 35.jpg",
+        "File:Panier traditionnel de récolte.jpg",
+        "File:Kulamba (Cuisiner).jpg",
+        "File:La spiritualité Nunza Matsouaniste 14.jpg",
+        "File:Madia ya bwala 01.jpg"
+      ],
+      "Wikimedia Niger Delta Community": [
+        "File:Amasiekumor Masquarade,Gbaramatu kingdom.jpg",
+        "File:Dancing with the water masquerade.jpg",
+        "File:Ekpe the Pride of the Efik Kingdom.jpg",
+        "File:5 Calabar Carnival.jpg",
+        "File:Calabar Carnival.jpg"
+      ],
+      "Wikimedia Tanzania": [
+        "File:The Gogo preserve history through sound.png",
+        "File:2024-06-07 Maasai Laizer Emanyata village 0923.jpg",
+        "File:Traditional Beaded Jewelry Market Stall.jpg"
+      ],
+      "Wiki Niger Delta Heritage Collective": [
+        "File:Young Iriabos in traditional attire at Agiri Festival Bille Kingdom Rivers State Nigeria 2026 6.jpg",
+        "File:Participant from Agiri Festival 2026.jpg",
+        "File:The Funeral Rites of Late King Jaja of Opobo 05.jpg"
+      ],
+      "Wikimedia Sénégal": [
+        "File:La tradition d'un mariage lor 20.jpg",
+        "File:\"Wango\" Sénégal (2026) Festival Banlieue Wake Up.jpg",
+        "File:Lutte tradition simple dit mbapat catégorie adulte au Dialao Festival 05.jpg",
+        "File:Danseuse en tenue traditionnelle 02.jpg",
+        "File:Mariage 207.jpg",
+        "File:La tradition d'un mariage lor 32.jpg",
+        "File:\"Jombadio\" (Sénégal) Wiki Loves Africa 2026 au Sénégal.jpg",
+        "File:La tradition d'un mariage lor 10.jpg",
+        "File:\"Jombajo\" (Sénégal) Wiki Loves Africa 2026 au Sénégal.jpg",
+        "File:La Paroise Marie Médiatrice de Ndiaganiao 02.jpg"
+      ],
+      "Tyap Wikimedians User Group": [
+        "File:Ayet@festival 37.jpg",
+        "File:A man doing furniture work at Barnawa market Kaduna 06.jpg",
+        "File:A casket maker spraying a coffin 02.jpg"
+      ],
+      "Wikimedia Community User Group Uganda": [
+        "File:Chemos Weaving.jpg",
+        "File:The people who carrying the body of the late Lwomwa Daniel Bbosa to his graveyard 01.jpg",
+        "File:The Spirit of the bagisu Rhythm and Heritage from the East.jpg",
+        "File:UPDF soldiers marching at Kololo Ceremonial Grounds at Independence Day 04.jpg",
+        "File:Evening meal preparation using a handmade pot in a Batwa community.jpg",
+        "File:Traditional dancers and bridal party during Kuhingira ceremony, Ankole culture, Uganda.jpg",
+        "File:Kasubi tombs 20250815 1.jpg",
+        "File:Sabalangira of Busoga arriving at the installation ceremony of the new Jjajja Budhagali, Busoga, Uganda.jpg",
+        "File:Ebyanzi bya'makamo.jpg"
+      ],
+      "Wikimedia Igala": [
+        "File:Hair braiding.jpg",
+        "File:People selling at Mararaba Market.jpg",
+        "File:A lady frying awara.jpg"
+      ],
+      "Open Creatives Africa": [
+        "File:Gathering at the River.jpg",
+        "File:Arugungu Festival 2026.jpg",
+        "File:Kakaki trumpeter at the 2026 Argungu International Fishing and Cultural Festival.jpg",
+        "File:1U5A0790 1.jpg"
+      ],
+      "Nigeria": [
+        "File:Traditional Festival Performance in Badagry 285.jpg",
+        "File:Argungu international fishing festival.jpg",
+        "File:Ifa and Orisa pilgrimage in Ekiti. 35.jpg",
+        "File:Images from BON FEST 32.jpg",
+        "File:Men on horseback.jpg",
+        "File:Flame Swallowing.jpg",
+        "File:Argungu fishing and cultural festival 34.jpg",
+        "File:Traditional Festival Performance in Badagry 26.jpg",
+        "File:Muslim Women praying 02.jpg",
+        "File:5 Calabar Carnival.jpg"
+      ],
+      "Wikimedia Burkina Faso": [
+        "File:Poids de la tradition 1.jpg",
+        "File:C%C3%A9r%C3%A9monie d%27offrande de sacrifices aux divinit%C3%A9s 04.jpg",
+        "File:L'homme à la flûte.jpg",
+        "File:L%27homme %C3%A0 la fl%C3%BBte.jpg",
+        "File:Maitre marionnette.jpg",
+        "File:Masque danseur.jpg",
+        "File:Danse traditionnelle burkinabè.jpg",
+        "File:Danse traditionnelle burkinab%C3%A8.jpg",
+        "File:Tresses et tenues traditionnelles.jpg",
+        "File:Salutation coutumière.jpg",
+        "File:Salutation coutumi%C3%A8re.jpg",
+        "File:Sacrifce sacr%C3%A9 04.jpg",
+        "File:Accompagnatrice.jpg"
+      ],
+      "Wikimedia Niger": [
+        "File:Danse de Biti 01.jpg",
+        "File:Dance kanouri 03.jpg",
+        "File:Homme songhai 06.jpg",
+        "File:La danse des YAN TAWRI.webm"
+      ],
+      "Wikimedia Egypt": [
+        "File:الطقوس الرمضانيه داخل من مصر بقرب شهر رمضان و الاحتفال بالفوانيس و منخلفها تظهر الاهرمات.jpg",
+        "File:صلاة العيد بمسجد الصديق بشيراتون محمد شكري الجرنوسي 21.jpg",
+        "File:تحضير طعام المولد.jpg",
+        "File:Strength of the Land A Woman’s Role in Rural Agricultural Rituals.jpg",
+        "File:سمفونية الروح.jpg",
+        "File:تحفيظ القرآن في الأزهر الشريف.jpg"
+      ],
+      "WIki Loves Africa 2026 in Ghana": [
+        "File:Winneba Fancy Dress Festival 100.jpg",
+        "File:The Cost of Grace.jpg",
+        "File:Janaiza.jpg",
+        "File:Chiefty enstoolment of Nene Tamatey Opai.jpg",
+        "File:A young girl dressed in traditional attire.jpg",
+        "File:Clown thossing balls at Chalewote Festival 2025.jpg",
+        "File:Kinetic Tradition.jpg",
+        "File:Traditional Adowa dancer 01.jpg",
+        "File:Prayer Ramadan.jpg",
+        "File:Oguaa Fetu Afahye Festival.jpg"
+      ],
+      "WIki Loves Africa 2026 in Sudan": [
+        "File:2 المولد النبوي في حوش الخليفة.jpg",
+        "File:Inbound8827859012890553829.jpg",
+        "File:العاب السباق السودانية (سك سك ، جرى جرى).jpg"
+      ]
+    }
+  },
+  "_readme": "Fill one block per contest year. 'international': list of Commons categories (all files under them count) and/or single files. 'national': one entry per country holding that country's Community National Prize winners. A list item may be a plain string or {\"category\": \"...\", \"prize\": \"1st prize\"}. Years missing here fall back to Commons' own winners category."
 }

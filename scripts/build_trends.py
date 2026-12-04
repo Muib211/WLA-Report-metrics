@@ -13,8 +13,43 @@ Usage:
 
 import argparse
 import json
+import re
 from collections import Counter
 from pathlib import Path
+
+
+NON_ARTICLE = {"metawiki", "outreachwiki", "foundationwiki", "strategywiki", "wikimaniawiki", "wikitechwiki",
+               "meta.wikimedia.org", "outreach.wikimedia.org", "foundation.wikimedia.org",
+               "strategy.wikimedia.org", "wikimania.wikimedia.org", "wikitech.wikimedia.org"}
+INCUBATOR = {"incubatorwiki", "incubator.wikimedia.org"}
+
+
+_ARTICLE_DOMAIN_RE = re.compile(r"^[a-z0-9-]+\.(wikipedia|wiktionary|wikibooks|wikinews|wikiquote|wikisource|wikiversity|wikivoyage)\.org$")
+_ARTICLE_SPECIAL = {"commons.wikimedia.org", "www.wikidata.org", "species.wikimedia.org", "www.mediawiki.org",
+                    "commonswiki", "wikidatawiki", "specieswiki", "mediawikiwiki"}
+_ARTICLE_DB_SUFFIXES = ("wiki", "wiktionary", "wikibooks", "wikinews", "wikiquote", "wikisource", "wikiversity", "wikivoyage")
+
+
+def _is_article_wiki(c: str) -> bool:
+    """Only a language edition of a Wikimedia content project, or Commons/Wikidata/Wikispecies/
+    MediaWiki, is article use. Conference wikis (wikimania2016...), chapter wikis (ru.wikimedia.org),
+    Meta, Outreach and the like are not."""
+    if c in _ARTICLE_SPECIAL:
+        return True
+    if "." in c:
+        return bool(_ARTICLE_DOMAIN_RE.match(c))
+    return c.endswith(_ARTICLE_DB_SUFFIXES)
+
+
+def usage_group(wiki_code):
+    """article / incubator / docs — same rule as fetch_snapshot.py, so older snapshots without a
+    "group" field on each wiki can still be split."""
+    c = (wiki_code or "").lower()
+    if c in INCUBATOR:
+        return "incubator"
+    if c in NON_ARTICLE:
+        return "docs"
+    return "article" if _is_article_wiki(c) else "docs"
 
 
 def main():
@@ -31,6 +66,8 @@ def main():
     all_contributors = set()
     grand_wiki_counts = {}
     grand_total_usage_entries = 0
+    grand_group_entries = {"article": 0, "incubator": 0, "docs": 0}
+    grand_wiki_group = {}
     grand_country_counts = {}
     years_active = {}  # username -> count of years they contributed
     seen_before = set()  # running set of everyone who's contributed in a prior year
@@ -55,6 +92,8 @@ def main():
             "top_viewed_max_views": snap["top_viewed"][0].get("total_views", snap["top_viewed"][0].get("views", 0)) if snap.get("top_viewed") else 0,
             "contributors_count": snap.get("contributors_count", 0),
             "usage_total": usage.get("total_usage_entries", 0),
+            "article_usage_total": (sum(e["count"] for e in usage.get("by_wiki", []) if usage_group(e["wiki"]) == "article")),
+            "files_used_article_percentage": usage.get("files_used_article_percentage"),
             "files_used_percentage": usage.get("files_used_percentage", 0),
             "new_account_before_campaign_count": snap.get("new_account_before_campaign_count", 0),
             "new_account_before_campaign_percentage": snap.get("new_account_before_campaign_percentage", 0),
@@ -89,6 +128,9 @@ def main():
         for entry in usage.get("by_wiki", []):
             grand_wiki_counts[entry["wiki"]] = grand_wiki_counts.get(entry["wiki"], 0) + entry["count"]
             grand_total_usage_entries += entry["count"]
+            g = usage_group(entry["wiki"])  # always recomputed, so old snapshots never carry a stale label
+            grand_wiki_group[entry["wiki"]] = g
+            grand_group_entries[g] += entry["count"]
 
         for c in snap.get("countries", []):
             grand_country_counts[c["name"]] = grand_country_counts.get(c["name"], 0) + c["count"]
@@ -96,7 +138,8 @@ def main():
     grand_total_sample_views = sum(y["sample_total_views"] for y in years)
 
     grand_usage_by_wiki = [
-        {"wiki": w, "count": c, "percentage": round(c / grand_total_usage_entries * 100, 2) if grand_total_usage_entries else 0}
+        {"wiki": w, "count": c, "group": usage_group(w),
+         "percentage": round(c / grand_total_usage_entries * 100, 2) if grand_total_usage_entries else 0}
         for w, c in sorted(grand_wiki_counts.items(), key=lambda kv: kv[1], reverse=True)
     ]
 
@@ -148,6 +191,9 @@ def main():
         "grand_total_sample_views": grand_total_sample_views,
         "grand_total_unique_contributors": len(all_contributors),
         "grand_total_usage_entries": grand_total_usage_entries,
+        "grand_article_usage_entries": grand_group_entries["article"],
+        "grand_incubator_usage_entries": grand_group_entries["incubator"],
+        "grand_docs_usage_entries": grand_group_entries["docs"],
         "grand_usage_by_wiki": grand_usage_by_wiki,
         "grand_countries": grand_countries,
         "contributor_retention": retention,
