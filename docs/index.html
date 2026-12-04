@@ -1333,6 +1333,15 @@ document.addEventListener("click", async ev => {
           } catch (e) {}
         });
         root.querySelectorAll(".viz-bar").forEach(el => el.remove());
+        // winner cards: the picture carries only name, country, year, licence and the "Used on" line
+        root.querySelectorAll(".grid-winners .card").forEach(card => {
+          card.querySelectorAll(".wu-proj, .winner-usage-list").forEach(el => el.remove());
+          card.querySelectorAll(".card-info > div[style]").forEach(el => { if (!el.classList.contains("winner-field") && !el.classList.contains("winner-not-used")) el.remove(); });
+          card.querySelectorAll(".winner-field").forEach(el => { if (/^\s*Prize/i.test(el.textContent)) el.remove(); });
+          const nm = card.querySelector(".card-info > a");
+          if (nm) { nm.style.setProperty("font-size", "15px", "important"); nm.style.setProperty("margin-bottom", "6px", "important"); }
+          card.querySelectorAll(".winner-field, .winner-not-used").forEach(el => { el.style.fontSize = "12.5px"; el.style.marginTop = "4px"; });
+        });
         const inkSoft = gcs(root).color;
         const f = doc.createElement("div");
         f.style.cssText = "margin-top:14px;padding-top:8px;border-top:1px solid rgba(128,128,128,.35);font:11px Inter,sans-serif;color:" + inkSoft + ";";
