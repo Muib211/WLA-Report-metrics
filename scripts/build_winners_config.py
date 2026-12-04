@@ -28,7 +28,7 @@ import sys
 import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import unquote, urlencode
 from urllib.request import Request, urlopen
 
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -128,6 +128,7 @@ COUNTRY_ALIASES = {
     "democratic republic of congo": "Democratic Republic of the Congo",
     "republic of congo": "Republic of the Congo", "congo brazzaville": "Republic of the Congo",
     "côte d'ivoire": "Ivory Coast", "cote d'ivoire": "Ivory Coast", "côte d’ivoire": "Ivory Coast",
+    "bostwana": "Botswana", "botswanna": "Botswana", "democratic republic of the congo": "Democratic Republic of the Congo",
     "réunion": "Reunion", "cabo verde": "Cape Verde", "swaziland": "Eswatini",
 }
 # words that mean "this is a community / region, not a country" - kept under its own name
@@ -137,6 +138,22 @@ COMMUNITY_WORDS = re.compile(r"igbo|igala|tyap|fulfulde|delta|senior|creatives|h
 EXCLUDE_SECTION = re.compile(r"other|honou?rable|runner|mention|shortlist|finalist|high[- ]quality|selected|jury|"
                              r"participa|all entries|remaining", re.IGNORECASE)
 INCLUDE_SECTION = re.compile(r"winner|best|prize|place|top|first|1st|laureat", re.IGNORECASE)
+
+
+# one label per community, however the pages spell it (Igbo / Igbo Wikimedians / Wikimedia Igbo ...)
+COMMUNITY_LABELS = [
+    (re.compile(r"igbo", re.I), "Igbo Community"),
+    (re.compile(r"igala", re.I), "Igala Community"),
+    (re.compile(r"tyap", re.I), "Tyap Community"),
+    (re.compile(r"fulfulde", re.I), "Fulfulde Community"),
+    (re.compile(r"yoruba", re.I), "Yoruba Community"),
+    (re.compile(r"hausa", re.I), "Hausa Community"),
+    (re.compile(r"niger\s+delta\s+heritage", re.I), "Niger Delta Heritage Collective"),
+    (re.compile(r"niger\s+delta", re.I), "Niger Delta Community"),
+    (re.compile(r"senior", re.I), "Wiki For Senior Citizens Network"),
+    (re.compile(r"open\s+creatives", re.I), "Open Creatives Africa"),
+    (re.compile(r"market\s+and\s+riverine|kogi|benue", re.I), "Kogi and Benue State"),
+]
 
 
 def clean_heading(text):
@@ -149,7 +166,7 @@ def clean_heading(text):
     t = t.replace("\'\'\'", "").replace("\'\'", "")
     t = re.sub(r"wiki\s+loves\s+africa\s*(?:20\d\d)?", " ", t, flags=re.IGNORECASE)
     t = re.sub(r"\b(?:winners?\s+from|winners?\s+of|winners?\s+in|in|from)\b", " ", t, flags=re.IGNORECASE)
-    t = re.sub(r"\bwikimedia(?:ns)?\b", " ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bwikimedian?s?\b", " ", t, flags=re.IGNORECASE)
     t = re.sub(r"\s+", " ", t).strip(" :-\u2013\u2014.")
     return t.strip()
 
@@ -158,6 +175,9 @@ def canonical_country(name):
     """(canonical_name, is_known). A real country maps to its standard name (Guinée -> Guinea);
     communities and anything unrecognised keep their cleaned name and are flagged in the report."""
     low = name.lower()
+    for rx, label in COMMUNITY_LABELS:
+        if rx.search(name):
+            return label, True
     if not COMMUNITY_WORDS.search(name):
         for alias, country in COUNTRY_ALIASES.items():
             if alias in low:
@@ -168,12 +188,104 @@ def canonical_country(name):
     return name, False
 
 
-def parse_national(wikitext):
+MEDIA_EXT_RE = re.compile(r"\.(?:jpe?g|png|gif|tiff?|webp|webm|ogv|ogg|oga|pdf)\s*$", re.IGNORECASE)
+TOP_N = 3          # national prizes: 1st, 2nd, 3rd
+
+
+_INVISIBLE_RE = re.compile("[\u200b\u200c\u200d\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff\u00a0]")
+
+
+def _normal_title(name):
+    name = _INVISIBLE_RE.sub(" ", name)                   # left-to-right marks etc. pasted into page text
+    name = re.split(r"\[\[|\{\{", name)[0].strip()        # 'x.jpg[[File:x.jpg' -> 'x.jpg'
+    while re.match(r"^(?:File|Image|Fichier)\s*:\s*", name, flags=re.IGNORECASE):   # 'File:File:x.jpg'
+        name = re.sub(r"^(?:File|Image|Fichier)\s*:\s*", "", name, flags=re.IGNORECASE)
+    if re.search(r"%[0-9A-Fa-f]{2}", name):          # 'Crabe %C3%A0 Bonoua' is 'Crabe à Bonoua'
+        name = unquote(name)
+    return "File:" + re.sub(r"\s+", " ", name.replace("_", " ")).strip()
+
+
+_BOLD_NUM_RE = re.compile(r"'''\s*0?(\d{1,2})\s*'''")
+_GREEN_RE = re.compile(r"\[\[(?:File|Image):\s*(\d{1,2})\s*green\.svg", re.IGNORECASE)
+_ORDINAL_RE = re.compile(r"^[\s'\":\-]*(?:ex[\s\-]*aequo[\s'\":\-]*)?(\d{1,2})\s*(?:st|nd|rd|th|er|ere|ère|ème|eme|e)\b",
+                         re.IGNORECASE)
+
+
+def rank_of(caption):
+    """The place a gallery caption gives its picture: 1, 2, 3 ...; 0 for a special prize ('Best ...');
+    None if the caption has no ranking. Understands medal icons, '1st' / '2nd' / '1er' / '2eme',
+    '1st place', a bold number ('01') and green number icons (File:3 green.svg)."""
+    m = _GREEN_RE.search(caption)
+    if m:
+        return int(m.group(1))
+    low = caption.lower()
+    m = re.search(r"\b(gold|silver|bronze)\s+medal", low)       # also copes with 'Silver  medal_icon.svg'
+    if m:
+        return {"gold": 1, "silver": 2, "bronze": 3}[m.group(1)]
+    # special prizes: jury's favourite (heart icon), video winner (green video icon)
+    if re.search(r"wikiheart|coup\s+de\s+c(?:o|\u0153|oe)ur|jury'?s?\s+favou?rite|green\s+icon\s*-\s*video", low):
+        return 0
+    m = _BOLD_NUM_RE.search(caption)
+    if m:
+        return int(m.group(1))
+    plain = re.sub(r"\[\[(?:File|Image):[^\]]*\]\]", " ", caption, flags=re.IGNORECASE)
+    m = _ORDINAL_RE.match(plain)
+    if m:
+        return int(m.group(1))
+    if re.match(r"^[\s'\":\-]*best\b", plain, re.IGNORECASE):
+        return 0
+    return None
+
+
+def pick_winners(section, notes=None, label=""):
+    """Winning files of one country's section.
+
+    Gallery lines are read with or without a 'File:' prefix. Where pictures are ranked, the winners are
+    places 1-3 (plus special prizes such as 'Best Artwork'); 4th place and below are not winners.
+    Where nothing is ranked and there are more than 3 pictures, the first 3 in page order are taken
+    (galleries are listed best-first) and a note is added so it can be checked."""
+    entries, seen, in_gallery = [], set(), False
+    for line in section.splitlines():
+        low = line.lower()
+        if "<gallery" in low:
+            in_gallery = True
+            line = re.sub(r"<gallery[^>]*>", "", line, flags=re.IGNORECASE)
+        closes = "</gallery" in low
+        if closes:
+            line = re.sub(r"</gallery\s*>", "", line, flags=re.IGNORECASE)
+        if in_gallery:
+            head, sep, caption = line.partition("|")
+            head = _INVISIBLE_RE.sub(" ", head).strip()
+            if head and not head.startswith(("[", "{", "<", "=", "'")) and MEDIA_EXT_RE.search(re.split(r"\[\[|\{\{", head)[0].strip()):
+                title = _normal_title(head)
+                if not is_icon_name(title) and title not in seen:
+                    seen.add(title)
+                    entries.append((title, rank_of(caption) if sep else None))
+        else:
+            for m in FILE_RE.finditer(line):
+                title = _normal_title(m.group(1))
+                if not is_icon_name(title) and title not in seen:
+                    seen.add(title)
+                    entries.append((title, None))
+        if closes:
+            in_gallery = False
+    if any(r is not None for _, r in entries):
+        return [t for t, r in entries if r is not None and (r == 0 or 1 <= r <= TOP_N)]
+    if len(entries) > TOP_N:
+        if notes is not None:
+            notes.append(f"{label}: {len(entries)} unranked pictures - took the first {TOP_N} in page order; please check")
+        return [t for t, _ in entries[:TOP_N]]
+    return [t for t, _ in entries]
+
+
+def parse_national(wikitext, notes=None):
     """{country: [File:..., ...]}.
 
     Headings give the country. A sub-heading like "Here are the three best winners" belongs to the
     country above it; one like "Other high-quality images" is skipped (those are not winners)."""
     result = {}
+    wikitext = re.sub(r"<!--.*?-->", "", wikitext, flags=re.DOTALL)         # e.g. '=== Botswana === <!--T:2-->'
+    wikitext = re.sub(r"</?translate>|<languages\s*/>", "", wikitext)
     heads = list(HEADING_RE.finditer(wikitext))
     current = None
     for i, h in enumerate(heads):
@@ -189,14 +301,7 @@ def parse_national(wikitext):
         else:
             target, _ = canonical_country(raw)
             current = target
-        files, seen = [], set()
-        for m in FILE_RE.finditer(section):
-            title = "File:" + re.sub(r"\s+", " ", m.group(1).replace("_", " ")).strip()
-            if is_icon_name(title):
-                continue
-            if title not in seen:
-                seen.add(title)
-                files.append(title)
+        files = pick_winners(section, notes, raw)
         if files:
             lst = result.setdefault(target, [])
             for f in files:
@@ -217,10 +322,14 @@ def is_icon_name(title):
     A name is only dropped if EVERY word is an icon word or a number, so real photos with 'star' or
     'gold' in a longer title are kept."""
     stem = re.sub(r"\.[A-Za-z0-9]+$", "", title.replace("File:", "")).lower()
+    if re.search(r"\bicon\b", stem):                 # 'Green icon - Video.ZGH.png' and similar
+        return True
     if stem.startswith("flag of "):
         return True
     words = [w for w in re.split(r"[\s_\-.,()]+", stem) if w]
-    return bool(words) and all(w in ICON_WORDS or w.isdigit() for w in words)
+    stop = {"of", "the", "a", "no", "nr", "n"}
+    return (bool(words) and all(w in ICON_WORDS or w.isdigit() for w in words)
+            and any(w not in stop for w in words))
 
 
 def build_year(year, report, save_dir=None):
@@ -244,11 +353,14 @@ def build_year(year, report, save_dir=None):
         title = pat.format(year=year)
         text = page_wikitext(title)
         if text:
-            national = parse_national(text)
+            notes = []
+            national = parse_national(text, notes)
             if save_dir:
                 (save_dir / f"wikitext_{year}.txt").write_text(text, encoding="utf-8")
             n_files = sum(len(v) for v in national.values())
             report.append(f"[{year}] national: {title} -> {len(national)} countries, {n_files} files")
+            for n in notes:
+                report.append(f"        NOTE {n}")
             for c, fl in national.items():
                 flag = "" if canonical_country(c)[1] else "   <-- not a recognised country: check"
                 report.append(f"        {c}: {len(fl)}{flag}")

@@ -1,6 +1,6 @@
 {
   "year": 2015,
-  "generated_at": "2026-12-04T00:01:41.370339+00:00",
+  "generated_at": "2026-12-04T08:25:28.891270+00:00",
   "total_submissions": 7179,
   "root_category_direct_file_count": 7205,
   "sample_method": "full_census",
@@ -200,9 +200,9 @@
     {
       "title": "File:Ak55-Busy afternoon.jpg",
       "country": "Kenya",
-      "views": 5685,
-      "commons_views": 5685,
-      "total_views": 5685,
+      "views": 5686,
+      "commons_views": 5686,
+      "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
@@ -254,18 +254,18 @@
     {
       "title": "File:Mrembo wa africa.jpg",
       "country": "Tanzania",
-      "views": 4183,
-      "commons_views": 4183,
-      "total_views": 4183,
+      "views": 4184,
+      "commons_views": 4184,
+      "total_views": 4184,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mrembo_wa_africa.jpg/500px-Mrembo_wa_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
       "title": "File:Beautiful Ethiopian girl.JPG",
       "country": "Ethiopia",
-      "views": 4013,
-      "commons_views": 4013,
-      "total_views": 4013,
+      "views": 4014,
+      "commons_views": 4014,
+      "total_views": 4014,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Beautiful_Ethiopian_girl.JPG/500px-Beautiful_Ethiopian_girl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
@@ -281,9 +281,9 @@
     {
       "title": "File:Beautiful Ankole girls.jpg",
       "country": "Uganda",
-      "views": 3238,
-      "commons_views": 3238,
-      "total_views": 3238,
+      "views": 3239,
+      "commons_views": 3239,
+      "total_views": 3239,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Beautiful_Ankole_girls.jpg/500px-Beautiful_Ankole_girls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
@@ -382,9 +382,9 @@
     {
       "title": "File:Ak55-Busy afternoon.jpg",
       "country": "Kenya",
-      "views": 5685,
-      "commons_views": 5685,
-      "total_views": 5685,
+      "views": 5686,
+      "commons_views": 5686,
+      "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
@@ -560,7 +560,7 @@
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ibibio_in_traditional_attire.jpg/500px-Ibibio_in_traditional_attire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   ],
-  "sample_total_views": 924518,
+  "sample_total_views": 924611,
   "contributors_count": 723,
   "contributors": [
     "1000 thoughts",
@@ -1297,1140 +1297,1372 @@
     "total_usage_entries": 3965,
     "files_used_count": 1124,
     "files_used_percentage": 15.66,
+    "article_usage_entries": 3556,
+    "incubator_usage_entries": 46,
+    "docs_usage_entries": 363,
+    "files_used_article_count": 1090,
+    "files_used_article_percentage": 15.18,
     "by_wiki": [
       {
         "wiki": "fr.wikipedia.org",
         "count": 741,
+        "group": "article",
         "percentage": 18.69
       },
       {
         "wiki": "en.wikipedia.org",
         "count": 385,
+        "group": "article",
         "percentage": 9.71
       },
       {
         "wiki": "meta.wikimedia.org",
         "count": 357,
+        "group": "docs",
         "percentage": 9.0
       },
       {
         "wiki": "ar.wikipedia.org",
         "count": 153,
+        "group": "article",
         "percentage": 3.86
       },
       {
         "wiki": "www.wikidata.org",
         "count": 136,
+        "group": "article",
         "percentage": 3.43
       },
       {
         "wiki": "ha.wikipedia.org",
         "count": 131,
+        "group": "article",
         "percentage": 3.3
       },
       {
         "wiki": "es.wikipedia.org",
         "count": 102,
+        "group": "article",
         "percentage": 2.57
       },
       {
         "wiki": "de.wikipedia.org",
         "count": 74,
+        "group": "article",
         "percentage": 1.87
       },
       {
         "wiki": "ru.wikipedia.org",
         "count": 73,
+        "group": "article",
         "percentage": 1.84
       },
       {
         "wiki": "uk.wikipedia.org",
         "count": 56,
+        "group": "article",
         "percentage": 1.41
       },
       {
         "wiki": "it.wikipedia.org",
         "count": 54,
+        "group": "article",
         "percentage": 1.36
       },
       {
         "wiki": "pt.wikipedia.org",
         "count": 47,
+        "group": "article",
         "percentage": 1.19
       },
       {
         "wiki": "incubator.wikimedia.org",
         "count": 46,
+        "group": "incubator",
         "percentage": 1.16
       },
       {
         "wiki": "arz.wikipedia.org",
         "count": 42,
+        "group": "article",
         "percentage": 1.06
       },
       {
         "wiki": "pl.wikipedia.org",
         "count": 40,
+        "group": "article",
         "percentage": 1.01
       },
       {
         "wiki": "eo.wikipedia.org",
         "count": 39,
+        "group": "article",
         "percentage": 0.98
       },
       {
         "wiki": "ig.wikipedia.org",
         "count": 38,
+        "group": "article",
         "percentage": 0.96
       },
       {
         "wiki": "tr.wikipedia.org",
         "count": 35,
+        "group": "article",
         "percentage": 0.88
       },
       {
         "wiki": "sw.wikipedia.org",
         "count": 33,
+        "group": "article",
         "percentage": 0.83
       },
       {
         "wiki": "lt.wikipedia.org",
         "count": 33,
+        "group": "article",
         "percentage": 0.83
       },
       {
         "wiki": "rw.wikipedia.org",
         "count": 33,
+        "group": "article",
         "percentage": 0.83
       },
       {
         "wiki": "en.wikivoyage.org",
         "count": 33,
+        "group": "article",
         "percentage": 0.83
       },
       {
         "wiki": "en.wiktionary.org",
         "count": 32,
+        "group": "article",
         "percentage": 0.81
       },
       {
         "wiki": "fa.wikipedia.org",
         "count": 32,
+        "group": "article",
         "percentage": 0.81
       },
       {
         "wiki": "id.wikipedia.org",
         "count": 32,
+        "group": "article",
         "percentage": 0.81
       },
       {
         "wiki": "ca.wikipedia.org",
         "count": 30,
+        "group": "article",
         "percentage": 0.76
       },
       {
         "wiki": "nl.wikipedia.org",
         "count": 30,
+        "group": "article",
         "percentage": 0.76
       },
       {
         "wiki": "fi.wikipedia.org",
         "count": 29,
+        "group": "article",
         "percentage": 0.73
       },
       {
         "wiki": "yo.wikipedia.org",
         "count": 27,
+        "group": "article",
         "percentage": 0.68
       },
       {
         "wiki": "ja.wikipedia.org",
         "count": 27,
+        "group": "article",
         "percentage": 0.68
       },
       {
         "wiki": "af.wikipedia.org",
         "count": 25,
+        "group": "article",
         "percentage": 0.63
       },
       {
         "wiki": "fr.wiktionary.org",
         "count": 25,
+        "group": "article",
         "percentage": 0.63
       },
       {
         "wiki": "pl.wiktionary.org",
         "count": 24,
+        "group": "article",
         "percentage": 0.61
       },
       {
         "wiki": "vi.wikipedia.org",
         "count": 21,
+        "group": "article",
         "percentage": 0.53
       },
       {
         "wiki": "kk.wikipedia.org",
         "count": 21,
+        "group": "article",
         "percentage": 0.53
       },
       {
         "wiki": "he.wikipedia.org",
         "count": 20,
+        "group": "article",
         "percentage": 0.5
       },
       {
         "wiki": "eu.wikipedia.org",
         "count": 20,
+        "group": "article",
         "percentage": 0.5
       },
       {
         "wiki": "bn.wikipedia.org",
         "count": 19,
+        "group": "article",
         "percentage": 0.48
       },
       {
         "wiki": "cs.wikipedia.org",
         "count": 19,
+        "group": "article",
         "percentage": 0.48
       },
       {
         "wiki": "simple.wikipedia.org",
         "count": 18,
+        "group": "article",
         "percentage": 0.45
       },
       {
         "wiki": "dga.wikipedia.org",
         "count": 18,
+        "group": "article",
         "percentage": 0.45
       },
       {
         "wiki": "zh.wikipedia.org",
         "count": 18,
+        "group": "article",
         "percentage": 0.45
       },
       {
         "wiki": "ko.wikipedia.org",
         "count": 18,
+        "group": "article",
         "percentage": 0.45
       },
       {
         "wiki": "sr.wikipedia.org",
         "count": 18,
+        "group": "article",
         "percentage": 0.45
       },
       {
         "wiki": "as.wikipedia.org",
         "count": 17,
+        "group": "article",
         "percentage": 0.43
       },
       {
         "wiki": "sh.wikipedia.org",
         "count": 17,
+        "group": "article",
         "percentage": 0.43
       },
       {
         "wiki": "lg.wikipedia.org",
         "count": 16,
+        "group": "article",
         "percentage": 0.4
       },
       {
         "wiki": "be.wikipedia.org",
         "count": 16,
+        "group": "article",
         "percentage": 0.4
       },
       {
         "wiki": "hy.wikipedia.org",
         "count": 16,
+        "group": "article",
         "percentage": 0.4
       },
       {
         "wiki": "ceb.wikipedia.org",
         "count": 16,
+        "group": "article",
         "percentage": 0.4
       },
       {
         "wiki": "no.wikipedia.org",
         "count": 15,
+        "group": "article",
         "percentage": 0.38
       },
       {
         "wiki": "ro.wikipedia.org",
         "count": 15,
+        "group": "article",
         "percentage": 0.38
       },
       {
         "wiki": "sv.wikipedia.org",
         "count": 14,
+        "group": "article",
         "percentage": 0.35
       },
       {
         "wiki": "mk.wikipedia.org",
         "count": 13,
+        "group": "article",
         "percentage": 0.33
       },
       {
         "wiki": "it.wikivoyage.org",
         "count": 13,
+        "group": "article",
         "percentage": 0.33
       },
       {
         "wiki": "sg.wiktionary.org",
         "count": 13,
+        "group": "article",
         "percentage": 0.33
       },
       {
         "wiki": "nn.wikipedia.org",
         "count": 13,
+        "group": "article",
         "percentage": 0.33
       },
       {
         "wiki": "gpe.wikipedia.org",
         "count": 12,
+        "group": "article",
         "percentage": 0.3
       },
       {
         "wiki": "hr.wikipedia.org",
         "count": 12,
+        "group": "article",
         "percentage": 0.3
       },
       {
         "wiki": "jv.wikipedia.org",
         "count": 12,
+        "group": "article",
         "percentage": 0.3
       },
       {
         "wiki": "te.wikipedia.org",
         "count": 11,
+        "group": "article",
         "percentage": 0.28
       },
       {
         "wiki": "dag.wikipedia.org",
         "count": 11,
+        "group": "article",
         "percentage": 0.28
       },
       {
         "wiki": "da.wikipedia.org",
         "count": 11,
+        "group": "article",
         "percentage": 0.28
       },
       {
         "wiki": "ky.wikipedia.org",
         "count": 11,
+        "group": "article",
         "percentage": 0.28
       },
       {
         "wiki": "ur.wikipedia.org",
         "count": 10,
+        "group": "article",
         "percentage": 0.25
       },
       {
         "wiki": "sn.wikipedia.org",
         "count": 10,
+        "group": "article",
         "percentage": 0.25
       },
       {
         "wiki": "si.wikipedia.org",
         "count": 10,
+        "group": "article",
         "percentage": 0.25
       },
       {
         "wiki": "mg.wikipedia.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "lv.wikipedia.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "hu.wikipedia.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "zu.wikipedia.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "el.wikipedia.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "fr.wikivoyage.org",
         "count": 9,
+        "group": "article",
         "percentage": 0.23
       },
       {
         "wiki": "gl.wikipedia.org",
         "count": 8,
+        "group": "article",
         "percentage": 0.2
       },
       {
         "wiki": "ka.wikipedia.org",
         "count": 8,
+        "group": "article",
         "percentage": 0.2
       },
       {
         "wiki": "kbp.wikipedia.org",
         "count": 8,
+        "group": "article",
         "percentage": 0.2
       },
       {
         "wiki": "az.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "ff.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "azb.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "oc.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "igl.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "de.wikivoyage.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "tt.wikipedia.org",
         "count": 7,
+        "group": "article",
         "percentage": 0.18
       },
       {
         "wiki": "tl.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "als.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "hyw.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "bg.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "bol.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "et.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "kcg.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "bn.wikivoyage.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "it.wikiquote.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "uz.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "tum.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "sl.wikipedia.org",
         "count": 6,
+        "group": "article",
         "percentage": 0.15
       },
       {
         "wiki": "tw.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "ru.wiktionary.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "ig.wiktionary.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "kai.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "en.wikiquote.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "io.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "br.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "tn.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "kab.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "mt.wikipedia.org",
         "count": 5,
+        "group": "article",
         "percentage": 0.13
       },
       {
         "wiki": "so.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "ru.wikinews.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "hi.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "is.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "simple.wiktionary.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "ary.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "ba.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "pa.wikipedia.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "pl.wikivoyage.org",
         "count": 4,
+        "group": "article",
         "percentage": 0.1
       },
       {
         "wiki": "nl.wiktionary.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "kcg.wiktionary.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "shy.wiktionary.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "wikimania2016.wikimedia.org",
         "count": 3,
+        "group": "docs",
         "percentage": 0.08
       },
       {
         "wiki": "st.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "ml.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "sd.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "sat.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "ms.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "su.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "mdf.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "fr.wikiquote.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "ga.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "rs.wikimedia.org",
         "count": 3,
+        "group": "docs",
         "percentage": 0.08
       },
       {
         "wiki": "bar.wikipedia.org",
         "count": 3,
+        "group": "article",
         "percentage": 0.08
       },
       {
         "wiki": "zh.wiktionary.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "gur.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "fat.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "fon.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "guw.wiktionary.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ta.wiktionary.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ia.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "csb.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ki.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "sq.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ta.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "war.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "zh.wikivoyage.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "to.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ast.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "es.wikivoyage.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "guw.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "szl.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "it.wiktionary.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "nqo.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ht.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "cy.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ru.wikivoyage.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "shi.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "cv.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "zh-min-nan.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "xmf.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "ckb.wikipedia.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "wa.wiktionary.org",
         "count": 2,
+        "group": "article",
         "percentage": 0.05
       },
       {
         "wiki": "bew.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "fa.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "nl.wikinews.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ka.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "hy.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "en.wikiversity.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ee.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "diq.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "tg.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lbe.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "xh.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "li.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "vec.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "vep.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "frr.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "id.wikivoyage.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "hi.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lt.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ne.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ig.wikiquote.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pcm.wikiquote.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pt.wikiquote.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lmo.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pnb.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "bat-smg.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "bjn.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ss.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "fr.wikinews.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "om.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ca.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "iba.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pt.wikinews.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "th.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "he.wikivoyage.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ru.wikiquote.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "kw.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lfn.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ln.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "nds-nl.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "bs.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "zgh.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "dsb.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "wuu.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "yi.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "sk.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "chr.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "min.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "fr.wikibooks.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "de.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "knc.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "nup.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pcm.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "tr.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "kn.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lij.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "fy.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "lb.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "fa.wikiquote.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "sv.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "af.wiktionary.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "zh-yue.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "hi.wikivoyage.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "nso.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "ts.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "an.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "smn.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "pt.wikivoyage.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "vi.wikivoyage.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       },
       {
         "wiki": "din.wikipedia.org",
         "count": 1,
+        "group": "article",
         "percentage": 0.03
       }
     ]
@@ -13435,7 +13667,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 21
+      "core_usage_count": 20
     },
     {
       "title": "File:Colors of africa.jpg",
@@ -13473,7 +13705,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 6
+      "core_usage_count": 5
     },
     {
       "title": "File:Djey.JPG",
@@ -13535,55 +13767,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 9
-    },
-    {
-      "title": "File:Foule ghayta et derbouka.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Fayçal Rezkallah",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Foule_ghayta_et_derbouka.jpg/500px-Foule_ghayta_et_derbouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
-    },
-    {
-      "title": "File:Nacera DOUAGUI.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Dezedien",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nacera_DOUAGUI.jpg/500px-Nacera_DOUAGUI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [
-        {
-          "wiki": "ar.wikipedia.org",
-          "title": "بندير"
-        },
-        {
-          "wiki": "arz.wikipedia.org",
-          "title": "بندير"
-        }
-      ],
-      "core_usage_count": 2
-    },
-    {
-      "title": "File:North African Acoustic Guitar.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Metalix71",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/North_African_Acoustic_Guitar.jpg/500px-North_African_Acoustic_Guitar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
+      "core_usage_count": 8
     },
     {
       "title": "File:Nº 3 HAÏK alt version.jpg",
@@ -13654,61 +13838,6 @@
         }
       ],
       "core_usage_count": 14
-    },
-    {
-      "title": "File:Ombre chinoise a taghit.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Hamdanmourad",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ombre_chinoise_a_taghit.jpg/500px-Ombre_chinoise_a_taghit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
-    },
-    {
-      "title": "File:دندنة.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "User-duck",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg/500px-%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [
-        {
-          "wiki": "ca.wikipedia.org",
-          "title": "Mandora"
-        },
-        {
-          "wiki": "en.wikipedia.org",
-          "title": "Mandolin"
-        },
-        {
-          "wiki": "en.wikipedia.org",
-          "title": "Algerian_mandole"
-        },
-        {
-          "wiki": "fr.wikipedia.org",
-          "title": "Mandore_(instrument)"
-        },
-        {
-          "wiki": "fr.wikipedia.org",
-          "title": "Mandole_algérienne"
-        },
-        {
-          "wiki": "pt.wikipedia.org",
-          "title": "Bandolim"
-        },
-        {
-          "wiki": "www.wikidata.org",
-          "title": "Q25091993"
-        }
-      ],
-      "core_usage_count": 7
     }
   ],
   "winners_source_category": "config\\winners_config.json",
@@ -42433,5 +42562,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 106.6
+  "elapsed_seconds": 1743.5
 }

@@ -1,6 +1,6 @@
 {
   "year": 2014,
-  "generated_at": "2026-12-04T01:04:55.227814+00:00",
+  "generated_at": "2026-12-04T08:30:33.458480+00:00",
   "total_submissions": 6407,
   "root_category_direct_file_count": 5854,
   "sample_method": "full_census",
@@ -14738,7 +14738,7 @@
   "winners": [
     {
       "title": "File:Egyptian Grains.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "ولاء",
@@ -15052,7 +15052,7 @@
     },
     {
       "title": "File:Girls cleaning coffee.JPG",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Natnael Tadele",
@@ -15094,7 +15094,7 @@
     },
     {
       "title": "File:Kisra maker.jpeg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Alfateh2005",
@@ -16244,7 +16244,7 @@
     },
     {
       "title": "File:Nutmeg ready.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Cptguy",
@@ -16354,7 +16354,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Poster sm.png",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Anthere",
@@ -16384,7 +16384,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Winners Poster Fr.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -16406,7 +16406,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Winners PosterFR.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -16419,7 +16419,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014Winners Poster Fr.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -16432,7 +16432,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014Winners PosterFR.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -16444,7 +16444,7 @@
       "core_usage_count": 0
     }
   ],
-  "winners_source_category": "Category:Wiki Loves Africa 2014 winning pictures",
+  "winners_source_category": "config\\winners_config.json",
   "sample_pool": [
     {
       "title": "File:APF + Brochette.JPG",
@@ -42082,5 +42082,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 2105.2
+  "elapsed_seconds": 100.9
 }

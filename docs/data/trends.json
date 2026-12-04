@@ -24,7 +24,7 @@
       "median_per_uploader": 2.0,
       "gini": 0.749,
       "top_uploader_share": 5.9,
-      "generated_at": "2026-12-04T01:04:55.227814+00:00",
+      "generated_at": "2026-12-04T08:30:33.458480+00:00",
       "views_refreshed_at": null
     },
     {
@@ -34,12 +34,12 @@
       "top_country": "Tunisia",
       "top_country_count": 1237,
       "sample_method": "full_census",
-      "sample_total_views": 924518,
-      "top_viewed_max_views": 5685,
+      "sample_total_views": 924611,
+      "top_viewed_max_views": 5686,
       "contributors_count": 723,
       "usage_total": 3965,
       "article_usage_total": 3556,
-      "files_used_article_percentage": null,
+      "files_used_article_percentage": 15.18,
       "files_used_percentage": 15.66,
       "new_account_before_campaign_count": 575,
       "new_account_before_campaign_percentage": 79.53,
@@ -47,15 +47,15 @@
       "new_contributors_percentage": 94.9,
       "returning_contributors_count": 37,
       "returning_contributors_percentage": 5.1,
-      "winners_count": 9,
+      "winners_count": 4,
       "median_per_uploader": 2,
       "gini": 0.758,
       "top_uploader_share": 11.8,
-      "generated_at": "2026-12-04T00:01:41.370339+00:00",
+      "generated_at": "2026-12-04T08:25:28.891270+00:00",
       "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 2126911,
+  "grand_total_sample_views": 2127004,
   "grand_total_unique_contributors": 1564,
   "grand_total_usage_entries": 9708,
   "grand_article_usage_entries": 8670,
@@ -2209,9 +2209,9 @@
     {
       "title": "File:Ak55-Busy afternoon.jpg",
       "country": "Kenya",
-      "views": 5685,
-      "commons_views": 5685,
-      "total_views": 5685,
+      "views": 5686,
+      "commons_views": 5686,
+      "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "year": 2015
@@ -2299,9 +2299,9 @@
     {
       "title": "File:Mrembo wa africa.jpg",
       "country": "Tanzania",
-      "views": 4183,
-      "commons_views": 4183,
-      "total_views": 4183,
+      "views": 4184,
+      "commons_views": 4184,
+      "total_views": 4184,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mrembo_wa_africa.jpg/500px-Mrembo_wa_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "year": 2015
@@ -2391,9 +2391,9 @@
     {
       "title": "File:Ak55-Busy afternoon.jpg",
       "country": "Kenya",
-      "views": 5685,
-      "commons_views": 5685,
-      "total_views": 5685,
+      "views": 5686,
+      "commons_views": 5686,
+      "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "year": 2015
@@ -2522,7 +2522,7 @@
   "grand_winners": [
     {
       "title": "File:Egyptian Grains.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "ولاء",
@@ -2836,7 +2836,7 @@
     },
     {
       "title": "File:Girls cleaning coffee.JPG",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Natnael Tadele",
@@ -2878,7 +2878,7 @@
     },
     {
       "title": "File:Kisra maker.jpeg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Alfateh2005",
@@ -4028,7 +4028,7 @@
     },
     {
       "title": "File:Nutmeg ready.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Cptguy",
@@ -4138,7 +4138,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Poster sm.png",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Anthere",
@@ -4168,7 +4168,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Winners Poster Fr.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -4190,7 +4190,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014 Winners PosterFR.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -4203,7 +4203,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014Winners Poster Fr.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -4216,7 +4216,7 @@
     },
     {
       "title": "File:Wiki Loves Africa 2014Winners PosterFR.jpg",
-      "scope": null,
+      "scope": "international",
       "prize_country": null,
       "prize": null,
       "uploader": "Geugeor",
@@ -5311,7 +5311,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 21
+      "core_usage_count": 20
     },
     {
       "title": "File:Colors of africa.jpg",
@@ -5349,7 +5349,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 6
+      "core_usage_count": 5
     },
     {
       "title": "File:Djey.JPG",
@@ -5411,55 +5411,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 9
-    },
-    {
-      "title": "File:Foule ghayta et derbouka.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Fayçal Rezkallah",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Foule_ghayta_et_derbouka.jpg/500px-Foule_ghayta_et_derbouka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
-    },
-    {
-      "title": "File:Nacera DOUAGUI.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Dezedien",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nacera_DOUAGUI.jpg/500px-Nacera_DOUAGUI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [
-        {
-          "wiki": "ar.wikipedia.org",
-          "title": "بندير"
-        },
-        {
-          "wiki": "arz.wikipedia.org",
-          "title": "بندير"
-        }
-      ],
-      "core_usage_count": 2
-    },
-    {
-      "title": "File:North African Acoustic Guitar.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Metalix71",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/North_African_Acoustic_Guitar.jpg/500px-North_African_Acoustic_Guitar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
+      "core_usage_count": 8
     },
     {
       "title": "File:Nº 3 HAÏK alt version.jpg",
@@ -5530,61 +5482,6 @@
         }
       ],
       "core_usage_count": 14
-    },
-    {
-      "title": "File:Ombre chinoise a taghit.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "Hamdanmourad",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ombre_chinoise_a_taghit.jpg/500px-Ombre_chinoise_a_taghit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [],
-      "core_usage_count": 0
-    },
-    {
-      "title": "File:دندنة.jpg",
-      "scope": "international",
-      "prize_country": null,
-      "prize": null,
-      "uploader": "User-duck",
-      "country": null,
-      "year": 2015,
-      "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg/500px-%D8%AF%D9%86%D8%AF%D9%86%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "usage": [
-        {
-          "wiki": "ca.wikipedia.org",
-          "title": "Mandora"
-        },
-        {
-          "wiki": "en.wikipedia.org",
-          "title": "Mandolin"
-        },
-        {
-          "wiki": "en.wikipedia.org",
-          "title": "Algerian_mandole"
-        },
-        {
-          "wiki": "fr.wikipedia.org",
-          "title": "Mandore_(instrument)"
-        },
-        {
-          "wiki": "fr.wikipedia.org",
-          "title": "Mandole_algérienne"
-        },
-        {
-          "wiki": "pt.wikipedia.org",
-          "title": "Bandolim"
-        },
-        {
-          "wiki": "www.wikidata.org",
-          "title": "Q25091993"
-        }
-      ],
-      "core_usage_count": 7
     }
   ],
   "note": "sample_total_views figures use full totals for full-census years and sums over a sample otherwise — check each year's sample_method. Views combine Commons-page visits with real reuse pageviews on other Wikimedia projects. contributors_count and grand_total_unique_contributors are exact. Usage figures come from Commons' GlobalUsage data. Retention and new-vs-returning figures only reflect years with a snapshot generated so far."
