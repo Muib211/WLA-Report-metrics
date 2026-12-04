@@ -1,1 +1,9 @@
 data/.cache/ 
+data/.cache/
+config/wikitext_*.txt
+config/winners_report.txt
+config/winners_config.generated.json
+data/winners_category_audit.csv
+data/winners_categories.json
+data/.cache/
+config/wikitext_*.txt
