@@ -18,6 +18,9 @@
   --pos: #045f56; --neg: #b3312f;
   --coral: #f16160; --teal: #08ad9d; --teal-deep: #045f56; --yellow: #ffda27; /* data hues */
   /* legacy aliases used by inline styles in JS */
+  --on-brand: #ffffff; --brand-ink: #045f56;
+  --c1: #7ccfc3; --c2: #1fa293; --c3: #045f56; --on-c1: #12202b; --on-c2: #12202b; --on-c3: #ffffff;
+  --ser1: #045f56; --ser2: #0a8f82; --bar: #0a9a8b; color-scheme: light;
   --coral-deep: var(--neg); --paper: var(--surface); --paper-warm: var(--surface-2);
   --text-strong: var(--ink); --indigo-deep: #0d2f2b;
 
@@ -31,6 +34,30 @@
   --shadow-1: 0 1px 2px rgba(18,32,43,.06), 0 1px 3px rgba(18,32,43,.05);
   --shadow-2: 0 4px 14px rgba(18,32,43,.10);
   --max-width: 1160px; --gutter: clamp(16px, 4vw, 32px);
+}
+:root[data-theme="dark"] {
+  --bg: #0d1418; --surface: #141d23; --surface-2: #1b262d;
+  --ink: #e9eff3; --ink-2: #b7c3cc; --ink-3: #93a3af;
+  --line: #26343d; --line-strong: #384852;
+  --brand: #5ed0c1; --brand-hover: #8be0d4; --brand-soft: #12332f; --on-brand: #072420;
+  --focus: #8ab8ff; --pos: #5ed0c1; --neg: #f08a88;
+  --c1: #2a7f76; --c2: #46b8aa; --c3: #a6efe4; --on-c1: #ffffff; --on-c2: #0b1f1c; --on-c3: #0b1f1c;
+  --ser1: #5ed0c1; --ser2: #46b8aa; --bar: #46b8aa;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.4); --shadow-2: 0 4px 14px rgba(0,0,0,.5);
+  --indigo-deep: #0d2f2b; color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --bg: #0d1418; --surface: #141d23; --surface-2: #1b262d;
+  --ink: #e9eff3; --ink-2: #b7c3cc; --ink-3: #93a3af;
+  --line: #26343d; --line-strong: #384852;
+  --brand: #5ed0c1; --brand-hover: #8be0d4; --brand-soft: #12332f; --on-brand: #072420;
+  --focus: #8ab8ff; --pos: #5ed0c1; --neg: #f08a88;
+  --c1: #2a7f76; --c2: #46b8aa; --c3: #a6efe4; --on-c1: #ffffff; --on-c2: #0b1f1c; --on-c3: #0b1f1c;
+  --ser1: #5ed0c1; --ser2: #46b8aa; --bar: #46b8aa;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.4); --shadow-2: 0 4px 14px rgba(0,0,0,.5);
+  --indigo-deep: #0d2f2b; color-scheme: dark;
+  }
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
@@ -72,7 +99,11 @@ h1 { font-family: var(--font); font-weight: 700; font-size: var(--fs-2xl); line-
 
 /* ===== Primary navigation: sticky, scrollable, keyboard-friendly ===== */
 .tabbar { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-1); }
-.year-tabs { display: flex; gap: var(--s1); overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
+.tabbar-in { display: flex; align-items: center; gap: var(--s3); max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
+.year-tabs { display: flex; gap: var(--s1); overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; flex: 1; min-width: 0; }
+.tools { display: flex; gap: var(--s2); flex: none; }
+.tool-btn { min-width: 36px; height: 36px; padding: 0 10px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2); border-radius: var(--r-sm); cursor: pointer; font-size: var(--fs-sm); font-weight: 600; line-height: 1; }
+.tool-btn:hover { border-color: var(--brand); color: var(--brand); }
 .year-tabs::-webkit-scrollbar { display: none; }
 .year-tab { flex-shrink: 0; background: transparent; border: 0; border-bottom: 3px solid transparent; color: var(--ink-2);
   font-size: var(--fs-sm); font-weight: 600; padding: 14px var(--s4) 11px; cursor: pointer; white-space: nowrap; transition: color .15s, border-color .15s; }
@@ -85,13 +116,13 @@ h1 { font-family: var(--font); font-weight: 700; font-size: var(--fs-2xl); line-
 .subnav-btn { font-size: var(--fs-sm); font-weight: 500; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink-2);
   padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .subnav-btn:hover { border-color: var(--brand); color: var(--brand); }
-.subnav-btn.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.subnav-btn.active { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
 
 .view-toggle { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--r-sm); overflow: hidden; margin: var(--s3) 0 var(--s1); background: var(--surface); }
 .view-toggle-btn { font-size: var(--fs-sm); font-weight: 500; padding: 8px 16px; background: transparent; color: var(--ink-2); border: 0; cursor: pointer; border-right: 1px solid var(--line-strong); }
 .view-toggle-btn:last-child { border-right: 0; }
 .view-toggle-btn:hover { background: var(--surface-2); }
-.view-toggle-btn.active { background: var(--brand); color: #fff; }
+.view-toggle-btn.active { background: var(--brand); color: var(--on-brand); }
 .view-toggle-hint { font-size: var(--fs-sm); color: var(--ink-3); margin: var(--s1) 0 var(--s4); }
 
 /* ===== Sections as surfaces ===== */
@@ -119,7 +150,7 @@ h1 { font-family: var(--font); font-weight: 700; font-size: var(--fs-2xl); line-
 .count { font-size: var(--fs-sm); text-align: right; color: var(--ink); font-weight: 600; font-family: var(--font); white-space: nowrap; }
 .count span { color: var(--ink-3); }
 .bar-track { grid-column: 2 / -1; grid-row: 2; height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; margin-top: 6px; }
-.bar-fill { height: 100%; background: var(--teal); border-radius: 3px; }
+.bar-fill { height: 100%; background: var(--bar); border-radius: 3px; }
 
 /* ===== Image cards ===== */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--s4); margin-top: var(--s4); }
@@ -128,7 +159,7 @@ h1 { font-family: var(--font); font-weight: 700; font-size: var(--fs-2xl); line-
 .card:hover { box-shadow: var(--shadow-2); }
 .card-img-wrap { position: relative; aspect-ratio: 4/3; background: var(--surface-2); overflow: hidden; }
 .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.card-rank { position: absolute; top: var(--s2); left: var(--s2); font-size: var(--fs-xs); font-weight: 600; background: #fff; color: var(--ink); padding: 2px 8px; border-radius: 999px; box-shadow: var(--shadow-1); }
+.card-rank { position: absolute; top: var(--s2); left: var(--s2); font-size: var(--fs-xs); font-weight: 600; background: var(--surface); color: var(--ink); padding: 2px 8px; border-radius: 999px; box-shadow: var(--shadow-1); }
 .card-info { padding: var(--s3) var(--s4) var(--s4); color: var(--ink); }
 .card-country { font-size: var(--fs-xs); color: var(--ink-3); margin-bottom: 2px; text-transform: none; letter-spacing: 0; font-family: var(--font); }
 .card-views { font-weight: 700; color: var(--ink); font-size: var(--fs-md); font-family: var(--font); }
@@ -174,7 +205,7 @@ a.card-link:hover .card-title { color: var(--brand); }
 .retention-row { display: grid; grid-template-columns: minmax(96px, 150px) 1fr minmax(86px, auto); align-items: center; gap: var(--s3); }
 .retention-label { font-size: var(--fs-sm); color: var(--ink-2); }
 .retention-track { height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
-.retention-fill { height: 100%; background: var(--teal); border-radius: 4px; }
+.retention-fill { height: 100%; background: var(--bar); border-radius: 4px; }
 .retention-pct { font-size: var(--fs-sm); text-align: right; color: var(--ink); font-weight: 600; font-family: var(--font); }
 
 /* ===== Data table ===== */
@@ -219,6 +250,35 @@ details[open] > .ctable-row .cname::before { content: "\25BE  "; }
   .grid-winners { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 }
 @media (max-width: 700px) { .hero-top .link-row { justify-content: flex-start; } }
+
+/* dark-mode specifics */
+:root[data-theme="dark"] .logo-badge { background: #fff; padding: 6px 10px; border-radius: var(--r-sm); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo-badge { background: #fff; padding: 6px 10px; border-radius: var(--r-sm); } }
+.logo-badge + .logo-badge { margin-left: 0; }
+
+/* chart text and marks use tokens so they follow the theme */
+svg .t-ink { fill: var(--ink); } svg .t-mute { fill: var(--ink-3); } svg .t-on1 { fill: var(--on-c1); } svg .t-on2 { fill: var(--on-c2); } svg .t-on3 { fill: var(--on-c3); }
+svg .grid-ln { stroke: var(--line); }
+svg .seg1 { fill: var(--c1); } svg .seg2 { fill: var(--c2); } svg .seg3 { fill: var(--c3); }
+.pt .xh { stroke: var(--line-strong); stroke-width: 1; opacity: 0; }
+.pt:hover .xh, .pt:focus-within .xh { opacity: 1; }
+.pt circle { transition: r .12s; } .pt:hover circle, .pt:focus-within circle { r: 6.5; }
+.pt .hit { cursor: crosshair; outline: none; } .pt .hit:focus-visible { outline: none; }
+svg rect[data-tip] { cursor: default; } svg rect[data-tip]:hover, svg rect[data-tip]:focus-visible { opacity: .82; outline: none; }
+.sw1 { background: var(--c1); } .sw2 { background: var(--c2); } .sw3 { background: var(--c3); }
+#tip { position: fixed; z-index: 200; pointer-events: none; background: var(--ink); color: var(--bg); padding: 8px 12px; border-radius: var(--r-sm); box-shadow: var(--shadow-2); font-size: var(--fs-xs); line-height: 1.45; max-width: 260px; }
+#tip b { display: block; font-size: var(--fs-sm); } #tip span { display: block; opacity: .9; }
+
+/* chart / table toggle */
+.viz-bar { display: flex; justify-content: flex-end; margin-bottom: var(--s1); }
+.viz-toggle { font-size: var(--fs-xs); font-weight: 600; background: transparent; border: 0; color: var(--brand); cursor: pointer; padding: 4px 6px; border-radius: var(--r-sm); text-decoration: underline; text-underline-offset: 3px; }
+.viz-toggle:hover { background: var(--brand-soft); }
+.viz table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+.viz th, .viz td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; }
+.viz th:first-child, .viz td:first-child { text-align: left; }
+.viz th { font-size: var(--fs-xs); color: var(--ink-2); background: var(--surface-2); font-weight: 600; }
+.viz .viz-table { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); }
+.viz [hidden] { display: none !important; }
 @media (max-width: 560px) {
   .section { padding: var(--s4); border-radius: var(--r-md); }
   .logo-badge img { height: 28px; }
@@ -252,7 +312,8 @@ details[open] > .ctable-row .cname::before { content: "\25BE  "; }
     <div id="hero-stats-slot" aria-live="polite"></div>
   </div>
 </header>
-<nav class="tabbar" aria-label="Report sections"><div class="year-tabs" id="year-tabs" role="tablist"></div></nav>
+<nav class="tabbar" aria-label="Report sections"><div class="tabbar-in"><div class="year-tabs" id="year-tabs" role="tablist"></div>
+<div class="tools"><button type="button" class="tool-btn" id="theme-btn" aria-label="Switch to dark mode">&#9790;</button><button type="button" class="tool-btn" id="lang-btn" aria-label="Switch language">FR</button></div></div></nav>
 
 <main id="main">
 <div class="subnav" id="subnav" style="display:none;"></div>
@@ -267,7 +328,244 @@ details[open] > .ctable-row .cname::before { content: "\25BE  "; }
 </div>
 
 <script>
-const fmt = n => (n || 0).toLocaleString("en-US");
+/* ---------- language, theme, tooltip helpers (loaded before the dashboard script) ---------- */
+(function () {
+  var q = new URLSearchParams(location.search).get("lang"), saved = null, th = null;
+  try { saved = localStorage.getItem("wla-lang"); th = localStorage.getItem("wla-theme"); } catch (e) {}
+  var l = q || saved || ((navigator.language || "en").slice(0, 2) === "fr" ? "fr" : "en");
+  window.LANG = l === "fr" ? "fr" : "en";
+  document.documentElement.lang = window.LANG;
+  if (th === "light" || th === "dark") document.documentElement.dataset.theme = th;
+})();
+
+var FR = {
+  "Snapshots are generated by a scheduled script from the Commons category tree and the Wikimedia REST pageviews API —\n  see": "Les relevés sont générés par un script planifié à partir de l’arborescence des catégories de Commons et de l’API REST des pages vues de Wikimedia — voir",
+  "Each column is one contest, split by how many contests each person has taken part in, counting that one. Columns show shares of that contest's contributors; the number on top is the contributor count. Hover a segment for exact figures.": "Chaque colonne est un concours, réparti selon le nombre de concours auxquels chaque personne a participé, celui-ci compris. Les colonnes montrent la part des contributeurs de ce concours ; le nombre au-dessus est le nombre de contributeurs. Survolez un segment pour les chiffres exacts.",
+  "Each column is one contest, split by how many contests each person has taken part in, counting that one. Columns show head-counts. Hover a segment for exact figures.": "Chaque colonne est un concours, réparti selon le nombre de concours auxquels chaque personne a participé, celui-ci compris. Les colonnes montrent les effectifs. Survolez un segment pour les chiffres exacts.",
+  "of": "sur",
+  "Skip to content": "Aller au contenu",
+  "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
+  "Meta-Wiki page": "Page Méta-Wiki",
+  "Learning Repository": "Dépôt d’apprentissage",
+  "Photos contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.": "Photos versées sur Wikimedia Commons à travers l’Afrique : combien, d’où, par qui, et dans quelle mesure elles sont utilisées.",
+  "Submissions, all years": "Contributions, toutes années",
+  "File-page views, all years (approx.)": "Vues des pages de fichiers, toutes années (approx.)",
+  "Article uses on WMF projects": "Utilisations dans des articles des projets Wikimedia",
+  "Content overview": "Vue d’ensemble des contenus",
+  "Contributions overview": "Vue d’ensemble des contributeurs",
+  "Year over year": "Évolution d’une année à l’autre",
+  "Submissions": "Contributions",
+  "Total submissions by country": "Contributions totales par pays",
+  "Total usage on Wikimedia projects": "Utilisation totale sur les projets Wikimedia",
+  "Total top viewed images": "Images les plus vues (total)",
+  "All winning pictures": "Toutes les images primées",
+  "Submissions by country": "Contributions par pays",
+  "all years combined": "toutes années confondues",
+  "⬇ Image": "⬇ Image",
+  "Every country's submissions summed across every snapshot collected so far.": "Les contributions de chaque pays, additionnées sur tous les relevés collectés à ce jour.",
+  "About the view counts:": "À propos des vues :",
+  "they are human visits to each image’s own Commons page, counted from July 2015 (or the contest year, if later) up to the date of the snapshot. They are a lower bound, they keep growing, and they exclude traffic on articles that use the image.": "ce sont des visites humaines sur la page Commons de chaque image, comptées depuis juillet 2015 (ou l’année du concours, si elle est postérieure) jusqu’à la date du relevé. Ce sont des minimums, qui continuent de croître, et ils excluent le trafic des articles qui utilisent l’image.",
+  "Snapshots are generated by a scheduled script from the Commons category tree and the Wikimedia REST pageviews API —": "Les relevés sont générés par un script planifié à partir de l’arborescence des catégories de Commons et de l’API REST des pages vues de Wikimedia —",
+  "see": "voir",
+  "in this repo.": "dans ce dépôt.",
+  "Wiki Loves Africa logo": "Logo de Wiki Loves Africa",
+  "Wiki In Africa logo": "Logo de Wiki In Africa",
+  "Report sections": "Sections du rapport",
+  "Save this section as a PNG image": "Enregistrer cette section en image PNG",
+  "Usage on Wikimedia projects": "Utilisation sur les projets Wikimedia",
+  "New-language projects (Incubator)": "Projets en nouvelles langues (Incubateur)",
+  "(not counted above)": "(non compté ci-dessus)",
+  "Incubator hosts wikis in languages that do not have their own Wikipedia yet. Real use, but not on a published edition.": "L’Incubateur héberge des wikis dans des langues qui n’ont pas encore leur propre Wikipédia. Usage réel, mais pas sur une édition publiée.",
+  "Wikimedia Incubator": "Incubateur Wikimedia",
+  "Documentation (Meta-Wiki, Outreach and similar)": "Documentation (Méta-Wiki, Outreach et similaires)",
+  "Newsletters, reports and project pages about the contest rather than articles.": "Lettres d’information, rapports et pages de projet sur le concours, et non des articles.",
+  "Meta-Wiki": "Méta-Wiki",
+  "Outreach Wiki": "Wiki Outreach",
+  "Each use is one article, in one language edition, that embeds an image. Only article projects are counted and ranked; uses on the Incubator and on Meta-Wiki, Outreach and similar are listed separately below. Mainspace pages only, summed across every year.": "Une utilisation correspond à un article, dans une édition linguistique, qui intègre une image. Seuls les projets d’articles sont comptés et classés ; les usages sur l’Incubateur et sur Méta-Wiki, Outreach et similaires sont listés séparément plus bas. Pages de l’espace principal uniquement, additionnées sur toutes les années.",
+  "Top viewed images": "Images les plus vues",
+  "The highest-viewed images across every year on record, re-ranked from each year's own top 20. Views for 2014 and 2015 are counted from 1 July 2015, when Wikimedia's per-page statistics begin, so those years are under-counted.": "Les images les plus vues toutes années confondues, reclassées à partir du top 20 de chaque année. Les vues de 2014 et 2015 sont comptées à partir du 1er juillet 2015, début des statistiques par page de Wikimedia ; ces années sont donc sous-estimées.",
+  "Most Seen": "Les plus vues",
+  "Most Useful": "Les plus utiles",
+  "Ranked by human visits to the file's own Commons page (bots excluded). Traffic of the articles that use the image is not counted.": "Classées selon les visites humaines de la page Commons du fichier (robots exclus). Le trafic des articles qui utilisent l’image n’est pas compté.",
+  "Only images used in an article on another Wikimedia project are in the running, ranked by human visits to their Commons file page.": "Seules les images utilisées dans un article d’un autre projet Wikimedia sont retenues, classées selon les visites humaines de leur page de fichier Commons.",
+  "file-page views": "vues de la page du fichier",
+  " file-page views": " vues de la page du fichier",
+  "Not used on other projects": "Non utilisée sur d’autres projets",
+  "International winners": "Lauréats internationaux",
+  "are the images chosen by the international jury.": "sont les images choisies par le jury international.",
+  "National prizes": "Prix nationaux",
+  "are the Community National Prizes, awarded country by country. A photo can appear in both. Usage links are grouped by project and language edition and open the page that uses the image; pages on Meta-Wiki, Outreach and similar project spaces are listed separately and are not counted.": "sont les prix nationaux de la communauté, décernés pays par pays. Une photo peut figurer dans les deux. Les liens d’utilisation sont regroupés par projet et par édition linguistique et ouvrent la page qui utilise l’image ; les pages de Méta-Wiki, Outreach et espaces de projet similaires sont listées séparément et ne sont pas comptées.",
+  "Photo from:": "Photo de :",
+  "Year:": "Année :",
+  "License:": "Licence :",
+  "Prize:": "Prix :",
+  "Used on:": "Utilisée sur :",
+  "Also on Incubator, Meta, Outreach and similar": "Aussi sur Incubateur, Méta, Outreach et similaires",
+  "(not counted)": "(non compté)",
+  "unknown": "inconnu",
+  "Unknown": "Inconnue",
+  "Not yet used in an article on another Wikimedia project": "Pas encore utilisée dans un article d’un autre projet Wikimedia",
+  "Unique contributors, all years": "Contributeurs uniques, toutes années",
+  "Contributors, latest contest": "Contributeurs, dernier concours",
+  "Took part in 2+ contests": "Ont participé à 2 concours ou plus",
+  "Contributors per contest": "Contributeurs par concours",
+  "Who is taking part": "Qui participe",
+  "newcomers and loyalty": "nouveaux venus et fidélité",
+  "Percentages": "Pourcentages",
+  "Numbers": "Nombres",
+  "First-time": "Première participation",
+  "Returning (2nd–4th contest)": "Reviennent (2e–4e concours)",
+  "Loyal (5th contest or more)": "Fidèles (5e concours ou plus)",
+  "Newcomers by contest": "Nouveaux venus par concours",
+  "Every contributor falls in exactly one group.": "Chaque contributeur appartient à un seul groupe.",
+  "New Wikimedians": "Nouveaux Wikimédiens",
+  "opened their account between one month before the contest started and the day it ended.": "ont ouvert leur compte entre un mois avant le début du concours et sa fin.",
+  "Established editors": "Contributeurs établis",
+  "had an older account but had not taken part in an earlier contest on record.": "avaient un compte plus ancien mais n’avaient participé à aucun concours antérieur enregistré.",
+  "Returning": "Reviennent",
+  "contributors took part in at least one earlier contest.": "contributeurs ont participé à au moins un concours antérieur.",
+  "contributors": "contributeurs",
+  "Established editors, first contest": "Contributeurs établis, premier concours",
+  "Returning contributors": "Contributeurs récurrents",
+  "Participating countries": "Pays participants",
+  "Contributors": "Contributeurs",
+  "New contributors": "Nouveaux contributeurs",
+  "Account opened ~1mo before/during campaign": "Compte ouvert ~1 mois avant/pendant la campagne",
+  "Contributors by country": "Contributeurs par pays",
+  "Contest winners": "Lauréats du concours",
+  "Every country with at least one submission, ranked by a deduplicated file count under its category branch.": "Tous les pays ayant au moins une contribution, classés selon le nombre de fichiers dédupliqués dans leur branche de catégories.",
+  "Note:": "Remarque :",
+  "Wikimedia's per-page view statistics start on 1 July 2015, so views for this contest are counted from that date only and are lower than the real total.": "Les statistiques de vues par page de Wikimedia débutent le 1er juillet 2015 ; les vues de ce concours ne sont donc comptées qu’à partir de cette date et sont inférieures au total réel.",
+  "Who uploaded, and how evenly. Click a country to see its uploaders.": "Qui a téléversé, et avec quelle régularité. Cliquez sur un pays pour voir ses contributeurs.",
+  "Newcomers": "Nouveaux venus",
+  "Median / person": "Médiane / personne",
+  ": the typical uploader's number of files.": " : le nombre de fichiers d’un contributeur type.",
+  "Top person": "Premier contributeur",
+  ": share of the country's files from its single biggest uploader.": " : part des fichiers du pays versés par son plus gros contributeur.",
+  "Gini": "Gini",
+  ": 0 means everyone uploaded the same amount; close to 1 means a few people uploaded almost everything. A person who uploaded for several countries appears in each.": " : 0 signifie que tout le monde a versé autant ; proche de 1, quelques personnes ont versé presque tout. Une personne ayant contribué pour plusieurs pays apparaît dans chacun.",
+  "Country": "Pays",
+  "Uploaders": "Contributeurs",
+  "Uploads": "Fichiers versés",
+  "All countries": "Tous les pays",
+  "Uploader": "Contributeur",
+  "Account opened": "Compte ouvert",
+  "NEWCOMER": "NOUVEAU",
+  "No national prizes listed here yet.": "Aucun prix national n’est encore listé ici.",
+  "No images match this filter.": "Aucune image ne correspond à ce filtre.",
+  "Nothing recorded.": "Rien d’enregistré.",
+  "No winners recorded yet.": "Aucun lauréat enregistré pour l’instant.",
+  "No snapshots committed yet.": "Aucun relevé n’a encore été publié.",
+  "Preparing…": "Préparation…",
+  "Could not create image": "Création de l’image impossible",
+  "Rebuild data/trends.json with the latest build_trends.py to see this chart.": "Reconstruisez data/trends.json avec la dernière version de build_trends.py pour voir ce graphique.",
+  "Unique files used": "Fichiers uniques utilisés",
+  "View as table": "Afficher le tableau",
+  "View as chart": "Afficher le graphique",
+  "Switch to dark mode": "Passer en mode sombre",
+  "Switch to light mode": "Passer en mode clair",
+  "Switch language": "Changer de langue",
+  "Year": "Année",
+  "Change": "Variation",
+  "Total": "Total",
+  "submissions": "contributions",
+  "vs": "par rapport à",
+  "Only two of the three winning pictures are listed: the source winners page gives no file name for the second-place picture (“Main Taxi park, central Uganda”).": "Seules deux des trois images primées sont listées : la page source des lauréats ne donne aucun nom de fichier pour l’image classée deuxième (« Main Taxi park, central Uganda »).",
+  "Mainspace pages only, summed across every year.": "Pages de l’espace principal uniquement, additionnées sur toutes les années.",
+  "Ivory Coast": "Côte d’Ivoire", "South Africa": "Afrique du Sud", "Egypt": "Égypte", "Tunisia": "Tunisie", "Morocco": "Maroc",
+  "Algeria": "Algérie", "Ethiopia": "Éthiopie", "Tanzania": "Tanzanie", "Cameroon": "Cameroun", "Senegal": "Sénégal",
+  "the Democratic Republic of the Congo": "la République démocratique du Congo", "the Central African Republic": "la République centrafricaine",
+  "the Republic of the Congo": "la République du Congo", "the Comoros": "les Comores", "the Gambia": "la Gambie", "Gambia": "Gambie",
+  "an unknown country": "un pays inconnu", "Mozambique": "Mozambique", "Madagascar": "Madagascar", "Sudan": "Soudan", "South Sudan": "Soudan du Sud",
+  "Zimbabwe": "Zimbabwe", "Namibia": "Namibie", "Gabon": "Gabon", "Liberia": "Libéria", "Guinea": "Guinée", "Guinea-Bissau": "Guinée-Bissau",
+  "Angola": "Angola", "Sierra Leone": "Sierra Leone", "Somalia": "Somalie", "Botswana": "Botswana", "Burundi": "Burundi", "Libya": "Libye",
+  "Eswatini": "Eswatini", "Djibouti": "Djibouti", "Mauritania": "Mauritanie", "Chad": "Tchad", "Cape Verde": "Cap-Vert", "Eritrea": "Érythrée",
+  "Mauritius": "Maurice", "Ghana": "Ghana", "Uganda": "Ouganda", "Nigeria": "Nigéria", "Niger": "Niger", "Kenya": "Kenya", "Malawi": "Malawi",
+  "Zambia": "Zambie", "Rwanda": "Rwanda", "Benin": "Bénin", "Mali": "Mali", "Togo": "Togo", "Burkina Faso": "Burkina Faso", "France": "France",
+  "Réunion": "La Réunion", "Equatorial Guinea": "Guinée équatoriale", "Lesotho": "Lesotho", "Seychelles": "Seychelles", "São Tomé and Príncipe": "Sao Tomé-et-Principe",
+  "Western Sahara": "Sahara occidental"
+};
+var FR_RULES = [
+  [/^([\d,  .]+) article uses · all years combined$/, "$1 utilisations dans des articles · toutes années confondues"],
+  [/^([\d,  .]+) uses$/, "$1 utilisations"],
+  [/^Used on ([\d,  .]+) page\(s\) on WMF projects$/, "Utilisée sur $1 page(s) des projets Wikimedia"],
+  [/^([\d,  .]+) winning pictures( · JPG only)?$/, function (m, n, j) { return n + " images primées" + (j ? " · JPG uniquement" : ""); }],
+  [/^International winners \((\d+)\)$/, "Lauréats internationaux ($1)"],
+  [/^National prizes \((\d+)\)$/, "Prix nationaux ($1)"],
+  [/^([\d,  .]+) pages · ([\d,  .]+) projects · ([\d,  .]+) languages$/, "$1 pages · $2 projets · $3 langues"],
+  [/^\+ ([\d,  .]+) more$/, "+ $1 de plus"],
+  [/^First-time overall: (.+)$/, "Première participation, global : $1"],
+  [/^([\d,  .]+) in flat root category$/, "$1 dans la catégorie racine à plat"],
+  [/^File-page views \(approx\.\)( · from Jul (\d+))?$/, function (m, a, y) { return "Vues des pages de fichiers (approx.)" + (a ? " · depuis juil. " + y : ""); }],
+  [/^([\d,  .]+) countries$/, "$1 pays"],
+  [/^([\d,  .]+) unique files used in articles \((.+)% of submissions\) · ([\d,  .]+) article uses$/, "$1 fichiers uniques utilisés dans des articles ($2 % des contributions) · $3 utilisations dans des articles"],
+  [/^([\d,  .]+) unique files used on any wiki \((.+)% of submissions\)(.*)$/, "$1 fichiers uniques utilisés sur un wiki quelconque ($2 % des contributions)$3"],
+  [/^: accounts opened from one month before the contest start to its end( \((.+)\))?\.$/, function (m, a, r) { return " : comptes ouverts entre un mois avant le début du concours et sa fin" + (a ? " (" + r.replace(" to ", " au ") + ")" : "") + "."; }],
+  [/^No snapshot for (\d+) yet\.$/, "Aucun relevé pour $1 pour l’instant."],
+  [/^(.+) · (\d{4})$/, function (m, c, y) { return (FR[c] || c) + " · " + y; }],
+  [/^(\d[\d,. ]*) (contributors)$/, "$1 contributeurs"]
+];
+function trString(s) {
+  if (window.LANG !== "fr" || !s) return s;
+  var t = s.trim(); if (!t) return s;
+  if (/\d\.\d+%/.test(t) && !/[A-Za-z]{4}/.test(t)) return s.replace(/(\d+)\.(\d+)%/g, "$1,$2\u00a0%");
+  var lead = s.slice(0, s.indexOf(t)), trail = s.slice(s.indexOf(t) + t.length);
+  if (Object.prototype.hasOwnProperty.call(FR, s)) return FR[s];
+  if (Object.prototype.hasOwnProperty.call(FR, t)) return lead + FR[t] + trail;
+  for (var i = 0; i < FR_RULES.length; i++) { var r = FR_RULES[i]; if (r[0].test(t)) return lead + t.replace(r[0], r[1]) + trail; }
+  return s;
+}
+var T = trString;
+var num = function (x) { return window.LANG === "fr" ? String(x).replace(".", ",") : String(x); };
+function translateTree(root) {
+  if (window.LANG !== "fr") return;
+  var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
+  while ((n = w.nextNode())) { var p = n.parentElement; if (p && !/^(SCRIPT|STYLE)$/.test(p.tagName)) list.push(n); }
+  list.forEach(function (n) { var v = trString(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; });
+  var els = root.nodeType === 1 ? [root].concat([].slice.call(root.querySelectorAll("[title],[alt],[aria-label]"))) : [];
+  els.forEach(function (e) { ["title", "alt", "aria-label"].forEach(function (a) { var v = e.getAttribute && e.getAttribute(a); if (v) { var t = trString(v); if (t !== v) e.setAttribute(a, t); } }); });
+}
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.LANG === "fr") {
+    translateTree(document.body);
+    new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) translateTree(n); else if (n.nodeType === 3) { var v = trString(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; } }); }); }).observe(document.body, { childList: true, subtree: true });
+    document.title = FR["Wiki Loves Africa Impact Dashboard"];
+  }
+  /* toolbar */
+  var tb = document.getElementById("theme-btn"), lb = document.getElementById("lang-btn");
+  function isDark() { var t = document.documentElement.dataset.theme; return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
+  function syncTheme() { if (!tb) return; var d = isDark(); tb.setAttribute("aria-pressed", d ? "true" : "false"); tb.setAttribute("aria-label", T(d ? "Switch to light mode" : "Switch to dark mode")); tb.title = tb.getAttribute("aria-label"); tb.textContent = d ? "☀" : "☾"; }
+  if (tb) { tb.onclick = function () { var n = isDark() ? "light" : "dark"; document.documentElement.dataset.theme = n; try { localStorage.setItem("wla-theme", n); } catch (e) {} syncTheme(); }; syncTheme(); }
+  if (lb) { lb.textContent = window.LANG === "fr" ? "EN" : "FR"; lb.setAttribute("aria-label", T("Switch language") + (window.LANG === "fr" ? " (English)" : " (Français)")); lb.title = lb.getAttribute("aria-label");
+    lb.onclick = function () { try { localStorage.setItem("wla-lang", window.LANG === "fr" ? "en" : "fr"); } catch (e) {} var u = new URL(location.href); u.searchParams.delete("lang"); location.href = u.toString(); }; }
+  /* tooltips: any element with data-tip="Title|line|line" */
+  var tip = document.createElement("div"); tip.id = "tip"; tip.setAttribute("role", "tooltip"); tip.hidden = true; document.body.appendChild(tip);
+  function show(el, x, y) {
+    var parts = (el.getAttribute("data-tip") || "").split("|");
+    tip.innerHTML = "<b></b>" + parts.slice(1).map(function () { return "<span></span>"; }).join("");
+    tip.children[0].textContent = parts[0]; for (var i = 1; i < parts.length; i++) tip.children[i].textContent = parts[i];
+    tip.hidden = false; var r = tip.getBoundingClientRect();
+    var left = Math.min(Math.max(8, x - r.width / 2), innerWidth - r.width - 8), top = y - r.height - 14; if (top < 8) top = y + 18;
+    tip.style.left = left + "px"; tip.style.top = top + "px";
+  }
+  document.addEventListener("mousemove", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el) show(el, e.clientX, e.clientY); else tip.hidden = true; });
+  document.addEventListener("focusin", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el) { var b = el.getBoundingClientRect(); show(el, b.left + b.width / 2, b.top + Math.min(b.height / 2, 60)); } });
+  document.addEventListener("focusout", function () { tip.hidden = true; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") tip.hidden = true; });
+  window.addEventListener("scroll", function () { tip.hidden = true; }, { passive: true });
+  /* chart / table toggle */
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".viz-toggle"); if (!b) return;
+    var v = b.closest(".viz"), key = v.getAttribute("data-viz"), c = v.querySelector(".viz-chart"), t = v.querySelector(".viz-table");
+    var showTable = t.hidden; t.hidden = !showTable; c.hidden = showTable;
+    if (showTable) window.tableViews.add(key); else window.tableViews.delete(key);
+    b.setAttribute("aria-pressed", showTable ? "true" : "false"); b.textContent = T(showTable ? "View as chart" : "View as table");
+  });
+});
+window.tableViews = new Set();
+</script>
+<script>
+const fmt = n => (n || 0).toLocaleString(window.LANG === "fr" ? "fr-FR" : "en-US");
 const setText = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
 
 const WIKI_SPECIAL_NAMES = {
@@ -481,8 +779,15 @@ function topViewedToggleHtml(handlerName) {
     <p class="view-toggle-hint">${hint}</p>`;
 }
 
-function buildLineChart(years, values, color, height) {
+function vizWrap(key, chart, table) {
+  const on = window.tableViews.has(key);
+  return `<div class="viz" data-viz="${esc(key)}"><div class="viz-bar"><button type="button" class="viz-toggle" aria-pressed="${on}">${T(on ? "View as chart" : "View as table")}</button></div>
+    <div class="viz-chart"${on ? " hidden" : ""}>${chart}</div><div class="viz-table"${on ? "" : " hidden"}>${table}</div></div>`;
+}
+
+function buildLineChart(years, values, color, height, unit) {
   height = height || 130;
+  unit = unit || "submissions";
   const w = 640, h = height, padX = 34, padY = 26;
   const max = Math.max(...values, 1);
   const min = Math.min(...values, 0);
@@ -494,13 +799,27 @@ function buildLineChart(years, values, color, height) {
     return [x, y];
   });
   const path = points.map((p, i) => (i === 0 ? "M" : "L") + p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+  const colw = years.length > 1 ? stepX : w;
+  const sign = d => (d >= 0 ? "+" : "\u2212");
+  const deltaOf = i => {
+    if (!i || !values[i - 1]) return null;
+    const d = values[i] - values[i - 1], pc = Math.abs(d / values[i - 1] * 100);
+    return `${sign(d)}${fmt(Math.abs(d))} (${sign(d)}${num(pc.toFixed(1))}%) ${T("vs")} ${years[i - 1]}`;
+  };
   let dots = "";
   points.forEach((p, i) => {
-    dots += `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${color}" stroke="#fff" stroke-width="2" />`;
-    dots += `<text x="${p[0]}" y="${h - 6}" font-family="Inter, sans-serif" font-size="11" fill="#5f6c78" text-anchor="middle">${years[i]}</text>`;
-    dots += `<text x="${p[0]}" y="${p[1] - 10}" font-family="Inter, sans-serif" font-size="12" fill="#12202b" font-weight="600" text-anchor="middle">${fmt(values[i])}</text>`;
+    const dl = deltaOf(i);
+    const tip = `${years[i]}|${fmt(values[i])} ${T(unit)}` + (dl ? `|${dl}` : "");
+    dots += `<g class="pt"><line class="xh" x1="${p[0]}" x2="${p[0]}" y1="${padY - 8}" y2="${h - padY + 2}"/>`
+      + `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" style="fill:${color}" stroke-width="2" class="ring"/>`
+      + `<text x="${p[0]}" y="${h - 6}" font-family="Inter, sans-serif" font-size="11" class="t-mute" text-anchor="middle">${years[i]}</text>`
+      + `<text x="${p[0]}" y="${p[1] - 10}" font-family="Inter, sans-serif" font-size="12" class="t-ink" font-weight="600" text-anchor="middle">${fmt(values[i])}</text>`
+      + `<rect class="hit" tabindex="0" role="img" aria-label="${esc(tip.replace(/\|/g, ", "))}" data-tip="${esc(tip)}" x="${(p[0] - colw / 2).toFixed(1)}" y="0" width="${colw.toFixed(1)}" height="${h}" fill="transparent"/></g>`;
   });
-  return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:280px; display:block;"><line x1="${padX}" x2="${w - padX}" y1="${h - padY + 2}" y2="${h - padY + 2}" stroke="#e1e6ea" /><path d="${path}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />${dots}</svg>`;
+  const svg = `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:280px; display:block;"><line class="grid-ln" x1="${padX}" x2="${w - padX}" y1="${h - padY + 2}" y2="${h - padY + 2}"/><path d="${path}" fill="none" style="stroke:${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />${dots}</svg>`;
+  const rows = years.map((yr, i) => `<tr><td>${yr}</td><td>${fmt(values[i])}</td><td>${deltaOf(i) || "\u2013"}</td></tr>`).join("");
+  const table = `<table><thead><tr><th>Year</th><th>${esc(unit.charAt(0).toUpperCase() + unit.slice(1))}</th><th>Change</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return vizWrap(unit, svg, table);
 }
 
 function renderOverview() {
@@ -517,8 +836,8 @@ function renderOverview() {
   document.getElementById("hero-stats-slot").innerHTML = heroHtml;
 
   const yearLabels = years.map(y => y.year);
-  const submissionsChart = buildLineChart(yearLabels, years.map(y => y.total_submissions), "#045f56");
-  const contributorsChart = buildLineChart(yearLabels, years.map(y => y.contributors_count), "#0a8f82");
+  const submissionsChart = buildLineChart(yearLabels, years.map(y => y.total_submissions), "var(--ser1)", 130, "submissions");
+  const contributorsChart = buildLineChart(yearLabels, years.map(y => y.contributors_count), "var(--ser2)", 130, "contributors");
 
   let retentionHtml = "";
   const retention = trends.contributor_retention || [];
@@ -722,7 +1041,7 @@ document.addEventListener("click", async ev => {
     const name = btn.getAttribute("data-dl") || "chart";
     const yr = (typeof activeYearTab !== "undefined" && /^\d{4}$/.test(String(activeYearTab))) ? String(activeYearTab) : "all-years";
     const canvas = await h2c(sec, {
-      backgroundColor: "#ffffff", scale: 2, useCORS: true, logging: false,
+      backgroundColor: getComputedStyle(document.documentElement).getPropertyValue("--surface").trim() || "#ffffff", scale: 2, useCORS: true, logging: false,
       ignoreElements: el => el.classList && (el.classList.contains("dl-btn") || el.classList.contains("view-toggle") || el.classList.contains("subnav")),
       onclone: (doc, root) => {
         // html2canvas cannot draw a gradient on an element with no width/height (e.g. a 0% bar): drop those backgrounds
@@ -737,8 +1056,18 @@ document.addEventListener("click", async ev => {
         root.querySelectorAll("details").forEach(d => {
           if (!d.open) Array.from(d.children).forEach(c => { if (c.tagName !== "SUMMARY") c.remove(); });
         });
+        // SVG is rasterised without the page stylesheet: bake the theme colours into each element
+        root.querySelectorAll("svg *").forEach(el => {
+          try {
+            const cs = gcs(el);
+            el.setAttribute("fill", cs.fill); el.setAttribute("stroke", cs.stroke);
+            if (cs.opacity !== "1") el.setAttribute("opacity", cs.opacity);
+          } catch (e) {}
+        });
+        root.querySelectorAll(".viz-bar").forEach(el => el.remove());
+        const inkSoft = gcs(root).color;
         const f = doc.createElement("div");
-        f.style.cssText = "margin-top:14px;padding-top:8px;border-top:1px solid rgba(0,0,0,.16);font:11px Inter,sans-serif;color:#5f6c78;";
+        f.style.cssText = "margin-top:14px;padding-top:8px;border-top:1px solid rgba(128,128,128,.35);font:11px Inter,sans-serif;color:" + inkSoft + ";";
         f.textContent = "Wiki Loves Africa Impact Dashboard \u00b7 Wiki In Africa \u00b7 data: Wikimedia Commons";
         root.appendChild(f);
       },
@@ -831,28 +1160,34 @@ function buildStackedChart(rows, mode) {
   const step = (w - padL * 2) / rows.length;
   const bw = Math.min(48, step * 0.66);
   const max = pct ? 100 : Math.max(...rows.map(r => r.first_time + r.returning + r.loyal), 1);
-  const cols = ["#ffda27", "#08ad9d", "#045f56"];
   let out = "";
+  const names = ["First-time", "Returning (2nd–4th contest)", "Loyal (5th contest or more)"];
   rows.forEach((r, i) => {
     const x = padL + i * step + (step - bw) / 2;
     const total = r.first_time + r.returning + r.loyal;
     let y = h - padB;
-    [["First-time", r.first_time], ["Returning (2nd–4th contest)", r.returning], ["Loyal (5th contest or more)", r.loyal]].forEach(([label, v], c) => {
+    [r.first_time, r.returning, r.loyal].forEach((v, c) => {
       const share = total ? v / total * 100 : 0;
       const bh = ((pct ? share : v) / max) * (h - padB - padT);
       y -= bh;
       if (v > 0) {
-        const shown = pct ? (share < 10 ? Math.round(share * 10) / 10 : Math.round(share)) + "%" : fmt(v);
-        out += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${cols[c]}"><title>${r.year} · ${label}: ${fmt(v)} of ${fmt(total)} contributors (${Math.round(share * 10) / 10}%)</title></rect>`;
-        const txtCol = c === 2 ? "#fff" : "#000";
-        if (bh >= 16) out += `<text x="${x + bw / 2}" y="${y + bh / 2 + 4}" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="${txtCol}" text-anchor="middle">${shown}</text>`;
-        else out += `<text x="${x + bw + 5}" y="${y + bh / 2 + 4}" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#12202b">${shown}</text>`;
+        const shown = pct ? num(share < 10 ? Math.round(share * 10) / 10 : Math.round(share)) + "%" : fmt(v);
+        const tip = `${r.year} \u00b7 ${T(names[c])}|${fmt(v)} ${T("of")} ${fmt(total)} ${T("contributors")} (${num(Math.round(share * 10) / 10)}%)`;
+        const gap = bh > 4 ? 1 : 0;
+        out += `<rect class="seg${c + 1}" tabindex="0" role="img" aria-label="${esc(tip.replace("|", ": "))}" data-tip="${esc(tip)}" x="${x}" y="${y + gap}" width="${bw}" height="${Math.max(bh - gap * 2, 0)}" rx="2"></rect>`;
+        if (bh >= 16) out += `<text x="${x + bw / 2}" y="${y + bh / 2 + 4}" font-family="Inter, sans-serif" font-size="11" font-weight="600" class="t-on${c + 1}" text-anchor="middle" pointer-events="none">${shown}</text>`;
+        else out += `<text x="${x + bw + 5}" y="${y + bh / 2 + 4}" font-family="Inter, sans-serif" font-size="11" font-weight="600" class="t-ink">${shown}</text>`;
       }
     });
-    out += `<text x="${x + bw / 2}" y="${y - 6}" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#12202b" text-anchor="middle">${pct ? fmt(total) : fmt(total)}</text>`;
-    out += `<text x="${x + bw / 2}" y="${h - 10}" font-family="Inter, sans-serif" font-size="11" fill="#5f6c78" text-anchor="middle">${r.year}</text>`;
+    out += `<text x="${x + bw / 2}" y="${y - 6}" font-family="Inter, sans-serif" font-size="12" font-weight="600" class="t-ink" text-anchor="middle">${fmt(total)}</text>`;
+    out += `<text x="${x + bw / 2}" y="${h - 10}" font-family="Inter, sans-serif" font-size="11" class="t-mute" text-anchor="middle">${r.year}</text>`;
   });
-  return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:340px; display:block;">${out}</svg>`;
+  const svg = `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" style="max-height:340px; display:block;">${out}</svg>`;
+  const pc = (v, t) => t ? num((Math.round(v / t * 1000) / 10).toFixed(1)) + "%" : "\u2013";
+  const body = rows.map(r => { const t = r.first_time + r.returning + r.loyal;
+    return `<tr><td>${r.year}</td><td>${fmt(r.first_time)} (${pc(r.first_time, t)})</td><td>${fmt(r.returning)} (${pc(r.returning, t)})</td><td>${fmt(r.loyal)} (${pc(r.loyal, t)})</td><td>${fmt(t)}</td></tr>`; }).join("");
+  const table = `<table><thead><tr><th>Year</th><th>First-time</th><th>Returning (2nd–4th contest)</th><th>Loyal (5th contest or more)</th><th>Total</th></tr></thead><tbody>${body}</tbody></table>`;
+  return vizWrap("retention", svg, table);
 }
 
 function renderContribOverview() {
@@ -866,8 +1201,8 @@ function renderContribOverview() {
     <div><div class="stat-num">${r2 ? r2.percentage + "%" : "–"}</div><div class="stat-label">Took part in 2+ contests</div></div>
   </div>`;
 
-  const contributorsChart = buildLineChart(years.map(y => y.year), years.map(y => y.contributors_count), "#0a8f82");
-  const legend = [["#ffda27", "First-time"], ["#08ad9d", "Returning (2nd–4th contest)"], ["#045f56", "Loyal (5th contest or more)"]]
+  const contributorsChart = buildLineChart(years.map(y => y.year), years.map(y => y.contributors_count), "var(--ser2)", 130, "contributors");
+  const legend = [["var(--c1)", "First-time"], ["var(--c2)", "Returning (2nd–4th contest)"], ["var(--c3)", "Loyal (5th contest or more)"]]
     .map(([c, t]) => `<span style="display:inline-flex; align-items:center; gap:6px; margin-right:16px; font-size:12.5px;"><span style="width:12px; height:12px; background:${c}; border-radius:2px; display:inline-block;"></span>${t}</span>`).join("");
   const stacked = rows.length
     ? buildStackedChart(rows, retentionMode)
@@ -884,10 +1219,10 @@ function renderContribOverview() {
     return `<div class="gap-item" style="min-width:210px; flex:1 1 210px;">
       <div class="gy">${y.year}</div>
       <div class="gv">${fmt(tot)} <span style="font-size:12px; font-weight:400;">contributors</span></div>
-      <div style="display:flex; height:8px; border-radius:4px; overflow:hidden; margin:8px 0; background:rgba(0,0,0,.08);">${seg(fresh, "#ffda27")}${seg(est, "#08ad9d")}${seg(ret, "#045f56")}</div>
-      <div class="gd" style="color:#000;"><span style="color:#b8960a;">&#9632;</span> New Wikimedians <b>${p1(fresh, tot)}</b> (${fmt(fresh)})</div>
-      <div class="gd" style="color:#000;"><span style="color:#08ad9d;">&#9632;</span> Established editors, first contest <b>${p1(est, tot)}</b> (${fmt(est)})</div>
-      <div class="gd" style="color:#000;"><span style="color:#045f56;">&#9632;</span> Returning contributors <b>${p1(ret, tot)}</b> (${fmt(ret)})</div>
+      <div style="display:flex; height:8px; border-radius:4px; overflow:hidden; margin:8px 0; background:var(--surface-2);">${seg(fresh, "var(--c1)")}${seg(est, "var(--c2)")}${seg(ret, "var(--c3)")}</div>
+      <div class="gd"><span style="color:var(--c1);">&#9632;</span> New Wikimedians <b>${p1(fresh, tot)}</b> (${fmt(fresh)})</div>
+      <div class="gd"><span style="color:var(--c2);">&#9632;</span> Established editors, first contest <b>${p1(est, tot)}</b> (${fmt(est)})</div>
+      <div class="gd"><span style="color:var(--c3);">&#9632;</span> Returning contributors <b>${p1(ret, tot)}</b> (${fmt(ret)})</div>
       <div class="gd" style="opacity:.65; margin-top:4px;">First-time overall: ${p1(firstT, tot)}</div>
     </div>`;
   }).join("");
