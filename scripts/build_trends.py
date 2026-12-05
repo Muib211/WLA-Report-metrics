@@ -119,7 +119,17 @@ def main():
                 returning += 1
             else:
                 loyal += 1
-        retention_by_year.append({"year": snap["year"], "first_time": first_time, "returning": returning, "loyal": loyal})
+        by_n = {}
+        for c in contributors_this_year:
+            n = years_active.get(c, 0) + 1
+            by_n[n] = by_n.get(n, 0) + 1
+        band = lambda lo, hi: sum(v for k, v in by_n.items() if lo <= k <= hi)
+        retention_by_year.append({
+            "year": snap["year"], "first_time": first_time, "returning": returning, "loyal": loyal,
+            # finer split: which contest this is for each person (counting this one)
+            "bands": {"1": band(1, 1), "2": band(2, 2), "3-4": band(3, 4), "5-7": band(5, 7), "8+": band(8, 10 ** 6)},
+            "most_contests": max(by_n) if by_n else 0,
+        })
 
         for c in contributors_this_year:
             years_active[c] = years_active.get(c, 0) + 1
@@ -163,6 +173,11 @@ def main():
             "percentage": round(count_at_least_k / total_contributors * 100, 1) if total_contributors else 0,
         })
 
+    # How many contests each person has taken part in (every snapshot so far).
+    participation_distribution = []
+    for k in range(1, (max(years_active.values()) if years_active else 0) + 1):
+        participation_distribution.append({"contests": k, "count": sum(1 for v in years_active.values() if v == k)})
+
     # Cumulative "top viewed" — merge every year's own top 20 (already the
     # highest-viewed files that year), tag each with its year, and re-rank
     # the combined pool. Built entirely from what each year's snapshot
@@ -201,6 +216,7 @@ def main():
         "grand_countries": grand_countries,
         "contributor_retention": retention,
         "retention_by_year": retention_by_year,
+        "participation_distribution": participation_distribution,
         "grand_top_viewed": grand_top_viewed,
         "grand_top_viewed_useful": grand_top_viewed_useful,
         "grand_winners": grand_winners,

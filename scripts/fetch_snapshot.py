@@ -243,6 +243,16 @@ async def resolve_configured_winners(client, cfg):
     return records, empty, skipped
 
 
+def clean_author(raw):
+    """Commons stores the author as a small HTML snippet; keep just the readable name."""
+    if not raw:
+        return ""
+    import html as _html
+    text = re.sub(r"<[^>]+>", " ", str(raw))
+    text = _html.unescape(re.sub(r"\s+", " ", text)).strip()
+    return re.sub(r"^(User:|Utilisateur:)\s*", "", text)[:120]
+
+
 def canonical_country_name(label: str) -> str:
     """Map any cleaned branch name to the real country it refers to, so
     variant branches for the same country always merge together."""
@@ -415,26 +425,38 @@ class CommonsClient:
             merged.update(r)
         return merged
 
-    async def license_bulk(self, titles: list) -> dict:
-        """Each file's license, straight from Commons' own metadata."""
+    async def metadata_bulk(self, titles: list) -> dict:
+        """Each file's licence and author (Commons' "Artist" field), straight from Commons' own metadata.
+
+        Returns {title: {"license": str, "author": str}}; missing values are left out."""
         async def fetch_batch(batch):
             data = await self.get_json({
                 "action": "query", "prop": "imageinfo", "iiprop": "extmetadata",
-                "iiextmetadatafilter": "LicenseShortName", "titles": "|".join(batch),
+                "iiextmetadatafilter": "LicenseShortName|Artist", "titles": "|".join(batch),
             })
             out = {}
             for page in data.get("query", {}).get("pages", {}).values():
                 info = page.get("imageinfo") or [{}]
-                if info:
-                    meta = (info[0].get("extmetadata") or {}).get("LicenseShortName", {})
-                    if meta.get("value"):
-                        out[page["title"]] = meta["value"]
+                meta = (info[0].get("extmetadata") or {}) if info else {}
+                rec = {}
+                if (meta.get("LicenseShortName") or {}).get("value"):
+                    rec["license"] = meta["LicenseShortName"]["value"]
+                author = clean_author((meta.get("Artist") or {}).get("value"))
+                if author:
+                    rec["author"] = author
+                if rec:
+                    out[page["title"]] = rec
             return out
         batches = [titles[i:i + 50] for i in range(0, len(titles), 50)]
         merged = {}
         for r in await asyncio.gather(*[fetch_batch(b) for b in batches]):
             merged.update(r)
         return merged
+
+    async def license_bulk(self, titles: list) -> dict:
+        """Each file's license (kept for older callers)."""
+        meta = await self.metadata_bulk(titles)
+        return {t: m["license"] for t, m in meta.items() if m.get("license")}
 
     async def thumbnails_bulk(self, titles: list, width: int = 400) -> dict:
         results = {}
@@ -779,7 +801,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             w_uploaders = await client.uploaders_bulk(winner_titles)
             w_usage = await client.globalusage_detailed_bulk(winner_titles)
             w_thumbs = await client.thumbnails_bulk(winner_titles, width=500)
-            w_licenses = await client.license_bulk(winner_titles)
+            w_meta = await client.metadata_bulk(winner_titles)
             for r in winner_records:
                 t = r["title"]
                 usage_entries = w_usage.get(t, [])
@@ -792,7 +814,8 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
                     "uploader": (w_uploaders.get(t) or {}).get("user"),
                     "country": file_to_country.get(t),
                     "year": year,
-                    "license": w_licenses.get(t, "Unknown"),
+                    "license": (w_meta.get(t) or {}).get("license", "Unknown"),
+                    "author": (w_meta.get(t) or {}).get("author") or (w_uploaders.get(t) or {}).get("user"),
                     "thumb": w_thumbs.get(t, ""),
                     "usage": usage_entries,
                     "core_usage_count": len(core_usage),
@@ -873,10 +896,14 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 
         thumb_titles = list({r["title"] for r in top_ranked} | {r["title"] for r in top_useful})
         thumbs = await client.thumbnails_bulk(thumb_titles)
-        for r in top_ranked:
+        top_meta = await client.metadata_bulk(thumb_titles)
+        for r in top_ranked + top_useful:
             r["thumb"] = thumbs.get(r["title"], "")
-        for r in top_useful:
-            r["thumb"] = thumbs.get(r["title"], "")
+            m = top_meta.get(r["title"]) or {}
+            if m.get("author"):
+                r["author"] = m["author"]
+            if m.get("license"):
+                r["license"] = m["license"]
         sample_total_views = sum(r["total_views"] for r in deduped_results)
 
         snapshot = {

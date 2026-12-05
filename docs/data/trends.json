@@ -2776,13 +2776,39 @@
       "year": 2014,
       "first_time": 878,
       "returning": 0,
-      "loyal": 0
+      "loyal": 0,
+      "bands": {
+        "1": 878,
+        "2": 0,
+        "3-4": 0,
+        "5-7": 0,
+        "8+": 0
+      },
+      "most_contests": 1
     },
     {
       "year": 2015,
       "first_time": 686,
       "returning": 37,
-      "loyal": 0
+      "loyal": 0,
+      "bands": {
+        "1": 686,
+        "2": 37,
+        "3-4": 0,
+        "5-7": 0,
+        "8+": 0
+      },
+      "most_contests": 2
+    }
+  ],
+  "participation_distribution": [
+    {
+      "contests": 1,
+      "count": 1527
+    },
+    {
+      "contests": 2,
+      "count": 37
     }
   ],
   "grand_top_viewed": [
@@ -2794,6 +2820,8 @@
       "total_views": 18993,
       "used_on_count": 191,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dina Said",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2804,6 +2832,8 @@
       "total_views": 14527,
       "used_on_count": 284,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kisra_maker.jpeg/500px-Kisra_maker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mohamed Elfatih Hamadien",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2814,6 +2844,8 @@
       "total_views": 13011,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib M'henni",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2824,6 +2856,8 @@
       "total_views": 8576,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/How_to_make_%22Tella%22%2C_an_Ethiopian_drink.JPG/500px-How_to_make_%22Tella%22%2C_an_Ethiopian_drink.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Maheder",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2834,6 +2868,8 @@
       "total_views": 7789,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "KuraMyasoFarsh",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2844,6 +2880,8 @@
       "total_views": 7504,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lucinda jolly",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2854,6 +2892,8 @@
       "total_views": 6898,
       "used_on_count": 3,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG/500px-Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2864,6 +2904,8 @@
       "total_views": 6166,
       "used_on_count": 23,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/500px-Tajines_in_a_pottery_shop_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jafri Ali",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2874,6 +2916,8 @@
       "total_views": 5834,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%21%D9%8A%D8%A7_%D9%84%D9%87%D8%A7_%D9%85%D9%86_%D9%81%D8%A7%D9%83%D9%87%D8%A9.jpg/500px-%21%D9%8A%D8%A7_%D9%84%D9%87%D8%A7_%D9%85%D9%86_%D9%81%D8%A7%D9%83%D9%87%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Amr mowafy",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2884,6 +2928,8 @@
       "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zuraj studio",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2894,6 +2940,8 @@
       "total_views": 5536,
       "used_on_count": 12,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Djey.JPG/500px-Djey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lucas Takerkart",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2904,6 +2952,8 @@
       "total_views": 5028,
       "used_on_count": 8,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Old_woman_cleaning_olives.jpg/500px-Old_woman_cleaning_olives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mahdi azouzi",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2914,6 +2964,8 @@
       "total_views": 5016,
       "used_on_count": 14,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Traditional_Moroccan_shoes_called_%22babouches%22.JPG/500px-Traditional_Moroccan_shoes_called_%22babouches%22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pitchoon76",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2924,6 +2976,8 @@
       "total_views": 4763,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earthenware_bowl_and_a_pestle..jpg/500px-Earthenware_bowl_and_a_pestle..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Adjeiwaa.ella",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2934,6 +2988,8 @@
       "total_views": 4696,
       "used_on_count": 2,
       "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ngumbi%2C_fried_ants_from_Malawi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Malawimelody",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2944,6 +3000,8 @@
       "total_views": 4637,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Entula.jpg/500px-Entula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Bukulu Steven",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -2954,6 +3012,8 @@
       "total_views": 4284,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pays_Dogon_%2881%29.JPG/500px-Pays_Dogon_%2881%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "OBERSON",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2964,6 +3024,8 @@
       "total_views": 4267,
       "used_on_count": 4,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg/500px-Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Simionescu Victor",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2974,6 +3036,8 @@
       "total_views": 4184,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mrembo_wa_africa.jpg/500px-Mrembo_wa_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Khadija mwambungu",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -2984,6 +3048,8 @@
       "total_views": 4040,
       "used_on_count": 0,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg/500px-Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib M'henni",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     }
   ],
@@ -2996,6 +3062,8 @@
       "total_views": 18993,
       "used_on_count": 191,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dina Said",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3006,6 +3074,8 @@
       "total_views": 14527,
       "used_on_count": 284,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kisra_maker.jpeg/500px-Kisra_maker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mohamed Elfatih Hamadien",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3016,6 +3086,8 @@
       "total_views": 13011,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Habib M'henni",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3026,6 +3098,8 @@
       "total_views": 7789,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "KuraMyasoFarsh",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3036,6 +3110,8 @@
       "total_views": 7504,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lucinda jolly",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3046,6 +3122,8 @@
       "total_views": 6898,
       "used_on_count": 3,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG/500px-Selling_Banana_in_Abidjan_in_C%C3%B4te_d%27Ivoire_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hanay",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3056,6 +3134,8 @@
       "total_views": 6166,
       "used_on_count": 23,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/500px-Tajines_in_a_pottery_shop_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jafri Ali",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3066,6 +3146,8 @@
       "total_views": 5686,
       "used_on_count": 268,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zuraj studio",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3076,6 +3158,8 @@
       "total_views": 5536,
       "used_on_count": 12,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Djey.JPG/500px-Djey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Lucas Takerkart",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3086,6 +3170,8 @@
       "total_views": 5028,
       "used_on_count": 8,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Old_woman_cleaning_olives.jpg/500px-Old_woman_cleaning_olives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mahdi azouzi",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3096,6 +3182,8 @@
       "total_views": 5016,
       "used_on_count": 14,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Traditional_Moroccan_shoes_called_%22babouches%22.JPG/500px-Traditional_Moroccan_shoes_called_%22babouches%22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pitchoon76",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3106,6 +3194,8 @@
       "total_views": 4763,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earthenware_bowl_and_a_pestle..jpg/500px-Earthenware_bowl_and_a_pestle..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Adjeiwaa.ella",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3116,6 +3206,8 @@
       "total_views": 4696,
       "used_on_count": 2,
       "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ngumbi%2C_fried_ants_from_Malawi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Malawimelody",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3126,6 +3218,8 @@
       "total_views": 4284,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pays_Dogon_%2881%29.JPG/500px-Pays_Dogon_%2881%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "OBERSON",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3136,6 +3230,8 @@
       "total_views": 4267,
       "used_on_count": 4,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg/500px-Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Simionescu Victor",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3146,6 +3242,8 @@
       "total_views": 3361,
       "used_on_count": 3,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg/500px-Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Michaelphoya",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3156,6 +3254,8 @@
       "total_views": 3324,
       "used_on_count": 11,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Egyptian_Food.jpg/500px-Egyptian_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dina Said",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3166,6 +3266,8 @@
       "total_views": 3293,
       "used_on_count": 75,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     },
     {
@@ -3176,6 +3278,8 @@
       "total_views": 3191,
       "used_on_count": 6,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Benishangul_Gumuz_People_in_their_tradishional_dress_and_musical_instrument.JPG/500px-Benishangul_Gumuz_People_in_their_tradishional_dress_and_musical_instrument.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Yohannes Wondirad",
+      "license": "CC BY-SA 4.0",
       "year": 2015
     },
     {
@@ -3186,6 +3290,8 @@
       "total_views": 3164,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg/500px-%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "محمد علي اسحاق",
+      "license": "CC BY-SA 4.0",
       "year": 2014
     }
   ],
@@ -3502,7 +3608,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 13
+      "core_usage_count": 13,
+      "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it"
     },
     {
       "title": "File:Girls cleaning coffee.JPG",
@@ -3544,7 +3651,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 3
+      "core_usage_count": 3,
+      "author": "Natnael Tadele"
     },
     {
       "title": "File:Kisra maker.jpeg",
@@ -4694,7 +4802,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 36
+      "core_usage_count": 36,
+      "author": "Mohamed Elfatih Hamadien"
     },
     {
       "title": "File:Nutmeg ready.jpg",
@@ -4804,7 +4913,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 10
+      "core_usage_count": 10,
+      "author": "Terrence Coombes"
     },
     {
       "title": "File:Ak55-Busy afternoon.jpg",
@@ -5890,7 +6000,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 20
+      "core_usage_count": 20,
+      "author": "Zuraj studio"
     },
     {
       "title": "File:Colors of africa.jpg",
@@ -5928,7 +6039,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 5
+      "core_usage_count": 5,
+      "author": "Dili Osuhor ( Teemages )"
     },
     {
       "title": "File:Djey.JPG",
@@ -5990,7 +6102,8 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 8
+      "core_usage_count": 8,
+      "author": "Lucas Takerkart"
     },
     {
       "title": "File:Nº 3 HAÏK alt version.jpg",
@@ -6060,7 +6173,8 @@
           "title": "Хайк_(одяг)"
         }
       ],
-      "core_usage_count": 14
+      "core_usage_count": 14,
+      "author": "Mus52 , small shadown fix by Wilfredor"
     }
   ],
   "note": "sample_total_views figures use full totals for full-census years and sums over a sample otherwise — check each year's sample_method. Views combine Commons-page visits with real reuse pageviews on other Wikimedia projects. contributors_count and grand_total_unique_contributors are exact. Usage figures come from Commons' GlobalUsage data. Retention and new-vs-returning figures only reflect years with a snapshot generated so far."
