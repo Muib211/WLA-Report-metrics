@@ -1907,6 +1907,16 @@ main();
 })();
 
 (function initTools() {
+  /* if a Commons thumbnail fails (busy thumbnail server, odd file), retry once through Special:FilePath */
+  document.addEventListener("error", e => {
+    const i = e.target;
+    if (!i || i.tagName !== "IMG" || i.dataset.fb) return;
+    const m = /\/thumb\/\w\/\w\w\/([^\/]+)\//.exec(i.src);
+    if (!m) return;
+    i.dataset.fb = "1";
+    i.src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + m[1] + "?width=600";
+  }, true);
+  document.addEventListener("load", e => { const i = e.target; if (i && i.tagName === "IMG" && i.dataset.fb) i.style.display = ""; }, true);
   /* copy link */
   const toast = document.createElement("div"); toast.id = "toast"; toast.hidden = true; toast.setAttribute("role", "status"); document.body.appendChild(toast);
   const lbtn = document.getElementById("link-btn");
