@@ -1914,6 +1914,7 @@ main();
     const m = /\/thumb\/\w\/\w\w\/([^\/]+)\//.exec(i.src);
     if (!m) return;
     i.dataset.fb = "1";
+    i.removeAttribute("crossorigin");   // the direct link has no CORS headers; showing the picture matters more
     i.src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + m[1] + "?width=600";
   }, true);
   document.addEventListener("load", e => { const i = e.target; if (i && i.tagName === "IMG" && i.dataset.fb) i.style.display = ""; }, true);
