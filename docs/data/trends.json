@@ -74,11 +74,11 @@
       "new_contributors_percentage": 97.8,
       "returning_contributors_count": 38,
       "returning_contributors_percentage": 2.2,
-      "winners_count": 90,
+      "winners_count": 93,
       "median_per_uploader": 2,
       "gini": 0.74,
       "top_uploader_share": 3.7,
-      "generated_at": "2026-12-06T22:48:18.248469+00:00",
+      "generated_at": "2026-12-06T22:57:42.761117+00:00",
       "views_refreshed_at": null
     }
   ],
@@ -7149,6 +7149,74 @@
       ],
       "core_usage_count": 14,
       "author": "Mus52 , small shadown fix by Wilfredor"
+    },
+    {
+      "title": "File:My Homeland.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Myousry6666",
+      "country": null,
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Myousry6666",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg/500px-Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2024/Communication/Ten_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2025/Communication/Eleven_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2026/Communication/Twelve_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2027/Communication/Thirteen_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "zh.wikinews.org",
+          "title": "維基愛非洲2020競賽贏家已揭曉"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:توزيع الخبز على دراجته.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Abdo tahoon",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Abdo tahoon",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D8%AA%D9%88%D8%B2%D9%8A%D8%B9_%D8%A7%D9%84%D8%AE%D8%A8%D8%B2_%D8%B9%D9%84%D9%89_%D8%AF%D8%B1%D8%A7%D8%AC%D8%AA%D9%87.jpg/500px-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9_%D8%A7%D9%84%D8%AE%D8%A8%D8%B2_%D8%B9%D9%84%D9%89_%D8%AF%D8%B1%D8%A7%D8%AC%D8%AA%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "id.wikipedia.org",
+          "title": "Sepeda"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:A mess.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Summering2018",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Summering2018",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/A_mess.jpg/500px-A_mess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
     },
     {
       "title": "File:DEGAN Gabin -( driving a canoe is just child's play for these natives of Ganvié.jpg",
