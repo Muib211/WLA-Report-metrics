@@ -44,6 +44,10 @@ INTERNATIONAL_CATEGORY_PATTERNS = [
     "Category:Winners of Wiki Loves Africa {year}",
     "Category:Wiki Loves Africa {year} international winners",
 ]
+INTERNATIONAL_PAGE_PATTERNS = [
+    "Commons:Wiki Loves Africa {year}/Winners",
+    "Commons:Wiki Loves Africa {year}/International winners",
+]
 NATIONAL_PAGE_PATTERNS = [
     "Commons:Wiki Loves Africa {year}/National winners",
     "Commons:Wiki Loves Africa {year}/National Winners",
@@ -332,6 +336,33 @@ def is_icon_name(title):
             and any(w not in stop for w in words))
 
 
+
+def parse_international_page(wikitext, notes=None):
+    """International winners from a 'Commons:Wiki Loves Africa <year>/Winners' page: the pictures in the
+    sections that are neither a country (national prizes) nor 'highly commended' / honourable mentions.
+    Ranked galleries give places 1-3 plus special prizes; unranked ones give the first 3 in page order."""
+    wikitext = re.sub(r"<!--.*?-->", "", wikitext, flags=re.DOTALL)
+    wikitext = re.sub(r"</?translate>|<languages\s*/>", "", wikitext)
+    heads = list(HEADING_RE.finditer(wikitext))
+    chunks = [("intro", wikitext[:heads[0].start()] if heads else wikitext)]
+    for i, h in enumerate(heads):
+        raw = clean_heading(h.group(2))
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(wikitext)
+        if not raw or raw.lower() in {"see also", "notes", "note", "references", "external links", "contents", "links"}:
+            continue
+        if canonical_country(raw)[1] or re.search(r"(?<!inter)\bnational\b", raw, re.IGNORECASE):
+            continue                                              # national prizes belong to the national config
+        if re.search(r"highly|commended|honou?rable|runner|mention|shortlist|finalist|other|selected", raw, re.IGNORECASE):
+            continue
+        chunks.append((raw, wikitext[h.end():end]))
+    out = []
+    for label, section in chunks:
+        for f in pick_winners(section, notes, label):
+            if f not in out:
+                out.append(f)
+    return out
+
+
 def build_year(year, report, save_dir=None):
     block = {}
     # international
@@ -346,7 +377,25 @@ def build_year(year, report, save_dir=None):
     if intl:
         block["international"] = [intl]
     else:
-        report.append(f"[{year}] international: no winners category found - skipped")
+        for pat in INTERNATIONAL_PAGE_PATTERNS:
+            title = pat.format(year=year)
+            text = page_wikitext(title)
+            if not text:
+                continue
+            notes = []
+            files = parse_international_page(text, notes)
+            if save_dir:
+                (save_dir / f"wikitext_{year}_international.txt").write_text(text, encoding="utf-8")
+            if files:
+                block["international"] = files
+                report.append(f"[{year}] international: read {title} -> {len(files)} files (CHECK these: the page layout varies)")
+                for f in files:
+                    report.append(f"        {f}")
+                for n in notes:
+                    report.append(f"        NOTE {n}")
+                break
+        if "international" not in block:
+            report.append(f"[{year}] international: no winners category or Winners page found - skipped")
     # national
     national = {}
     for pat in NATIONAL_PAGE_PATTERNS:

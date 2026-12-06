@@ -835,13 +835,30 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 
         results = []
         CHUNK = 200
+
+        async def measure(titles):
+            """Measure a batch, never waiting forever: a stalled batch is abandoned after 3 minutes and retried later."""
+            try:
+                return await asyncio.wait_for(asyncio.gather(*[client.pageviews(t, year) for t in titles]), timeout=180)
+            except asyncio.TimeoutError:
+                print(f"  (a batch stalled for 3 minutes - skipping it for now, it will be retried)", file=sys.stderr)
+                return [client.cache.get(f"u|{t}", 0) for t in titles]
+
+        # Each file only needs measuring once, even when it sits in several country lists.
+        unique_titles = sorted({t for t, _ in pool})
+        if len(unique_titles) < len(pool):
+            print(f"[{year}] {len(unique_titles)} distinct files to measure ({len(pool) - len(unique_titles)} repeats skipped)", file=sys.stderr)
+        for i in range(0, len(unique_titles), CHUNK):
+            await measure(unique_titles[i:i + CHUNK])
+            client.save_cache()
+            print(f"  ...{min(i + CHUNK, len(unique_titles))}/{len(unique_titles)}", file=sys.stderr)
+
         for i in range(0, len(pool), CHUNK):
             chunk = pool[i:i + CHUNK]
-            views = await asyncio.gather(*[client.pageviews(title, year) for title, _ in chunk])
+            views = await measure([title for title, _ in chunk])
             for (title, country), v in zip(chunk, views):
                 results.append({"title": title, "country": country, "views": v})
             client.save_cache()  # checkpoint so an interrupted run can resume
-            print(f"  ...{min(i + CHUNK, len(pool))}/{len(pool)}", file=sys.stderr)
 
         # Retry passes: anything that genuinely failed (not zero views) gets
         # up to 3 more rounds, with a cool-down in between, before we give up.
