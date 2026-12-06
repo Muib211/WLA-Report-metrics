@@ -1,6 +1,6 @@
 {
   "year": 2020,
-  "generated_at": "2026-12-06T21:50:50.771593+00:00",
+  "generated_at": "2026-12-06T22:29:33.736983+00:00",
   "total_submissions": 16873,
   "root_category_direct_file_count": 16822,
   "sample_method": "full_census",
@@ -2621,12 +2621,12 @@
   "new_account_before_campaign_count": 1341,
   "new_account_before_campaign_percentage": 76.85,
   "usage": {
-    "total_usage_entries": 9757,
+    "total_usage_entries": 9758,
     "files_used_count": 3941,
     "files_used_percentage": 23.36,
     "article_usage_entries": 9368,
     "incubator_usage_entries": 64,
-    "docs_usage_entries": 325,
+    "docs_usage_entries": 326,
     "files_used_article_count": 3894,
     "files_used_article_percentage": 23.08,
     "by_wiki": [
@@ -2656,15 +2656,15 @@
       },
       {
         "wiki": "meta.wikimedia.org",
-        "count": 323,
+        "count": 324,
         "group": "docs",
-        "percentage": 3.31
+        "percentage": 3.32
       },
       {
         "wiki": "de.wikipedia.org",
         "count": 261,
         "group": "article",
-        "percentage": 2.68
+        "percentage": 2.67
       },
       {
         "wiki": "es.wikipedia.org",
@@ -174576,5 +174576,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 6319.4
+  "elapsed_seconds": 332.0
 }

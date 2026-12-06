@@ -64,7 +64,7 @@
       "sample_total_views": 1054208,
       "top_viewed_max_views": 24271,
       "contributors_count": 1745,
-      "usage_total": 9757,
+      "usage_total": 9758,
       "article_usage_total": 9368,
       "files_used_article_percentage": 23.08,
       "files_used_percentage": 23.36,
@@ -78,16 +78,16 @@
       "median_per_uploader": 2,
       "gini": 0.74,
       "top_uploader_share": 3.7,
-      "generated_at": "2026-12-06T21:50:50.771593+00:00",
+      "generated_at": "2026-12-06T22:29:33.736983+00:00",
       "views_refreshed_at": null
     }
   ],
   "grand_total_sample_views": 3181501,
   "grand_total_unique_contributors": 3271,
-  "grand_total_usage_entries": 19464,
+  "grand_total_usage_entries": 19465,
   "grand_article_usage_entries": 18037,
   "grand_incubator_usage_entries": 225,
-  "grand_docs_usage_entries": 1202,
+  "grand_docs_usage_entries": 1203,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
@@ -103,7 +103,7 @@
     },
     {
       "wiki": "meta.wikimedia.org",
-      "count": 1162,
+      "count": 1163,
       "group": "docs",
       "percentage": 5.97
     },
