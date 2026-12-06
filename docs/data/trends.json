@@ -53,1140 +53,1617 @@
       "top_uploader_share": 11.8,
       "generated_at": "2026-12-04T08:25:28.891270+00:00",
       "views_refreshed_at": null
+    },
+    {
+      "year": 2020,
+      "total_submissions": 16873,
+      "countries_count": 59,
+      "top_country": "Maintenance for Wiki Loves Africa 2020",
+      "top_country_count": 16790,
+      "sample_method": "full_census",
+      "sample_total_views": 1054208,
+      "top_viewed_max_views": 24271,
+      "contributors_count": 1745,
+      "usage_total": 9757,
+      "article_usage_total": 9368,
+      "files_used_article_percentage": 23.08,
+      "files_used_percentage": 23.36,
+      "new_account_before_campaign_count": 1341,
+      "new_account_before_campaign_percentage": 76.85,
+      "new_contributors_count": 1707,
+      "new_contributors_percentage": 97.8,
+      "returning_contributors_count": 38,
+      "returning_contributors_percentage": 2.2,
+      "winners_count": 90,
+      "median_per_uploader": 2,
+      "gini": 0.74,
+      "top_uploader_share": 3.7,
+      "generated_at": "2026-12-06T21:50:50.771593+00:00",
+      "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 2127293,
-  "grand_total_unique_contributors": 1564,
-  "grand_total_usage_entries": 9707,
-  "grand_article_usage_entries": 8669,
-  "grand_incubator_usage_entries": 161,
-  "grand_docs_usage_entries": 877,
+  "grand_total_sample_views": 3181501,
+  "grand_total_unique_contributors": 3271,
+  "grand_total_usage_entries": 19464,
+  "grand_article_usage_entries": 18037,
+  "grand_incubator_usage_entries": 225,
+  "grand_docs_usage_entries": 1202,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 1325,
+      "count": 3328,
       "group": "article",
-      "percentage": 13.65
-    },
-    {
-      "wiki": "meta.wikimedia.org",
-      "count": 839,
-      "group": "docs",
-      "percentage": 8.64
+      "percentage": 17.1
     },
     {
       "wiki": "en.wikipedia.org",
-      "count": 820,
+      "count": 1837,
       "group": "article",
-      "percentage": 8.45
+      "percentage": 9.44
     },
     {
-      "wiki": "ar.wikipedia.org",
-      "count": 440,
-      "group": "article",
-      "percentage": 4.53
+      "wiki": "meta.wikimedia.org",
+      "count": 1162,
+      "group": "docs",
+      "percentage": 5.97
     },
     {
       "wiki": "www.wikidata.org",
-      "count": 337,
+      "count": 709,
       "group": "article",
-      "percentage": 3.47
+      "percentage": 3.64
+    },
+    {
+      "wiki": "ar.wikipedia.org",
+      "count": 674,
+      "group": "article",
+      "percentage": 3.46
     },
     {
       "wiki": "ha.wikipedia.org",
-      "count": 304,
+      "count": 650,
       "group": "article",
-      "percentage": 3.13
-    },
-    {
-      "wiki": "ko.wikipedia.org",
-      "count": 291,
-      "group": "article",
-      "percentage": 3.0
+      "percentage": 3.34
     },
     {
       "wiki": "es.wikipedia.org",
-      "count": 259,
+      "count": 508,
       "group": "article",
-      "percentage": 2.67
-    },
-    {
-      "wiki": "arz.wikipedia.org",
-      "count": 185,
-      "group": "article",
-      "percentage": 1.91
-    },
-    {
-      "wiki": "uk.wikipedia.org",
-      "count": 182,
-      "group": "article",
-      "percentage": 1.87
-    },
-    {
-      "wiki": "incubator.wikimedia.org",
-      "count": 161,
-      "group": "incubator",
-      "percentage": 1.66
-    },
-    {
-      "wiki": "ig.wikipedia.org",
-      "count": 159,
-      "group": "article",
-      "percentage": 1.64
-    },
-    {
-      "wiki": "ru.wikipedia.org",
-      "count": 156,
-      "group": "article",
-      "percentage": 1.61
+      "percentage": 2.61
     },
     {
       "wiki": "de.wikipedia.org",
-      "count": 142,
+      "count": 403,
       "group": "article",
-      "percentage": 1.46
+      "percentage": 2.07
+    },
+    {
+      "wiki": "ko.wikipedia.org",
+      "count": 362,
+      "group": "article",
+      "percentage": 1.86
     },
     {
       "wiki": "it.wikipedia.org",
-      "count": 135,
+      "count": 301,
+      "group": "article",
+      "percentage": 1.55
+    },
+    {
+      "wiki": "rw.wikipedia.org",
+      "count": 301,
+      "group": "article",
+      "percentage": 1.55
+    },
+    {
+      "wiki": "ru.wikipedia.org",
+      "count": 282,
+      "group": "article",
+      "percentage": 1.45
+    },
+    {
+      "wiki": "uk.wikipedia.org",
+      "count": 270,
       "group": "article",
       "percentage": 1.39
     },
     {
-      "wiki": "fa.wikipedia.org",
-      "count": 110,
+      "wiki": "arz.wikipedia.org",
+      "count": 233,
       "group": "article",
-      "percentage": 1.13
-    },
-    {
-      "wiki": "dga.wikipedia.org",
-      "count": 109,
-      "group": "article",
-      "percentage": 1.12
+      "percentage": 1.2
     },
     {
       "wiki": "pt.wikipedia.org",
-      "count": 109,
+      "count": 231,
       "group": "article",
-      "percentage": 1.12
+      "percentage": 1.19
     },
     {
-      "wiki": "en.wikibooks.org",
-      "count": 98,
+      "wiki": "ig.wikipedia.org",
+      "count": 227,
       "group": "article",
-      "percentage": 1.01
+      "percentage": 1.17
     },
     {
-      "wiki": "yo.wikipedia.org",
-      "count": 98,
-      "group": "article",
-      "percentage": 1.01
+      "wiki": "incubator.wikimedia.org",
+      "count": 225,
+      "group": "incubator",
+      "percentage": 1.16
     },
     {
       "wiki": "sw.wikipedia.org",
-      "count": 94,
+      "count": 206,
       "group": "article",
-      "percentage": 0.97
+      "percentage": 1.06
     },
     {
-      "wiki": "jv.wikipedia.org",
-      "count": 87,
+      "wiki": "nl.wikipedia.org",
+      "count": 179,
       "group": "article",
-      "percentage": 0.9
+      "percentage": 0.92
+    },
+    {
+      "wiki": "en.wikivoyage.org",
+      "count": 166,
+      "group": "article",
+      "percentage": 0.85
+    },
+    {
+      "wiki": "fa.wikipedia.org",
+      "count": 157,
+      "group": "article",
+      "percentage": 0.81
+    },
+    {
+      "wiki": "fr.wikivoyage.org",
+      "count": 155,
+      "group": "article",
+      "percentage": 0.8
+    },
+    {
+      "wiki": "fr.wiktionary.org",
+      "count": 146,
+      "group": "article",
+      "percentage": 0.75
     },
     {
       "wiki": "en.wiktionary.org",
-      "count": 82,
-      "group": "article",
-      "percentage": 0.84
-    },
-    {
-      "wiki": "ja.wikipedia.org",
-      "count": 81,
-      "group": "article",
-      "percentage": 0.83
-    },
-    {
-      "wiki": "id.wikipedia.org",
-      "count": 75,
-      "group": "article",
-      "percentage": 0.77
-    },
-    {
-      "wiki": "bn.wikipedia.org",
-      "count": 72,
+      "count": 144,
       "group": "article",
       "percentage": 0.74
     },
     {
-      "wiki": "rw.wikipedia.org",
-      "count": 71,
+      "wiki": "ja.wikipedia.org",
+      "count": 143,
       "group": "article",
       "percentage": 0.73
     },
     {
-      "wiki": "fr.wiktionary.org",
-      "count": 70,
+      "wiki": "af.wikipedia.org",
+      "count": 136,
       "group": "article",
-      "percentage": 0.72
-    },
-    {
-      "wiki": "cs.wikipedia.org",
-      "count": 67,
-      "group": "article",
-      "percentage": 0.69
-    },
-    {
-      "wiki": "he.wikipedia.org",
-      "count": 65,
-      "group": "article",
-      "percentage": 0.67
-    },
-    {
-      "wiki": "en.wikivoyage.org",
-      "count": 64,
-      "group": "article",
-      "percentage": 0.66
-    },
-    {
-      "wiki": "eo.wikipedia.org",
-      "count": 60,
-      "group": "article",
-      "percentage": 0.62
-    },
-    {
-      "wiki": "pl.wikipedia.org",
-      "count": 60,
-      "group": "article",
-      "percentage": 0.62
-    },
-    {
-      "wiki": "wa.wikipedia.org",
-      "count": 59,
-      "group": "article",
-      "percentage": 0.61
-    },
-    {
-      "wiki": "nl.wikipedia.org",
-      "count": 59,
-      "group": "article",
-      "percentage": 0.61
+      "percentage": 0.7
     },
     {
       "wiki": "zh.wikipedia.org",
-      "count": 56,
+      "count": 133,
       "group": "article",
-      "percentage": 0.58
+      "percentage": 0.68
     },
     {
-      "wiki": "hy.wikipedia.org",
-      "count": 55,
+      "wiki": "yo.wikipedia.org",
+      "count": 126,
       "group": "article",
-      "percentage": 0.57
+      "percentage": 0.65
     },
     {
       "wiki": "ca.wikipedia.org",
-      "count": 55,
+      "count": 124,
       "group": "article",
-      "percentage": 0.57
+      "percentage": 0.64
     },
     {
-      "wiki": "tr.wikipedia.org",
-      "count": 55,
+      "wiki": "pl.wikipedia.org",
+      "count": 124,
       "group": "article",
-      "percentage": 0.57
+      "percentage": 0.64
     },
     {
-      "wiki": "lt.wikipedia.org",
-      "count": 54,
+      "wiki": "fi.wikipedia.org",
+      "count": 121,
       "group": "article",
-      "percentage": 0.56
+      "percentage": 0.62
     },
     {
-      "wiki": "af.wikipedia.org",
-      "count": 53,
+      "wiki": "simple.wikipedia.org",
+      "count": 120,
+      "group": "article",
+      "percentage": 0.62
+    },
+    {
+      "wiki": "id.wikipedia.org",
+      "count": 119,
+      "group": "article",
+      "percentage": 0.61
+    },
+    {
+      "wiki": "dga.wikipedia.org",
+      "count": 117,
+      "group": "article",
+      "percentage": 0.6
+    },
+    {
+      "wiki": "ceb.wikipedia.org",
+      "count": 117,
+      "group": "article",
+      "percentage": 0.6
+    },
+    {
+      "wiki": "cs.wikipedia.org",
+      "count": 108,
       "group": "article",
       "percentage": 0.55
     },
     {
-      "wiki": "vi.wikipedia.org",
-      "count": 52,
-      "group": "article",
-      "percentage": 0.54
-    },
-    {
-      "wiki": "wa.wiktionary.org",
-      "count": 50,
+      "wiki": "en.wikibooks.org",
+      "count": 101,
       "group": "article",
       "percentage": 0.52
     },
     {
-      "wiki": "simple.wikipedia.org",
-      "count": 50,
+      "wiki": "bn.wikipedia.org",
+      "count": 99,
       "group": "article",
-      "percentage": 0.52
+      "percentage": 0.51
     },
     {
-      "wiki": "eu.wikipedia.org",
-      "count": 49,
+      "wiki": "eo.wikipedia.org",
+      "count": 99,
+      "group": "article",
+      "percentage": 0.51
+    },
+    {
+      "wiki": "he.wikipedia.org",
+      "count": 97,
       "group": "article",
       "percentage": 0.5
     },
     {
-      "wiki": "fr.wikibooks.org",
-      "count": 45,
+      "wiki": "jv.wikipedia.org",
+      "count": 94,
       "group": "article",
-      "percentage": 0.46
+      "percentage": 0.48
     },
     {
-      "wiki": "sr.wikipedia.org",
-      "count": 45,
+      "wiki": "de.wikivoyage.org",
+      "count": 94,
       "group": "article",
-      "percentage": 0.46
+      "percentage": 0.48
     },
     {
-      "wiki": "dag.wikipedia.org",
-      "count": 44,
+      "wiki": "hy.wikipedia.org",
+      "count": 92,
+      "group": "article",
+      "percentage": 0.47
+    },
+    {
+      "wiki": "eu.wikipedia.org",
+      "count": 88,
       "group": "article",
       "percentage": 0.45
     },
     {
-      "wiki": "pl.wiktionary.org",
-      "count": 42,
+      "wiki": "vi.wikipedia.org",
+      "count": 85,
       "group": "article",
-      "percentage": 0.43
+      "percentage": 0.44
     },
     {
-      "wiki": "fi.wikipedia.org",
-      "count": 41,
+      "wiki": "it.wikivoyage.org",
+      "count": 85,
+      "group": "article",
+      "percentage": 0.44
+    },
+    {
+      "wiki": "ro.wikipedia.org",
+      "count": 85,
+      "group": "article",
+      "percentage": 0.44
+    },
+    {
+      "wiki": "tr.wikipedia.org",
+      "count": 82,
       "group": "article",
       "percentage": 0.42
     },
     {
-      "wiki": "nn.wikipedia.org",
-      "count": 36,
+      "wiki": "sv.wikipedia.org",
+      "count": 82,
       "group": "article",
-      "percentage": 0.37
+      "percentage": 0.42
     },
     {
-      "wiki": "lg.wikipedia.org",
-      "count": 34,
+      "wiki": "lt.wikipedia.org",
+      "count": 77,
+      "group": "article",
+      "percentage": 0.4
+    },
+    {
+      "wiki": "sr.wikipedia.org",
+      "count": 75,
+      "group": "article",
+      "percentage": 0.39
+    },
+    {
+      "wiki": "so.wikipedia.org",
+      "count": 70,
+      "group": "article",
+      "percentage": 0.36
+    },
+    {
+      "wiki": "dag.wikipedia.org",
+      "count": 69,
       "group": "article",
       "percentage": 0.35
     },
     {
-      "wiki": "ka.wikipedia.org",
-      "count": 31,
+      "wiki": "lg.wikipedia.org",
+      "count": 66,
       "group": "article",
-      "percentage": 0.32
+      "percentage": 0.34
     },
     {
-      "wiki": "it.wikivoyage.org",
-      "count": 31,
+      "wiki": "ur.wikipedia.org",
+      "count": 65,
       "group": "article",
-      "percentage": 0.32
+      "percentage": 0.33
     },
     {
-      "wiki": "de.wikivoyage.org",
-      "count": 30,
+      "wiki": "gpe.wikipedia.org",
+      "count": 64,
+      "group": "article",
+      "percentage": 0.33
+    },
+    {
+      "wiki": "mdf.wikipedia.org",
+      "count": 61,
       "group": "article",
       "percentage": 0.31
     },
     {
-      "wiki": "el.wikipedia.org",
-      "count": 29,
+      "wiki": "wa.wikipedia.org",
+      "count": 60,
+      "group": "article",
+      "percentage": 0.31
+    },
+    {
+      "wiki": "ms.wikipedia.org",
+      "count": 59,
       "group": "article",
       "percentage": 0.3
     },
     {
-      "wiki": "ro.wikipedia.org",
-      "count": 28,
+      "wiki": "da.wikipedia.org",
+      "count": 59,
+      "group": "article",
+      "percentage": 0.3
+    },
+    {
+      "wiki": "no.wikipedia.org",
+      "count": 57,
       "group": "article",
       "percentage": 0.29
     },
     {
-      "wiki": "outreach.wikimedia.org",
-      "count": 27,
-      "group": "docs",
-      "percentage": 0.28
+      "wiki": "fon.wikipedia.org",
+      "count": 57,
+      "group": "article",
+      "percentage": 0.29
     },
     {
-      "wiki": "mk.wikipedia.org",
-      "count": 27,
+      "wiki": "sl.wikipedia.org",
+      "count": 55,
       "group": "article",
       "percentage": 0.28
     },
     {
-      "wiki": "ceb.wikipedia.org",
-      "count": 27,
+      "wiki": "wa.wiktionary.org",
+      "count": 54,
       "group": "article",
       "percentage": 0.28
-    },
-    {
-      "wiki": "ms.wikipedia.org",
-      "count": 26,
-      "group": "article",
-      "percentage": 0.27
     },
     {
       "wiki": "hu.wikipedia.org",
-      "count": 26,
+      "count": 54,
       "group": "article",
-      "percentage": 0.27
+      "percentage": 0.28
     },
     {
-      "wiki": "sv.wikipedia.org",
-      "count": 26,
+      "wiki": "tn.wikipedia.org",
+      "count": 54,
       "group": "article",
-      "percentage": 0.27
+      "percentage": 0.28
     },
     {
-      "wiki": "kk.wikipedia.org",
-      "count": 25,
+      "wiki": "ff.wikipedia.org",
+      "count": 54,
+      "group": "article",
+      "percentage": 0.28
+    },
+    {
+      "wiki": "es.wikivoyage.org",
+      "count": 51,
+      "group": "article",
+      "percentage": 0.26
+    },
+    {
+      "wiki": "pl.wiktionary.org",
+      "count": 50,
       "group": "article",
       "percentage": 0.26
     },
     {
       "wiki": "bn.wikivoyage.org",
-      "count": 24,
+      "count": 50,
+      "group": "article",
+      "percentage": 0.26
+    },
+    {
+      "wiki": "avk.wikipedia.org",
+      "count": 48,
       "group": "article",
       "percentage": 0.25
     },
     {
-      "wiki": "gpe.wikipedia.org",
-      "count": 24,
+      "wiki": "ka.wikipedia.org",
+      "count": 47,
       "group": "article",
-      "percentage": 0.25
+      "percentage": 0.24
     },
     {
-      "wiki": "no.wikipedia.org",
-      "count": 24,
+      "wiki": "sg.wiktionary.org",
+      "count": 47,
       "group": "article",
-      "percentage": 0.25
+      "percentage": 0.24
     },
     {
-      "wiki": "as.wikipedia.org",
-      "count": 22,
+      "wiki": "tum.wikipedia.org",
+      "count": 46,
+      "group": "article",
+      "percentage": 0.24
+    },
+    {
+      "wiki": "fr.wikibooks.org",
+      "count": 45,
       "group": "article",
       "percentage": 0.23
     },
     {
-      "wiki": "avk.wikipedia.org",
-      "count": 21,
+      "wiki": "mk.wikipedia.org",
+      "count": 44,
+      "group": "article",
+      "percentage": 0.23
+    },
+    {
+      "wiki": "mt.wikipedia.org",
+      "count": 44,
+      "group": "article",
+      "percentage": 0.23
+    },
+    {
+      "wiki": "nn.wikipedia.org",
+      "count": 43,
       "group": "article",
       "percentage": 0.22
     },
     {
-      "wiki": "sh.wikipedia.org",
-      "count": 21,
+      "wiki": "el.wikipedia.org",
+      "count": 42,
       "group": "article",
       "percentage": 0.22
     },
     {
-      "wiki": "tw.wikipedia.org",
-      "count": 20,
+      "wiki": "zu.wikipedia.org",
+      "count": 41,
       "group": "article",
       "percentage": 0.21
     },
     {
-      "wiki": "sl.wikipedia.org",
-      "count": 20,
+      "wiki": "uz.wikipedia.org",
+      "count": 41,
       "group": "article",
       "percentage": 0.21
     },
     {
-      "wiki": "igl.wikipedia.org",
-      "count": 20,
+      "wiki": "mg.wikipedia.org",
+      "count": 41,
       "group": "article",
       "percentage": 0.21
     },
     {
-      "wiki": "fr.wikivoyage.org",
-      "count": 20,
+      "wiki": "kk.wikipedia.org",
+      "count": 36,
       "group": "article",
-      "percentage": 0.21
+      "percentage": 0.18
     },
     {
-      "wiki": "be.wikipedia.org",
-      "count": 20,
+      "wiki": "lv.wikipedia.org",
+      "count": 36,
       "group": "article",
-      "percentage": 0.21
-    },
-    {
-      "wiki": "tn.wikipedia.org",
-      "count": 19,
-      "group": "article",
-      "percentage": 0.2
-    },
-    {
-      "wiki": "az.wikipedia.org",
-      "count": 19,
-      "group": "article",
-      "percentage": 0.2
-    },
-    {
-      "wiki": "ur.wikipedia.org",
-      "count": 18,
-      "group": "article",
-      "percentage": 0.19
-    },
-    {
-      "wiki": "da.wikipedia.org",
-      "count": 18,
-      "group": "article",
-      "percentage": 0.19
-    },
-    {
-      "wiki": "te.wikipedia.org",
-      "count": 18,
-      "group": "article",
-      "percentage": 0.19
+      "percentage": 0.18
     },
     {
       "wiki": "hr.wikipedia.org",
-      "count": 18,
+      "count": 34,
       "group": "article",
-      "percentage": 0.19
+      "percentage": 0.17
     },
     {
-      "wiki": "tr.wiktionary.org",
-      "count": 17,
+      "wiki": "be.wikipedia.org",
+      "count": 34,
       "group": "article",
-      "percentage": 0.18
+      "percentage": 0.17
     },
     {
-      "wiki": "sg.wiktionary.org",
-      "count": 17,
+      "wiki": "ary.wikipedia.org",
+      "count": 33,
       "group": "article",
-      "percentage": 0.18
+      "percentage": 0.17
     },
     {
-      "wiki": "oc.wikipedia.org",
-      "count": 16,
+      "wiki": "pt.wikivoyage.org",
+      "count": 33,
+      "group": "article",
+      "percentage": 0.17
+    },
+    {
+      "wiki": "cdo.wikipedia.org",
+      "count": 32,
       "group": "article",
       "percentage": 0.16
     },
     {
-      "wiki": "si.wikipedia.org",
-      "count": 16,
+      "wiki": "sh.wikipedia.org",
+      "count": 31,
       "group": "article",
       "percentage": 0.16
     },
     {
-      "wiki": "ff.wikipedia.org",
-      "count": 15,
+      "wiki": "az.wikipedia.org",
+      "count": 30,
       "group": "article",
       "percentage": 0.15
     },
     {
-      "wiki": "ary.wikipedia.org",
-      "count": 14,
+      "wiki": "oc.wikipedia.org",
+      "count": 30,
       "group": "article",
-      "percentage": 0.14
+      "percentage": 0.15
     },
     {
-      "wiki": "tum.wikipedia.org",
-      "count": 14,
+      "wiki": "gl.wikipedia.org",
+      "count": 30,
       "group": "article",
-      "percentage": 0.14
-    },
-    {
-      "wiki": "zu.wikipedia.org",
-      "count": 14,
-      "group": "article",
-      "percentage": 0.14
+      "percentage": 0.15
     },
     {
       "wiki": "sn.wikipedia.org",
-      "count": 14,
+      "count": 29,
+      "group": "article",
+      "percentage": 0.15
+    },
+    {
+      "wiki": "nl.wikivoyage.org",
+      "count": 28,
       "group": "article",
       "percentage": 0.14
     },
     {
-      "wiki": "so.wikipedia.org",
-      "count": 13,
-      "group": "article",
-      "percentage": 0.13
+      "wiki": "outreach.wikimedia.org",
+      "count": 27,
+      "group": "docs",
+      "percentage": 0.14
     },
     {
-      "wiki": "ky.wikipedia.org",
-      "count": 13,
+      "wiki": "tr.wiktionary.org",
+      "count": 27,
       "group": "article",
-      "percentage": 0.13
+      "percentage": 0.14
+    },
+    {
+      "wiki": "si.wikipedia.org",
+      "count": 27,
+      "group": "article",
+      "percentage": 0.14
     },
     {
       "wiki": "et.wikipedia.org",
-      "count": 12,
+      "count": 26,
+      "group": "article",
+      "percentage": 0.13
+    },
+    {
+      "wiki": "tw.wikipedia.org",
+      "count": 25,
+      "group": "article",
+      "percentage": 0.13
+    },
+    {
+      "wiki": "as.wikipedia.org",
+      "count": 24,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "th.wikipedia.org",
+      "count": 24,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "ru.wikivoyage.org",
+      "count": 24,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "ln.wikipedia.org",
+      "count": 24,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "te.wikipedia.org",
+      "count": 23,
       "group": "article",
       "percentage": 0.12
     },
     {
       "wiki": "bg.wikipedia.org",
-      "count": 12,
+      "count": 23,
       "group": "article",
       "percentage": 0.12
+    },
+    {
+      "wiki": "igl.wikipedia.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.11
+    },
+    {
+      "wiki": "pl.wikivoyage.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.11
+    },
+    {
+      "wiki": "ht.wikipedia.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.11
     },
     {
       "wiki": "tt.wikipedia.org",
-      "count": 12,
+      "count": 21,
       "group": "article",
-      "percentage": 0.12
+      "percentage": 0.11
     },
     {
-      "wiki": "lv.wikipedia.org",
+      "wiki": "ky.wikipedia.org",
+      "count": 21,
+      "group": "article",
+      "percentage": 0.11
+    },
+    {
+      "wiki": "nqo.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "bol.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "wo.wikipedia.org",
+      "count": 19,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "kbp.wikipedia.org",
+      "count": 19,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "war.wikipedia.org",
+      "count": 19,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "io.wikipedia.org",
+      "count": 18,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "frr.wikipedia.org",
+      "count": 18,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "ast.wikipedia.org",
+      "count": 17,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "ig.wiktionary.org",
+      "count": 16,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "zh.wikivoyage.org",
+      "count": 16,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "kab.wikipedia.org",
+      "count": 15,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "ee.wikipedia.org",
+      "count": 14,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "de.wiktionary.org",
+      "count": 14,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "br.wikipedia.org",
+      "count": 14,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "shy.wiktionary.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "hi.wikipedia.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "sd.wikipedia.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "vep.wikipedia.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "ta.wikipedia.org",
       "count": 12,
       "group": "article",
-      "percentage": 0.12
+      "percentage": 0.06
+    },
+    {
+      "wiki": "la.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "es.wiktionary.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "nl.wiktionary.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "kcg.wiktionary.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "ja.wikivoyage.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "als.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "zh-min-nan.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "azb.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.06
     },
     {
       "wiki": "kus.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.11
-    },
-    {
-      "wiki": "gl.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.11
-    },
-    {
-      "wiki": "kbp.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.11
-    },
-    {
-      "wiki": "ee.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "fon.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "ta.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "ig.wiktionary.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "mg.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "ar.wikibooks.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "fat.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "ml.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "io.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "ru.wiktionary.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "hyw.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
-    },
-    {
-      "wiki": "uz.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.09
+      "percentage": 0.06
     },
     {
       "wiki": "bcl.wiktionary.org",
-      "count": 8,
+      "count": 11,
       "group": "article",
-      "percentage": 0.08
-    },
-    {
-      "wiki": "es.wikivoyage.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.08
-    },
-    {
-      "wiki": "ast.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.08
-    },
-    {
-      "wiki": "shy.wiktionary.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.08
+      "percentage": 0.06
     },
     {
       "wiki": "pa.wikipedia.org",
-      "count": 8,
+      "count": 11,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.06
     },
     {
-      "wiki": "hi.wikipedia.org",
-      "count": 8,
+      "wiki": "ru.wiktionary.org",
+      "count": 11,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.06
     },
     {
-      "wiki": "br.wikipedia.org",
-      "count": 8,
+      "wiki": "zh-yue.wikipedia.org",
+      "count": 11,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.06
     },
     {
-      "wiki": "als.wikipedia.org",
-      "count": 8,
+      "wiki": "lb.wikipedia.org",
+      "count": 11,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.06
     },
     {
-      "wiki": "lt.wiktionary.org",
-      "count": 7,
+      "wiki": "hyw.wikipedia.org",
+      "count": 11,
       "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "zh.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "gur.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "nl.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "kcg.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "wikimania2016.wikimedia.org",
-      "count": 7,
-      "group": "docs",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "pl.wikivoyage.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "mt.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
+      "percentage": 0.06
     },
     {
       "wiki": "tl.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "azb.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "la.wikipedia.org",
-      "count": 6,
+      "count": 11,
       "group": "article",
       "percentage": 0.06
-    },
-    {
-      "wiki": "nl.wikibooks.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "xh.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "de.wiktionary.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "guw.wiktionary.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "st.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "simple.wiktionary.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "ba.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "en.wikiquote.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "kab.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "bol.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "kcg.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "it.wikiquote.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "wo.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "es.wiktionary.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "pnb.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "th.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "ru.wikivoyage.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "sd.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "su.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "mdf.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "ru.wikinews.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "is.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.05
     },
     {
       "wiki": "kai.wikipedia.org",
-      "count": 5,
+      "count": 11,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "vi.wikivoyage.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "fat.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "zh.wiktionary.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.05
     },
     {
       "wiki": "el.wiktionary.org",
-      "count": 4,
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "simple.wiktionary.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "kg.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "en.wikiquote.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "he.wikivoyage.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ban.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "hif.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "bar.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ar.wikibooks.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ml.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "eo.wikivoyage.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "kaa.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "is.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "be-tarask.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "sv.wikivoyage.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "xh.wikipedia.org",
+      "count": 8,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "ce.wikipedia.org",
-      "count": 4,
+      "wiki": "pnb.wikipedia.org",
+      "count": 8,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "ms.wikibooks.org",
-      "count": 4,
+      "wiki": "ba.wikipedia.org",
+      "count": 8,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "zh-yue.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "lb.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "id.wikivoyage.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "ta.wiktionary.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "zh.wikivoyage.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "nqo.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "fr.wikiquote.org",
-      "count": 4,
+      "wiki": "wuu.wikipedia.org",
+      "count": 8,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "ga.wikipedia.org",
-      "count": 4,
+      "count": 8,
       "group": "article",
       "percentage": 0.04
-    },
-    {
-      "wiki": "bar.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "species.wikimedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "eo.wikivoyage.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ug.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "mai.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "bjn.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "mos.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ku.wiktionary.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ar.wikiquote.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "pcm.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "wuu.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ts.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "kw.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ne.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "zh-min-nan.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.03
     },
     {
       "wiki": "cv.wikipedia.org",
-      "count": 3,
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "vec.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ru.wikinews.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "cy.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "lfn.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ku.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ext.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "lt.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "gur.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "guw.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "wikimania2016.wikimedia.org",
+      "count": 7,
+      "group": "docs",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "st.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "oc.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "kw.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "min.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "guw.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "sk.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "it.wikiquote.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "sat.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ki.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "it.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "shi.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "zgh.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "fi.wikivoyage.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ro.wikivoyage.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "mn.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "nl.wikibooks.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ce.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "id.wikivoyage.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "su.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "fr.wikiquote.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "bm.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "kcg.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ia.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "xmf.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ckb.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "tg.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "blk.wiktionary.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ie.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "fi.wiktionary.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "rn.wikipedia.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ta.wiktionary.org",
+      "count": 5,
       "group": "article",
       "percentage": 0.03
     },
     {
       "wiki": "sq.wikipedia.org",
-      "count": 3,
+      "count": 5,
       "group": "article",
       "percentage": 0.03
     },
     {
-      "wiki": "guw.wikipedia.org",
-      "count": 3,
+      "wiki": "my.wikipedia.org",
+      "count": 5,
       "group": "article",
       "percentage": 0.03
     },
     {
-      "wiki": "cy.wikipedia.org",
-      "count": 3,
+      "wiki": "ss.wikipedia.org",
+      "count": 5,
       "group": "article",
       "percentage": 0.03
     },
     {
-      "wiki": "sat.wikipedia.org",
-      "count": 3,
+      "wiki": "bs.wikipedia.org",
+      "count": 5,
       "group": "article",
       "percentage": 0.03
     },
     {
-      "wiki": "rs.wikimedia.org",
-      "count": 3,
-      "group": "docs",
+      "wiki": "ace.wikipedia.org",
+      "count": 5,
+      "group": "article",
       "percentage": 0.03
     },
     {
-      "wiki": "sc.wikipedia.org",
-      "count": 2,
+      "wiki": "nov.wikipedia.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ny.wikipedia.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "sco.wikipedia.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ha.wiktionary.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "shn.wiktionary.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ms.wikibooks.org",
+      "count": 4,
       "group": "article",
       "percentage": 0.02
     },
     {
-      "wiki": "ja.wikivoyage.org",
-      "count": 2,
+      "wiki": "ug.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "bjn.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "ar.wikiquote.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "ts.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "am.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "om.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "an.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "szl.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "nso.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "qu.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "sah.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "el.wikivoyage.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "fiu-vro.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "lmo.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pt.wiktionary.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "species.wikimedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "mai.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "mos.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "ku.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "sc.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pcm.wikipedia.org",
+      "count": 3,
       "group": "article",
       "percentage": 0.02
     },
     {
       "wiki": "min.wiktionary.org",
-      "count": 2,
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "ne.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "scn.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "sw.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "en.wikiversity.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "ms.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pt.wikinews.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "rs.wikimedia.org",
+      "count": 3,
+      "group": "docs",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "hi.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "bat-smg.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "fr.wikinews.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "nds-nl.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "kn.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "din.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "se.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "vo.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "tay.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pap.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "nds.wikipedia.org",
+      "count": 3,
       "group": "article",
       "percentage": 0.02
     },
@@ -1194,215 +1671,245 @@
       "wiki": "mad.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "fi.wiktionary.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "rn.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "bn.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "pl.wikibooks.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "am.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "oc.wiktionary.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "ja.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "kg.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "mi.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "nia.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "nia.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "tr.wikivoyage.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "af.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "vec.wikipedia.org",
+      "wiki": "bh.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "min.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "iba.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "he.wikivoyage.org",
+      "wiki": "bcl.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "en.wikiversity.org",
+      "wiki": "ksh.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "an.wikipedia.org",
+      "wiki": "am.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "bew.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "diq.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "ss.wikipedia.org",
+      "wiki": "sat.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "sk.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "pt.wikinews.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "ia.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "csb.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "ki.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "war.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "to.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "szl.wikipedia.org",
+      "wiki": "lmo.wiktionary.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "it.wiktionary.org",
+      "wiki": "yi.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "ht.wikipedia.org",
+      "wiki": "knc.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "shi.wikipedia.org",
+      "wiki": "lij.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "xmf.wikipedia.org",
+      "wiki": "fa.wikiquote.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "ckb.wikipedia.org",
+      "wiki": "smn.wikipedia.org",
       "count": 2,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "scn.wikipedia.org",
-      "count": 1,
+      "wiki": "diq.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "frp.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "gd.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "olo.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ar.wiktionary.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "test.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "uk.wikivoyage.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "zh-classical.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "sv.wikibooks.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mzn.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ks.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "lad.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "zh.wikinews.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "sh.wiktionary.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "no.wiktionary.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "vi.wikiquote.org",
+      "count": 2,
       "group": "article",
       "percentage": 0.01
     },
@@ -1414,12 +1921,6 @@
     },
     {
       "wiki": "sr.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "tr.wikivoyage.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1491,19 +1992,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bh.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "dtp.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "my.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1515,43 +2004,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bcl.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "ko.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "kaa.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "sw.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ban.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "hif.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "om.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1569,24 +2022,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bm.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ksh.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "am.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "ba.wikibooks.org",
       "count": 1,
       "group": "article",
@@ -1599,25 +2034,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "sat.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "nr.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "be-tarask.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ms.wiktionary.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1653,12 +2070,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "tg.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "lbe.wikipedia.org",
       "count": 1,
       "group": "article",
@@ -1666,24 +2077,6 @@
     },
     {
       "wiki": "li.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "vep.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "frr.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "hi.wiktionary.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1707,25 +2100,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "lmo.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "bat-smg.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "bjn.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "fr.wikinews.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1749,43 +2124,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "lfn.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ln.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "nds-nl.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "bs.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "zgh.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "dsb.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "yi.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1797,37 +2136,13 @@
       "percentage": 0.01
     },
     {
-      "wiki": "knc.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "nup.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "kn.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "lij.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "fy.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "fa.wikiquote.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1845,31 +2160,259 @@
       "percentage": 0.01
     },
     {
-      "wiki": "nso.wikipedia.org",
+      "wiki": "chy.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "smn.wikipedia.org",
+      "wiki": "gag.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "pt.wikivoyage.org",
+      "wiki": "jbo.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "vi.wikivoyage.org",
+      "wiki": "sg.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "din.wikipedia.org",
+      "wiki": "cs.wikibooks.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mt.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "rw.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "vi.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "gor.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "nv.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "rue.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "gn.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "si.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "crh.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "bn.wikibooks.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "www.mediawiki.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "roa-rup.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "stq.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mr.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "za.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "guw.wikinews.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "rm.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "wikisource.org",
+      "count": 1,
+      "group": "docs",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "bo.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "hsb.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "lez.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mrj.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "uk.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "es.wikinews.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "pt.wikiversity.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "tk.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ln.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "lld.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "hif.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "iu.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "fa.wikivoyage.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "li.wiktionary.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mwl.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "fo.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "tok.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "id.wikibooks.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "test.wikidata.org",
+      "count": 1,
+      "group": "docs",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "szy.wikipedia.org",
       "count": 1,
       "group": "article",
       "percentage": 0.01
@@ -1877,134 +2420,20 @@
   ],
   "grand_countries": [
     {
-      "name": "Ivory Coast",
-      "count": 2136,
+      "name": "Maintenance for Wiki Loves Africa 2020",
+      "count": 16790,
       "categories": [
         {
-          "year": 2014,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Tunisia",
-      "count": 1988,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Tunisia"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Tunisia"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Uganda",
-      "count": 1388,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Uganda"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Uganda"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Ghana",
-      "count": 1044,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Ghana"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Ghana"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Cameroon",
-      "count": 927,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Cameroon"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Cameroon"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Egypt",
-      "count": 876,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Egypt"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Egypt"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Tanzania",
-      "count": 834,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Tanzania"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Tanzania"
+            "Category:Maintenance for Wiki Loves Africa 2020"
           ]
         }
       ]
     },
     {
       "name": "Nigeria",
-      "count": 720,
+      "count": 3356,
       "categories": [
         {
           "year": 2014,
@@ -2017,240 +2446,186 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Nigeria"
           ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Nigeria"
+          ]
         }
       ]
     },
     {
-      "name": "South Africa",
-      "count": 536,
+      "name": "Ivory Coast",
+      "count": 2575,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in South Africa"
+            "Category:Images from Wiki Loves Africa 2014 in Ivory Coast"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in South Africa"
+            "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Ivory Coast"
           ]
         }
       ]
     },
     {
-      "name": "Morocco",
-      "count": 532,
+      "name": "Ghana",
+      "count": 2442,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Morocco"
+            "Category:Images from Wiki Loves Africa 2014 in Ghana"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Morocco"
+            "Category:Images from Wiki Loves Africa 2015 in Ghana"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Ghana"
           ]
         }
       ]
     },
     {
-      "name": "Kenya",
-      "count": 529,
+      "name": "Tunisia",
+      "count": 2126,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Kenya"
+            "Category:Images from Wiki Loves Africa 2014 in Tunisia"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Kenya"
+            "Category:Images from Wiki Loves Africa 2015 in Tunisia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Tunisia"
           ]
         }
       ]
     },
     {
-      "name": "Algeria",
-      "count": 346,
+      "name": "Uganda",
+      "count": 1966,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Algeria"
+            "Category:Images from Wiki Loves Africa 2014 in Uganda"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Algeria"
+            "Category:Images from Wiki Loves Africa 2015 in Uganda"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Uganda"
           ]
         }
       ]
     },
     {
-      "name": "Senegal",
-      "count": 255,
+      "name": "Cameroon",
+      "count": 1939,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Senegal"
+            "Category:Images from Wiki Loves Africa 2014 in Cameroon"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Senegal"
+            "Category:Images from Wiki Loves Africa 2015 in Cameroon"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Cameroon"
           ]
         }
       ]
     },
     {
-      "name": "Ethiopia",
-      "count": 234,
+      "name": "Egypt",
+      "count": 1772,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Ethiopia"
+            "Category:Images from Wiki Loves Africa 2014 in Egypt"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Ethiopia"
+            "Category:Images from Wiki Loves Africa 2015 in Egypt"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Egypt"
           ]
         }
       ]
     },
     {
-      "name": "Malawi",
-      "count": 108,
+      "name": "Tanzania",
+      "count": 1409,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Malawi"
+            "Category:Images from Wiki Loves Africa 2014 in Tanzania"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Malawi"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Zambia",
-      "count": 94,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Zambia"
+            "Category:Images from Wiki Loves Africa 2015 in Tanzania"
           ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Zambia"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "the Democratic Republic of the Congo",
-      "count": 94,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Togo",
-      "count": 84,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Togo"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Togo"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mozambique",
-      "count": 75,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mozambique"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mozambique"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "the Central African Republic",
-      "count": 62,
-      "categories": [
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Rwanda",
-      "count": 61,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Rwanda"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Rwanda"
+            "Category:Images from Wiki Loves Africa 2020 in Tanzania"
           ]
         }
       ]
     },
     {
       "name": "Benin",
-      "count": 58,
+      "count": 1395,
       "categories": [
         {
           "year": 2014,
@@ -2263,48 +2638,162 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Benin"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Mali",
-      "count": 54,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mali"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mali"
+            "Category:Images from Wiki Loves Africa 2020 in Benin"
           ]
         }
       ]
     },
     {
-      "name": "Madagascar",
-      "count": 48,
+      "name": "Kenya",
+      "count": 1367,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Madagascar"
+            "Category:Images from Wiki Loves Africa 2014 in Kenya"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Madagascar"
+            "Category:Images from Wiki Loves Africa 2015 in Kenya"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Kenya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Morocco",
+      "count": 1360,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Morocco"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Morocco"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Africa",
+      "count": 1065,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in South Africa"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in South Africa"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in South Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Senegal",
+      "count": 926,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Senegal"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Senegal"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Senegal"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guinea",
+      "count": 670,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Guinea"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Guinea"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Guinea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Algeria",
+      "count": 568,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Algeria"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Algeria"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Algeria"
           ]
         }
       ]
     },
     {
       "name": "Sudan",
-      "count": 44,
+      "count": 543,
       "categories": [
         {
           "year": 2014,
@@ -2317,66 +2806,114 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Sudan"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Zimbabwe",
-      "count": 43,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Zimbabwe"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
+            "Category:Images from Wiki Loves Africa 2020 in Sudan"
           ]
         }
       ]
     },
     {
-      "name": "Namibia",
-      "count": 41,
+      "name": "Rwanda",
+      "count": 481,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Namibia"
+            "Category:Images from Wiki Loves Africa 2014 in Rwanda"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Namibia"
+            "Category:Images from Wiki Loves Africa 2015 in Rwanda"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Rwanda"
           ]
         }
       ]
     },
     {
-      "name": "Gabon",
-      "count": 38,
+      "name": "the Democratic Republic of the Congo",
+      "count": 447,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Gabon"
+            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Gabon"
+            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zambia",
+      "count": 436,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Zambia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Zambia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Zambia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ethiopia",
+      "count": 327,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Ethiopia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Ethiopia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Ethiopia"
           ]
         }
       ]
     },
     {
       "name": "Burkina Faso",
-      "count": 36,
+      "count": 271,
       "categories": [
         {
           "year": 2014,
@@ -2389,12 +2926,420 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
           ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "count": 247,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in France"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in France"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in France"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mali",
+      "count": 239,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mali"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mali"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mali"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Botswana",
+      "count": 220,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Botswana"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Botswana"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Botswana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chad",
+      "count": 188,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Chad"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Chad"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Chad"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mozambique",
+      "count": 175,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mozambique"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mozambique"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mozambique"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "count": 169,
+      "categories": [
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Brazil"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Angola",
+      "count": 165,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Angola"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Angola"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Angola"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Togo",
+      "count": 146,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Togo"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Togo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Togo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Malawi",
+      "count": 141,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Malawi"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Malawi"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Malawi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zimbabwe",
+      "count": 128,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Zimbabwe"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Namibia",
+      "count": 125,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Namibia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Namibia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Namibia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mauritius",
+      "count": 112,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mauritius"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mauritius"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mauritius"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "the Republic of the Congo",
+      "count": 100,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in the Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Republic of the Congo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Madagascar",
+      "count": 94,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Madagascar"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Madagascar"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Madagascar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Niger",
+      "count": 78,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Niger"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Niger"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Niger"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "the Central African Republic",
+      "count": 72,
+      "categories": [
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Central African Republic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mauritania",
+      "count": 48,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mauritania"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mauritania"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mauritania"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cape Verde",
+      "count": 47,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Cape Verde"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Cape Verde"
+          ]
         }
       ]
     },
     {
       "name": "Liberia",
-      "count": 35,
+      "count": 41,
       "categories": [
         {
           "year": 2014,
@@ -2407,23 +3352,113 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Liberia"
           ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Liberia"
+          ]
         }
       ]
     },
     {
-      "name": "Guinea",
-      "count": 27,
+      "name": "Gabon",
+      "count": 39,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Guinea"
+            "Category:Images from Wiki Loves Africa 2014 in Gabon"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Guinea"
+            "Category:Images from Wiki Loves Africa 2015 in Gabon"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Gabon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Somalia",
+      "count": 37,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Somalia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Somalia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Somalia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sierra Leone",
+      "count": 30,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Sierra Leone"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Sierra Leone"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guinea-Bissau",
+      "count": 29,
+      "categories": [
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Guinea-Bissau"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Guinea-Bissau"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burundi",
+      "count": 28,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Burundi"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burundi"
           ]
         }
       ]
@@ -2447,146 +3482,98 @@
       ]
     },
     {
-      "name": "Guinea-Bissau",
+      "name": "Eswatini",
       "count": 22,
       "categories": [
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Guinea-Bissau"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Angola",
-      "count": 21,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Angola"
+            "Category:Images from Wiki Loves Africa 2015 in Eswatini"
           ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Angola"
+            "Category:Images from Wiki Loves Africa 2020 in Eswatini"
           ]
         }
       ]
     },
     {
-      "name": "Niger",
-      "count": 18,
+      "name": "Panoramas from Wiki Loves Africa 2020",
+      "count": 22,
       "categories": [
         {
-          "year": 2014,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Niger"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Niger"
+            "Category:Panoramas from Wiki Loves Africa 2020"
           ]
         }
       ]
     },
     {
-      "name": "Sierra Leone",
-      "count": 16,
+      "name": "Lesotho",
+      "count": 22,
       "categories": [
         {
-          "year": 2014,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Sierra Leone"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Somalia",
-      "count": 16,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Somalia"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Somalia"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "France",
-      "count": 15,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in France"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in France"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Botswana",
-      "count": 13,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Botswana"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Botswana"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Burundi",
-      "count": 12,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Burundi"
+            "Category:Images from Wiki Loves Africa 2020 in Lesotho"
           ]
         }
       ]
     },
     {
       "name": "Libya",
-      "count": 12,
+      "count": 21,
       "categories": [
         {
           "year": 2014,
           "categories": [
             "Category:Images from Wiki Loves Africa 2014 in Libya"
           ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Libya"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Equatorial Guinea",
+      "count": 21,
+      "categories": [
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Equatorial Guinea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Sudan",
+      "count": 15,
+      "categories": [
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in South Sudan"
+          ]
         }
       ]
     },
     {
       "name": "Réunion",
-      "count": 12,
+      "count": 13,
       "categories": [
         {
           "year": 2014,
@@ -2599,89 +3586,59 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Réunion"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Eswatini",
-      "count": 10,
-      "categories": [
+        },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Eswatini"
+            "Category:Images from Wiki Loves Africa 2020 in Réunion"
           ]
         }
       ]
     },
     {
-      "name": "South Sudan",
-      "count": 9,
+      "name": "Seychelles",
+      "count": 13,
       "categories": [
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+            "Category:Images from Wiki Loves Africa 2020 in Seychelles"
           ]
         }
       ]
     },
     {
       "name": "Djibouti",
-      "count": 8,
+      "count": 10,
       "categories": [
         {
           "year": 2015,
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Djibouti"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Mauritania",
-      "count": 7,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mauritania"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mauritania"
+            "Category:Images from Wiki Loves Africa 2020 in Djibouti"
           ]
         }
       ]
     },
     {
-      "name": "Chad",
+      "name": "the Gambia",
       "count": 6,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Chad"
+            "Category:Images from Wiki Loves Africa 2014 in the Gambia"
           ]
         },
         {
-          "year": 2015,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Chad"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Cape Verde",
-      "count": 5,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Cape Verde"
+            "Category:Images from Wiki Loves Africa 2020 in the Gambia"
           ]
         }
       ]
@@ -2705,24 +3662,6 @@
       ]
     },
     {
-      "name": "Mauritius",
-      "count": 4,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mauritius"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mauritius"
-          ]
-        }
-      ]
-    },
-    {
       "name": "the Comoros",
       "count": 3,
       "categories": [
@@ -2735,25 +3674,37 @@
       ]
     },
     {
-      "name": "the Republic of the Congo",
+      "name": "Featured pictures from Wiki Loves Africa 2020",
       "count": 2,
       "categories": [
         {
-          "year": 2014,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Republic of the Congo"
+            "Category:Featured pictures from Wiki Loves Africa 2020"
           ]
         }
       ]
     },
     {
-      "name": "the Gambia",
-      "count": 1,
+      "name": "Promoted images from Wiki Loves Africa 2020",
+      "count": 2,
       "categories": [
         {
-          "year": 2014,
+          "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Gambia"
+            "Category:Promoted images from Wiki Loves Africa 2020"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "count": 2,
+      "categories": [
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in São Tomé and Príncipe"
           ]
         }
       ]
@@ -2762,13 +3713,18 @@
   "contributor_retention": [
     {
       "min_years": 1,
-      "count": 1564,
+      "count": 3271,
       "percentage": 100.0
     },
     {
       "min_years": 2,
-      "count": 37,
-      "percentage": 2.4
+      "count": 64,
+      "percentage": 2.0
+    },
+    {
+      "min_years": 3,
+      "count": 11,
+      "percentage": 0.3
     }
   ],
   "retention_by_year": [
@@ -2799,19 +3755,49 @@
         "8+": 0
       },
       "most_contests": 2
+    },
+    {
+      "year": 2020,
+      "first_time": 1707,
+      "returning": 38,
+      "loyal": 0,
+      "bands": {
+        "1": 1707,
+        "2": 27,
+        "3-4": 11,
+        "5-7": 0,
+        "8+": 0
+      },
+      "most_contests": 3
     }
   ],
   "participation_distribution": [
     {
       "contests": 1,
-      "count": 1527
+      "count": 3207
     },
     {
       "contests": 2,
-      "count": 37
+      "count": 53
+    },
+    {
+      "contests": 3,
+      "count": 11
     }
   ],
   "grand_top_viewed": [
+    {
+      "title": "File:Chat,.jpg",
+      "country": "Maintenance for Wiki Loves Africa 2020",
+      "views": 24271,
+      "commons_views": 24271,
+      "total_views": 24271,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chat%2C.jpg/500px-Chat%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jah Abdul",
+      "license": "CC BY-SA 4.0",
+      "year": 2020
+    },
     {
       "title": "File:Egyptian food Koshary.jpg",
       "country": "Egypt",
@@ -2933,6 +3919,18 @@
       "year": 2015
     },
     {
+      "title": "File:A drone footage of Accra central, Ghana.jpg",
+      "country": "Maintenance for Wiki Loves Africa 2020",
+      "views": 5613,
+      "commons_views": 5613,
+      "total_views": 5613,
+      "used_on_count": 43,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_drone_footage_of_Accra_central%2C_Ghana.jpg/500px-A_drone_footage_of_Accra_central%2C_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Amanor kwaku",
+      "license": "CC BY-SA 4.0",
+      "year": 2020
+    },
+    {
       "title": "File:Djey.JPG",
       "country": "Senegal",
       "views": 5536,
@@ -3005,6 +4003,18 @@
       "year": 2014
     },
     {
+      "title": "File:A man walks through heavy rain under an umbrella in Kigali, Rwanda. Emmanuel Kwizera.jpg",
+      "country": "Maintenance for Wiki Loves Africa 2020",
+      "views": 4451,
+      "commons_views": 4451,
+      "total_views": 4451,
+      "used_on_count": 20,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg/500px-A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Emmanuelkwizera",
+      "license": "CC BY-SA 4.0",
+      "year": 2020
+    },
+    {
       "title": "File:Pays Dogon (81).JPG",
       "country": "Mali",
       "views": 4284,
@@ -3015,42 +4025,6 @@
       "author": "OBERSON",
       "license": "CC BY-SA 4.0",
       "year": 2015
-    },
-    {
-      "title": "File:Boys playing ’Shove H’Apenny,.jpg",
-      "country": "Tanzania",
-      "views": 4267,
-      "commons_views": 4267,
-      "total_views": 4267,
-      "used_on_count": 4,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg/500px-Boys_playing_%E2%80%99Shove_H%E2%80%99Apenny%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Simionescu Victor",
-      "license": "CC BY-SA 4.0",
-      "year": 2015
-    },
-    {
-      "title": "File:Mrembo wa africa.jpg",
-      "country": "Tanzania",
-      "views": 4184,
-      "commons_views": 4184,
-      "total_views": 4184,
-      "used_on_count": 0,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Mrembo_wa_africa.jpg/500px-Mrembo_wa_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Khadija mwambungu",
-      "license": "CC BY-SA 4.0",
-      "year": 2015
-    },
-    {
-      "title": "File:Bouteille de gaz pétrole liquifié Agilgaz, Tunisie 2014.jpg",
-      "country": "Tunisia",
-      "views": 4040,
-      "commons_views": 4040,
-      "total_views": 4040,
-      "used_on_count": 0,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg/500px-Bouteille_de_gaz_p%C3%A9trole_liquifi%C3%A9_Agilgaz%2C_Tunisie_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Habib M'henni",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
     }
   ],
   "grand_top_viewed_useful": [
@@ -3151,6 +4125,18 @@
       "year": 2015
     },
     {
+      "title": "File:A drone footage of Accra central, Ghana.jpg",
+      "country": "Maintenance for Wiki Loves Africa 2020",
+      "views": 5613,
+      "commons_views": 5613,
+      "total_views": 5613,
+      "used_on_count": 43,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_drone_footage_of_Accra_central%2C_Ghana.jpg/500px-A_drone_footage_of_Accra_central%2C_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Amanor kwaku",
+      "license": "CC BY-SA 4.0",
+      "year": 2020
+    },
+    {
       "title": "File:Djey.JPG",
       "country": "Senegal",
       "views": 5536,
@@ -3211,6 +4197,18 @@
       "year": 2014
     },
     {
+      "title": "File:A man walks through heavy rain under an umbrella in Kigali, Rwanda. Emmanuel Kwizera.jpg",
+      "country": "Maintenance for Wiki Loves Africa 2020",
+      "views": 4451,
+      "commons_views": 4451,
+      "total_views": 4451,
+      "used_on_count": 20,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg/500px-A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Emmanuelkwizera",
+      "license": "CC BY-SA 4.0",
+      "year": 2020
+    },
+    {
       "title": "File:Pays Dogon (81).JPG",
       "country": "Mali",
       "views": 4284,
@@ -3267,30 +4265,6 @@
       "used_on_count": 75,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:Benishangul Gumuz People in their tradishional dress and musical instrument.JPG",
-      "country": "Ethiopia",
-      "views": 3191,
-      "commons_views": 3191,
-      "total_views": 3191,
-      "used_on_count": 6,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Benishangul_Gumuz_People_in_their_tradishional_dress_and_musical_instrument.JPG/500px-Benishangul_Gumuz_People_in_their_tradishional_dress_and_musical_instrument.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Yohannes Wondirad",
-      "license": "CC BY-SA 4.0",
-      "year": 2015
-    },
-    {
-      "title": "File:طريقه عصيدة بملاح التقليه السودانيه.jpg",
-      "country": "Sudan",
-      "views": 3164,
-      "commons_views": 3164,
-      "total_views": 3164,
-      "used_on_count": 1,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg/500px-%D8%B7%D8%B1%D9%8A%D9%82%D9%87_%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A8%D9%85%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D9%87_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "محمد علي اسحاق",
       "license": "CC BY-SA 4.0",
       "year": 2014
     }
@@ -6175,6 +7149,2081 @@
       ],
       "core_usage_count": 14,
       "author": "Mus52 , small shadown fix by Wilfredor"
+    },
+    {
+      "title": "File:DEGAN Gabin -( driving a canoe is just child's play for these natives of Ganvié.jpg",
+      "scope": "national",
+      "prize_country": "Benin",
+      "prize": null,
+      "uploader": "DEGAN Gabin",
+      "country": "Benin",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "DEGAN Gabin",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/DEGAN_Gabin_-%28_driving_a_canoe_is_just_child%27s_play_for_these_natives_of_Ganvi%C3%A9.jpg/500px-DEGAN_Gabin_-%28_driving_a_canoe_is_just_child%27s_play_for_these_natives_of_Ganvi%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Mototaxi Kétoukpè.jpg",
+      "scope": "national",
+      "prize_country": "Benin",
+      "prize": null,
+      "uploader": "GBETONGNINOUGBO JOSEPH HERVE AHISSOU",
+      "country": "Benin",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "GBETONGNINOUGBO JOSEPH HERVE AHISSOU",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mototaxi_K%C3%A9toukp%C3%A8.jpg/500px-Mototaxi_K%C3%A9toukp%C3%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Adjohoun"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q96274244"
+        },
+        {
+          "wiki": "zh.wikipedia.org",
+          "title": "阿喬洪"
+        }
+      ],
+      "core_usage_count": 3
+    },
+    {
+      "title": "File:Traction animale avec âne à Tanguiéta.jpg",
+      "scope": "national",
+      "prize_country": "Benin",
+      "prize": null,
+      "uploader": "AMADOU BAHLEMAN FARID",
+      "country": "Benin",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Farid AMADOU BAHLEMAN",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Traction_animale_avec_%C3%A2ne_%C3%A0_Tangui%C3%A9ta.jpg/500px-Traction_animale_avec_%C3%A2ne_%C3%A0_Tangui%C3%A9ta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:He Longs The train ride.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Juvie96bw",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "GONNA ELVIS MONNGAKGOTLA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/He_Longs_The_train_ride.jpg/500px-He_Longs_The_train_ride.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Shepherd on donkey on the move.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Peter Grobbee",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Peter Grobbee",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Shepherd_on_donkey_on_the_move.jpg/500px-Shepherd_on_donkey_on_the_move.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Economy_of_Botswana"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Horses_in_Botswana"
+        },
+        {
+          "wiki": "fa.wikipedia.org",
+          "title": "اقتصاد_بوتسوانا"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Tattalin_arzikin_Botswana"
+        },
+        {
+          "wiki": "hy.wikipedia.org",
+          "title": "Բոտսվանայի_տնտեսություն"
+        },
+        {
+          "wiki": "io.wikipedia.org",
+          "title": "Ekonomio_di_Botswana"
+        },
+        {
+          "wiki": "ko.wikipedia.org",
+          "title": "보츠와나의_경제"
+        },
+        {
+          "wiki": "tn.wikipedia.org",
+          "title": "Itsholelo_ya_Botswana"
+        },
+        {
+          "wiki": "tn.wikipedia.org",
+          "title": "Dipitse_mo_Botswana"
+        }
+      ],
+      "core_usage_count": 9
+    },
+    {
+      "title": "File:Friends like this.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Gabathuse",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Boikanyo Gabathuse",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Friends_like_this.jpg/500px-Friends_like_this.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Cheval_au_Botswana"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q114321948"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Gabathuse.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Gabathuse",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Boikanyo Gabathuse",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gabathuse.jpg/500px-Gabathuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Air Botswana new ATR 72 at Kasane International Airport on a cloudy day.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Thuso Ramatu",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Thuso Ramatu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Air_Botswana_new_ATR_72_at_Kasane_International_Airport_on_a_cloudy_day.jpg/500px-Air_Botswana_new_ATR_72_at_Kasane_International_Airport_on_a_cloudy_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "bn.wikipedia.org",
+          "title": "কাসানে"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Kasane"
+        },
+        {
+          "wiki": "fi.wikipedia.org",
+          "title": "Kasanen_kansainvälinen_lentoasema"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Air_Botswana"
+        },
+        {
+          "wiki": "mg.wikipedia.org",
+          "title": "Kasane"
+        },
+        {
+          "wiki": "tn.wikipedia.org",
+          "title": "Kasane"
+        },
+        {
+          "wiki": "tn.wikipedia.org",
+          "title": "Kasane_Airport"
+        }
+      ],
+      "core_usage_count": 7
+    },
+    {
+      "title": "File:A man riding a bicycle doing business.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Masedi Nonofo",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Masedi Nonofo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/A_man_riding_a_bicycle_doing_business.jpg/500px-A_man_riding_a_bicycle_doing_business.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Photo Submission by Aone Mokwena (2).jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "AoneMokwena",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "AoneMokwena",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Photo_Submission_by_Aone_Mokwena_%282%29.jpg/500px-Photo_Submission_by_Aone_Mokwena_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Rail transportation.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Thuso Ramatu",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Thuso Ramatu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Rail_transportation.jpg/500px-Rail_transportation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "sd.wikipedia.org",
+          "title": "گئبروني"
+        },
+        {
+          "wiki": "simple.wikipedia.org",
+          "title": "Gaborone"
+        },
+        {
+          "wiki": "sl.wikipedia.org",
+          "title": "Gaborone"
+        },
+        {
+          "wiki": "th.wikipedia.org",
+          "title": "กาโบโรเน"
+        },
+        {
+          "wiki": "vep.wikipedia.org",
+          "title": "Gaborone"
+        }
+      ],
+      "core_usage_count": 5
+    },
+    {
+      "title": "File:At Fanies Island.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Edward Middleton",
+      "country": "Botswana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Edward Middleton",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/At_Fanies_Island.jpg/500px-At_Fanies_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Main Mall Gaborone.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": null,
+      "country": null,
+      "year": 2020,
+      "license": "Unknown",
+      "author": null,
+      "thumb": "",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Mil grau.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Afrovulto",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Josemar Afrovulto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mil_grau.jpg/500px-Mil_grau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Aqui não é o Terminal!.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Rennan Peixe",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Rennan Peixe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Aqui_n%C3%A3o_%C3%A9_o_Terminal%21.jpg/500px-Aqui_n%C3%A3o_%C3%A9_o_Terminal%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Bruno Pompeu-4.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Bruno Pompeu",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Bruno Pompeu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bruno_Pompeu-4.jpg/500px-Bruno_Pompeu-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Grau de Bike.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Alan Alves do Nascimento",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Alan Alves do Nascimento",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grau_de_Bike.jpg/500px-Grau_de_Bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q18480295"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Jovens no trem de São Paulo.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Hudrodrigues",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Hudrodrigues",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jovens_no_trem_de_S%C3%A3o_Paulo.jpg/500px-Jovens_no_trem_de_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Linha do Metrô Capão Redondo.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Gsé Silva",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Gsé Silva",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Linha_do_Metr%C3%B4_Cap%C3%A3o_Redondo.jpg/500px-Linha_do_Metr%C3%B4_Cap%C3%A3o_Redondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Lucas Tiago -suor e labor II.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Lucastiago silva",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Lucastiago silva",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lucas_Tiago_-suor_e_labor_II.jpg/500px-Lucas_Tiago_-suor_e_labor_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Metalúrgica Charles Brown.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Jonas.Feitosa",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Jonas.Feitosa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Metal%C3%BArgica_Charles_Brown.jpg/500px-Metal%C3%BArgica_Charles_Brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Traquinos.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Quelsanbac",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Quelsanbac",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Traquinos.jpg/500px-Traquinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Membro.jpg",
+      "scope": "national",
+      "prize_country": "Brazil",
+      "prize": null,
+      "uploader": "Dyenfry",
+      "country": "Brazil",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Dyenfry",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Membro.jpg/500px-Membro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2020_in_Brazil"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Transport par charue.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Harouna96",
+      "country": "Cameroon",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Harouna96",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Transport_par_charue.jpg/500px-Transport_par_charue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Together We Move.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Effex95",
+      "country": "Cameroon",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Collins Ngwashi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Together_We_Move.jpg/500px-Together_We_Move.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Transport de marchandises à Maroua.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Photokadaffi",
+      "country": "Cameroon",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Photokadaffi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Transport_de_marchandises_%C3%A0_Maroua.jpg/500px-Transport_de_marchandises_%C3%A0_Maroua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Route_nationale_1_(Cameroun)"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Voyageurs en partance pour l'ile de Jebale.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Happiraphael",
+      "country": "Cameroon",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Happiraphael",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Voyageurs_en_partance_pour_l%27ile_de_Jebale.jpg/500px-Voyageurs_en_partance_pour_l%27ile_de_Jebale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Wouri"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Djébalè"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Des déplacés accostant aux rives du fleuve Noun.png",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Yvonne youmbi",
+      "country": "Cameroon",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Yvonne youmbi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Des_d%C3%A9plac%C3%A9s_accostant_aux_rives_du_fleuve_Noun.png/500px-Des_d%C3%A9plac%C3%A9s_accostant_aux_rives_du_fleuve_Noun.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "List_of_rivers_of_Cameroon"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Jerin_koguna_na_Kamaru"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:The Line.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Hozyen",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohamed Hozyen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_Line.jpg/500px-The_Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Row the boat B&W.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Myousry6666",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Myousry6666",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Row_the_boat_B%26W.jpg/500px-Row_the_boat_B%26W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Living Boat.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Myousry6666",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Myousry6666",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Living_Boat.jpg/500px-Living_Boat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Egyptian train.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Fadyashrafmahfouz",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Fadyashrafmahfouz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Egyptian_train.jpg/500px-Egyptian_train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Железнодорожный_транспорт_в_Египте"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:STOP !.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Mona Hassan Abo-Abda",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mona Hassan Abo-Abda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/STOP_%21.jpg/500px-STOP_%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Let it rain on me.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Hozyen",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohamed Hozyen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Let_it_rain_on_me.jpg/500px-Let_it_rain_on_me.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ar.wiktionary.org",
+          "title": "دَهَمَ"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Climat_méditerranéen"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:As free as the birds.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Myousry6666",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Myousry6666",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/As_free_as_the_birds.jpg/500px-As_free_as_the_birds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fi.wikipedia.org",
+          "title": "Luettelo_Egyptin_kansallispuistoista"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Surrounded by Green.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Makyphotos",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mona AbdelKarim",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Surrounded_by_Green.jpg/500px-Surrounded_by_Green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:السفر الي الجزيرة.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Mohamedwardany",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohamedwardany",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D8%A7%D9%84%D8%B3%D9%81%D8%B1_%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9.jpg/500px-%D8%A7%D9%84%D8%B3%D9%81%D8%B1_%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Donkey-drawn cart in Aswan 2019 with a man and three children.jpg",
+      "scope": "national",
+      "prize_country": "Egypt",
+      "prize": null,
+      "uploader": "Hozyen",
+      "country": "Egypt",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohamed Hozyen Ahmed",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Donkey-drawn_cart_in_Aswan_2019_with_a_man_and_three_children.jpg/500px-Donkey-drawn_cart_in_Aswan_2019_with_a_man_and_three_children.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "af.wikipedia.org",
+          "title": "Aswan"
+        },
+        {
+          "wiki": "arz.wikipedia.org",
+          "title": "مجتمع"
+        },
+        {
+          "wiki": "be.wikipedia.org",
+          "title": "Грамадства"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Society"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Assouan"
+        },
+        {
+          "wiki": "gl.wikipedia.org",
+          "title": "Sociedade"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Al'umma"
+        },
+        {
+          "wiki": "id.wikipedia.org",
+          "title": "Masyarakat"
+        },
+        {
+          "wiki": "mzn.wikipedia.org",
+          "title": "جامعه"
+        },
+        {
+          "wiki": "no.wikipedia.org",
+          "title": "Tamesel"
+        },
+        {
+          "wiki": "pt.wikipedia.org",
+          "title": "Sociedade"
+        },
+        {
+          "wiki": "tg.wikipedia.org",
+          "title": "Ҷамъият"
+        },
+        {
+          "wiki": "tl.wikipedia.org",
+          "title": "Lipunan"
+        },
+        {
+          "wiki": "vi.wikipedia.org",
+          "title": "Xã_hội"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q5000463"
+        },
+        {
+          "wiki": "zh-yue.wikipedia.org",
+          "title": "社會"
+        },
+        {
+          "wiki": "zh.wikipedia.org",
+          "title": "社会"
+        }
+      ],
+      "core_usage_count": 17
+    },
+    {
+      "title": "File:Africa's Coastal Transport Caption.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Wisdom Kwesi mensah Abekah",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Wisdom Kwesi mensah Abekah",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Africa%27s_Coastal_Transport_Caption.jpg/500px-Africa%27s_Coastal_Transport_Caption.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Train In Accra 004.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "NanaYawBotar",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "NanaYawBotar",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Train_In_Accra_004.jpg/500px-Train_In_Accra_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "EMD_GT18LC-2"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Pesa_Link"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Ghana_Railways_1851_class"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Ghana_Railways_1300_series_DMUs"
+        }
+      ],
+      "core_usage_count": 4
+    },
+    {
+      "title": "File:Transport hors gabarit.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Cyriac Gbogou",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Cyriac Gbogou",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Transport_hors_gabarit.jpg/500px-Transport_hors_gabarit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wiktionary.org",
+          "title": "gabarit"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Ca0-11.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Amuzujoe",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Amuzujoe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ca0-11.jpg/500px-Ca0-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Tetteh Quarshie Interchange (Accra).jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Lisa1369",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Lisa Coulaud",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tetteh_Quarshie_Interchange_%28Accra%29.jpg/500px-Tetteh_Quarshie_Interchange_%28Accra%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Bicycle 01.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Amuzujoe",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Amuzujoe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Bicycle_01.jpg/500px-Bicycle_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "de.wikipedia.org",
+          "title": "Navrongo"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q995548"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Tro Tro 05.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Lariwenga",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Lariwenga",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Tro_Tro_05.jpg/500px-Tro_Tro_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Pontiac Performance Racing Team.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Jeff Unoda",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Jeff Unoda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pontiac_Performance_Racing_Team.jpg/500px-Pontiac_Performance_Racing_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Red Bus.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Joris Darlington Quarshie",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Joris Darlington Quarshie",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Red_Bus.jpg/500px-Red_Bus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Tricycle 12.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Amuzujoe",
+      "country": "Ghana",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Amuzujoe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tricycle_12.jpg/500px-Tricycle_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Locomotive de la CBG.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Aboubacarkhoraa",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Aboubacarkhoraa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Locomotive_de_la_CBG.jpg/500px-Locomotive_de_la_CBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Compagnie_des_bauxites_de_Guinée"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Transports_en_Guinée"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Transport_ferroviaire_en_Guinée"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Железнодорожный_транспорт_в_Гвинее"
+        }
+      ],
+      "core_usage_count": 4
+    },
+    {
+      "title": "File:No more parking.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Hmadiyan",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Hmadiyan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/No_more_parking.jpg/500px-No_more_parking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Un Wagons de la la société Cbk Guinée.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Sayd224",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Sayd224",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Un_Wagons_de_la_la_soci%C3%A9t%C3%A9_Cbk_Guin%C3%A9e.jpg/500px-Un_Wagons_de_la_la_soci%C3%A9t%C3%A9_Cbk_Guin%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Compagnie_des_bauxites_de_Kindia"
+        },
+        {
+          "wiki": "ff.wikipedia.org",
+          "title": "Kinndiyaa"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Kindia"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Compagnie_des_bauxites_de_Kindia"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Transport_ferroviaire_en_Guinée"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Железнодорожный_транспорт_в_Гвинее"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q86736182"
+        },
+        {
+          "wiki": "wo.wikipedia.org",
+          "title": "Kindia"
+        }
+      ],
+      "core_usage_count": 8
+    },
+    {
+      "title": "File:Bateau au port Autonome de Conakry.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Aboubacarkhoraa",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Aboubacarkhoraa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bateau_au_port_Autonome_de_Conakry.jpg/500px-Bateau_au_port_Autonome_de_Conakry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "af.wikipedia.org",
+          "title": "Conakry"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Autonomous_Port_of_Conakry"
+        },
+        {
+          "wiki": "es.wikipedia.org",
+          "title": "Guinea"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Conakry"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Port_de_Conakry"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Transports_en_Guinée"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Tashar_jiragen_ruwa_mai_cin_gashin_kanta_ta_Conakry"
+        },
+        {
+          "wiki": "nqo.wikipedia.org",
+          "title": "ߞߐߣߊߞߙߌ߫_ߘߊ߲ߞߊ߲"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q17332858"
+        }
+      ],
+      "core_usage_count": 9
+    },
+    {
+      "title": "File:Kataka Bleu.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Ourysow92",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Ourysow92",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kataka_Bleu.jpg/500px-Kataka_Bleu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Marchant ambulant.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Dalandasow",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Dalandasow",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Marchant_ambulant.jpg/500px-Marchant_ambulant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Kipé"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Véhicules militaires.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Sayd224",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Sayd224",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/V%C3%A9hicules_militaires.jpg/500px-V%C3%A9hicules_militaires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ff.wikipedia.org",
+          "title": "Kinndiyaa"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Kindia"
+        },
+        {
+          "wiki": "wo.wikipedia.org",
+          "title": "Kindia"
+        }
+      ],
+      "core_usage_count": 3
+    },
+    {
+      "title": "File:Jeune transportant des fagot de boie 25.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Aboubacarkhoraa",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Aboubacarkhoraa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jeune_transportant_des_fagot_de_boie_25.jpg/500px-Jeune_transportant_des_fagot_de_boie_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Pandémie_de_Covid-19_en_Guinée"
+        },
+        {
+          "wiki": "it.wikipedia.org",
+          "title": "Pandemia_di_COVID-19_in_Africa"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Femme pasasant sur un pont de Taigbe 3.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Aboubacarkhoraa",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Aboubacarkhoraa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Femme_pasasant_sur_un_pont_de_Taigbe_3.jpg/500px-Femme_pasasant_sur_un_pont_de_Taigbe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Bus de transport à Kamsar.jpg",
+      "scope": "national",
+      "prize_country": "Guinée",
+      "prize": null,
+      "uploader": "Aboubacarkhoraa",
+      "country": "Guinea",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Aboubacarkhoraa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bus_de_transport_%C3%A0_Kamsar.jpg/500px-Bus_de_transport_%C3%A0_Kamsar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Kamsar"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Moving upstream.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Aminucrus",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohammed Alamin",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Moving_upstream.jpg/500px-Moving_upstream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Ali converted his forefathers motor cycle to a tricycle to aid Santuraki Adamawa transportation in 2004.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "CokerHope2020",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "CokerHope2020",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ali_converted_his_forefathers_motor_cycle_to_a_tricycle_to_aid_Santuraki_Adamawa_transportation_in_2004.jpg/500px-Ali_converted_his_forefathers_motor_cycle_to_a_tricycle_to_aid_Santuraki_Adamawa_transportation_in_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ca.wikipedia.org",
+          "title": "Gongola"
+        },
+        {
+          "wiki": "ff.wikipedia.org",
+          "title": "Gongola"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Adamawa"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Jihar_Gongola"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q3508968"
+        }
+      ],
+      "core_usage_count": 5
+    },
+    {
+      "title": "File:Tricycles in Kano.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Solasly",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Solasly",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Tricycles_in_Kano.jpg/500px-Tricycles_in_Kano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:A broken down truck, A cart pusher, A tricycle and a bus in Lagos.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Solasly",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Solasly",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/A_broken_down_truck%2C_A_cart_pusher%2C_A_tricycle_and_a_bus_in_Lagos.jpg/500px-A_broken_down_truck%2C_A_cart_pusher%2C_A_tricycle_and_a_bus_in_Lagos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Flat_tire"
+        },
+        {
+          "wiki": "ko.wikipedia.org",
+          "title": "펑크난_타이어"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:A trailer transporting goods in Nigerian.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Moses Bikus jnr",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Moses Bikus jnr",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/A_trailer_transporting_goods_in_Nigerian.jpg/500px-A_trailer_transporting_goods_in_Nigerian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wiktionary.org",
+          "title": "tirela"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Bicycle on the move.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Rae frank1",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Rae frank1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bicycle_on_the_move.jpg/500px-Bicycle_on_the_move.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Train, Abeokuta ogun state.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Asokeretope",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Asokeretope",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Train%2C_Abeokuta_ogun_state.jpg/500px-Train%2C_Abeokuta_ogun_state.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Father and Son riders.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Aminucrus",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohammed Alamin",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Father_and_Son_riders.jpg/500px-Father_and_Son_riders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Aerial view of a canoe transporting a fisherman.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Solasly",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Solasly",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aerial_view_of_a_canoe_transporting_a_fisherman.jpg/500px-Aerial_view_of_a_canoe_transporting_a_fisherman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Young girls rowing a canoe.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Onojatreasure",
+      "country": "Nigeria",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Onojatreasure",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Young_girls_rowing_a_canoe.jpg/500px-Young_girls_rowing_a_canoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ig.wiktionary.org",
+          "title": "ọgbụ_mmiri"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Aline Sitoe Diatta Dakar IMO 9383132.jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "Geertivp",
+      "country": "Senegal",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Geertivp",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Aline_Sitoe_Diatta_Dakar_IMO_9383132.jpg/500px-Aline_Sitoe_Diatta_Dakar_IMO_9383132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikivoyage.org",
+          "title": "Ziguinchor"
+        },
+        {
+          "wiki": "es.wikivoyage.org",
+          "title": "Casamanza"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Ferry_(bateau)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Consortium_sénégalais_d'activités_maritimes"
+        },
+        {
+          "wiki": "fr.wikivoyage.org",
+          "title": "Sénégal"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Aline_Sitoe_Diatta"
+        },
+        {
+          "wiki": "it.wikivoyage.org",
+          "title": "Casamance"
+        },
+        {
+          "wiki": "nl.wikipedia.org",
+          "title": "Aline_Sitoe_Diatta_(schip,_2007)"
+        },
+        {
+          "wiki": "pl.wikivoyage.org",
+          "title": "Ziguinchor"
+        },
+        {
+          "wiki": "pt.wikivoyage.org",
+          "title": "Casamance"
+        }
+      ],
+      "core_usage_count": 10
+    },
+    {
+      "title": "File:Trafic routier à Keur Massar (Sénégal).jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "Lisa1369",
+      "country": "Senegal",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Lisa Coulaud",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Trafic_routier_%C3%A0_Keur_Massar_%28S%C3%A9n%C3%A9gal%29.jpg/500px-Trafic_routier_%C3%A0_Keur_Massar_%28S%C3%A9n%C3%A9gal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Keur_Massar_department"
+        },
+        {
+          "wiki": "ff.wikipedia.org",
+          "title": "Keur_Massar_Department"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Keur_Massar"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q125731972"
+        }
+      ],
+      "core_usage_count": 4
+    },
+    {
+      "title": "File:Une charrette transportant de l'eau.jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "Babacar Dioum",
+      "country": "Senegal",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Babacar Dioum",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Une_charrette_transportant_de_l%27eau.jpg/500px-Une_charrette_transportant_de_l%27eau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Sufuri_a_Senegal"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:A boy riding a bicycle through the rains.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "Joshua Mirondo",
+      "country": "Uganda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Joshua Mirondo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/A_boy_riding_a_bicycle_through_the_rains.jpg/500px-A_boy_riding_a_bicycle_through_the_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Géographie_de_l'Ouganda"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Mayuge_(district)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Environnement_en_Ouganda"
+        }
+      ],
+      "core_usage_count": 3
+    },
+    {
+      "title": "File:Train Transport 03.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "Kyakwera",
+      "country": "Uganda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Kyakwera",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Train_Transport_03.jpg/500px-Train_Transport_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Location tagged 19.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "MOGGA DIMA",
+      "country": "Uganda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "MOGGA DIMA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Location_tagged_19.jpg/500px-Location_tagged_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Transportation carrying transport.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "SharonDawn",
+      "country": "Uganda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "SharonDawn",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Transportation_carrying_transport.jpg/500px-Transportation_carrying_transport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:A bicycle rider carrying a passenger with crosses hustles his way through a flooded road in Kigali on 28 January 2020. Emmanuel Kwizera.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Emmanuelkwizera",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Emmanuelkwizera",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/A_bicycle_rider_carrying_a_passenger_with_crosses_hustles_his_way_through_a_flooded_road_in_Kigali_on_28_January_2020._Emmanuel_Kwizera.jpg/500px-A_bicycle_rider_carrying_a_passenger_with_crosses_hustles_his_way_through_a_flooded_road_in_Kigali_on_28_January_2020._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "2020_East_Africa_floods"
+        },
+        {
+          "wiki": "es.wikipedia.org",
+          "title": "Geografía_de_Ruanda"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Ambaliyar_ruwa_ta_Gabashin_Afirka_ta_2020"
+        }
+      ],
+      "core_usage_count": 3
+    },
+    {
+      "title": "File:THE HARVEST TRANSPORTER.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Mutiganda",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mutiganda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/THE_HARVEST_TRANSPORTER.jpg/500px-THE_HARVEST_TRANSPORTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "de.wikipedia.org",
+          "title": "Distrikt_Burera"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "District_de_Burera"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Бурера"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Akarere_ka_Burera"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Kuhira_Imyaka_muri_Burera"
+        }
+      ],
+      "core_usage_count": 5
+    },
+    {
+      "title": "File:Rwanda on the boat move.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Rwejo",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Rwejo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rwanda_on_the_boat_move.jpg/500px-Rwanda_on_the_boat_move.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:ICUGUTI-A WOODEN BIKE.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Mutiganda",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mutiganda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/ICUGUTI-A_WOODEN_BIKE.jpg/500px-ICUGUTI-A_WOODEN_BIKE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Cadre_(vélo)"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q123262423"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Road to the Sabyinyo.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Ludovic Hirlimann",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Ludovic Hirlimann",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Road_to_the_Sabyinyo.jpg/500px-Road_to_the_Sabyinyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:High Angle View Of Kigali City Street on November 29, 2018. Emmanuel Kwizera.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Emmanuelkwizera",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Emmanuelkwizera",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg/500px-High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "avk.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "bn.wikivoyage.org",
+          "title": "রুয়ান্ডা"
+        },
+        {
+          "wiki": "cdo.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Gasabo_District"
+        },
+        {
+          "wiki": "en.wikivoyage.org",
+          "title": "Rwanda"
+        },
+        {
+          "wiki": "es.wikipedia.org",
+          "title": "Ruanda"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "is.wikipedia.org",
+          "title": "Kígalí"
+        },
+        {
+          "wiki": "it.wikivoyage.org",
+          "title": "Ruanda"
+        },
+        {
+          "wiki": "lt.wikipedia.org",
+          "title": "Kigalis"
+        },
+        {
+          "wiki": "lv.wikipedia.org",
+          "title": "Kigali"
+        },
+        {
+          "wiki": "mdf.wikipedia.org",
+          "title": "Кигали"
+        },
+        {
+          "wiki": "nl.wikipedia.org",
+          "title": "Kigali_(stad)"
+        },
+        {
+          "wiki": "nl.wikipedia.org",
+          "title": "Lijst_van_steden_in_Rwanda"
+        },
+        {
+          "wiki": "pt.wikipedia.org",
+          "title": "Quigali"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Кигали"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Города_Руанды"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Kigali_City_Tower"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Uruhare_rw'abaturage_mugushyiraho_igishushanyo_mbonera"
+        }
+      ],
+      "core_usage_count": 21
+    },
+    {
+      "title": "File:A Kivu belt Road in Rutsiro District, Western Province of Rwanda. Emmanuel Kwizera.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Emmanuelkwizera",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Emmanuelkwizera",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/A_Kivu_belt_Road_in_Rutsiro_District%2C_Western_Province_of_Rwanda._Emmanuel_Kwizera.jpg/500px-A_Kivu_belt_Road_in_Rutsiro_District%2C_Western_Province_of_Rwanda._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "de.wikipedia.org",
+          "title": "Distrikt_Rutsiro"
+        },
+        {
+          "wiki": "de.wikipedia.org",
+          "title": "Nationalstraße_11_(Ruanda)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "District_de_Rutsiro"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Akarere_ka_Rutsiro"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Akarere_ka_rutsiro"
+        }
+      ],
+      "core_usage_count": 5
+    },
+    {
+      "title": "File:A man with disability in a leg drives a wheelchair (2nd Left) to transport tyres for clients from the DR Congo to Rwanda on November 6, 2018. Emmanuel Kwizera.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Emmanuelkwizera",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Emmanuelkwizera",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/A_man_with_disability_in_a_leg_drives_a_wheelchair_%282nd_Left%29_to_transport_tyres_for_clients_from_the_DR_Congo_to_Rwanda_on_November_6%2C_2018._Emmanuel_Kwizera.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Boating on lake Kivu.jpg",
+      "scope": "national",
+      "prize_country": "Rwanda",
+      "prize": null,
+      "uploader": "Ludovic Hirlimann",
+      "country": "Rwanda",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Ludovic Hirlimann",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Boating_on_lake_Kivu.jpg/500px-Boating_on_lake_Kivu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "sg.wiktionary.org",
+          "title": "kötä_ngû"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Passengers between the times in Sudan.jpg",
+      "scope": "national",
+      "prize_country": "Sudan",
+      "prize": null,
+      "uploader": "F-zoellner",
+      "country": "Sudan",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "F-zoellner",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Passengers_between_the_times_in_Sudan.jpg/500px-Passengers_between_the_times_in_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ar.wikipedia.org",
+          "title": "مروي"
+        },
+        {
+          "wiki": "arz.wikipedia.org",
+          "title": "مروى_(الولايه_الشماليه)"
+        },
+        {
+          "wiki": "bn.wikivoyage.org",
+          "title": "উত্তর_সুদান"
+        },
+        {
+          "wiki": "ceb.wikipedia.org",
+          "title": "Marawī"
+        },
+        {
+          "wiki": "de.wikivoyage.org",
+          "title": "Nordsudan"
+        },
+        {
+          "wiki": "de.wikivoyage.org",
+          "title": "Marawī"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Merowe,_Sudan"
+        },
+        {
+          "wiki": "en.wikivoyage.org",
+          "title": "Northern_Sudan"
+        },
+        {
+          "wiki": "es.wikipedia.org",
+          "title": "Merowe"
+        },
+        {
+          "wiki": "fa.wikipedia.org",
+          "title": "مروی_(سودان)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Barrage_de_Merowe"
+        },
+        {
+          "wiki": "it.wikipedia.org",
+          "title": "Merowe"
+        },
+        {
+          "wiki": "ja.wikipedia.org",
+          "title": "メロウェ"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Sudan_Annual_Report_2022-2023"
+        },
+        {
+          "wiki": "ur.wikipedia.org",
+          "title": "مروی"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q2784541"
+        },
+        {
+          "wiki": "zh.wikivoyage.org",
+          "title": "北蘇丹"
+        }
+      ],
+      "core_usage_count": 16
+    },
+    {
+      "title": "File:Khartoum, Africa road tunnel.jpg",
+      "scope": "national",
+      "prize_country": "Sudan",
+      "prize": null,
+      "uploader": "Mohammed Abdelmoneim Hashim Mohammed",
+      "country": "Sudan",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Mohammed Abdelmoneim Hashim Mohammed",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Khartoum%2C_Africa_road_tunnel.jpg/500px-Khartoum%2C_Africa_road_tunnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ar.wikipedia.org",
+          "title": "أحياء_الخرطوم"
+        },
+        {
+          "wiki": "ar.wikipedia.org",
+          "title": "احتلال_قوات_الدعم_السريع_لمطار_الخرطوم_الدولي"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Khartoum"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Khartoum_International_Airport"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Khartoum"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Sudan_Annual_Report_2022-2023"
+        },
+        {
+          "wiki": "sq.wikipedia.org",
+          "title": "Hartum"
+        },
+        {
+          "wiki": "ur.wikipedia.org",
+          "title": "خرطوم_بین_الاقوامی_ہوائی_اڈا"
+        }
+      ],
+      "core_usage_count": 7
+    },
+    {
+      "title": "File:Above the ground near the clouds - فوق الارض قرب السحاب.jpg",
+      "scope": "national",
+      "prize_country": "Sudan",
+      "prize": null,
+      "uploader": "MOHAMEDOSMAN27",
+      "country": "Sudan",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "MOHAMEDOSMAN27",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Above_the_ground_near_the_clouds_-_%D9%81%D9%88%D9%82_%D8%A7%D9%84%D8%A7%D8%B1%D8%B6_%D9%82%D8%B1%D8%A8_%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8.jpg/500px-Above_the_ground_near_the_clouds_-_%D9%81%D9%88%D9%82_%D8%A7%D9%84%D8%A7%D8%B1%D8%B6_%D9%82%D8%B1%D8%A8_%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Sudan_Annual_Report_2022-2023"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Girl on a bike.jpg",
+      "scope": "national",
+      "prize_country": "Zambia",
+      "prize": null,
+      "uploader": "JohannekeKroesbergen",
+      "country": "Zambia",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "JohannekeKroesbergen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Girl_on_a_bike.jpg/500px-Girl_on_a_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "District_de_Lusaka"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Zenith Mwape 01.jpg",
+      "scope": "national",
+      "prize_country": "Zambia",
+      "prize": null,
+      "uploader": "Zenith Mwape",
+      "country": "Zambia",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Zenith Mwape",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Zenith_Mwape_01.jpg/500px-Zenith_Mwape_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "af.wikipedia.org",
+          "title": "Oostelike_Provinsie_(Zambië)"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Province_de_l'Est_(Zambie)"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Double Lanes-01.jpg",
+      "scope": "national",
+      "prize_country": "Zambia",
+      "prize": null,
+      "uploader": "Duke Makangila",
+      "country": "Zambia",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Duke Makangila",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Double_Lanes-01.jpg/500px-Double_Lanes-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
     }
   ],
   "note": "sample_total_views figures use full totals for full-census years and sums over a sample otherwise — check each year's sample_method. Views combine Commons-page visits with real reuse pageviews on other Wikimedia projects. contributors_count and grand_total_unique_contributors are exact. Usage figures come from Commons' GlobalUsage data. Retention and new-vs-returning figures only reflect years with a snapshot generated so far."
