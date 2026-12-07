@@ -382,6 +382,8 @@ body.lb-open { overflow: hidden; }
 .mt-row .recruit-bar { margin: 0; }
 .mt-year { font-weight: 600; } .mt-n { text-align: right; color: var(--ink-2); }
 
+.winner-kind-head { font-size: var(--fs-md); font-weight: 600; margin: var(--s5) 0 var(--s2); color: var(--ink-2); display: flex; align-items: baseline; gap: var(--s2); }
+.winner-kind-head span { font-weight: 400; font-size: var(--fs-sm); color: var(--ink-3); }
 .play-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; border-radius: 50%; border: 2px solid #fff; background: rgba(8, 20, 24, .62); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; z-index: 3; transition: background .15s, transform .15s; }
 .play-badge:hover, .play-badge:focus-visible { background: var(--brand); transform: translate(-50%, -50%) scale(1.06); outline: none; }
 .card-img-wrap.is-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.28)); pointer-events: none; }
@@ -570,6 +572,8 @@ var FR = {
   "Top viewed audio recordings": "Enregistrements audio les plus écoutés",
   "Watch and listen": "À voir et à écouter",
   "Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here.": "Pas seulement des photographies : Wiki Loves Africa apporte aussi des vidéos et des enregistrements audio à Wikimedia Commons. Appuyez sur lecture pour regarder ou écouter ici.",
+  "Total top viewed media": "Médias les plus vus (total)",
+  "Top viewed media": "Médias les plus vus",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -585,6 +589,7 @@ var FR = {
   "Total usage on Wikimedia projects": "Utilisation totale sur les projets Wikimedia",
   "Total top viewed images": "Images les plus vues (total)",
   "All winning pictures": "Toutes les images primées",
+  "All contest winners": "Tous les lauréats du concours",
   "Media contributions by country": "Fichiers médias par pays",
   "all years combined": "toutes années confondues",
   "⬇ Image": "⬇ Image",
@@ -712,6 +717,7 @@ var FR = {
   "Western Sahara": "Sahara occidental"
 };
 var FR_RULES = [
+  [/^([\d,\s\u00a0\u202f.]+) winners$/, function (m, n) { return n + " lauréats"; }],
   [/^Used on ([\d,   .]+) page\(s\) on Wikimedia projects$/, "Utilisée sur $1 page(s) des projets Wikimedia"],
   [/^Media contributions in (\d{4})$/, "Fichiers médias en $1"],
   [/^Participating countries in (\d{4})$/, "Pays participants en $1"],
@@ -1002,7 +1008,7 @@ function renderSubnav() {
   const wrap = document.getElementById("subnav");
   const options = [
     ["country", "Media contributions by country"],
-    ["topviewed", "Top viewed images"],
+    ["topviewed", "Top viewed media"],
     ["usage", "Usage on Wikimedia projects"],
     ["contributors", "Contributors by country"],
     ["winners", "Contest winners"],
@@ -1280,8 +1286,8 @@ function renderOverviewSubnav() {
   const options = [
     ["country", "Total media contributions by country"],
     ["usage", "Total usage on Wikimedia projects"],
-    ["topviewed", "Total top viewed images"],
-    ["winners", "All winning pictures"],
+    ["topviewed", "Total top viewed media"],
+    ["winners", "All contest winners"],
   ];
   wrap.innerHTML = "";
   options.forEach(([key, label]) => {
@@ -1362,10 +1368,10 @@ function topKindToggleHtml(tm) {
   const has = k => tm && (tm[k] || []).length;
   if (!has("video") && !has("audio")) return "";
   const cur = effTopKind(tm);
-  const opts = [["all", "Top overall"]].concat(has("video") ? [["video", "Videos"]] : []).concat(has("audio") ? [["audio", "Audio"]] : []);
+  const opts = [["all", "Images"]].concat(has("video") ? [["video", "Videos"]] : []).concat(has("audio") ? [["audio", "Audio"]] : []);
   return `<div class="view-toggle">${opts.map(([k, l]) => `<button class="view-toggle-btn${cur === k ? " active" : ""}" onclick="setTopKind('${k}')">${T(l)}</button>`).join("")}</div>`;
 }
-const topKindTitle = tm => { const k = effTopKind(tm); return k === "video" ? "Top viewed videos" : k === "audio" ? "Top viewed audio recordings" : "Top viewed images"; };
+const topKindTitle = tm => { const k = effTopKind(tm); return k === "video" ? "Top viewed videos" : k === "audio" ? "Top viewed audio recordings" : "Top viewed media"; };
 function watchListenHtml() {
   const tm = trends.grand_top_media || {};
   const picks = [].concat((tm.video || []).slice(0, 3), (tm.audio || []).slice(0, 1));
@@ -1504,7 +1510,7 @@ function renderOverviewSubPanel() {
   if (overviewSubTab === "winners") {
     const winners = (trends.grand_winners || []);
     wrap.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">All winning pictures</h2>${periodChip()}<span class="head-right"><span class="section-sub">${winners.length} winning pictures</span>${dlBtn("All winning pictures")}</span></div>
+      <div class="section-head"><h2 class="section-title">All contest winners</h2>${periodChip()}<span class="head-right"><span class="section-sub">${winners.length} winners</span>${dlBtn("All winning pictures")}</span></div>
       ${winnersIntroHtml()}
       ${winnersBodyHtml(winners)}
     </div>`;
@@ -1712,7 +1718,13 @@ const WINNER_NOTES = {
 };
 
 function winnersBodyHtml(winners) {
-  const grid = list => `<div class="grid grid-winners">${list.map(winnerCardHtml).join("")}</div>`;
+  const rawGrid = list => `<div class="grid grid-winners">${list.map(winnerCardHtml).join("")}</div>`;
+  const hasMedia = winners.some(w => kindOf(w.title) !== "image");
+  const KIND_HEADS = [["image", "Images"], ["video", "Videos"], ["audio", "Audio"]];
+  const grid = list => {   // sub-headings Images / Videos / Audio, shown as soon as any video or audio winner exists
+    if (!hasMedia) return rawGrid(list);
+    return KIND_HEADS.map(([k, label]) => { const part = list.filter(w => kindOf(w.title) === k); return part.length ? `<h4 class="winner-kind-head">${T(label)} <span>${fmt(part.length)}</span></h4>${rawGrid(part)}` : ""; }).join("") || rawGrid(list);
+  };
   if (!winners.length) return `<div class="empty-note">No winners recorded yet.</div>`;
   if (!winners.some(w => w.scope)) return grid(winners);   // older snapshots: no international/national split yet
   const intl = winners.filter(w => w.scope === "international");
@@ -2007,7 +2019,7 @@ function renderYearPanels(data) {
   if (activeSubTab === "winners") {
     const winners = data.winners || [];
     panels.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">Contest winners ${esc(data.year)}</h2><span class="head-right"><span class="section-sub">${winners.length} winning pictures</span>${dlBtn("Contest winners")}</span></div>
+      <div class="section-head"><h2 class="section-title">Contest winners ${esc(data.year)}</h2><span class="head-right"><span class="section-sub">${winners.length} winners</span>${dlBtn("Contest winners")}</span></div>
       ${winnersIntroHtml()}
       ${winnersBodyHtml(winners)}
     </div>`;
