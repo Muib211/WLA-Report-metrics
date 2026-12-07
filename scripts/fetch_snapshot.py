@@ -246,6 +246,29 @@ async def resolve_configured_winners(client, cfg):
     return records, empty, skipped
 
 
+MEDIA_TYPE_EXTS = {
+    "image": {"jpg", "jpeg", "png", "gif", "tif", "tiff", "webp", "svg", "bmp", "xcf", "jp2", "heic"},
+    "video": {"webm", "ogv", "mp4", "mov", "mpg", "mpeg", "mkv", "avi", "m4v"},
+    "audio": {"ogg", "oga", "mp3", "wav", "flac", "opus", "mid", "midi", "m4a", "aac", "spx"},
+}
+
+
+def media_type_of(title: str) -> str:
+    """image / video / audio / other, from the file name's ending (Commons uses .ogg for audio and .ogv for video)."""
+    ext = title.rsplit(".", 1)[-1].lower() if "." in title else ""
+    for kind, exts in MEDIA_TYPE_EXTS.items():
+        if ext in exts:
+            return kind
+    return "other"
+
+
+def media_type_counts(titles) -> dict:
+    counts = {"image": 0, "video": 0, "audio": 0, "other": 0}
+    for t in titles:
+        counts[media_type_of(t)] += 1
+    return counts
+
+
 def clean_author(raw):
     """Commons stores the author as a small HTML snippet; keep just the readable name."""
     if not raw:
@@ -933,7 +956,8 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "root_category_direct_file_count": root_direct_file_count,
             "sample_method": "full_census" if full_census else "sampled",
             "sample_size": len(pool),
-            "countries": [{"name": name, "count": len(files), "categories": sorted(country_categories.get(name, []))} for name, files in countries_sorted],
+            "media_types": media_type_counts(all_unique_files),
+            "countries": [{"name": name, "count": len(files), "types": media_type_counts(files), "categories": sorted(country_categories.get(name, []))} for name, files in countries_sorted],
             "pending_uncategorized": len(pending_files - all_unique_files),
             "top_viewed": top_ranked,
             "top_viewed_useful": top_useful,

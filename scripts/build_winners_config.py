@@ -55,7 +55,7 @@ NATIONAL_PAGE_PATTERNS = [
 ]
 
 FILE_RE = re.compile(
-    r"(?:File|Image|Fichier):([^|\]\n<>{}\[]+?\.(?:jpe?g|png|gif|tiff?|webp|webm|ogv|ogg|pdf))",
+    r"(?:File|Image|Fichier):([^|\]\n<>{}\[]+?\.(?:jpe?g|png|gif|tiff?|webp|webm|ogv|ogg|oga|opus|mp3|wav|flac|mp4|mov|mpe?g|mkv|pdf))",
     re.IGNORECASE,
 )
 HEADING_RE = re.compile(r"^(={2,5})\s*(.+?)\s*\1\s*$", re.MULTILINE)
@@ -192,7 +192,7 @@ def canonical_country(name):
     return name, False
 
 
-MEDIA_EXT_RE = re.compile(r"\.(?:jpe?g|png|gif|tiff?|webp|webm|ogv|ogg|oga|pdf)\s*$", re.IGNORECASE)
+MEDIA_EXT_RE = re.compile(r"\.(?:jpe?g|png|gif|tiff?|webp|webm|ogv|ogg|oga|opus|mp3|wav|flac|mp4|mov|mpe?g|mkv|pdf)\s*$", re.IGNORECASE)
 TOP_N = 3          # national prizes: 1st, 2nd, 3rd
 
 

@@ -372,6 +372,15 @@ body.lb-open { overflow: hidden; }
 .th-sort .ar { opacity: .35; margin-left: 3px; } .th-sort[aria-sort="ascending"] .ar, .th-sort[aria-sort="descending"] .ar { opacity: 1; color: var(--brand); }
 .ctable-head .th-sort { text-align: right; } .ctable-head .th-sort:first-child { text-align: left; }
 .ctable-head > :not(:first-child) { text-align: right; }
+
+.media-mix { margin: var(--s3) 0 var(--s4); }
+.media-mix-title { font-weight: 600; font-size: var(--fs-sm); margin-bottom: 4px; }
+.mt-bar { height: 16px; }
+.mt-bar span { cursor: default; }
+.mt-rows { display: flex; flex-direction: column; gap: 6px; margin-top: var(--s2); }
+.mt-row { display: grid; grid-template-columns: 48px 1fr 84px; align-items: center; gap: var(--s3); font-size: var(--fs-sm); }
+.mt-row .recruit-bar { margin: 0; }
+.mt-year { font-weight: 600; } .mt-n { text-align: right; color: var(--ink-2); }
 @media (max-width: 560px) { .hero-photos { aspect-ratio: 16 / 9; } .hp-cap { font-size: 10px; padding: 18px 8px 6px; } }
 
 /* sparklines in tiles */
@@ -526,6 +535,22 @@ var FR = {
   "Contact.": "Contact.",
   "To report a problem or to say well done:": "Pour signaler un problème ou pour féliciter :",
   ". Pictures stay under the licence chosen by their authors, shown on Wikimedia Commons.": ". Les images restent sous la licence choisie par leurs auteurs, indiquée sur Wikimedia Commons.",
+  "What was contributed: images, videos and audio": "Ce qui a été versé : images, vidéos et audio",
+  "How the media files contributed during each Wiki Loves Africa contest split by type, judged from each file's format.": "Répartition par type des fichiers médias versés lors de chaque concours Wiki Loves Africa, d’après le format de chaque fichier.",
+  "What was contributed": "Ce qui a été versé",
+  "Images": "Images",
+  "Videos": "Vidéos",
+  "Audio recordings": "Enregistrements audio",
+  "Other files": "Autres fichiers",
+  "All media": "Tous les médias",
+  "Audio": "Audio",
+  "videos": "vidéos",
+  "images": "images",
+  "audio": "audio",
+  "and": "et",
+  "audio recordings": "enregistrements audio",
+  "are included in every total on this dashboard.": "sont inclus dans tous les totaux de ce tableau de bord.",
+  "Showing only": "Affichage limité aux",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -1249,6 +1274,52 @@ function renderOverviewSubnav() {
 }
 
 
+// ---- media types: images, videos, audio ----
+const MEDIA_KINDS = [["image", "Images", "var(--r2)"], ["video", "Videos", "var(--r1)"], ["audio", "Audio recordings", "var(--r3)"], ["other", "Other files", "var(--ink-3)"]];
+let mapType = "all";
+function setMapType(t) { mapType = t; if (activeYearTab === "overview") renderOverviewSubPanel(); else renderYearPanels(yearDataCache[activeYearTab]); }
+const typesAvailable = list => !!(list && list.length && list.every(c => c.types));
+const mediaTypesOk = () => !!((trends.years || []).length && trends.years.every(y => y.media_types) && typesAvailable(trends.grand_countries));
+const sumTypes = list => MEDIA_KINDS.reduce((o, [k]) => (o[k] = list.reduce((n, t) => n + ((t && t[k]) || 0), 0), o), {});
+function filterByType(countries) {
+  if (mapType === "all" || !typesAvailable(countries)) return countries;
+  return countries.map(c => Object.assign({}, c, { count: (c.types && c.types[mapType]) || 0 })).filter(c => c.count > 0).sort((a, b) => b.count - a.count);
+}
+function mapTypeToggleHtml(countries) {
+  if (!typesAvailable(countries)) return "";
+  const opts = [["all", "All media"], ["image", "Images"], ["video", "Videos"], ["audio", "Audio"]];
+  return `<div class="view-toggle">${opts.map(([k, l]) => `<button class="view-toggle-btn${mapType === k ? " active" : ""}" onclick="setMapType('${k}')">${l}</button>`).join("")}</div>`;
+}
+function mediaBarHtml(t, label) {
+  const tot = MEDIA_KINDS.reduce((n, [k]) => n + (t[k] || 0), 0);
+  if (!tot) return "";
+  return `<div class="recruit-bar mt-bar">${MEDIA_KINDS.map(([k, name, col]) => {
+    const v = t[k] || 0; if (!v) return "";
+    const tip = `${label} · ${T(name)}|${fmt(v)} ${T("of")} ${fmt(tot)} (${num((Math.round(v / tot * 1000) / 10).toFixed(1))}%)`;
+    return `<span tabindex="0" data-tip="${esc(tip)}" style="width:${v / tot * 100}%; background:${col};"></span>`;
+  }).join("")}</div>`;
+}
+function mediaLegendHtml(t) {
+  const tot = MEDIA_KINDS.reduce((n, [k]) => n + (t[k] || 0), 0) || 1;
+  return `<div class="legend-row">${MEDIA_KINDS.filter(([k]) => (t[k] || 0) > 0).map(([k, name, col]) => `<span><i style="background:${col}"></i>${esc(T(name))} <b>${fmt(t[k])}</b> (${num((Math.round(t[k] / tot * 1000) / 10).toFixed(1))}%)</span>`).join("")}</div>`;
+}
+function mediaMixHtml(t, label, title) {
+  if (!t) return "";
+  return `<div class="media-mix"><div class="media-mix-title">${esc(title)}</div>${mediaBarHtml(t, label)}${mediaLegendHtml(t)}</div>`;
+}
+function mediaTypesSectionHtml() {
+  if (!mediaTypesOk()) return "";
+  const years = trends.years, all = sumTypes(years.map(y => y.media_types));
+  const rows = years.map(y => `<div class="mt-row"><span class="mt-year">${y.year}</span>${mediaBarHtml(y.media_types, String(y.year))}<span class="mt-n">${fmt(MEDIA_KINDS.reduce((n, [k]) => n + (y.media_types[k] || 0), 0))}</span></div>`).join("");
+  const extra = (all.video || all.audio) ? ` ${fmt(all.video)} ${T("videos")} ${T("and")} ${fmt(all.audio)} ${T("audio recordings")} ${T("are included in every total on this dashboard.")}` : "";
+  return `<div class="section">
+    <div class="section-head"><h2 class="section-title">What was contributed: images, videos and audio</h2>${periodChip()}<span class="head-right">${dlBtn("Media types by contest")}</span></div>
+    <p class="section-note">How the media files contributed during each Wiki Loves Africa contest split by type, judged from each file's format.${extra}</p>
+    ${mediaLegendHtml(all)}
+    <div class="mt-rows">${rows}</div>
+  </div>`;
+}
+
 let usageMode = "project"; // "project" | "image"
 function setUsageMode(m) { usageMode = m; if (activeYearTab === "overview") renderOverviewSubPanel(); else renderYearPanels(yearDataCache[activeYearTab]); }
 function usageToggleHtml() {
@@ -1287,7 +1358,9 @@ function renderOverviewSubPanel() {
   if (!wrap) return;
 
   if (overviewSubTab === "country") {
-    const countries = (trends.grand_countries || []).filter(c => c.count > 0);
+    const allCountries = (trends.grand_countries || []).filter(c => c.count > 0);
+    const hasTypes = mediaTypesOk();
+    const countries = hasTypes ? filterByType(allCountries) : allCountries;
     const maxCountry = countries.length ? countries[0].count : 1;
     let html = "";
     countries.forEach((c, i) => {
@@ -1299,9 +1372,10 @@ function renderOverviewSubPanel() {
         <div class="bar-track"><div class="bar-fill" style="width:${(c.count / maxCountry) * 100}%"></div></div>
       </div>`;
     });
-    wrap.innerHTML = `<div class="section" style="border-bottom:none;">
+    wrap.innerHTML = `${mediaTypesSectionHtml()}<div class="section" style="border-bottom:none;">
       <div class="section-head"><h2 class="section-title">Media contributions by country</h2>${periodChip()}<span class="head-right">${dlBtn("Media contributions by country")}</span></div>
-      <p class="section-note">Every country's media contributions summed across every snapshot collected so far.</p>
+      <p class="section-note">Every country's media contributions summed across every snapshot collected so far.${hasTypes && mapType !== "all" ? " " + T("Showing only") + " " + T(MEDIA_KINDS.find(k => k[0] === mapType)[1]).toLowerCase() + "." : ""}</p>
+      ${hasTypes ? mapTypeToggleHtml(allCountries) : ""}
       ${countryMapHtml(countries)}
       <div class="ledger">${html}</div>
     </div>`;
@@ -1426,6 +1500,7 @@ const DL_INFO = {
   "Media contributions by country": ["Media contributions by country", "Images, audio and video files contributed to Wikimedia Commons from each country during Wiki Loves Africa."],
   "Engagement by contest": ["Contributor engagement", "How many Wiki Loves Africa contests each contributor has taken part in, contest by contest."],
   "Recruitment by contest": ["Contributor recruitment", "Where each Wiki Loves Africa contest's contributors come from: new Wikimedians, established editors or returning contributors."],
+  "Media types by contest": ["Images, videos and audio", "How the media files contributed during each Wiki Loves Africa contest split by type: images, videos, audio recordings and other files."],
   "Contest winners": ["Contest winners", "Pictures awarded in the Wiki Loves Africa contest."],
   "All winning pictures": ["Winning pictures", "Pictures awarded in the Wiki Loves Africa contest, all years."],
 };
@@ -1763,7 +1838,7 @@ async function showYear(year) {
     ? `<div class="stat-extra">${fmt(newW)} new Wikimedians (${num(data.new_account_before_campaign_percentage || 0)}%) &middot; ${fmt(retN)} returning</div>` : "";
   document.getElementById("hero-stats-slot").innerHTML = `
     <div class="stats-row">
-      ${tileHtml(fmt(data.total_submissions), "Media contributions in " + data.year, null, null, null, data.root_category_direct_file_count !== undefined ? `<div class="stat-extra">${fmt(data.root_category_direct_file_count)} in flat root category</div>` : "")}
+      ${tileHtml(fmt(data.total_submissions), "Media contributions in " + data.year, null, null, null, (data.media_types ? `<div class="stat-extra">${fmt(data.media_types.image)} ${T("images")} &middot; ${fmt(data.media_types.video)} ${T("videos")} &middot; ${fmt(data.media_types.audio)} ${T("audio")}</div>` : "") + (data.root_category_direct_file_count !== undefined ? `<div class="stat-extra">${fmt(data.root_category_direct_file_count)} in flat root category</div>` : ""))}
       ${tileHtml(fmt((data.countries || []).filter(c => c.count > 0).length), "Participating countries in " + data.year)}
       ${tileHtml(fmt(data.contributors_count), "Contributors in " + data.year, null, null, null, whoLine)}
       ${tileHtml(fmt(data.sample_total_views), "File-page views in " + data.year + " (approx.)" + (data.year <= 2015 ? " &middot; from Jul 2015" : ""))}
@@ -1779,7 +1854,8 @@ function renderYearPanels(data) {
   const panels = document.getElementById("panels");
 
   if (activeSubTab === "country") {
-    const countries = (data.countries || []).filter(c => c.count > 0);
+    const allCountries = (data.countries || []).filter(c => c.count > 0);
+    const countries = filterByType(allCountries);
     const max = countries.length ? countries[0].count : 1;
     let html = "";
     countries.forEach((c, i) => {
@@ -1794,6 +1870,8 @@ function renderYearPanels(data) {
     panels.innerHTML = `<div class="section" style="border-bottom:none;">
       <div class="section-head"><h2 class="section-title">Media contributions by country</h2><span class="head-right"><span class="section-sub">${countries.length} countries</span>${dlBtn("Media contributions by country")}</span></div>
       <p class="section-note">Every country with at least one media contribution, ranked by a deduplicated file count under its category branch.</p>
+      ${mediaMixHtml(data.media_types, String(data.year), T("What was contributed"))}
+      ${mapTypeToggleHtml(allCountries)}
       ${countryMapHtml(countries, data.year)}
       <div class="ledger">${html}</div>
     </div>`;

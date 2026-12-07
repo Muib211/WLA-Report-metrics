@@ -70,6 +70,7 @@ def main():
     grand_wiki_group = {}
     grand_country_counts = {}
     grand_country_cats = {}
+    grand_country_types = {}
     years_active = {}  # username -> count of years they contributed
     seen_before = set()  # running set of everyone who's contributed in a prior year
     retention_by_year = []  # per contest: first-time / returning (2nd-4th) / loyal (5th+)
@@ -85,6 +86,7 @@ def main():
         years.append({
             "year": snap["year"],
             "total_submissions": snap["total_submissions"],
+            **({"media_types": snap["media_types"]} if snap.get("media_types") else {}),
             "countries_count": len(snap.get("countries", [])),
             "top_country": snap["countries"][0]["name"] if snap.get("countries") else None,
             "top_country_count": snap["countries"][0]["count"] if snap.get("countries") else 0,
@@ -145,6 +147,10 @@ def main():
 
         for c in snap.get("countries", []):
             grand_country_counts[c["name"]] = grand_country_counts.get(c["name"], 0) + c["count"]
+            if c.get("types"):
+                t = grand_country_types.setdefault(c["name"], {"image": 0, "video": 0, "audio": 0, "other": 0})
+                for k, v in c["types"].items():
+                    t[k] = t.get(k, 0) + v
             if c.get("categories"):
                 grand_country_cats.setdefault(c["name"], []).append({"year": snap["year"], "categories": c["categories"]})
 
@@ -157,7 +163,7 @@ def main():
     ]
 
     grand_countries = [
-        {"name": name, "count": count, **({"categories": grand_country_cats[name]} if name in grand_country_cats else {})}
+        {"name": name, "count": count, **({"types": grand_country_types[name]} if name in grand_country_types else {}), **({"categories": grand_country_cats[name]} if name in grand_country_cats else {})}
         for name, count in sorted(grand_country_counts.items(), key=lambda kv: kv[1], reverse=True)
     ]
 

@@ -3,6 +3,12 @@
     {
       "year": 2014,
       "total_submissions": 6407,
+      "media_types": {
+        "image": 6403,
+        "video": 3,
+        "audio": 0,
+        "other": 1
+      },
       "countries_count": 47,
       "top_country": "Ivory Coast",
       "top_country_count": 997,
@@ -30,6 +36,12 @@
     {
       "year": 2015,
       "total_submissions": 7179,
+      "media_types": {
+        "image": 7177,
+        "video": 2,
+        "audio": 0,
+        "other": 0
+      },
       "countries_count": 47,
       "top_country": "Tunisia",
       "top_country_count": 1237,
@@ -57,6 +69,12 @@
     {
       "year": 2016,
       "total_submissions": 7796,
+      "media_types": {
+        "image": 7665,
+        "video": 117,
+        "audio": 14,
+        "other": 0
+      },
       "countries_count": 49,
       "top_country": "Ivory Coast",
       "top_country_count": 1170,
@@ -84,6 +102,12 @@
     {
       "year": 2020,
       "total_submissions": 16724,
+      "media_types": {
+        "image": 16522,
+        "video": 198,
+        "audio": 2,
+        "other": 2
+      },
       "countries_count": 55,
       "top_country": "Nigeria",
       "top_country_count": 2636,
@@ -2497,6 +2521,12 @@
     {
       "name": "Nigeria",
       "count": 4075,
+      "types": {
+        "image": 4015,
+        "video": 50,
+        "audio": 10,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2527,6 +2557,12 @@
     {
       "name": "Ivory Coast",
       "count": 3745,
+      "types": {
+        "image": 3740,
+        "video": 5,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2557,6 +2593,12 @@
     {
       "name": "Ghana",
       "count": 3036,
+      "types": {
+        "image": 2977,
+        "video": 58,
+        "audio": 1,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2587,6 +2629,12 @@
     {
       "name": "Tunisia",
       "count": 2851,
+      "types": {
+        "image": 2850,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2617,6 +2665,12 @@
     {
       "name": "Cameroon",
       "count": 2814,
+      "types": {
+        "image": 2810,
+        "video": 2,
+        "audio": 2,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2647,6 +2701,12 @@
     {
       "name": "Egypt",
       "count": 2492,
+      "types": {
+        "image": 2461,
+        "video": 31,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2677,6 +2737,12 @@
     {
       "name": "Uganda",
       "count": 2479,
+      "types": {
+        "image": 2473,
+        "video": 5,
+        "audio": 0,
+        "other": 1
+      },
       "categories": [
         {
           "year": 2014,
@@ -2707,6 +2773,12 @@
     {
       "name": "Kenya",
       "count": 1740,
+      "types": {
+        "image": 1732,
+        "video": 8,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2737,6 +2809,12 @@
     {
       "name": "Tanzania",
       "count": 1634,
+      "types": {
+        "image": 1604,
+        "video": 30,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2767,6 +2845,12 @@
     {
       "name": "Morocco",
       "count": 1610,
+      "types": {
+        "image": 1601,
+        "video": 8,
+        "audio": 0,
+        "other": 1
+      },
       "categories": [
         {
           "year": 2014,
@@ -2797,6 +2881,12 @@
     {
       "name": "Benin",
       "count": 1466,
+      "types": {
+        "image": 1405,
+        "video": 61,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2827,6 +2917,12 @@
     {
       "name": "South Africa",
       "count": 1363,
+      "types": {
+        "image": 1353,
+        "video": 10,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2857,6 +2953,12 @@
     {
       "name": "Senegal",
       "count": 1000,
+      "types": {
+        "image": 993,
+        "video": 7,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2887,6 +2989,12 @@
     {
       "name": "Algeria",
       "count": 770,
+      "types": {
+        "image": 761,
+        "video": 9,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2917,6 +3025,12 @@
     {
       "name": "Guinea",
       "count": 671,
+      "types": {
+        "image": 669,
+        "video": 2,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2947,6 +3061,12 @@
     {
       "name": "Sudan",
       "count": 563,
+      "types": {
+        "image": 563,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -2977,6 +3097,12 @@
     {
       "name": "Rwanda",
       "count": 496,
+      "types": {
+        "image": 496,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3007,6 +3133,12 @@
     {
       "name": "Zambia",
       "count": 494,
+      "types": {
+        "image": 490,
+        "video": 3,
+        "audio": 1,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3037,6 +3169,12 @@
     {
       "name": "the Democratic Republic of the Congo",
       "count": 475,
+      "types": {
+        "image": 466,
+        "video": 9,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3067,6 +3205,12 @@
     {
       "name": "Ethiopia",
       "count": 427,
+      "types": {
+        "image": 423,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3097,6 +3241,12 @@
     {
       "name": "France",
       "count": 368,
+      "types": {
+        "image": 368,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3127,6 +3277,12 @@
     {
       "name": "Botswana",
       "count": 333,
+      "types": {
+        "image": 333,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3157,6 +3313,12 @@
     {
       "name": "Mali",
       "count": 291,
+      "types": {
+        "image": 291,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3187,6 +3349,12 @@
     {
       "name": "Burkina Faso",
       "count": 276,
+      "types": {
+        "image": 276,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3217,6 +3385,12 @@
     {
       "name": "Chad",
       "count": 201,
+      "types": {
+        "image": 196,
+        "video": 3,
+        "audio": 1,
+        "other": 1
+      },
       "categories": [
         {
           "year": 2014,
@@ -3247,6 +3421,12 @@
     {
       "name": "Zimbabwe",
       "count": 200,
+      "types": {
+        "image": 200,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3277,6 +3457,12 @@
     {
       "name": "Angola",
       "count": 187,
+      "types": {
+        "image": 186,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3307,6 +3493,12 @@
     {
       "name": "Mozambique",
       "count": 186,
+      "types": {
+        "image": 185,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3337,6 +3529,12 @@
     {
       "name": "Togo",
       "count": 183,
+      "types": {
+        "image": 181,
+        "video": 1,
+        "audio": 1,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3367,6 +3565,12 @@
     {
       "name": "Brazil",
       "count": 169,
+      "types": {
+        "image": 169,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2020,
@@ -3379,6 +3583,12 @@
     {
       "name": "Malawi",
       "count": 166,
+      "types": {
+        "image": 166,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3409,6 +3619,12 @@
     {
       "name": "Namibia",
       "count": 155,
+      "types": {
+        "image": 155,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3439,6 +3655,12 @@
     {
       "name": "Madagascar",
       "count": 136,
+      "types": {
+        "image": 135,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3469,6 +3691,12 @@
     {
       "name": "Liberia",
       "count": 129,
+      "types": {
+        "image": 126,
+        "video": 3,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3499,6 +3727,12 @@
     {
       "name": "Mauritius",
       "count": 113,
+      "types": {
+        "image": 112,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3529,6 +3763,12 @@
     {
       "name": "the Republic of the Congo",
       "count": 101,
+      "types": {
+        "image": 100,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3553,6 +3793,12 @@
     {
       "name": "Niger",
       "count": 81,
+      "types": {
+        "image": 81,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3583,6 +3829,12 @@
     {
       "name": "the Central African Republic",
       "count": 72,
+      "types": {
+        "image": 72,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -3601,6 +3853,12 @@
     {
       "name": "Cape Verde",
       "count": 58,
+      "types": {
+        "image": 58,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3625,6 +3883,12 @@
     {
       "name": "Somalia",
       "count": 52,
+      "types": {
+        "image": 52,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3655,6 +3919,12 @@
     {
       "name": "Mauritania",
       "count": 52,
+      "types": {
+        "image": 52,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3685,6 +3955,12 @@
     {
       "name": "Burundi",
       "count": 47,
+      "types": {
+        "image": 46,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3709,6 +3985,12 @@
     {
       "name": "South Sudan",
       "count": 47,
+      "types": {
+        "image": 47,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -3733,6 +4015,12 @@
     {
       "name": "Gabon",
       "count": 40,
+      "types": {
+        "image": 40,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3763,6 +4051,12 @@
     {
       "name": "Lesotho",
       "count": 39,
+      "types": {
+        "image": 39,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2016,
@@ -3781,6 +4075,12 @@
     {
       "name": "Sierra Leone",
       "count": 32,
+      "types": {
+        "image": 32,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3805,6 +4105,12 @@
     {
       "name": "Guinea-Bissau",
       "count": 29,
+      "types": {
+        "image": 29,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -3823,6 +4129,12 @@
     {
       "name": "Eswatini",
       "count": 27,
+      "types": {
+        "image": 23,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -3847,6 +4159,12 @@
     {
       "name": "Libya",
       "count": 24,
+      "types": {
+        "image": 24,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3871,6 +4189,12 @@
     {
       "name": "an unknown country",
       "count": 23,
+      "types": {
+        "image": 23,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3889,6 +4213,12 @@
     {
       "name": "Equatorial Guinea",
       "count": 21,
+      "types": {
+        "image": 21,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2020,
@@ -3901,6 +4231,12 @@
     {
       "name": "the Gambia",
       "count": 19,
+      "types": {
+        "image": 19,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3925,6 +4261,12 @@
     {
       "name": "Seychelles",
       "count": 19,
+      "types": {
+        "image": 19,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2016,
@@ -3943,6 +4285,12 @@
     {
       "name": "Réunion",
       "count": 13,
+      "types": {
+        "image": 13,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -3967,6 +4315,12 @@
     {
       "name": "Djibouti",
       "count": 11,
+      "types": {
+        "image": 11,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -3991,6 +4345,12 @@
     {
       "name": "Eritrea",
       "count": 5,
+      "types": {
+        "image": 5,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2014,
@@ -4009,6 +4369,12 @@
     {
       "name": "the Comoros",
       "count": 3,
+      "types": {
+        "image": 3,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2015,
@@ -4021,6 +4387,12 @@
     {
       "name": "São Tomé and Príncipe",
       "count": 2,
+      "types": {
+        "image": 2,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
       "categories": [
         {
           "year": 2020,

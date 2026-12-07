@@ -11,385 +11,715 @@
       "count": 2636,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Nigeria"
-      ]
+      ],
+      "types": {
+        "image": 2632,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Ghana",
       "count": 1398,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Ghana"
-      ]
+      ],
+      "types": {
+        "image": 1380,
+        "video": 17,
+        "audio": 1,
+        "other": 0
+      }
     },
     {
       "name": "Benin",
       "count": 1337,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Benin"
-      ]
+      ],
+      "types": {
+        "image": 1276,
+        "video": 61,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Cameroon",
       "count": 1012,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Cameroon"
-      ]
+      ],
+      "types": {
+        "image": 1011,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Egypt",
       "count": 896,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Egypt"
-      ]
+      ],
+      "types": {
+        "image": 869,
+        "video": 27,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Kenya",
       "count": 838,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Kenya"
-      ]
+      ],
+      "types": {
+        "image": 833,
+        "video": 5,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Morocco",
       "count": 828,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Morocco"
-      ]
+      ],
+      "types": {
+        "image": 820,
+        "video": 8,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Senegal",
       "count": 671,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Senegal"
-      ]
+      ],
+      "types": {
+        "image": 665,
+        "video": 6,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Guinea",
       "count": 643,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Guinea"
-      ]
+      ],
+      "types": {
+        "image": 641,
+        "video": 2,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Uganda",
       "count": 578,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Uganda"
-      ]
+      ],
+      "types": {
+        "image": 575,
+        "video": 2,
+        "audio": 0,
+        "other": 1
+      }
     },
     {
       "name": "Tanzania",
       "count": 575,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Tanzania"
-      ]
+      ],
+      "types": {
+        "image": 547,
+        "video": 28,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "South Africa",
       "count": 529,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in South Africa"
-      ]
+      ],
+      "types": {
+        "image": 520,
+        "video": 9,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Sudan",
       "count": 499,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Sudan"
-      ]
+      ],
+      "types": {
+        "image": 499,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Ivory Coast",
       "count": 439,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Ivory Coast"
-      ]
+      ],
+      "types": {
+        "image": 435,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Rwanda",
       "count": 420,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Rwanda"
-      ]
+      ],
+      "types": {
+        "image": 420,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "the Democratic Republic of the Congo",
       "count": 353,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
-      ]
+      ],
+      "types": {
+        "image": 344,
+        "video": 9,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Zambia",
       "count": 342,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Zambia"
-      ]
+      ],
+      "types": {
+        "image": 338,
+        "video": 3,
+        "audio": 1,
+        "other": 0
+      }
     },
     {
       "name": "Burkina Faso",
       "count": 235,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
-      ]
+      ],
+      "types": {
+        "image": 235,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "France",
       "count": 232,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in France"
-      ]
+      ],
+      "types": {
+        "image": 232,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Algeria",
       "count": 222,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Algeria"
-      ]
+      ],
+      "types": {
+        "image": 222,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Botswana",
       "count": 207,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Botswana"
-      ]
+      ],
+      "types": {
+        "image": 207,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Mali",
       "count": 185,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Mali"
-      ]
+      ],
+      "types": {
+        "image": 185,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Chad",
       "count": 182,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Chad"
-      ]
+      ],
+      "types": {
+        "image": 178,
+        "video": 3,
+        "audio": 0,
+        "other": 1
+      }
     },
     {
       "name": "Brazil",
       "count": 169,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Brazil"
-      ]
+      ],
+      "types": {
+        "image": 169,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Angola",
       "count": 144,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Angola"
-      ]
+      ],
+      "types": {
+        "image": 144,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Tunisia",
       "count": 138,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Tunisia"
-      ]
+      ],
+      "types": {
+        "image": 138,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Mauritius",
       "count": 108,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Mauritius"
-      ]
+      ],
+      "types": {
+        "image": 107,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Mozambique",
       "count": 100,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Mozambique"
-      ]
+      ],
+      "types": {
+        "image": 99,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "the Republic of the Congo",
       "count": 98,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in the Republic of the Congo"
-      ]
+      ],
+      "types": {
+        "image": 97,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Ethiopia",
       "count": 93,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Ethiopia"
-      ]
+      ],
+      "types": {
+        "image": 89,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Zimbabwe",
       "count": 85,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Zimbabwe"
-      ]
+      ],
+      "types": {
+        "image": 85,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Namibia",
       "count": 84,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Namibia"
-      ]
+      ],
+      "types": {
+        "image": 84,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Togo",
       "count": 62,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Togo"
-      ]
+      ],
+      "types": {
+        "image": 62,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Niger",
       "count": 60,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Niger"
-      ]
+      ],
+      "types": {
+        "image": 60,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Madagascar",
       "count": 46,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Madagascar"
-      ]
+      ],
+      "types": {
+        "image": 46,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Cape Verde",
       "count": 42,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Cape Verde"
-      ]
+      ],
+      "types": {
+        "image": 42,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Mauritania",
       "count": 41,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Mauritania"
-      ]
+      ],
+      "types": {
+        "image": 41,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Malawi",
       "count": 33,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Malawi"
-      ]
+      ],
+      "types": {
+        "image": 33,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Lesotho",
       "count": 22,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Lesotho"
-      ]
+      ],
+      "types": {
+        "image": 22,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Equatorial Guinea",
       "count": 21,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Equatorial Guinea"
-      ]
+      ],
+      "types": {
+        "image": 21,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Somalia",
       "count": 21,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Somalia"
-      ]
+      ],
+      "types": {
+        "image": 21,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Burundi",
       "count": 16,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Burundi"
-      ]
+      ],
+      "types": {
+        "image": 16,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Sierra Leone",
       "count": 14,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Sierra Leone"
-      ]
+      ],
+      "types": {
+        "image": 14,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Seychelles",
       "count": 13,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Seychelles"
-      ]
+      ],
+      "types": {
+        "image": 13,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Eswatini",
       "count": 12,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Eswatini"
-      ]
+      ],
+      "types": {
+        "image": 10,
+        "video": 2,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "the Central African Republic",
       "count": 10,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in the Central African Republic"
-      ]
+      ],
+      "types": {
+        "image": 10,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Libya",
       "count": 9,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Libya"
-      ]
+      ],
+      "types": {
+        "image": 9,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Guinea-Bissau",
       "count": 7,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Guinea-Bissau"
-      ]
+      ],
+      "types": {
+        "image": 7,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Liberia",
       "count": 6,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Liberia"
-      ]
+      ],
+      "types": {
+        "image": 6,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "South Sudan",
       "count": 6,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in South Sudan"
-      ]
+      ],
+      "types": {
+        "image": 6,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "the Gambia",
       "count": 5,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in the Gambia"
-      ]
+      ],
+      "types": {
+        "image": 5,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Djibouti",
       "count": 2,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Djibouti"
-      ]
+      ],
+      "types": {
+        "image": 2,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "São Tomé and Príncipe",
       "count": 2,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in São Tomé and Príncipe"
-      ]
+      ],
+      "types": {
+        "image": 2,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Gabon",
       "count": 1,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Gabon"
-      ]
+      ],
+      "types": {
+        "image": 1,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     },
     {
       "name": "Réunion",
       "count": 1,
       "categories": [
         "Category:Images from Wiki Loves Africa 2020 in Réunion"
-      ]
+      ],
+      "types": {
+        "image": 1,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      }
     }
   ],
   "pending_uncategorized": 149,
@@ -96733,5 +97063,11 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 1,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 354.1
+  "elapsed_seconds": 354.1,
+  "media_types": {
+    "image": 16522,
+    "video": 198,
+    "audio": 2,
+    "other": 2
+  }
 }
