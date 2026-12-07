@@ -63,7 +63,7 @@ NEWCOMER_LEAD_DAYS = 30  # accounts opened up to this long before the start also
 
 # Buckets that are not a country. "maintenance for" is a catch-all that can hold nearly every file of a year (2020), so it
 # must never be treated as a country: it would swallow the real country of each picture.
-SPECIAL_BUCKET_PATTERNS = ["to check", "with unknown country", "without categories", "unidentified", "maintenance for", "maintenance of"]
+SPECIAL_BUCKET_PATTERNS = ["to check", "with unknown country", "unknown country", "country unknown", "unknown", "not sorted", "uncategori", "without categories", "unidentified", "maintenance for", "maintenance of"]
 # Cross-cutting lists (not a country, not a bucket): their files are already in a country branch.
 IGNORED_INDEX_PATTERNS = ["by country", "by theme", "by year", "by type", "panoramas from", "featured pictures from", "promoted images from", "quality images from", "valued images from"]
 

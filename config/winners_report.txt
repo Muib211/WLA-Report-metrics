@@ -1,25 +1,2 @@
-[2020] international: read Commons:Wiki Loves Africa 2020/Winners -> 3 files (CHECK these: the page layout varies)
-        File:My Homeland.jpg
-        File:توزيع الخبز على دراجته.jpg
-        File:A mess.jpg
-[2020] national: Commons:Wiki Loves Africa 2020/National winners -> 17 countries, 50 files
-        NOTE Botswana: 10 unranked pictures - took the first 3 in page order; please check
-        NOTE Brazil: 10 unranked pictures - took the first 3 in page order; please check
-        NOTE Nigeria: 10 unranked pictures - took the first 3 in page order; please check
-        Algeria: 3
-        Benin: 3
-        Botswana: 3
-        Brazil: 3
-        Cameroon: 3
-        Egypt: 3
-        Ghana: 3
-        Guinea: 3
-        Kenya: 3
-        Morocco: 3
-        Nigeria: 3
-        Senegal: 3
-        Uganda: 2
-        Tanzania: 3
-        Rwanda: 3
-        Sudan: 3
-        Zambia: 3
+[2016] international: Category:Wiki Loves Africa 2016 winning pictures (4 files directly in it)
+[2016] national: no 'National winners' page found - skipped

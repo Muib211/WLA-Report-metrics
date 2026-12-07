@@ -55,6 +55,33 @@
       "views_refreshed_at": null
     },
     {
+      "year": 2016,
+      "total_submissions": 7796,
+      "countries_count": 49,
+      "top_country": "Ivory Coast",
+      "top_country_count": 1170,
+      "sample_method": "full_census",
+      "sample_total_views": 810760,
+      "top_viewed_max_views": 34864,
+      "contributors_count": 826,
+      "usage_total": 4572,
+      "article_usage_total": 4307,
+      "files_used_article_percentage": 17.32,
+      "files_used_percentage": 17.6,
+      "new_account_before_campaign_count": 638,
+      "new_account_before_campaign_percentage": 77.24,
+      "new_contributors_count": 763,
+      "new_contributors_percentage": 92.4,
+      "returning_contributors_count": 63,
+      "returning_contributors_percentage": 7.6,
+      "winners_count": 4,
+      "median_per_uploader": 3.0,
+      "gini": 0.724,
+      "top_uploader_share": 4.6,
+      "generated_at": "2026-12-07T08:18:59.464985+00:00",
+      "views_refreshed_at": null
+    },
+    {
       "year": 2020,
       "total_submissions": 16724,
       "countries_count": 55,
@@ -70,10 +97,10 @@
       "files_used_percentage": 23.43,
       "new_account_before_campaign_count": 1331,
       "new_account_before_campaign_percentage": 77.03,
-      "new_contributors_count": 1690,
-      "new_contributors_percentage": 97.8,
-      "returning_contributors_count": 38,
-      "returning_contributors_percentage": 2.2,
+      "new_contributors_count": 1664,
+      "new_contributors_percentage": 96.3,
+      "returning_contributors_count": 64,
+      "returning_contributors_percentage": 3.7,
       "winners_count": 93,
       "median_per_uploader": 2.0,
       "gini": 0.738,
@@ -82,1182 +109,1284 @@
       "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 3170524,
-  "grand_total_unique_contributors": 3254,
-  "grand_total_usage_entries": 19389,
-  "grand_article_usage_entries": 17970,
-  "grand_incubator_usage_entries": 225,
-  "grand_docs_usage_entries": 1194,
+  "grand_total_sample_views": 3981284,
+  "grand_total_unique_contributors": 3991,
+  "grand_total_usage_entries": 23961,
+  "grand_article_usage_entries": 22277,
+  "grand_incubator_usage_entries": 251,
+  "grand_docs_usage_entries": 1433,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 3322,
+      "count": 4350,
       "group": "article",
-      "percentage": 17.13
+      "percentage": 18.15
     },
     {
       "wiki": "en.wikipedia.org",
-      "count": 1828,
+      "count": 2423,
       "group": "article",
-      "percentage": 9.43
+      "percentage": 10.11
     },
     {
       "wiki": "meta.wikimedia.org",
-      "count": 1154,
+      "count": 1389,
       "group": "docs",
-      "percentage": 5.95
+      "percentage": 5.8
     },
     {
       "wiki": "www.wikidata.org",
-      "count": 708,
+      "count": 920,
       "group": "article",
-      "percentage": 3.65
+      "percentage": 3.84
     },
     {
       "wiki": "ar.wikipedia.org",
-      "count": 671,
+      "count": 828,
       "group": "article",
       "percentage": 3.46
     },
     {
       "wiki": "ha.wikipedia.org",
-      "count": 647,
+      "count": 811,
       "group": "article",
-      "percentage": 3.34
+      "percentage": 3.38
     },
     {
       "wiki": "es.wikipedia.org",
-      "count": 506,
+      "count": 627,
       "group": "article",
-      "percentage": 2.61
+      "percentage": 2.62
+    },
+    {
+      "wiki": "it.wikipedia.org",
+      "count": 499,
+      "group": "article",
+      "percentage": 2.08
     },
     {
       "wiki": "de.wikipedia.org",
-      "count": 398,
+      "count": 491,
       "group": "article",
       "percentage": 2.05
     },
     {
       "wiki": "ko.wikipedia.org",
-      "count": 361,
+      "count": 375,
       "group": "article",
-      "percentage": 1.86
+      "percentage": 1.57
     },
     {
       "wiki": "rw.wikipedia.org",
-      "count": 301,
+      "count": 343,
       "group": "article",
-      "percentage": 1.55
-    },
-    {
-      "wiki": "it.wikipedia.org",
-      "count": 300,
-      "group": "article",
-      "percentage": 1.55
+      "percentage": 1.43
     },
     {
       "wiki": "ru.wikipedia.org",
-      "count": 281,
+      "count": 342,
       "group": "article",
-      "percentage": 1.45
+      "percentage": 1.43
     },
     {
       "wiki": "uk.wikipedia.org",
-      "count": 270,
+      "count": 315,
       "group": "article",
-      "percentage": 1.39
+      "percentage": 1.31
     },
     {
       "wiki": "arz.wikipedia.org",
-      "count": 232,
+      "count": 288,
       "group": "article",
       "percentage": 1.2
     },
     {
-      "wiki": "pt.wikipedia.org",
-      "count": 230,
+      "wiki": "ig.wikipedia.org",
+      "count": 285,
       "group": "article",
       "percentage": 1.19
     },
     {
-      "wiki": "ig.wikipedia.org",
-      "count": 226,
+      "wiki": "pt.wikipedia.org",
+      "count": 272,
       "group": "article",
-      "percentage": 1.17
+      "percentage": 1.14
     },
     {
       "wiki": "incubator.wikimedia.org",
-      "count": 225,
+      "count": 251,
       "group": "incubator",
-      "percentage": 1.16
+      "percentage": 1.05
     },
     {
       "wiki": "sw.wikipedia.org",
-      "count": 205,
+      "count": 250,
       "group": "article",
-      "percentage": 1.06
-    },
-    {
-      "wiki": "nl.wikipedia.org",
-      "count": 179,
-      "group": "article",
-      "percentage": 0.92
+      "percentage": 1.04
     },
     {
       "wiki": "en.wikivoyage.org",
-      "count": 165,
+      "count": 215,
       "group": "article",
-      "percentage": 0.85
+      "percentage": 0.9
+    },
+    {
+      "wiki": "nl.wikipedia.org",
+      "count": 205,
+      "group": "article",
+      "percentage": 0.86
     },
     {
       "wiki": "fa.wikipedia.org",
-      "count": 157,
+      "count": 185,
       "group": "article",
-      "percentage": 0.81
-    },
-    {
-      "wiki": "fr.wikivoyage.org",
-      "count": 154,
-      "group": "article",
-      "percentage": 0.79
-    },
-    {
-      "wiki": "fr.wiktionary.org",
-      "count": 146,
-      "group": "article",
-      "percentage": 0.75
-    },
-    {
-      "wiki": "en.wiktionary.org",
-      "count": 144,
-      "group": "article",
-      "percentage": 0.74
+      "percentage": 0.77
     },
     {
       "wiki": "ja.wikipedia.org",
-      "count": 143,
+      "count": 182,
       "group": "article",
-      "percentage": 0.74
+      "percentage": 0.76
     },
     {
-      "wiki": "af.wikipedia.org",
-      "count": 136,
+      "wiki": "fr.wikivoyage.org",
+      "count": 171,
+      "group": "article",
+      "percentage": 0.71
+    },
+    {
+      "wiki": "en.wiktionary.org",
+      "count": 168,
       "group": "article",
       "percentage": 0.7
     },
     {
-      "wiki": "zh.wikipedia.org",
-      "count": 133,
+      "wiki": "ca.wikipedia.org",
+      "count": 167,
       "group": "article",
-      "percentage": 0.69
+      "percentage": 0.7
+    },
+    {
+      "wiki": "fr.wiktionary.org",
+      "count": 157,
+      "group": "article",
+      "percentage": 0.66
+    },
+    {
+      "wiki": "dga.wikipedia.org",
+      "count": 156,
+      "group": "article",
+      "percentage": 0.65
+    },
+    {
+      "wiki": "id.wikipedia.org",
+      "count": 154,
+      "group": "article",
+      "percentage": 0.64
+    },
+    {
+      "wiki": "zh.wikipedia.org",
+      "count": 154,
+      "group": "article",
+      "percentage": 0.64
     },
     {
       "wiki": "yo.wikipedia.org",
-      "count": 124,
-      "group": "article",
-      "percentage": 0.64
-    },
-    {
-      "wiki": "ca.wikipedia.org",
-      "count": 124,
-      "group": "article",
-      "percentage": 0.64
-    },
-    {
-      "wiki": "pl.wikipedia.org",
-      "count": 124,
-      "group": "article",
-      "percentage": 0.64
-    },
-    {
-      "wiki": "fi.wikipedia.org",
-      "count": 120,
+      "count": 149,
       "group": "article",
       "percentage": 0.62
     },
     {
-      "wiki": "id.wikipedia.org",
-      "count": 119,
+      "wiki": "pl.wikipedia.org",
+      "count": 148,
       "group": "article",
-      "percentage": 0.61
+      "percentage": 0.62
     },
     {
-      "wiki": "simple.wikipedia.org",
-      "count": 119,
-      "group": "article",
-      "percentage": 0.61
-    },
-    {
-      "wiki": "dga.wikipedia.org",
-      "count": 117,
+      "wiki": "fi.wikipedia.org",
+      "count": 143,
       "group": "article",
       "percentage": 0.6
+    },
+    {
+      "wiki": "af.wikipedia.org",
+      "count": 142,
+      "group": "article",
+      "percentage": 0.59
     },
     {
       "wiki": "ceb.wikipedia.org",
-      "count": 116,
+      "count": 140,
       "group": "article",
-      "percentage": 0.6
+      "percentage": 0.58
+    },
+    {
+      "wiki": "simple.wikipedia.org",
+      "count": 129,
+      "group": "article",
+      "percentage": 0.54
     },
     {
       "wiki": "cs.wikipedia.org",
-      "count": 111,
+      "count": 126,
       "group": "article",
-      "percentage": 0.57
-    },
-    {
-      "wiki": "en.wikibooks.org",
-      "count": 101,
-      "group": "article",
-      "percentage": 0.52
-    },
-    {
-      "wiki": "bn.wikipedia.org",
-      "count": 98,
-      "group": "article",
-      "percentage": 0.51
-    },
-    {
-      "wiki": "he.wikipedia.org",
-      "count": 97,
-      "group": "article",
-      "percentage": 0.5
+      "percentage": 0.53
     },
     {
       "wiki": "eo.wikipedia.org",
-      "count": 96,
+      "count": 121,
       "group": "article",
       "percentage": 0.5
     },
     {
-      "wiki": "jv.wikipedia.org",
-      "count": 94,
+      "wiki": "tr.wikipedia.org",
+      "count": 111,
       "group": "article",
-      "percentage": 0.48
+      "percentage": 0.46
     },
     {
       "wiki": "de.wikivoyage.org",
-      "count": 93,
-      "group": "article",
-      "percentage": 0.48
-    },
-    {
-      "wiki": "hy.wikipedia.org",
-      "count": 92,
-      "group": "article",
-      "percentage": 0.47
-    },
-    {
-      "wiki": "eu.wikipedia.org",
-      "count": 88,
+      "count": 109,
       "group": "article",
       "percentage": 0.45
     },
     {
-      "wiki": "vi.wikipedia.org",
-      "count": 85,
+      "wiki": "he.wikipedia.org",
+      "count": 108,
       "group": "article",
-      "percentage": 0.44
+      "percentage": 0.45
     },
     {
-      "wiki": "it.wikivoyage.org",
-      "count": 84,
+      "wiki": "bn.wikipedia.org",
+      "count": 107,
+      "group": "article",
+      "percentage": 0.45
+    },
+    {
+      "wiki": "hy.wikipedia.org",
+      "count": 104,
+      "group": "article",
+      "percentage": 0.43
+    },
+    {
+      "wiki": "eu.wikipedia.org",
+      "count": 104,
       "group": "article",
       "percentage": 0.43
     },
     {
       "wiki": "ro.wikipedia.org",
-      "count": 84,
+      "count": 102,
       "group": "article",
       "percentage": 0.43
     },
     {
-      "wiki": "tr.wikipedia.org",
-      "count": 82,
+      "wiki": "en.wikibooks.org",
+      "count": 101,
       "group": "article",
       "percentage": 0.42
+    },
+    {
+      "wiki": "jv.wikipedia.org",
+      "count": 99,
+      "group": "article",
+      "percentage": 0.41
+    },
+    {
+      "wiki": "vi.wikipedia.org",
+      "count": 99,
+      "group": "article",
+      "percentage": 0.41
     },
     {
       "wiki": "sv.wikipedia.org",
-      "count": 81,
-      "group": "article",
-      "percentage": 0.42
-    },
-    {
-      "wiki": "lt.wikipedia.org",
-      "count": 77,
+      "count": 95,
       "group": "article",
       "percentage": 0.4
     },
     {
-      "wiki": "sr.wikipedia.org",
-      "count": 74,
+      "wiki": "it.wikivoyage.org",
+      "count": 93,
       "group": "article",
-      "percentage": 0.38
+      "percentage": 0.39
+    },
+    {
+      "wiki": "sr.wikipedia.org",
+      "count": 86,
+      "group": "article",
+      "percentage": 0.36
+    },
+    {
+      "wiki": "da.wikipedia.org",
+      "count": 86,
+      "group": "article",
+      "percentage": 0.36
     },
     {
       "wiki": "dag.wikipedia.org",
-      "count": 69,
+      "count": 84,
       "group": "article",
-      "percentage": 0.36
+      "percentage": 0.35
     },
     {
-      "wiki": "so.wikipedia.org",
-      "count": 69,
+      "wiki": "lt.wikipedia.org",
+      "count": 84,
       "group": "article",
-      "percentage": 0.36
+      "percentage": 0.35
     },
     {
       "wiki": "lg.wikipedia.org",
-      "count": 65,
+      "count": 83,
       "group": "article",
-      "percentage": 0.34
-    },
-    {
-      "wiki": "ur.wikipedia.org",
-      "count": 65,
-      "group": "article",
-      "percentage": 0.34
-    },
-    {
-      "wiki": "gpe.wikipedia.org",
-      "count": 63,
-      "group": "article",
-      "percentage": 0.32
+      "percentage": 0.35
     },
     {
       "wiki": "mdf.wikipedia.org",
-      "count": 61,
-      "group": "article",
-      "percentage": 0.31
-    },
-    {
-      "wiki": "wa.wikipedia.org",
-      "count": 60,
+      "count": 75,
       "group": "article",
       "percentage": 0.31
     },
     {
       "wiki": "ms.wikipedia.org",
-      "count": 59,
+      "count": 74,
+      "group": "article",
+      "percentage": 0.31
+    },
+    {
+      "wiki": "hu.wikipedia.org",
+      "count": 73,
       "group": "article",
       "percentage": 0.3
     },
     {
-      "wiki": "da.wikipedia.org",
-      "count": 59,
+      "wiki": "gpe.wikipedia.org",
+      "count": 73,
+      "group": "article",
+      "percentage": 0.3
+    },
+    {
+      "wiki": "so.wikipedia.org",
+      "count": 73,
+      "group": "article",
+      "percentage": 0.3
+    },
+    {
+      "wiki": "ur.wikipedia.org",
+      "count": 71,
       "group": "article",
       "percentage": 0.3
     },
     {
       "wiki": "no.wikipedia.org",
-      "count": 57,
+      "count": 68,
       "group": "article",
-      "percentage": 0.29
+      "percentage": 0.28
+    },
+    {
+      "wiki": "ff.wikipedia.org",
+      "count": 65,
+      "group": "article",
+      "percentage": 0.27
+    },
+    {
+      "wiki": "wa.wikipedia.org",
+      "count": 61,
+      "group": "article",
+      "percentage": 0.25
+    },
+    {
+      "wiki": "tn.wikipedia.org",
+      "count": 61,
+      "group": "article",
+      "percentage": 0.25
+    },
+    {
+      "wiki": "bn.wikivoyage.org",
+      "count": 60,
+      "group": "article",
+      "percentage": 0.25
+    },
+    {
+      "wiki": "sl.wikipedia.org",
+      "count": 59,
+      "group": "article",
+      "percentage": 0.25
+    },
+    {
+      "wiki": "as.wikipedia.org",
+      "count": 58,
+      "group": "article",
+      "percentage": 0.24
     },
     {
       "wiki": "fon.wikipedia.org",
       "count": 57,
       "group": "article",
-      "percentage": 0.29
-    },
-    {
-      "wiki": "sl.wikipedia.org",
-      "count": 55,
-      "group": "article",
-      "percentage": 0.28
+      "percentage": 0.24
     },
     {
       "wiki": "wa.wiktionary.org",
-      "count": 54,
-      "group": "article",
-      "percentage": 0.28
-    },
-    {
-      "wiki": "tn.wikipedia.org",
-      "count": 54,
-      "group": "article",
-      "percentage": 0.28
-    },
-    {
-      "wiki": "hu.wikipedia.org",
-      "count": 53,
-      "group": "article",
-      "percentage": 0.27
-    },
-    {
-      "wiki": "ff.wikipedia.org",
-      "count": 53,
-      "group": "article",
-      "percentage": 0.27
-    },
-    {
-      "wiki": "es.wikivoyage.org",
-      "count": 51,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "pl.wiktionary.org",
-      "count": 50,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "bn.wikivoyage.org",
-      "count": 50,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "avk.wikipedia.org",
-      "count": 48,
-      "group": "article",
-      "percentage": 0.25
-    },
-    {
-      "wiki": "ka.wikipedia.org",
-      "count": 47,
-      "group": "article",
-      "percentage": 0.24
-    },
-    {
-      "wiki": "sg.wiktionary.org",
-      "count": 47,
-      "group": "article",
-      "percentage": 0.24
-    },
-    {
-      "wiki": "tum.wikipedia.org",
-      "count": 46,
-      "group": "article",
-      "percentage": 0.24
-    },
-    {
-      "wiki": "fr.wikibooks.org",
-      "count": 45,
+      "count": 55,
       "group": "article",
       "percentage": 0.23
     },
     {
-      "wiki": "mt.wikipedia.org",
-      "count": 44,
+      "wiki": "tum.wikipedia.org",
+      "count": 55,
+      "group": "article",
+      "percentage": 0.23
+    },
+    {
+      "wiki": "es.wikivoyage.org",
+      "count": 55,
       "group": "article",
       "percentage": 0.23
     },
     {
       "wiki": "nn.wikipedia.org",
-      "count": 43,
+      "count": 53,
       "group": "article",
       "percentage": 0.22
     },
     {
-      "wiki": "el.wikipedia.org",
-      "count": 42,
+      "wiki": "ka.wikipedia.org",
+      "count": 53,
       "group": "article",
       "percentage": 0.22
+    },
+    {
+      "wiki": "avk.wikipedia.org",
+      "count": 52,
+      "group": "article",
+      "percentage": 0.22
+    },
+    {
+      "wiki": "pl.wiktionary.org",
+      "count": 51,
+      "group": "article",
+      "percentage": 0.21
     },
     {
       "wiki": "mk.wikipedia.org",
-      "count": 42,
-      "group": "article",
-      "percentage": 0.22
-    },
-    {
-      "wiki": "zu.wikipedia.org",
-      "count": 41,
+      "count": 51,
       "group": "article",
       "percentage": 0.21
+    },
+    {
+      "wiki": "sg.wiktionary.org",
+      "count": 49,
+      "group": "article",
+      "percentage": 0.2
     },
     {
       "wiki": "uz.wikipedia.org",
-      "count": 41,
+      "count": 49,
       "group": "article",
-      "percentage": 0.21
+      "percentage": 0.2
     },
     {
       "wiki": "mg.wikipedia.org",
-      "count": 40,
+      "count": 48,
       "group": "article",
-      "percentage": 0.21
+      "percentage": 0.2
+    },
+    {
+      "wiki": "el.wikipedia.org",
+      "count": 47,
+      "group": "article",
+      "percentage": 0.2
+    },
+    {
+      "wiki": "zu.wikipedia.org",
+      "count": 46,
+      "group": "article",
+      "percentage": 0.19
+    },
+    {
+      "wiki": "fr.wikibooks.org",
+      "count": 45,
+      "group": "article",
+      "percentage": 0.19
+    },
+    {
+      "wiki": "be.wikipedia.org",
+      "count": 45,
+      "group": "article",
+      "percentage": 0.19
+    },
+    {
+      "wiki": "mt.wikipedia.org",
+      "count": 45,
+      "group": "article",
+      "percentage": 0.19
     },
     {
       "wiki": "kk.wikipedia.org",
-      "count": 36,
-      "group": "article",
-      "percentage": 0.19
-    },
-    {
-      "wiki": "lv.wikipedia.org",
-      "count": 36,
-      "group": "article",
-      "percentage": 0.19
-    },
-    {
-      "wiki": "hr.wikipedia.org",
-      "count": 34,
+      "count": 44,
       "group": "article",
       "percentage": 0.18
     },
     {
-      "wiki": "be.wikipedia.org",
-      "count": 34,
+      "wiki": "hr.wikipedia.org",
+      "count": 43,
+      "group": "article",
+      "percentage": 0.18
+    },
+    {
+      "wiki": "si.wikipedia.org",
+      "count": 43,
+      "group": "article",
+      "percentage": 0.18
+    },
+    {
+      "wiki": "sh.wikipedia.org",
+      "count": 43,
+      "group": "article",
+      "percentage": 0.18
+    },
+    {
+      "wiki": "lv.wikipedia.org",
+      "count": 43,
       "group": "article",
       "percentage": 0.18
     },
     {
       "wiki": "ary.wikipedia.org",
-      "count": 33,
+      "count": 40,
       "group": "article",
       "percentage": 0.17
     },
     {
-      "wiki": "pt.wikivoyage.org",
-      "count": 33,
-      "group": "article",
-      "percentage": 0.17
-    },
-    {
-      "wiki": "cdo.wikipedia.org",
-      "count": 32,
-      "group": "article",
-      "percentage": 0.17
-    },
-    {
-      "wiki": "sh.wikipedia.org",
-      "count": 31,
-      "group": "article",
-      "percentage": 0.16
-    },
-    {
-      "wiki": "az.wikipedia.org",
-      "count": 30,
+      "wiki": "gl.wikipedia.org",
+      "count": 37,
       "group": "article",
       "percentage": 0.15
     },
     {
-      "wiki": "oc.wikipedia.org",
-      "count": 30,
+      "wiki": "az.wikipedia.org",
+      "count": 35,
+      "group": "article",
+      "percentage": 0.15
+    },
+    {
+      "wiki": "bg.wikipedia.org",
+      "count": 35,
       "group": "article",
       "percentage": 0.15
     },
     {
       "wiki": "sn.wikipedia.org",
-      "count": 29,
-      "group": "article",
-      "percentage": 0.15
-    },
-    {
-      "wiki": "gl.wikipedia.org",
-      "count": 29,
-      "group": "article",
-      "percentage": 0.15
-    },
-    {
-      "wiki": "nl.wikivoyage.org",
-      "count": 28,
+      "count": 33,
       "group": "article",
       "percentage": 0.14
     },
     {
-      "wiki": "outreach.wikimedia.org",
-      "count": 27,
-      "group": "docs",
-      "percentage": 0.14
-    },
-    {
-      "wiki": "tr.wiktionary.org",
-      "count": 27,
+      "wiki": "pt.wikivoyage.org",
+      "count": 33,
       "group": "article",
       "percentage": 0.14
     },
     {
-      "wiki": "si.wikipedia.org",
-      "count": 27,
+      "wiki": "cdo.wikipedia.org",
+      "count": 33,
       "group": "article",
       "percentage": 0.14
     },
     {
-      "wiki": "et.wikipedia.org",
-      "count": 26,
+      "wiki": "oc.wikipedia.org",
+      "count": 32,
       "group": "article",
       "percentage": 0.13
     },
     {
       "wiki": "tw.wikipedia.org",
-      "count": 25,
+      "count": 31,
       "group": "article",
       "percentage": 0.13
     },
     {
+      "wiki": "kbp.wikipedia.org",
+      "count": 30,
+      "group": "article",
+      "percentage": 0.13
+    },
+    {
+      "wiki": "outreach.wikimedia.org",
+      "count": 29,
+      "group": "docs",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "et.wikipedia.org",
+      "count": 29,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
+      "wiki": "io.wikipedia.org",
+      "count": 29,
+      "group": "article",
+      "percentage": 0.12
+    },
+    {
       "wiki": "th.wikipedia.org",
-      "count": 24,
+      "count": 29,
       "group": "article",
       "percentage": 0.12
     },
     {
-      "wiki": "ru.wikivoyage.org",
-      "count": 24,
+      "wiki": "tr.wiktionary.org",
+      "count": 28,
       "group": "article",
       "percentage": 0.12
     },
     {
-      "wiki": "ln.wikipedia.org",
-      "count": 24,
+      "wiki": "nl.wikivoyage.org",
+      "count": 28,
       "group": "article",
       "percentage": 0.12
     },
     {
-      "wiki": "te.wikipedia.org",
-      "count": 23,
-      "group": "article",
-      "percentage": 0.12
-    },
-    {
-      "wiki": "bg.wikipedia.org",
-      "count": 23,
-      "group": "article",
-      "percentage": 0.12
-    },
-    {
-      "wiki": "as.wikipedia.org",
-      "count": 23,
-      "group": "article",
-      "percentage": 0.12
-    },
-    {
-      "wiki": "igl.wikipedia.org",
-      "count": 22,
+      "wiki": "tt.wikipedia.org",
+      "count": 27,
       "group": "article",
       "percentage": 0.11
     },
     {
-      "wiki": "pl.wikivoyage.org",
-      "count": 22,
+      "wiki": "ru.wikivoyage.org",
+      "count": 27,
       "group": "article",
       "percentage": 0.11
     },
     {
       "wiki": "ky.wikipedia.org",
-      "count": 21,
+      "count": 27,
       "group": "article",
       "percentage": 0.11
     },
     {
-      "wiki": "tt.wikipedia.org",
-      "count": 20,
+      "wiki": "te.wikipedia.org",
+      "count": 26,
+      "group": "article",
+      "percentage": 0.11
+    },
+    {
+      "wiki": "igl.wikipedia.org",
+      "count": 25,
+      "group": "article",
+      "percentage": 0.1
+    },
+    {
+      "wiki": "pl.wikivoyage.org",
+      "count": 24,
       "group": "article",
       "percentage": 0.1
     },
     {
       "wiki": "nqo.wikipedia.org",
-      "count": 20,
+      "count": 24,
       "group": "article",
       "percentage": 0.1
     },
     {
-      "wiki": "bol.wikipedia.org",
-      "count": 20,
+      "wiki": "ln.wikipedia.org",
+      "count": 24,
       "group": "article",
       "percentage": 0.1
     },
     {
-      "wiki": "ht.wikipedia.org",
-      "count": 20,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "wo.wikipedia.org",
-      "count": 19,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "kbp.wikipedia.org",
-      "count": 19,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "war.wikipedia.org",
-      "count": 19,
-      "group": "article",
-      "percentage": 0.1
-    },
-    {
-      "wiki": "io.wikipedia.org",
-      "count": 18,
+      "wiki": "sd.wikipedia.org",
+      "count": 22,
       "group": "article",
       "percentage": 0.09
     },
     {
-      "wiki": "frr.wikipedia.org",
-      "count": 18,
+      "wiki": "zh-min-nan.wikipedia.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "tl.wikipedia.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "bol.wikipedia.org",
+      "count": 22,
       "group": "article",
       "percentage": 0.09
     },
     {
       "wiki": "ast.wikipedia.org",
-      "count": 17,
+      "count": 21,
       "group": "article",
       "percentage": 0.09
     },
     {
       "wiki": "ig.wiktionary.org",
-      "count": 16,
+      "count": 21,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "frr.wikipedia.org",
+      "count": 21,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "wo.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "war.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "ht.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "ja.wikivoyage.org",
+      "count": 19,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "kcg.wiktionary.org",
+      "count": 18,
       "group": "article",
       "percentage": 0.08
     },
     {
       "wiki": "zh.wikivoyage.org",
-      "count": 16,
-      "group": "article",
-      "percentage": 0.08
-    },
-    {
-      "wiki": "kab.wikipedia.org",
-      "count": 15,
+      "count": 18,
       "group": "article",
       "percentage": 0.08
     },
     {
       "wiki": "ee.wikipedia.org",
-      "count": 14,
+      "count": 17,
       "group": "article",
       "percentage": 0.07
     },
     {
-      "wiki": "de.wiktionary.org",
-      "count": 14,
+      "wiki": "ru.wiktionary.org",
+      "count": 17,
       "group": "article",
       "percentage": 0.07
     },
     {
-      "wiki": "br.wikipedia.org",
-      "count": 14,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "shy.wiktionary.org",
-      "count": 13,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "hi.wikipedia.org",
-      "count": 13,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "sd.wikipedia.org",
-      "count": 13,
+      "wiki": "kab.wikipedia.org",
+      "count": 16,
       "group": "article",
       "percentage": 0.07
     },
     {
       "wiki": "ta.wikipedia.org",
-      "count": 12,
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "la.wikipedia.org",
-      "count": 12,
+      "wiki": "de.wiktionary.org",
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "es.wiktionary.org",
-      "count": 12,
+      "wiki": "hi.wikipedia.org",
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "nl.wiktionary.org",
-      "count": 12,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "kcg.wiktionary.org",
-      "count": 12,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "ja.wikivoyage.org",
-      "count": 12,
+      "wiki": "br.wikipedia.org",
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
       "wiki": "als.wikipedia.org",
-      "count": 12,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "zh-min-nan.wikipedia.org",
-      "count": 12,
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
       "wiki": "azb.wikipedia.org",
-      "count": 12,
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "vep.wikipedia.org",
-      "count": 12,
+      "wiki": "zgh.wikipedia.org",
+      "count": 15,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "kus.wikipedia.org",
-      "count": 11,
+      "wiki": "la.wikipedia.org",
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "bcl.wiktionary.org",
-      "count": 11,
+      "wiki": "shy.wiktionary.org",
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "pa.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "ru.wiktionary.org",
-      "count": 11,
+      "wiki": "nl.wiktionary.org",
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
       "wiki": "zh-yue.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "lb.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "hyw.wikipedia.org",
-      "count": 11,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "tl.wikipedia.org",
-      "count": 11,
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
       "wiki": "kai.wikipedia.org",
-      "count": 11,
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "vi.wikivoyage.org",
-      "count": 11,
+      "wiki": "vep.wikipedia.org",
+      "count": 14,
       "group": "article",
       "percentage": 0.06
     },
     {
-      "wiki": "fat.wikipedia.org",
-      "count": 10,
+      "wiki": "bcl.wiktionary.org",
+      "count": 13,
       "group": "article",
       "percentage": 0.05
     },
     {
-      "wiki": "zh.wiktionary.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "el.wiktionary.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "simple.wiktionary.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "kg.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "en.wikiquote.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "he.wikivoyage.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "ban.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "hif.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "bar.wikipedia.org",
-      "count": 10,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "ar.wikibooks.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "ml.wikipedia.org",
-      "count": 9,
+      "wiki": "es.wiktionary.org",
+      "count": 13,
       "group": "article",
       "percentage": 0.05
     },
     {
       "wiki": "eo.wikivoyage.org",
-      "count": 9,
+      "count": 13,
       "group": "article",
       "percentage": 0.05
     },
     {
-      "wiki": "kaa.wikipedia.org",
-      "count": 9,
+      "wiki": "bar.wikipedia.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ml.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "lb.wikipedia.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "he.wikivoyage.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "vi.wikivoyage.org",
+      "count": 12,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "kus.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "fat.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "zh.wiktionary.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "gur.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "pa.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "el.wiktionary.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "hyw.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "oc.wiktionary.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ga.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "ban.wikipedia.org",
+      "count": 11,
       "group": "article",
       "percentage": 0.05
     },
     {
       "wiki": "is.wikipedia.org",
-      "count": 9,
+      "count": 11,
       "group": "article",
       "percentage": 0.05
     },
     {
-      "wiki": "sv.wikivoyage.org",
-      "count": 9,
+      "wiki": "kcg.wikipedia.org",
+      "count": 11,
       "group": "article",
       "percentage": 0.05
     },
     {
-      "wiki": "xh.wikipedia.org",
-      "count": 8,
+      "wiki": "ar.wikibooks.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "pnb.wikipedia.org",
-      "count": 8,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "ba.wikipedia.org",
-      "count": 8,
+      "wiki": "simple.wiktionary.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "wuu.wikipedia.org",
-      "count": 8,
+      "wiki": "kg.wikipedia.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "ga.wikipedia.org",
-      "count": 8,
+      "wiki": "en.wikiquote.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "cv.wikipedia.org",
-      "count": 8,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "vec.wikipedia.org",
-      "count": 8,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "ru.wikinews.org",
-      "count": 8,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "cy.wikipedia.org",
-      "count": 8,
+      "count": 10,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "hif.wikipedia.org",
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "be-tarask.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "lfn.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "ku.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "ext.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "lt.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "gur.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "guw.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "wikimania2016.wikimedia.org",
-      "count": 7,
-      "group": "docs",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "st.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "oc.wiktionary.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "kw.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "min.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "sk.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "it.wikiquote.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "sat.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "ki.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "it.wiktionary.org",
-      "count": 7,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
       "wiki": "shi.wikipedia.org",
-      "count": 7,
+      "count": 10,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "zgh.wikipedia.org",
-      "count": 7,
+      "wiki": "lt.wiktionary.org",
+      "count": 9,
       "group": "article",
       "percentage": 0.04
+    },
+    {
+      "wiki": "xh.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ba.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "wuu.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "min.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "kaa.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "it.wikiquote.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "sat.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "lfn.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ext.wikipedia.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "sv.wikivoyage.org",
+      "count": 9,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "id.wikivoyage.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "fr.wikiquote.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "my.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "sk.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ki.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "it.wiktionary.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "xmf.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "mn.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ku.wikipedia.org",
+      "count": 8,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ce.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "guw.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "wikimania2016.wikimedia.org",
+      "count": 7,
+      "group": "docs",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "st.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ar.wikiquote.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "fi.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "am.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "kw.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "bcl.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ss.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ia.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ckb.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "bs.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "nso.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ha.wiktionary.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ie.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.03
     },
     {
       "wiki": "fi.wikivoyage.org",
       "count": 7,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "wiki": "ro.wikivoyage.org",
       "count": 7,
       "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "mn.wikipedia.org",
-      "count": 7,
-      "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "wiki": "nl.wikibooks.org",
@@ -1266,13 +1395,7 @@
       "percentage": 0.03
     },
     {
-      "wiki": "ce.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "id.wikivoyage.org",
+      "wiki": "mos.wikipedia.org",
       "count": 6,
       "group": "article",
       "percentage": 0.03
@@ -1284,7 +1407,13 @@
       "percentage": 0.03
     },
     {
-      "wiki": "fr.wikiquote.org",
+      "wiki": "sq.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "guw.wikipedia.org",
       "count": 6,
       "group": "article",
       "percentage": 0.03
@@ -1296,31 +1425,25 @@
       "percentage": 0.03
     },
     {
-      "wiki": "kcg.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ia.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "xmf.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ckb.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
       "wiki": "tg.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "mzn.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "sah.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "sco.wikipedia.org",
       "count": 6,
       "group": "article",
       "percentage": 0.03
@@ -1332,94 +1455,64 @@
       "percentage": 0.03
     },
     {
-      "wiki": "ie.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "fi.wiktionary.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
       "wiki": "rn.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "ta.wiktionary.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
-      "wiki": "sq.wikipedia.org",
+      "wiki": "an.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
-      "wiki": "guw.wikipedia.org",
+      "wiki": "rs.wikimedia.org",
       "count": 5,
-      "group": "article",
-      "percentage": 0.03
+      "group": "docs",
+      "percentage": 0.02
     },
     {
-      "wiki": "my.wikipedia.org",
+      "wiki": "csb.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
-      "wiki": "ss.wikipedia.org",
+      "wiki": "fr.wikinews.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "bs.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "ace.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "nov.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "ny.wikipedia.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "sco.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "ha.wiktionary.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "shn.wiktionary.org",
       "count": 5,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "ms.wikibooks.org",
@@ -1440,7 +1533,7 @@
       "percentage": 0.02
     },
     {
-      "wiki": "ar.wikiquote.org",
+      "wiki": "sc.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.02
@@ -1452,19 +1545,13 @@
       "percentage": 0.02
     },
     {
-      "wiki": "am.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
       "wiki": "om.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.02
     },
     {
-      "wiki": "an.wikipedia.org",
+      "wiki": "en.wikiversity.org",
       "count": 4,
       "group": "article",
       "percentage": 0.02
@@ -1476,19 +1563,43 @@
       "percentage": 0.02
     },
     {
-      "wiki": "nso.wikipedia.org",
+      "wiki": "nds-nl.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "fa.wikiquote.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "sv.wikibooks.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pap.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "nds.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "tay.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.02
     },
     {
       "wiki": "qu.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "sah.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.02
@@ -1521,160 +1632,148 @@
       "wiki": "species.wikimedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "mai.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "mos.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "ku.wiktionary.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "sc.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "pcm.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "min.wiktionary.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "bn.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "ne.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "scn.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "bh.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "sw.wiktionary.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "en.wikiversity.org",
+      "wiki": "bew.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "nr.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "ms.wiktionary.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "pt.wikinews.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "rs.wikimedia.org",
-      "count": 3,
-      "group": "docs",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "hi.wiktionary.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "bat-smg.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
-      "wiki": "fr.wikinews.org",
+      "wiki": "knc.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "nds-nl.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "kn.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "smn.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "din.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
+    },
+    {
+      "wiki": "olo.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "uk.wikivoyage.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
     },
     {
       "wiki": "se.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
+      "percentage": 0.01
     },
     {
       "wiki": "vo.wikipedia.org",
       "count": 3,
       "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "tay.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "pap.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "nds.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "mad.wikipedia.org",
-      "count": 2,
-      "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "bn.wiktionary.org",
+      "wiki": "mad.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1710,6 +1809,12 @@
       "percentage": 0.01
     },
     {
+      "wiki": "atj.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
       "wiki": "tr.wikivoyage.org",
       "count": 2,
       "group": "article",
@@ -1722,7 +1827,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bh.wikipedia.org",
+      "wiki": "tcy.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1734,7 +1839,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bcl.wikipedia.org",
+      "wiki": "krc.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1752,12 +1857,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "bew.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "diq.wiktionary.org",
       "count": 2,
       "group": "article",
@@ -1770,13 +1869,19 @@
       "percentage": 0.01
     },
     {
-      "wiki": "csb.wikipedia.org",
+      "wiki": "to.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "to.wikipedia.org",
+      "wiki": "li.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ig.wikiquote.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1788,13 +1893,13 @@
       "percentage": 0.01
     },
     {
-      "wiki": "yi.wikipedia.org",
+      "wiki": "ru.wikiquote.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "knc.wikipedia.org",
+      "wiki": "yi.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1806,13 +1911,31 @@
       "percentage": 0.01
     },
     {
-      "wiki": "fa.wikiquote.org",
+      "wiki": "sv.wiktionary.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "smn.wikipedia.org",
+      "wiki": "gn.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "hsb.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "mrj.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "si.wiktionary.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1836,37 +1959,13 @@
       "percentage": 0.01
     },
     {
-      "wiki": "olo.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "ar.wiktionary.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "uk.wikivoyage.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "zh-classical.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "sv.wikibooks.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "mzn.wikipedia.org",
       "count": 2,
       "group": "article",
       "percentage": 0.01
@@ -1908,520 +2007,496 @@
       "percentage": 0.01
     },
     {
-      "wiki": "atj.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "sr.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "az.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "gv.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "dv.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "tcy.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "co.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "th.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "cbk-zam.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "it.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ru.wikimedia.org",
       "count": 1,
       "group": "docs",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "tl.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ar.wikinews.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "dtp.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "es.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ko.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "or.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "krc.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ba.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "id.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "nr.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "he.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "fa.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "nl.wikinews.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ka.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "hy.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "lbe.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "li.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ig.wikiquote.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "pcm.wikiquote.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "pt.wikiquote.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "bjn.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "om.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ca.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ru.wikiquote.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "dsb.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "chr.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "nup.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "fy.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "sv.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "hi.wikivoyage.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
+    },
+    {
+      "wiki": "ve.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "rki.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "ab.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "os.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "pms.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "ps.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "pl.wikiquote.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "ann.wikipedia.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
     },
     {
       "wiki": "chy.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "gag.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "jbo.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "sg.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "cs.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "mt.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "rw.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "vi.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "gor.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "nv.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "rue.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "gn.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "si.wiktionary.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "crh.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "bn.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "www.mediawiki.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "roa-rup.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "stq.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "mr.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "za.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "guw.wikinews.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "test.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "rm.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "wikisource.org",
       "count": 1,
       "group": "docs",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "bo.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "hsb.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "lez.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "mrj.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "uk.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "es.wikinews.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "pt.wikiversity.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "tk.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "ln.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "lld.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "hif.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "iu.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "fa.wikivoyage.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "li.wiktionary.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "mwl.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "fo.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "tok.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "id.wikibooks.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "test.wikidata.org",
       "count": 1,
       "group": "docs",
-      "percentage": 0.01
+      "percentage": 0.0
     },
     {
       "wiki": "szy.wikipedia.org",
       "count": 1,
       "group": "article",
-      "percentage": 0.01
+      "percentage": 0.0
     }
   ],
   "grand_countries": [
     {
       "name": "Nigeria",
-      "count": 3356,
+      "count": 4075,
       "categories": [
         {
           "year": 2014,
@@ -2436,6 +2511,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Nigeria"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Nigeria"
@@ -2445,7 +2526,7 @@
     },
     {
       "name": "Ivory Coast",
-      "count": 2575,
+      "count": 3745,
       "categories": [
         {
           "year": 2014,
@@ -2460,6 +2541,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Ivory Coast"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Ivory Coast"
@@ -2469,7 +2556,7 @@
     },
     {
       "name": "Ghana",
-      "count": 2442,
+      "count": 3036,
       "categories": [
         {
           "year": 2014,
@@ -2484,6 +2571,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Ghana"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Ghana"
@@ -2493,7 +2586,7 @@
     },
     {
       "name": "Tunisia",
-      "count": 2126,
+      "count": 2851,
       "categories": [
         {
           "year": 2014,
@@ -2508,6 +2601,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Tunisia"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Tunisia"
@@ -2516,32 +2615,8 @@
       ]
     },
     {
-      "name": "Uganda",
-      "count": 1966,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Uganda"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Uganda"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Uganda"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Cameroon",
-      "count": 1939,
+      "count": 2814,
       "categories": [
         {
           "year": 2014,
@@ -2556,6 +2631,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Cameroon"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Cameroon"
@@ -2565,7 +2646,7 @@
     },
     {
       "name": "Egypt",
-      "count": 1772,
+      "count": 2492,
       "categories": [
         {
           "year": 2014,
@@ -2580,6 +2661,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Egypt"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Egypt"
@@ -2588,56 +2675,38 @@
       ]
     },
     {
-      "name": "Tanzania",
-      "count": 1409,
+      "name": "Uganda",
+      "count": 2479,
       "categories": [
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Tanzania"
+            "Category:Images from Wiki Loves Africa 2014 in Uganda"
           ]
         },
         {
           "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Tanzania"
+            "Category:Images from Wiki Loves Africa 2015 in Uganda"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Uganda"
           ]
         },
         {
           "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Tanzania"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Benin",
-      "count": 1395,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Benin"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Benin"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Benin"
+            "Category:Images from Wiki Loves Africa 2020 in Uganda"
           ]
         }
       ]
     },
     {
       "name": "Kenya",
-      "count": 1367,
+      "count": 1740,
       "categories": [
         {
           "year": 2014,
@@ -2652,6 +2721,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Kenya"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Kenya"
@@ -2660,8 +2735,38 @@
       ]
     },
     {
+      "name": "Tanzania",
+      "count": 1634,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Tanzania"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Tanzania"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Tanzania"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Tanzania"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Morocco",
-      "count": 1360,
+      "count": 1610,
       "categories": [
         {
           "year": 2014,
@@ -2676,6 +2781,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Morocco"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Morocco"
@@ -2684,8 +2795,38 @@
       ]
     },
     {
+      "name": "Benin",
+      "count": 1466,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Benin"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Benin"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Benin"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Benin"
+          ]
+        }
+      ]
+    },
+    {
       "name": "South Africa",
-      "count": 1065,
+      "count": 1363,
       "categories": [
         {
           "year": 2014,
@@ -2700,6 +2841,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in South Africa"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in South Africa"
@@ -2709,7 +2856,7 @@
     },
     {
       "name": "Senegal",
-      "count": 926,
+      "count": 1000,
       "categories": [
         {
           "year": 2014,
@@ -2724,6 +2871,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Senegal"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Senegal"
@@ -2732,32 +2885,8 @@
       ]
     },
     {
-      "name": "Guinea",
-      "count": 670,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Guinea"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Guinea"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Guinea"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Algeria",
-      "count": 568,
+      "count": 770,
       "categories": [
         {
           "year": 2014,
@@ -2772,6 +2901,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Algeria"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Algeria"
@@ -2780,8 +2915,38 @@
       ]
     },
     {
+      "name": "Guinea",
+      "count": 671,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Guinea"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Guinea"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Guinea"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Guinea"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Sudan",
-      "count": 543,
+      "count": 563,
       "categories": [
         {
           "year": 2014,
@@ -2796,6 +2961,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Sudan"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Sudan"
@@ -2805,7 +2976,7 @@
     },
     {
       "name": "Rwanda",
-      "count": 481,
+      "count": 496,
       "categories": [
         {
           "year": 2014,
@@ -2820,6 +2991,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Rwanda"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Rwanda"
@@ -2828,32 +3005,8 @@
       ]
     },
     {
-      "name": "the Democratic Republic of the Congo",
-      "count": 447,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Zambia",
-      "count": 436,
+      "count": 494,
       "categories": [
         {
           "year": 2014,
@@ -2868,6 +3021,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Zambia"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Zambia"
@@ -2876,8 +3035,38 @@
       ]
     },
     {
+      "name": "the Democratic Republic of the Congo",
+      "count": 475,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Ethiopia",
-      "count": 327,
+      "count": 427,
       "categories": [
         {
           "year": 2014,
@@ -2892,6 +3081,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Ethiopia"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Ethiopia"
@@ -2900,32 +3095,8 @@
       ]
     },
     {
-      "name": "Burkina Faso",
-      "count": 271,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
-          ]
-        }
-      ]
-    },
-    {
       "name": "France",
-      "count": 247,
+      "count": 368,
       "categories": [
         {
           "year": 2014,
@@ -2940,6 +3111,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in France"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in France"
@@ -2948,32 +3125,8 @@
       ]
     },
     {
-      "name": "Mali",
-      "count": 239,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mali"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mali"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Mali"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Botswana",
-      "count": 220,
+      "count": 333,
       "categories": [
         {
           "year": 2014,
@@ -2988,6 +3141,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Botswana"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Botswana"
@@ -2996,8 +3155,68 @@
       ]
     },
     {
+      "name": "Mali",
+      "count": 291,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mali"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mali"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Mali"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mali"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burkina Faso",
+      "count": 276,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Chad",
-      "count": 188,
+      "count": 201,
       "categories": [
         {
           "year": 2014,
@@ -3012,6 +3231,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Chad"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Chad"
@@ -3020,8 +3245,68 @@
       ]
     },
     {
+      "name": "Zimbabwe",
+      "count": 200,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Zimbabwe"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Zimbabwe"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Angola",
+      "count": 187,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Angola"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Angola"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Angola"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Angola"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Mozambique",
-      "count": 175,
+      "count": 186,
       "categories": [
         {
           "year": 2014,
@@ -3036,9 +3321,45 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Mozambique"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Mozambique"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Togo",
+      "count": 183,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Togo"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Togo"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Togo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Togo"
           ]
         }
       ]
@@ -3056,56 +3377,8 @@
       ]
     },
     {
-      "name": "Angola",
-      "count": 165,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Angola"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Angola"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Angola"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Togo",
-      "count": 146,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Togo"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Togo"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Togo"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Malawi",
-      "count": 141,
+      "count": 166,
       "categories": [
         {
           "year": 2014,
@@ -3120,6 +3393,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Malawi"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Malawi"
@@ -3128,32 +3407,8 @@
       ]
     },
     {
-      "name": "Zimbabwe",
-      "count": 128,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Zimbabwe"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Zimbabwe"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Namibia",
-      "count": 125,
+      "count": 155,
       "categories": [
         {
           "year": 2014,
@@ -3168,6 +3423,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Namibia"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Namibia"
@@ -3176,50 +3437,8 @@
       ]
     },
     {
-      "name": "Mauritius",
-      "count": 112,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mauritius"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mauritius"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Mauritius"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "the Republic of the Congo",
-      "count": 100,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in the Republic of the Congo"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Madagascar",
-      "count": 94,
+      "count": 136,
       "categories": [
         {
           "year": 2014,
@@ -3234,6 +3453,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Madagascar"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Madagascar"
@@ -3242,8 +3467,92 @@
       ]
     },
     {
+      "name": "Liberia",
+      "count": 129,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Liberia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Liberia"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Liberia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Liberia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mauritius",
+      "count": 113,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mauritius"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mauritius"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Mauritius"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mauritius"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "the Republic of the Congo",
+      "count": 101,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in the Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in the Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Republic of the Congo"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Niger",
-      "count": 78,
+      "count": 81,
       "categories": [
         {
           "year": 2014,
@@ -3255,6 +3564,12 @@
           "year": 2015,
           "categories": [
             "Category:Images from Wiki Loves Africa 2015 in Niger"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Niger"
           ]
         },
         {
@@ -3284,37 +3599,19 @@
       ]
     },
     {
-      "name": "Mauritania",
-      "count": 48,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Mauritania"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Mauritania"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Mauritania"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Cape Verde",
-      "count": 47,
+      "count": 58,
       "categories": [
         {
           "year": 2014,
           "categories": [
             "Category:Images from Wiki Loves Africa 2014 in Cape Verde"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Cape Verde"
           ]
         },
         {
@@ -3326,56 +3623,8 @@
       ]
     },
     {
-      "name": "Liberia",
-      "count": 41,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Liberia"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Liberia"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Liberia"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Gabon",
-      "count": 39,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Gabon"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Gabon"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Gabon"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Somalia",
-      "count": 37,
+      "count": 52,
       "categories": [
         {
           "year": 2014,
@@ -3390,6 +3639,12 @@
           ]
         },
         {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Somalia"
+          ]
+        },
+        {
           "year": 2020,
           "categories": [
             "Category:Images from Wiki Loves Africa 2020 in Somalia"
@@ -3398,13 +3653,145 @@
       ]
     },
     {
+      "name": "Mauritania",
+      "count": 52,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Mauritania"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Mauritania"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Mauritania"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Mauritania"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burundi",
+      "count": 47,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Burundi"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Burundi"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burundi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Sudan",
+      "count": 47,
+      "categories": [
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in South Sudan"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in South Sudan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gabon",
+      "count": 40,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Gabon"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Gabon"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Gabon"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Gabon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lesotho",
+      "count": 39,
+      "categories": [
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Lesotho"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Lesotho"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Sierra Leone",
-      "count": 30,
+      "count": 32,
       "categories": [
         {
           "year": 2014,
           "categories": [
             "Category:Images from Wiki Loves Africa 2014 in Sierra Leone"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Sierra Leone"
           ]
         },
         {
@@ -3434,19 +3821,49 @@
       ]
     },
     {
-      "name": "Burundi",
-      "count": 28,
+      "name": "Eswatini",
+      "count": 27,
       "categories": [
         {
-          "year": 2014,
+          "year": 2015,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Burundi"
+            "Category:Images from Wiki Loves Africa 2015 in Eswatini"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Eswatini"
           ]
         },
         {
           "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Burundi"
+            "Category:Images from Wiki Loves Africa 2020 in Eswatini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Libya",
+      "count": 24,
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Libya"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Libya"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Libya"
           ]
         }
       ]
@@ -3470,54 +3887,6 @@
       ]
     },
     {
-      "name": "Eswatini",
-      "count": 22,
-      "categories": [
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Eswatini"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Eswatini"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Lesotho",
-      "count": 22,
-      "categories": [
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Lesotho"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Libya",
-      "count": 21,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Libya"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Libya"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Equatorial Guinea",
       "count": 21,
       "categories": [
@@ -3530,19 +3899,43 @@
       ]
     },
     {
-      "name": "South Sudan",
-      "count": 15,
+      "name": "the Gambia",
+      "count": 19,
       "categories": [
         {
-          "year": 2015,
+          "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+            "Category:Images from Wiki Loves Africa 2014 in the Gambia"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in the Gambia"
           ]
         },
         {
           "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in South Sudan"
+            "Category:Images from Wiki Loves Africa 2020 in the Gambia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seychelles",
+      "count": 19,
+      "categories": [
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Seychelles"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Seychelles"
           ]
         }
       ]
@@ -3572,20 +3965,8 @@
       ]
     },
     {
-      "name": "Seychelles",
-      "count": 13,
-      "categories": [
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Seychelles"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Djibouti",
-      "count": 10,
+      "count": 11,
       "categories": [
         {
           "year": 2015,
@@ -3594,27 +3975,15 @@
           ]
         },
         {
-          "year": 2020,
+          "year": 2016,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Djibouti"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "the Gambia",
-      "count": 6,
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Gambia"
+            "Category:Images from Wiki Loves Africa 2016 in Djibouti"
           ]
         },
         {
           "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in the Gambia"
+            "Category:Images from Wiki Loves Africa 2020 in Djibouti"
           ]
         }
       ]
@@ -3665,18 +4034,23 @@
   "contributor_retention": [
     {
       "min_years": 1,
-      "count": 3254,
+      "count": 3991,
       "percentage": 100.0
     },
     {
       "min_years": 2,
-      "count": 64,
-      "percentage": 2.0
+      "count": 125,
+      "percentage": 3.1
     },
     {
       "min_years": 3,
-      "count": 11,
-      "percentage": 0.3
+      "count": 30,
+      "percentage": 0.8
+    },
+    {
+      "min_years": 4,
+      "count": 9,
+      "percentage": 0.2
     }
   ],
   "retention_by_year": [
@@ -3709,35 +4083,65 @@
       "most_contests": 2
     },
     {
-      "year": 2020,
-      "first_time": 1690,
-      "returning": 38,
+      "year": 2016,
+      "first_time": 763,
+      "returning": 63,
       "loyal": 0,
       "bands": {
-        "1": 1690,
-        "2": 27,
-        "3-4": 11,
+        "1": 763,
+        "2": 42,
+        "3-4": 21,
         "5-7": 0,
         "8+": 0
       },
       "most_contests": 3
+    },
+    {
+      "year": 2020,
+      "first_time": 1664,
+      "returning": 64,
+      "loyal": 0,
+      "bands": {
+        "1": 1664,
+        "2": 46,
+        "3-4": 18,
+        "5-7": 0,
+        "8+": 0
+      },
+      "most_contests": 4
     }
   ],
   "participation_distribution": [
     {
       "contests": 1,
-      "count": 3190
+      "count": 3866
     },
     {
       "contests": 2,
-      "count": 53
+      "count": 95
     },
     {
       "contests": 3,
-      "count": 11
+      "count": 21
+    },
+    {
+      "contests": 4,
+      "count": 9
     }
   ],
   "grand_top_viewed": [
+    {
+      "title": "File:Mumuye flutes.webm",
+      "country": "Nigeria",
+      "views": 34864,
+      "commons_views": 34864,
+      "total_views": 34864,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mumuye_flutes.webm/500px-Mumuye_flutes.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "author": "Lawal sani kona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
+    },
     {
       "title": "File:Chat,.jpg",
       "country": "Mauritania",
@@ -3787,6 +4191,30 @@
       "year": 2014
     },
     {
+      "title": "File:All about hiphop dance.jpg",
+      "country": "Uganda",
+      "views": 11996,
+      "commons_views": 11996,
+      "total_views": 11996,
+      "used_on_count": 0,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/All_about_hiphop_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Aubry Arihona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
+    },
+    {
+      "title": "File:3 step.jpg",
+      "country": "Uganda",
+      "views": 10642,
+      "commons_views": 10642,
+      "total_views": 10642,
+      "used_on_count": 5,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/3_step.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Aubry Arihona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
+    },
+    {
       "title": "File:How to make \"Tella\", an Ethiopian drink.JPG",
       "country": "Ethiopia",
       "views": 8576,
@@ -3821,6 +4249,18 @@
       "author": "Lucinda jolly",
       "license": "CC BY-SA 4.0",
       "year": 2014
+    },
+    {
+      "title": "File:Wurkum Gada with drum.webm",
+      "country": "Nigeria",
+      "views": 7078,
+      "commons_views": 7078,
+      "total_views": 7078,
+      "used_on_count": 0,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wurkum_Gada_with_drum.webm/500px-Wurkum_Gada_with_drum.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "author": "Lawal sani kona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
     },
     {
       "title": "File:Selling Banana in Abidjan in Côte d'Ivoire (2).JPG",
@@ -3895,6 +4335,18 @@
       "year": 2015
     },
     {
+      "title": "File:Arafat Dj en prestation 4 (cropped).jpg",
+      "country": "Ivory Coast",
+      "views": 5102,
+      "commons_views": 5102,
+      "total_views": 5102,
+      "used_on_count": 12,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Arafat_Dj_en_prestation_4_%28cropped%29.jpg/500px-Arafat_Dj_en_prestation_4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jacquitoz",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
+    },
+    {
       "title": "File:Old woman cleaning olives.jpg",
       "country": "Tunisia",
       "views": 5028,
@@ -3917,69 +4369,21 @@
       "author": "Pitchoon76",
       "license": "CC BY-SA 4.0",
       "year": 2015
-    },
-    {
-      "title": "File:Earthenware bowl and a pestle..jpg",
-      "country": "Ghana",
-      "views": 4763,
-      "commons_views": 4763,
-      "total_views": 4763,
-      "used_on_count": 1,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Earthenware_bowl_and_a_pestle..jpg/500px-Earthenware_bowl_and_a_pestle..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Adjeiwaa.ella",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:Ngumbi, fried ants from Malawi 02.jpg",
-      "country": "Malawi",
-      "views": 4696,
-      "commons_views": 4696,
-      "total_views": 4696,
-      "used_on_count": 2,
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ngumbi%2C_fried_ants_from_Malawi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "author": "Malawimelody",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:Entula.jpg",
-      "country": "Uganda",
-      "views": 4637,
-      "commons_views": 4637,
-      "total_views": 4637,
-      "used_on_count": 0,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Entula.jpg/500px-Entula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Bukulu Steven",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:A man walks through heavy rain under an umbrella in Kigali, Rwanda. Emmanuel Kwizera.jpg",
-      "country": "Rwanda",
-      "views": 4451,
-      "commons_views": 4451,
-      "total_views": 4451,
-      "used_on_count": 20,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg/500px-A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali%2C_Rwanda._Emmanuel_Kwizera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Emmanuelkwizera",
-      "license": "CC BY-SA 4.0",
-      "year": 2020
-    },
-    {
-      "title": "File:Pays Dogon (81).JPG",
-      "country": "Mali",
-      "views": 4284,
-      "commons_views": 4284,
-      "total_views": 4284,
-      "used_on_count": 1,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pays_Dogon_%2881%29.JPG/500px-Pays_Dogon_%2881%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "OBERSON",
-      "license": "CC BY-SA 4.0",
-      "year": 2015
     }
   ],
   "grand_top_viewed_useful": [
+    {
+      "title": "File:Mumuye flutes.webm",
+      "country": "Nigeria",
+      "views": 34864,
+      "commons_views": 34864,
+      "total_views": 34864,
+      "used_on_count": 2,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mumuye_flutes.webm/500px-Mumuye_flutes.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "author": "Lawal sani kona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
+    },
     {
       "title": "File:Egyptian food Koshary.jpg",
       "country": "Egypt",
@@ -4015,6 +4419,18 @@
       "author": "Habib M'henni",
       "license": "CC BY-SA 4.0",
       "year": 2014
+    },
+    {
+      "title": "File:3 step.jpg",
+      "country": "Uganda",
+      "views": 10642,
+      "commons_views": 10642,
+      "total_views": 10642,
+      "used_on_count": 5,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/3_step.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Aubry Arihona",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
     },
     {
       "title": "File:Mazhanje or Sugar Fruit.jpg",
@@ -4099,6 +4515,18 @@
       "author": "Lucas Takerkart",
       "license": "CC BY-SA 4.0",
       "year": 2015
+    },
+    {
+      "title": "File:Arafat Dj en prestation 4 (cropped).jpg",
+      "country": "Ivory Coast",
+      "views": 5102,
+      "commons_views": 5102,
+      "total_views": 5102,
+      "used_on_count": 12,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Arafat_Dj_en_prestation_4_%28cropped%29.jpg/500px-Arafat_Dj_en_prestation_4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jacquitoz",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
     },
     {
       "title": "File:Old woman cleaning olives.jpg",
@@ -4183,42 +4611,6 @@
       "author": "Simionescu Victor",
       "license": "CC BY-SA 4.0",
       "year": 2015
-    },
-    {
-      "title": "File:Chambo (tilapia) fish, Blantyre market, Malawi.jpg",
-      "country": "Malawi",
-      "views": 3361,
-      "commons_views": 3361,
-      "total_views": 3361,
-      "used_on_count": 3,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg/500px-Chambo_%28tilapia%29_fish%2C_Blantyre_market%2C_Malawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Michaelphoya",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:Egyptian Food.jpg",
-      "country": "Egypt",
-      "views": 3324,
-      "commons_views": 3324,
-      "total_views": 3324,
-      "used_on_count": 11,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Egyptian_Food.jpg/500px-Egyptian_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Dina Said",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
-    },
-    {
-      "title": "File:Egyptian Grains.jpg",
-      "country": "Egypt",
-      "views": 3293,
-      "commons_views": 3293,
-      "total_views": 3293,
-      "used_on_count": 75,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it",
-      "license": "CC BY-SA 4.0",
-      "year": 2014
     }
   ],
   "grand_winners": [
@@ -7101,6 +7493,426 @@
       ],
       "core_usage_count": 14,
       "author": "Mus52 , small shadown fix by Wilfredor"
+    },
+    {
+      "title": "File:Kiduku dance.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Rasheedhrasheed",
+      "country": "Tanzania",
+      "year": 2016,
+      "license": "CC BY-SA 4.0",
+      "author": "Rasheedhrasheed",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kiduku_dance.jpg/500px-Kiduku_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Learning_and_Evaluation/Newsletter/2017/4/12"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikimedia_Community_User_Group_Tanzania"
+        },
+        {
+          "wiki": "sw.wikipedia.org",
+          "title": "Burudani"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Nubian flute player.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Ahmed Emad H",
+      "country": "Egypt",
+      "year": 2016,
+      "license": "CC BY-SA 4.0",
+      "author": "Ahmed Emad H",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nubian_flute_player.jpg/500px-Nubian_flute_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ban.wikipedia.org",
+          "title": "Suling"
+        },
+        {
+          "wiki": "hr.wikipedia.org",
+          "title": "Afrika"
+        },
+        {
+          "wiki": "id.wikipedia.org",
+          "title": "Seruling"
+        },
+        {
+          "wiki": "jv.wikipedia.org",
+          "title": "Suling"
+        },
+        {
+          "wiki": "jv.wikipedia.org",
+          "title": "ꦱꦸꦭꦶꦁ"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Learning_and_Evaluation/Newsletter/2017/4/12"
+        }
+      ],
+      "core_usage_count": 5
+    },
+    {
+      "title": "File:Pot and trade.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "Tuyizep",
+      "country": "Rwanda",
+      "year": 2016,
+      "license": "CC BY-SA 4.0",
+      "author": "Tuyizere Nkinzingabo Jean Pierre",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pot_and_trade.jpg/500px-Pot_and_trade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Learning_and_Evaluation/Newsletter/2017/4/12"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2016/Team_survey"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2017"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Sandance OneTime Film.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": null,
+      "uploader": "SanDanceVR",
+      "country": "Botswana",
+      "year": 2016,
+      "license": "CC BY-SA 4.0",
+      "author": "SanDanceVR",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sandance_OneTime_Film.jpg/500px-Sandance_OneTime_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Botswana"
+        },
+        {
+          "wiki": "hr.wikipedia.org",
+          "title": "Afrika"
+        },
+        {
+          "wiki": "hu.wikipedia.org",
+          "title": "Mindennapi_élet_a_Kalahári_sivatagban"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Learning_and_Evaluation/Newsletter/2017/4/12"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/yo"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/eo"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/es"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/zh"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/pl"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/uk"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ru"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/th"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/cs"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sk"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/hr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/el"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/gl"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/lv"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/uz"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ro"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ur"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/mr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sv"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/nl"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ja"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sw"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/bg"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ms"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/tr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/it"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ar"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/gu"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/fa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/la"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/az"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/be-tarask"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/hi"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ha"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/pt"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/tl"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/pt-br"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/mk"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/de"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/mwl"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ml"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/kn"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sq"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/bn"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/io"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/de-formal"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/da"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/or"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/id"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/sh"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/su"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk/nan"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/ta"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk/de"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Photo_Talk/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikipedia_Pages_Wanting_Photos/hu"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2024/Communication/Ten_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2025/Communication/Eleven_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2026/Communication/Twelve_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2027/Communication/Thirteen_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "sg.wiktionary.org",
+          "title": "sâko"
+        }
+      ],
+      "core_usage_count": 4
     },
     {
       "title": "File:My Homeland.jpg",
