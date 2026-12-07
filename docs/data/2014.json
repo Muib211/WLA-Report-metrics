@@ -42504,5 +42504,42 @@
     "video": 3,
     "audio": 0,
     "other": 1
+  },
+  "top_media": {
+    "video": [
+      {
+        "title": "File:Ghanaian Fresh Fish Light Soup.webm",
+        "country": "Ghana",
+        "views": 238,
+        "commons_views": 238,
+        "total_views": 238,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ghanaian_Fresh_Fish_Light_Soup.webm/500px-Ghanaian_Fresh_Fish_Light_Soup.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Anthonia Senam Fesu",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:How to prepare Gari Soakings.ogv",
+        "country": "Ghana",
+        "views": 117,
+        "commons_views": 117,
+        "total_views": 117,
+        "used_on_count": 1,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/How_to_prepare_Gari_Soakings.ogv/330px-How_to_prepare_Gari_Soakings.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Flixtey",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:How to prepare 3tor.ogv",
+        "country": "Ghana",
+        "views": 50,
+        "commons_views": 50,
+        "total_views": 50,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/How_to_prepare_3tor.ogv/330px-How_to_prepare_3tor.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Flixtey",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
   }
 }

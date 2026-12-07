@@ -43075,5 +43075,31 @@
     "video": 2,
     "audio": 0,
     "other": 0
+  },
+  "top_media": {
+    "video": [
+      {
+        "title": "File:Achili traditional dance.webm",
+        "country": "Uganda",
+        "views": 317,
+        "commons_views": 317,
+        "total_views": 317,
+        "used_on_count": 2,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Achili_traditional_dance.webm/250px-Achili_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Ngumenawe",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Acholi moving to the stage to perform a traditional dance.webm",
+        "country": "Uganda",
+        "views": 203,
+        "commons_views": 203,
+        "total_views": 203,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm/500px-Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Ngumenawe",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
   }
 }

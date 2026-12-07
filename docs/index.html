@@ -381,6 +381,16 @@ body.lb-open { overflow: hidden; }
 .mt-row { display: grid; grid-template-columns: 48px 1fr 84px; align-items: center; gap: var(--s3); font-size: var(--fs-sm); }
 .mt-row .recruit-bar { margin: 0; }
 .mt-year { font-weight: 600; } .mt-n { text-align: right; color: var(--ink-2); }
+
+.play-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; border-radius: 50%; border: 2px solid #fff; background: rgba(8, 20, 24, .62); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; z-index: 3; transition: background .15s, transform .15s; }
+.play-badge:hover, .play-badge:focus-visible { background: var(--brand); transform: translate(-50%, -50%) scale(1.06); outline: none; }
+.card-img-wrap.is-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.28)); pointer-events: none; }
+.card-img-wrap.no-thumb { background: linear-gradient(135deg, var(--e4), var(--e2)); }
+.card-img-wrap.playing { background: #000; }
+.card-img-wrap.playing video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.card-img-wrap.playing audio { position: absolute; left: 8px; right: 8px; top: 50%; transform: translateY(-50%); width: calc(100% - 16px); }
+.card-img-wrap.playing::after { display: none; }
+.play-error { padding: 12px; font-size: var(--fs-sm); color: var(--ink-2); }
 @media (max-width: 560px) { .hero-photos { aspect-ratio: 16 / 9; } .hp-cap { font-size: 10px; padding: 18px 8px 6px; } }
 
 /* sparklines in tiles */
@@ -551,6 +561,15 @@ var FR = {
   "audio recordings": "enregistrements audio",
   "are included in every total on this dashboard.": "sont inclus dans tous les totaux de ce tableau de bord.",
   "Showing only": "Affichage limité aux",
+  "Play video": "Lire la vidéo",
+  "Play audio": "Écouter l’enregistrement",
+  "Could not play here.": "Lecture impossible ici.",
+  "Open on Commons": "Ouvrir sur Commons",
+  "Top overall": "Meilleurs au total",
+  "Top viewed videos": "Vidéos les plus vues",
+  "Top viewed audio recordings": "Enregistrements audio les plus écoutés",
+  "Watch and listen": "À voir et à écouter",
+  "Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here.": "Pas seulement des photographies : Wiki Loves Africa apporte aussi des vidéos et des enregistrements audio à Wikimedia Commons. Appuyez sur lecture pour regarder ou écouter ici.",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -1234,6 +1253,7 @@ function renderOverview() {
 
   panels.innerHTML = `
     ${highlightsHtml()}
+    ${watchListenHtml()}
     <div class="section">
       <div class="section-head"><h2 class="section-title">Year over year</h2>${periodChip()}</div>
       <div style="display:flex; flex-direction:column; gap:34px;">
@@ -1320,6 +1340,65 @@ function mediaTypesSectionHtml() {
   </div>`;
 }
 
+// ---- playable video / audio ----
+const VIDEO_EXT = ["webm", "ogv", "mp4", "mov", "mpg", "mpeg", "mkv", "avi", "m4v"], AUDIO_EXT = ["ogg", "oga", "mp3", "wav", "flac", "opus", "mid", "midi", "m4a", "aac", "spx"];
+const kindOf = title => { const e = String(title || "").split(".").pop().toLowerCase(); return VIDEO_EXT.includes(e) ? "video" : AUDIO_EXT.includes(e) ? "audio" : "image"; };
+const playUrl = title => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(String(title).replace(/^File:/, "").replace(/ /g, "_"));
+const PLAY_SVG = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+const SPEAKER_SVG = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" fill="currentColor"/></svg>';
+function playBadgeHtml(item) {
+  const k = kindOf(item.title); if (k === "image") return "";
+  const label = k === "video" ? T("Play video") : T("Play audio");
+  return `<button type="button" class="play-badge ${k}" data-play="${esc(playUrl(item.title))}" data-kind="${k}" data-poster="${esc(item.thumb || "")}" aria-label="${esc(label)}" title="${esc(label)}">${k === "video" ? PLAY_SVG : SPEAKER_SVG}</button>`;
+}
+const imgWrapCls = item => "card-img-wrap" + (kindOf(item.title) !== "image" ? " is-media" : "") + (item.thumb ? "" : " no-thumb");
+function cardImgHtml(item, rank, alt) {
+  return `<div class="${imgWrapCls(item)}">${rank ? `<div class="card-rank">${esc(rank)}</div>` : ""}${item.thumb ? `<img src="${esc(item.thumb)}" alt="${esc(alt)}" loading="lazy">` : ""}${playBadgeHtml(item)}</div>`;
+}
+let topKind = "all"; // all | video | audio
+function setTopKind(k) { topKind = k; if (activeYearTab === "overview") renderOverviewSubPanel(); else renderYearPanels(yearDataCache[activeYearTab]); }
+const effTopKind = tm => (topKind !== "all" && tm && (tm[topKind] || []).length) ? topKind : "all";
+function topKindToggleHtml(tm) {
+  const has = k => tm && (tm[k] || []).length;
+  if (!has("video") && !has("audio")) return "";
+  const cur = effTopKind(tm);
+  const opts = [["all", "Top overall"]].concat(has("video") ? [["video", "Videos"]] : []).concat(has("audio") ? [["audio", "Audio"]] : []);
+  return `<div class="view-toggle">${opts.map(([k, l]) => `<button class="view-toggle-btn${cur === k ? " active" : ""}" onclick="setTopKind('${k}')">${T(l)}</button>`).join("")}</div>`;
+}
+const topKindTitle = tm => { const k = effTopKind(tm); return k === "video" ? "Top viewed videos" : k === "audio" ? "Top viewed audio recordings" : "Top viewed images"; };
+function watchListenHtml() {
+  const tm = trends.grand_top_media || {};
+  const picks = [].concat((tm.video || []).slice(0, 3), (tm.audio || []).slice(0, 1));
+  if (!picks.length) return "";
+  return `<div class="section">
+    <div class="section-head"><h2 class="section-title">Watch and listen</h2>${periodChip()}</div>
+    <p class="section-note">Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here.</p>
+    <div class="grid">${picks.map(it => { const short = it.title.replace("File:", "").replace(/\.[A-Za-z0-9]+$/, ""); const url = "https://commons.wikimedia.org/wiki/" + encodeURIComponent(it.title.replace(/ /g, "_"));
+      return `<div class="card">${cardImgHtml(it, "", short)}<a class="card-link" href="${url}" target="_blank" rel="noopener"><div class="card-info">
+        <div class="card-country">${esc(it.country || "")}${it.year ? " &middot; " + esc(it.year) : ""}</div>
+        <div class="card-views">${fmt(it.total_views)}<span> file-page views</span></div>
+        <div class="card-title">${esc(short)}</div>${authorLine(it)}</div></a></div>`; }).join("")}</div>
+  </div>`;
+}
+(function initPlayers() {
+  document.addEventListener("click", e => {
+    const b = e.target.closest && e.target.closest(".play-badge");
+    const inPlayer = e.target.closest && e.target.closest(".card-img-wrap.playing");
+    if (inPlayer) { e.preventDefault(); e.stopPropagation(); return; }   // controls must not follow the card's link
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const wrap = b.closest(".card-img-wrap"); if (!wrap) return;
+    const kind = b.getAttribute("data-kind"), src = b.getAttribute("data-play"), poster = b.getAttribute("data-poster");
+    wrap.classList.add("playing");
+    const el = document.createElement(kind === "video" ? "video" : "audio");
+    el.controls = true; el.autoplay = true; el.preload = "metadata"; el.setAttribute("playsinline", "");
+    if (kind === "video" && poster) el.poster = poster;
+    el.src = src;
+    el.addEventListener("error", () => { wrap.classList.remove("playing"); wrap.innerHTML = `<div class="play-error">${T("Could not play here.")} <a href="${esc(src.replace("Special:FilePath/", ""))}" target="_blank" rel="noopener">${T("Open on Commons")}</a></div>`; });
+    wrap.innerHTML = ""; wrap.appendChild(el);
+  }, true);
+})();
+
 let usageMode = "project"; // "project" | "image"
 function setUsageMode(m) { usageMode = m; if (activeYearTab === "overview") renderOverviewSubPanel(); else renderYearPanels(yearDataCache[activeYearTab]); }
 function usageToggleHtml() {
@@ -1343,7 +1422,7 @@ function mostUsedHtml(items) {
     const short = item.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
     const url = "https://commons.wikimedia.org/wiki/" + encodeURIComponent(item.title.replace(/ /g, "_"));
     return `<div class="card"><a class="card-link" href="${url}" target="_blank" rel="noopener">
-      <div class="card-img-wrap"><div class="card-rank">#${i + 1}</div><img src="${esc(item.thumb || "")}" alt="${esc(short)}" loading="lazy"></div>
+      ${cardImgHtml(item, "#" + (i + 1), short)}
       <div class="card-info"><div class="card-country">${esc(item.country || "")}${item.year ? " &middot; " + esc(item.year) : ""}</div>
         <div class="card-views">${fmt(item.used_n)}<span> pages use this picture</span></div>
         ${item.total_views ? `<div class="card-views-breakdown">${fmt(item.total_views)} file-page views</div>` : ""}
@@ -1394,13 +1473,14 @@ function renderOverviewSubPanel() {
   }
 
   if (overviewSubTab === "topviewed") {
-    const items = topViewedMode === "useful" ? (trends.grand_top_viewed_useful || []) : (trends.grand_top_viewed || []);
+    const tmO = trends.grand_top_media, kO = effTopKind(tmO);
+    const items = kO !== "all" ? tmO[kO] : (topViewedMode === "useful" ? (trends.grand_top_viewed_useful || []) : (trends.grand_top_viewed || []));
     let html = "";
     items.forEach((item, i) => {
-      const shortTitle = item.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
+      const shortTitle = item.title.replace("File:", "").replace(/\.(jpg|jpeg|png|webm|ogv|ogg|oga|mp4|mp3|wav|flac|opus)$/i, "");
       html += `<div class="card">
         <a class="card-link" href="https://commons.wikimedia.org/wiki/${encodeURIComponent(item.title.replace(/ /g,'_'))}" target="_blank" rel="noopener">
-          <div class="card-img-wrap"><div class="card-rank">#${i + 1}</div><img src="${item.thumb || ''}" alt="${shortTitle}" loading="lazy"></div>
+          ${cardImgHtml(item, "#" + (i + 1), shortTitle)}
           <div class="card-info">
             <div class="card-country">${item.country} &middot; ${item.year}</div>
             <div class="card-views">${fmt(item.total_views)}<span> file-page views</span></div>
@@ -1412,18 +1492,19 @@ function renderOverviewSubPanel() {
       </div>`;
     });
     wrap.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">Top viewed images</h2>${periodChip()}</div>
+      <div class="section-head"><h2 class="section-title">${T(topKindTitle(tmO))}</h2>${periodChip()}</div>
       <p class="section-note">The highest-viewed images across every year on record, re-ranked from each year's own top 20. Views for 2014 and 2015 are counted from 1 July 2015, when Wikimedia's per-page statistics begin, so those years are under-counted.</p>
-      ${topViewedToggleHtml("setTopViewedMode")}
+      ${topKindToggleHtml(tmO)}
+      ${kO === "all" ? topViewedToggleHtml("setTopViewedMode") : ""}
       <div class="grid">${html || '<div class="empty-note">No images match this filter.</div>'}</div>
     </div>`;
     return;
   }
 
   if (overviewSubTab === "winners") {
-    const winners = (trends.grand_winners || []).filter(w => w.title.toLowerCase().endsWith(".jpg"));
+    const winners = (trends.grand_winners || []);
     wrap.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">All winning pictures</h2>${periodChip()}<span class="head-right"><span class="section-sub">${winners.length} winning pictures &middot; JPG only</span>${dlBtn("All winning pictures")}</span></div>
+      <div class="section-head"><h2 class="section-title">All winning pictures</h2>${periodChip()}<span class="head-right"><span class="section-sub">${winners.length} winning pictures</span>${dlBtn("All winning pictures")}</span></div>
       ${winnersIntroHtml()}
       ${winnersBodyHtml(winners)}
     </div>`;
@@ -1563,6 +1644,7 @@ document.addEventListener("click", async ev => {
           } catch (e) {}
         });
         root.querySelectorAll(".viz-bar").forEach(el => el.remove());
+        root.querySelectorAll("video, audio").forEach(el => el.remove());
         // winner cards: the picture carries only name, country, year, licence and the "Used on" line
         root.querySelectorAll(".grid-winners .card").forEach(card => {
           card.querySelectorAll(".wu-proj, .winner-usage-list").forEach(el => el.remove());
@@ -1608,10 +1690,10 @@ document.addEventListener("click", async ev => {
 });
 
 function winnerCardHtml(w) {
-  const shortTitle = esc(w.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, ""));
+  const shortTitle = esc(w.title.replace("File:", "").replace(/\.(jpg|jpeg|png|webm|ogv|ogg|oga|mp4|mp3|wav|flac|opus)$/i, ""));
   const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
   return `<div class="card">
-    <div class="card-img-wrap"><a href="${fileUrl}" target="_blank" rel="noopener"><img src="${esc(w.thumb || "")}" alt="${shortTitle}" loading="lazy" crossorigin="anonymous"></a></div>
+    <div class="${imgWrapCls(w)}"><a href="${fileUrl}" target="_blank" rel="noopener">${w.thumb ? `<img src="${esc(w.thumb)}" alt="${shortTitle}" loading="lazy" crossorigin="anonymous">` : ""}</a>${playBadgeHtml(w)}</div>
     <div class="card-info">
       <a href="${fileUrl}" target="_blank" rel="noopener" style="color:#fff; font-size:12px; font-weight:600; text-decoration:underline;">${shortTitle}</a>
       ${w.prize ? `<div class="winner-field"><b>Prize:</b> ${esc(w.prize)}</div>` : ""}
@@ -1879,13 +1961,14 @@ function renderYearPanels(data) {
   }
 
   if (activeSubTab === "topviewed") {
-    const items = topViewedMode === "useful" ? (data.top_viewed_useful || []) : (data.top_viewed || []);
+    const kY = effTopKind(data.top_media);
+    const items = kY !== "all" ? data.top_media[kY] : (topViewedMode === "useful" ? (data.top_viewed_useful || []) : (data.top_viewed || []));
     let html = "";
     items.forEach((item, i) => {
-      const shortTitle = item.title.replace("File:", "").replace(/\.(jpg|jpeg|png)$/i, "");
+      const shortTitle = item.title.replace("File:", "").replace(/\.(jpg|jpeg|png|webm|ogv|ogg|oga|mp4|mp3|wav|flac|opus)$/i, "");
       html += `<div class="card">
         <a class="card-link" href="https://commons.wikimedia.org/wiki/${encodeURIComponent(item.title.replace(/ /g,'_'))}" target="_blank" rel="noopener">
-          <div class="card-img-wrap"><div class="card-rank">#${i + 1}</div><img src="${item.thumb || ''}" alt="${shortTitle}" loading="lazy"></div>
+          ${cardImgHtml(item, "#" + (i + 1), shortTitle)}
           <div class="card-info">
             <div class="card-country">${item.country}</div>
             <div class="card-views">${fmt(item.total_views)}<span> file-page views</span></div>
@@ -1897,9 +1980,10 @@ function renderYearPanels(data) {
       </div>`;
     });
     panels.innerHTML = `<div class="section" style="border-bottom:none;">
-      <div class="section-head"><h2 class="section-title">Top viewed images</h2></div>
+      <div class="section-head"><h2 class="section-title">${T(topKindTitle(data.top_media))}</h2></div>
       <p class="section-note">Ranked by human visits to the file's own Commons page (bots excluded). Traffic of the articles that use the image is not counted.${data.year <= 2015 ? " <b>Note:</b> Wikimedia's per-page view statistics start on 1 July 2015, so views for this contest are counted from that date only and are lower than the real total." : ""}</p>
-      ${topViewedToggleHtml("setTopViewedMode")}
+      ${topKindToggleHtml(data.top_media)}
+      ${kY === "all" ? topViewedToggleHtml("setTopViewedMode") : ""}
       <div class="grid">${html || '<div class="empty-note">No images match this filter.</div>'}</div>
     </div>`;
     return;

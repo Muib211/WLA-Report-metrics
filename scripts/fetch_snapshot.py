@@ -937,10 +937,14 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         ranked_useful = sorted(useful_pool, key=lambda r: r["total_views"], reverse=True)
         top_useful = ranked_useful[:20]
 
-        thumb_titles = list({r["title"] for r in top_ranked} | {r["title"] for r in top_useful})
+        # Videos and audio get their own rankings (they would never reach the overall top 20 among thousands of photos).
+        top_media = {kind: [r for r in ranked if media_type_of(r["title"]) == kind][:12] for kind in ("video", "audio")}
+        top_media = {k: v for k, v in top_media.items() if v}
+
+        thumb_titles = list({r["title"] for r in top_ranked} | {r["title"] for r in top_useful} | {r["title"] for v in top_media.values() for r in v})
         thumbs = await client.thumbnails_bulk(thumb_titles)
         top_meta = await client.metadata_bulk(thumb_titles)
-        for r in top_ranked + top_useful:
+        for r in top_ranked + top_useful + [r for v in top_media.values() for r in v]:
             r["thumb"] = thumbs.get(r["title"], "")
             m = top_meta.get(r["title"]) or {}
             if m.get("author"):
@@ -960,6 +964,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "countries": [{"name": name, "count": len(files), "types": media_type_counts(files), "categories": sorted(country_categories.get(name, []))} for name, files in countries_sorted],
             "pending_uncategorized": len(pending_files - all_unique_files),
             "top_viewed": top_ranked,
+            "top_media": top_media,
             "top_viewed_useful": top_useful,
             "sample_total_views": sample_total_views,
             "contributors_count": len(contributors),

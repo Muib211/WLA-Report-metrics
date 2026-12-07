@@ -71,6 +71,7 @@ def main():
     grand_country_counts = {}
     grand_country_cats = {}
     grand_country_types = {}
+    grand_media = {"video": [], "audio": []}
     years_active = {}  # username -> count of years they contributed
     seen_before = set()  # running set of everyone who's contributed in a prior year
     retention_by_year = []  # per contest: first-time / returning (2nd-4th) / loyal (5th+)
@@ -144,6 +145,10 @@ def main():
             g = usage_group(entry["wiki"])  # always recomputed, so old snapshots never carry a stale label
             grand_wiki_group[entry["wiki"]] = g
             grand_group_entries[g] += entry["count"]
+
+        for kind, items in (snap.get("top_media") or {}).items():
+            for it in items:
+                grand_media.setdefault(kind, []).append({**it, "year": snap["year"]})
 
         for c in snap.get("countries", []):
             grand_country_counts[c["name"]] = grand_country_counts.get(c["name"], 0) + c["count"]
@@ -220,6 +225,7 @@ def main():
         "grand_docs_usage_entries": grand_group_entries["docs"],
         "grand_usage_by_wiki": grand_usage_by_wiki,
         "grand_countries": grand_countries,
+        "grand_top_media": {k: sorted(v, key=lambda r: r.get("total_views", 0), reverse=True)[:12] for k, v in grand_media.items() if v},
         "contributor_retention": retention,
         "retention_by_year": retention_by_year,
         "participation_distribution": participation_distribution,
