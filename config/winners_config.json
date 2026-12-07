@@ -153,7 +153,11 @@
     "international": [
       "File:My Homeland.jpg",
       "File:توزيع الخبز على دراجته.jpg",
-      "File:A mess.jpg"
+      "File:A mess.jpg",
+      {
+        "file": "File:Le Transport Lagunaire à Abidjan (STL) réalisé par Bouba Kams.webm",
+        "prize": "Best quality video"
+      }
     ]
   },
   "2021": {

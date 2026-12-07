@@ -148,9 +148,9 @@
       "sample_total_views": 1043231,
       "top_viewed_max_views": 24271,
       "contributors_count": 1728,
-      "usage_total": 9682,
-      "article_usage_total": 9301,
-      "files_used_article_percentage": 23.17,
+      "usage_total": 9687,
+      "article_usage_total": 9306,
+      "files_used_article_percentage": 23.18,
       "files_used_percentage": 23.43,
       "new_account_before_campaign_count": 1331,
       "new_account_before_campaign_percentage": 77.03,
@@ -158,24 +158,24 @@
       "new_contributors_percentage": 94.3,
       "returning_contributors_count": 98,
       "returning_contributors_percentage": 5.7,
-      "winners_count": 93,
+      "winners_count": 94,
       "median_per_uploader": 2.0,
       "gini": 0.738,
       "top_uploader_share": 3.7,
-      "generated_at": "2026-12-07T06:33:33.095792+00:00",
+      "generated_at": "2026-12-07T20:56:36.695288+00:00",
       "views_refreshed_at": null
     }
   ],
   "grand_total_sample_views": 5496911,
   "grand_total_unique_contributors": 6253,
-  "grand_total_usage_entries": 31068,
-  "grand_article_usage_entries": 29035,
+  "grand_total_usage_entries": 31073,
+  "grand_article_usage_entries": 29040,
   "grand_incubator_usage_entries": 328,
   "grand_docs_usage_entries": 1705,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 5249,
+      "count": 5250,
       "group": "article",
       "percentage": 16.9
     },
@@ -183,7 +183,7 @@
       "wiki": "en.wikipedia.org",
       "count": 3121,
       "group": "article",
-      "percentage": 10.05
+      "percentage": 10.04
     },
     {
       "wiki": "meta.wikimedia.org",
@@ -267,7 +267,7 @@
       "wiki": "ig.wikipedia.org",
       "count": 362,
       "group": "article",
-      "percentage": 1.17
+      "percentage": 1.16
     },
     {
       "wiki": "incubator.wikimedia.org",
@@ -297,7 +297,7 @@
       "wiki": "en.wiktionary.org",
       "count": 247,
       "group": "article",
-      "percentage": 0.8
+      "percentage": 0.79
     },
     {
       "wiki": "ja.wikipedia.org",
@@ -582,13 +582,13 @@
       "percentage": 0.24
     },
     {
-      "wiki": "tn.wikipedia.org",
-      "count": 75,
+      "wiki": "uz.wikipedia.org",
+      "count": 76,
       "group": "article",
       "percentage": 0.24
     },
     {
-      "wiki": "uz.wikipedia.org",
+      "wiki": "tn.wikipedia.org",
       "count": 75,
       "group": "article",
       "percentage": 0.24
@@ -607,7 +607,7 @@
     },
     {
       "wiki": "ht.wikipedia.org",
-      "count": 68,
+      "count": 69,
       "group": "article",
       "percentage": 0.22
     },
@@ -1080,6 +1080,12 @@
       "percentage": 0.05
     },
     {
+      "wiki": "guw.wikipedia.org",
+      "count": 17,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
       "wiki": "zgh.wikipedia.org",
       "count": 17,
       "group": "article",
@@ -1141,12 +1147,6 @@
     },
     {
       "wiki": "vec.wikipedia.org",
-      "count": 15,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "guw.wikipedia.org",
       "count": 15,
       "group": "article",
       "percentage": 0.05
@@ -9466,6 +9466,113 @@
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/A_mess.jpg/500px-A_mess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [],
       "core_usage_count": 0
+    },
+    {
+      "title": "File:Le Transport Lagunaire à Abidjan (STL) réalisé par Bouba Kams.webm",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "Best quality video",
+      "uploader": "Kamboo19",
+      "country": "Ivory Coast",
+      "year": 2020,
+      "license": "CC BY-SA 4.0",
+      "author": "Bouba Kam's",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Le_Transport_Lagunaire_%C3%A0_Abidjan_%28STL%29_r%C3%A9alis%C3%A9_par_Bouba_Kams.webm/500px-Le_Transport_Lagunaire_%C3%A0_Abidjan_%28STL%29_r%C3%A9alis%C3%A9_par_Bouba_Kams.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "usage": [
+        {
+          "wiki": "als.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "br.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "ca.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "de.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "fr.wikivoyage.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "it.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "jv.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "kab.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "kg.wikipedia.org",
+          "title": "Abijan"
+        },
+        {
+          "wiki": "ln.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
+        },
+        {
+          "wiki": "mg.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "oc.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "ru.wikipedia.org",
+          "title": "Абиджан"
+        },
+        {
+          "wiki": "simple.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "so.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "sw.wikipedia.org",
+          "title": "Abidjan"
+        },
+        {
+          "wiki": "yo.wikipedia.org",
+          "title": "Abidjan"
+        }
+      ],
+      "core_usage_count": 18
     },
     {
       "title": "File:DEGAN Gabin -( driving a canoe is just child's play for these natives of Ganvié.jpg",
