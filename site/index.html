@@ -461,7 +461,7 @@ body.lb-open { overflow: hidden; }
     </div>
         <div class="hero-main"><div class="hero-copy">
     <h1>Wiki Loves Africa Impact Dashboard</h1>
-    <p class="hero-sub">Photos contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.</p>
+    <p class="hero-sub">Photos, videos and audio recordings contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.</p>
     </div><div class="hero-photos" id="hero-photos" hidden></div></div>
   </div>
 </header>
@@ -594,11 +594,15 @@ var FR = {
   " Selection: the three most-viewed videos and the most-viewed audio recording across all contests, ranked by file-page views.": " Sélection : les trois vidéos les plus vues et l’enregistrement audio le plus écouté de tous les concours, classés par vues de la page du fichier.",
   "Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here. Selection: the three most-viewed videos and the most-viewed audio recording across all contests, ranked by file-page views.": "Pas seulement des photographies : Wiki Loves Africa apporte aussi des vidéos et des enregistrements audio à Wikimedia Commons. Appuyez sur lecture pour regarder ou écouter ici. Sélection : les trois vidéos les plus vues et l’enregistrement audio le plus écouté de tous les concours, classés par vues de la page du fichier.",
   "File-page views are overall totals for media uploaded in this contest, counted from the contest year (or July 2015, if later) up to the snapshot date, not per day, per month or per year.": "Les vues des pages de fichiers sont des totaux pour les médias versés lors de ce concours, comptées depuis l’année du concours (ou juillet 2015, si plus tard) jusqu’à la date du relevé, pas par jour, par mois ni par an.",
+  "Most viewed video": "Vidéo la plus vue",
+  "2nd most viewed video": "2e vidéo la plus vue",
+  "3rd most viewed video": "3e vidéo la plus vue",
+  "Most viewed audio": "Audio le plus écouté",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
   "Learning Repository": "Dépôt d’apprentissage",
-  "Photos contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.": "Photos versées sur Wikimedia Commons à travers l’Afrique : combien, d’où, par qui, et dans quelle mesure elles sont utilisées.",
+  "Photos, videos and audio recordings contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.": "Photos, vidéos et enregistrements audio versés sur Wikimedia Commons à travers l’Afrique : combien, d’où, par qui, et avec quelle ampleur ils sont utilisés.",
   "Media contributions, all years": "Fichiers médias, toutes années",
   "File-page views, all years (approx.)": "Vues des pages de fichiers, toutes années (approx.)",
   "Content overview": "Vue d’ensemble des contenus",
@@ -1237,9 +1241,9 @@ function highlightsHtml() {
   if (widest) { used.add(widest.title); cards.push(card("Most widely used", widest, fmt(widest.pages), "article pages", `${fmt(widest.pages)} pages &middot; ${fmt(widest.projects)} projects &middot; ${fmt(widest.langs)} languages`)); }
   const reach = pick(winners, "langs");
   if (reach) { used.add(reach.title); cards.push(card("Widest language reach", reach, fmt(reach.langs), "languages", `${fmt(reach.pages)} pages &middot; ${fmt(reach.projects)} projects &middot; ${fmt(reach.langs)} languages`)); }
-  const topSeen = (trends.grand_top_viewed || []).filter(i => i.thumb)[0];
+  const topSeen = (trends.grand_top_viewed || []).filter(i => i.thumb && kindOf(i.title) === "image")[0];
   if (topSeen) { used.add(topSeen.title); cards.push(card("Most viewed", { title: topSeen.title, thumb: topSeen.thumb, country: topSeen.country, year: topSeen.year }, fmt(topSeen.total_views), "file-page views", "")); }
-  const topUse = (trends.grand_top_viewed_useful || []).filter(i => i.thumb && !used.has(i.title))[0];
+  const topUse = (trends.grand_top_viewed_useful || []).filter(i => i.thumb && kindOf(i.title) === "image" && !used.has(i.title))[0];
   if (topUse) cards.push(card("Most viewed and in use", { title: topUse.title, thumb: topUse.thumb, country: topUse.country, year: topUse.year }, fmt(topUse.total_views), "file-page views", ""));
   if (!cards.length) return "";
   return `<div class="section"><div class="section-head"><h2 class="section-title">Highlights</h2>${periodChip()}</div>
@@ -1401,8 +1405,10 @@ function watchListenHtml() {
   return `<div class="section">
     <div class="section-head"><h2 class="section-title">Watch and listen</h2>${periodChip()}</div>
     <p class="section-note">Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here. Selection: the three most-viewed videos and the most-viewed audio recording across all contests, ranked by file-page views.</p>
-    <div class="grid">${picks.map(it => { const short = it.title.replace("File:", "").replace(/\.[A-Za-z0-9]+$/, ""); const url = "https://commons.wikimedia.org/wiki/" + encodeURIComponent(it.title.replace(/ /g, "_"));
-      return `<div class="card">${cardImgHtml(it, "", short)}<a class="card-link" href="${url}" target="_blank" rel="noopener"><div class="card-info">
+    <div class="hl-grid">${picks.map((it, i) => { const short = it.title.replace("File:", "").replace(/\.[A-Za-z0-9]+$/, "").replace(/_/g, " "); const url = "https://commons.wikimedia.org/wiki/" + encodeURIComponent(it.title.replace(/ /g, "_"));
+      const k = kindOf(it.title), nth = picks.slice(0, i).filter(x => kindOf(x.title) === k).length;
+      const badge = k === "audio" ? "Most viewed audio" : ["Most viewed video", "2nd most viewed video", "3rd most viewed video"][nth] || "Most viewed video";
+      return `<div class="card">${cardImgHtml(it, T(badge), short)}<a class="card-link" href="${url}" target="_blank" rel="noopener"><div class="card-info">
         <div class="card-country">${esc(it.country || "")}${it.year ? " &middot; " + esc(it.year) : ""}</div>
         <div class="card-views">${fmt(it.total_views)}<span> file-page views</span></div>
         <div class="card-title">${esc(short)}</div>${authorLine(it)}</div></a></div>`; }).join("")}</div>
