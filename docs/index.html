@@ -598,6 +598,7 @@ var FR = {
   "2nd most viewed video": "2e vidéo la plus vue",
   "3rd most viewed video": "3e vidéo la plus vue",
   "Most viewed audio": "Audio le plus écouté",
+  "Please allow pop-ups for this page to save the PDF.": "Autorisez les fenêtres contextuelles pour cette page afin d’enregistrer le PDF.",
   "Skip to content": "Aller au contenu",
   "Wiki Loves Africa Impact Dashboard": "Tableau de bord d’impact de Wiki Loves Africa",
   "Meta-Wiki page": "Page Méta-Wiki",
@@ -1595,7 +1596,46 @@ function winnersIntroHtml() {
 }
 
 // ---- "Download as image" for the main charts ------------------------------------------------
-const winnersDlBtn = (winners, name) => (winnersMode === "national" && winners.some(w => w.scope)) ? "" : dlBtn(name);
+const winnersDlBtn = (winners, name) => (winnersMode === "national" && winners.some(w => w.scope))
+  ? `<button class="dl-btn" type="button" onclick="printNationalWinners()" title="Open a printable page; choose Save as PDF in the print window">&#11015; PDF</button>` : dlBtn(name);
+function printNationalWinners() {
+  const isOv = activeYearTab === "overview";
+  const all = isOv ? (trends.grand_winners || []) : ((yearDataCache[activeYearTab] || {}).winners || []);
+  const nat = all.filter(w => w.scope === "national");
+  if (!nat.length) return;
+  const years = [...new Set(nat.map(w => w.year).filter(Boolean))].sort();
+  const span = isOv ? (years.length > 1 ? years[0] + "\u2013" + years[years.length - 1] + " (all contests)" : String(years[0] || "")) : String(activeYearTab);
+  const asOf = ((trends.years || []).map(y => y.generated_at).filter(Boolean).sort().pop() || "").slice(0, 10);
+  const byCountry = {};
+  nat.forEach(w => (byCountry[w.prize_country || "Unspecified"] = byCountry[w.prize_country || "Unspecified"] || []).push(w));
+  const nice = t => esc(t.replace(/^File:/, "").replace(/\.[A-Za-z0-9]+$/, "").replace(/_/g, " "));
+  const card = w => {
+    const st = winnerArticleStats(w), k = kindOf(w.title);
+    const used = st.pages ? `${fmt(st.pages)} page${st.pages === 1 ? "" : "s"} \u00b7 ${fmt(st.projects)} project${st.projects === 1 ? "" : "s"}${st.langs ? " \u00b7 " + fmt(st.langs) + " language" + (st.langs === 1 ? "" : "s") : ""}` : "Not used on Wikimedia projects (yet!)";
+    const url = "https://commons.wikimedia.org/wiki/" + encodeURIComponent(w.title.replace(/ /g, "_"));
+    return `<div class="c">${w.thumb ? `<img src="${esc(w.thumb)}" alt="">` : `<div class="ph">${k === "image" ? "" : esc(k)}</div>`}<div class="t">${nice(w.title)}</div>
+      ${w.prize ? `<div>Prize: ${esc(w.prize)}</div>` : ""}<div>Year: ${esc(w.year || "")}</div>${w.author ? `<div>Author: ${esc(w.author)}</div>` : ""}<div>Licence: ${esc(w.license || "Unknown")}</div><div>Used on: ${used}</div>
+      <div class="u"><a href="${url}">${esc(url.replace("https://", ""))}</a></div></div>`;
+  };
+  const body = Object.keys(byCountry).sort((a, b) => a.localeCompare(b)).map(c => `<h2>${esc(c)}</h2><div class="g">${byCountry[c].map(card).join("")}</div>`).join("");
+  const html = `<!doctype html><html><head><meta charset="utf-8"><title>Wiki Loves Africa ${esc(span)} - National prizes</title><style>
+    @page { margin: 14mm; } body { font: 12px/1.4 Arial, Helvetica, sans-serif; color: #14262b; margin: 0; }
+    header { border-bottom: 3px solid #045f56; padding-bottom: 8px; margin-bottom: 10px; } .b { color: #045f56; font-weight: 700; font-size: 11px; }
+    h1 { font-size: 22px; margin: 2px 0; } .s { color: #4a5b60; } h2 { font-size: 15px; margin: 16px 0 6px; color: #045f56; break-after: avoid; }
+    .g { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .c { break-inside: avoid; border: 1px solid #d4dcde; border-radius: 6px; padding: 6px; font-size: 10px; }
+    .c img { width: 100%; height: 120px; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 4px; } .ph { height: 120px; background: #e6f3f1; margin-bottom: 4px; border-radius: 4px; text-align: center; line-height: 120px; color: #045f56; }
+    .t { font-weight: 700; font-size: 11px; margin-bottom: 2px; } .u { margin-top: 3px; color: #4a5b60; word-break: break-all; font-size: 8px; } a { color: inherit; text-decoration: none; }
+    footer { margin-top: 16px; padding-top: 8px; border-top: 1px solid #d4dcde; font-size: 10px; color: #4a5b60; }
+  </style></head><body>
+  <header><div class="b">Wiki Loves Africa \u00b7 Wiki In Africa</div><h1>National prizes, ${esc(span)}</h1><div class="s">${fmt(nat.length)} winning ${nat.length === 1 ? "entry" : "entries"} in ${fmt(Object.keys(byCountry).length)} countr${Object.keys(byCountry).length === 1 ? "y" : "ies"} \u00b7 Community National Prizes</div></header>
+  ${body}
+  <footer>Source: Wiki Loves Africa Impact Dashboard${asOf ? ", data up to " + esc(asOf) : ""}. Pictures stay under the licence chosen by their author, shown on Wikimedia Commons. Charts and text: CC BY-SA 4.0. Dashboard and data by Shefiu Muib, with Florence Devouard, Isla Haddow-Flood and the Wiki In Africa team.</footer>
+  <script>(function () { var imgs = [].slice.call(document.images), n = imgs.length; if (!n) return window.print(); var done = 0, fired = false, go = function () { if (!fired) { fired = true; window.print(); } }, fin = function () { if (++done >= n) setTimeout(go, 300); }; setTimeout(go, 10000); imgs.forEach(function (i) { if (i.complete) fin(); else { i.onload = fin; i.onerror = fin; } }); })();<\/script>
+  </body></html>`;
+  const win = window.open("", "_blank");
+  if (!win) { alert(T("Please allow pop-ups for this page to save the PDF.")); return; }
+  win.document.open(); win.document.write(html); win.document.close();
+}
 const dlBtn = name => `<button class="dl-btn" type="button" data-dl="${esc(name)}" title="Save this section as a PNG image">&#11015; Image</button>`;
 let _h2cPromise = null;
 function loadHtml2Canvas() {
