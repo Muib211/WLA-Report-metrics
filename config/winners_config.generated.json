@@ -1,7 +1,44 @@
 {
-  "2019": {
+  "2021": {
     "international": [
-      "Category:Wiki Loves Africa 2019 winning pictures"
-    ]
+      "Category:Wiki Loves Africa 2021 winning pictures"
+    ],
+    "national": {
+      "Botswana": [
+        "File:Oldest Healing Dance.jpg",
+        "File:VIBRANT AS EVER.jpg",
+        "File:Oxygen! Everything and everyone needs it. Remember to breath, its the first privilege of Health life.jpg"
+      ],
+      "Cameroon": [
+        "File:Bottle of LIFE.jpg",
+        "File:Consultation for women and babies.jpg",
+        "File:A la piscine ballon.jpg"
+      ],
+      "Guinea": [
+        "File:Bakayoko Labé.jpg",
+        "File:Kamsar Guinée.jpg",
+        "File:Une voiture médical.jpg"
+      ],
+      "Nigeria": [
+        "File:Supervising a young boy washing his hands.jpg",
+        "File:Sanitizer to live on.jpg",
+        "File:Basketball players 5.jpg"
+      ],
+      "Senegal": [
+        "File:Heavenly Sight.jpg",
+        "File:Le sport et les enfants.jpg",
+        "File:Inside drugstore.jpg"
+      ],
+      "Uganda": [
+        "File:Uganda Corporate league.jpg",
+        "File:A touchless solid bar soap dispenser.jpg",
+        "File:SANITIZING.jpg"
+      ],
+      "Rwanda": [
+        "File:Aerial view of the kigali peace marathon.jpg",
+        "File:Younger man ready to have his HIV test results.jpg",
+        "File:The brotherhood's mates.jpg"
+      ]
+    }
   }
 }
