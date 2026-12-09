@@ -357,7 +357,10 @@ class CommonsClient:
         async with self.sem:
             for attempt in range(6):
                 try:
-                    async with self.session.get(base, params=params, headers=HEADERS, timeout=30) as resp:
+                    # Long title lists (accents, non-Latin scripts) overflow the URL limit (HTTP 414), so send those as POST.
+                    use_post = sum(len(str(v)) for v in params.values()) > 1200
+                    req = self.session.post(base, data=params, headers=HEADERS, timeout=30) if use_post else self.session.get(base, params=params, headers=HEADERS, timeout=30)
+                    async with req as resp:
                         if resp.status == 200:
                             data = await resp.json()
                             if "error" in data:
