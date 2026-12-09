@@ -590,10 +590,10 @@ var FR = {
   "Total top viewed media": "Médias les plus vus (total)",
   "Top viewed media": "Médias les plus vus",
   "Licence:": "Licence :",
-  "File-page views are overall totals for the whole period shown, not per day, per month or per year.": "Les vues des pages de fichiers sont des totaux pour toute la période affichée, pas par jour, par mois ni par an.",
+  "File-page views are overall totals from upload up to the date of the latest data update, not per day, per month or per year.": "Les vues des pages de fichiers sont des totaux depuis le versement jusqu’à la date de la dernière mise à jour des données, pas par jour, par mois ni par an.",
   " Selection: the three most-viewed videos and the most-viewed audio recording across all contests, ranked by file-page views.": " Sélection : les trois vidéos les plus vues et l’enregistrement audio le plus écouté de tous les concours, classés par vues de la page du fichier.",
   "Not only photographs: Wiki Loves Africa also brings videos and audio recordings to Wikimedia Commons. Press play to watch or listen here. Selection: the three most-viewed videos and the most-viewed audio recording across all contests, ranked by file-page views.": "Pas seulement des photographies : Wiki Loves Africa apporte aussi des vidéos et des enregistrements audio à Wikimedia Commons. Appuyez sur lecture pour regarder ou écouter ici. Sélection : les trois vidéos les plus vues et l’enregistrement audio le plus écouté de tous les concours, classés par vues de la page du fichier.",
-  "File-page views are overall totals for media uploaded in this contest, counted from the contest year (or July 2015, if later) up to the snapshot date, not per day, per month or per year.": "Les vues des pages de fichiers sont des totaux pour les médias versés lors de ce concours, comptées depuis l’année du concours (ou juillet 2015, si plus tard) jusqu’à la date du relevé, pas par jour, par mois ni par an.",
+  "File-page views are overall totals for the media uploaded in this contest, from upload (or July 2015, if later) up to the date of the latest data update, not per day, per month or per year.": "Les vues des pages de fichiers sont des totaux pour les médias versés lors de ce concours, depuis leur versement (ou juillet 2015, si plus tard) jusqu’à la date de la dernière mise à jour des données, pas par jour, par mois ni par an.",
   "Most viewed video": "Vidéo la plus vue",
   "2nd most viewed video": "2e vidéo la plus vue",
   "3rd most viewed video": "3e vidéo la plus vue",
@@ -605,7 +605,7 @@ var FR = {
   "Learning Repository": "Dépôt d’apprentissage",
   "Photos, videos and audio recordings contributed to Wikimedia Commons across Africa: how many, from where, by whom, and how widely they are used.": "Photos, vidéos et enregistrements audio versés sur Wikimedia Commons à travers l’Afrique : combien, d’où, par qui, et avec quelle ampleur ils sont utilisés.",
   "Media contributions, all years": "Fichiers médias, toutes années",
-  "File-page views, all years (approx.)": "Vues des pages de fichiers, toutes années (approx.)",
+  "File-page views to date, all years (approx.)": "Vues des pages de fichiers à ce jour, toutes années (approx.)",
   "Content overview": "Vue d’ensemble des contenus",
   "Contributors overview": "Vue d’ensemble des contributeurs",
   "Year over year": "Évolution d’une année à l’autre",
@@ -749,7 +749,7 @@ var FR_RULES = [
   [/^Participating countries in (\d{4})$/, "Pays participants en $1"],
   [/^Contributors in (\d{4})$/, "Contributeurs en $1"],
   [/^Contributors in the (\d{4}) contest$/, "Contributeurs au concours $1"],
-  [/^File-page views for media uploaded in (\d{4}) \(approx\.\)( · from Jul (\d+))?$/, function (m, y, a, j) { return "Vues des pages de fichiers des médias versés en " + y + " (approx.)" + (a ? " · depuis juil. " + j : ""); }],
+  [/^File-page views to date \(approx\.\)( · from Jul (\d+))?$/, function (m, a, y) { return "Vues des pages de fichiers à ce jour (approx.)" + (a ? " · depuis juil. " + y : ""); }],
   [/^([\d,   .]+) new Wikimedians \((.+)%\) · ([\d,   .]+) returning$/, "$1 nouveaux wikimédiens ($2 %) · $3 récurrents"],
   [/^Contest winners (\d{4})$/, "Lauréats du concours $1"],
   [/^([\d,   .]+) countries · click a column to sort$/, "$1 pays · cliquez sur une colonne pour trier"],
@@ -1257,9 +1257,9 @@ function renderOverview() {
   const latest = years[years.length - 1];
   const totalSubs = years.reduce((s, y) => s + y.total_submissions, 0);
 
-  let heroHtml = `<p class="section-note">File-page views are overall totals for the whole period shown, not per day, per month or per year.</p><div class="stats-row">
+  let heroHtml = `<p class="section-note">File-page views are overall totals from upload up to the date of the latest data update, not per day, per month or per year.</p><div class="stats-row">
     ${tileHtml(fmt(totalSubs), "Media contributions, all years", "total_submissions", "media contributions")}
-    ${tileHtml(fmt(trends.grand_total_sample_views), "File-page views, all years (approx.)", "sample_total_views", "views")}
+    ${tileHtml(fmt(trends.grand_total_sample_views), "File-page views to date, all years (approx.)", "sample_total_views", "views")}
     ${tileHtml(fmt(usageSplit(trends.grand_usage_by_wiki).article), "Media uses in articles on Wikimedia projects", "article_usage_total", "article uses")}
   </div>`;
   document.getElementById("hero-stats-slot").innerHTML = heroHtml;
@@ -1999,12 +1999,12 @@ async function showYear(year) {
   const whoLine = (newW != null && data.contributors_count)
     ? `<div class="stat-extra">${fmt(newW)} new Wikimedians (${num(data.new_account_before_campaign_percentage || 0)}%) &middot; ${fmt(retN)} returning</div>` : "";
   document.getElementById("hero-stats-slot").innerHTML = `
-    <p class="section-note">File-page views are overall totals for media uploaded in this contest, counted from the contest year (or July 2015, if later) up to the snapshot date, not per day, per month or per year.</p>
+    <p class="section-note">File-page views are overall totals for the media uploaded in this contest, from upload (or July 2015, if later) up to the date of the latest data update, not per day, per month or per year.</p>
     <div class="stats-row">
       ${tileHtml(fmt(data.total_submissions), "Media contributions in " + data.year, null, null, null, (data.media_types ? `<div class="stat-extra">${fmt(data.media_types.image)} ${T("images")} &middot; ${fmt(data.media_types.video)} ${T("videos")} &middot; ${fmt(data.media_types.audio)} ${T("audio")}</div>` : "") + (data.root_category_direct_file_count !== undefined ? `<div class="stat-extra">${fmt(data.root_category_direct_file_count)} in flat root category</div>` : ""))}
       ${tileHtml(fmt((data.countries || []).filter(c => c.count > 0).length), "Participating countries in " + data.year)}
       ${tileHtml(fmt(data.contributors_count), "Contributors in " + data.year, null, null, null, whoLine)}
-      ${tileHtml(fmt(data.sample_total_views), "File-page views for media uploaded in " + data.year + " (approx.)" + (data.year <= 2015 ? " &middot; from Jul 2015" : ""))}
+      ${tileHtml(fmt(data.sample_total_views), "File-page views to date (approx.)" + (data.year <= 2015 ? " &middot; from Jul 2015" : ""))}
     </div>
   `;
 
