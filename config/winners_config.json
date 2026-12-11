@@ -233,7 +233,26 @@
   },
   "2022": {
     "international": [
-      "Category:Wiki Loves Africa 2022 winning pictures"
+      {
+        "file": "File:A Nubia.jpg",
+        "prize": "1st prize"
+      },
+      {
+        "file": "File:Home is my work 2.jpg",
+        "prize": "2nd prize"
+      },
+      {
+        "file": "File:Planning Ahead.jpg",
+        "prize": "3rd prize"
+      },
+      {
+        "file": "File:Dream Home Wiki Loves Africa 2022 By Green Wilfred Somoni.webm",
+        "prize": "Best quality video"
+      },
+      {
+        "file": "File:Windows Stories.gif",
+        "prize": "Special collection: Windows Stories"
+      }
     ],
     "national": {
       "Burundi": [
@@ -244,28 +263,22 @@
       "Cameroon": [
         "File:Symphonie de couleur Place de l'indépendance hypodrome Yaoundé (20).jpg",
         "File:VILLAGE SOMIÉ 1.jpg",
-        "File:A pigsty.jpg",
-        "File:CAM--Adamaoua-Sur la route case.jpg",
-        "File:A repairman at work in his workshop in Cameroon.jpg"
+        "File:A pigsty.jpg"
       ],
-      "DR Congo": [
+      "Democratic Republic of the Congo": [
         "File:Bitobolo Village.jpg",
         "File:Houses in Bukavu.jpg",
-        "File:B%C3%A2timent de la SNEL-Kisangani.jpg",
-        "File:House in DRC.jpg",
-        "File:Cow herders house.jpg",
-        "File:Cuisine du village.jpg"
+        "File:Bâtiment de la SNEL-Kisangani.jpg"
       ],
       "Guinea": [
         "File:Église de Kindia g.jpg",
         "File:Les toits de Manquepas2.jpg",
-        "File:Case de Télimélé (Missidé lenguéwi).jpg",
-        "File:PAROISSE SAINT RAYMON DE FORECARIAH.jpg",
-        "File:DPE de Mali.jpg"
+        "File:Case de Télimélé (Missidé lenguéwi).jpg"
       ],
       "Nigeria": [
         "File:Anthill 7.jpg",
         "File:A palwine tapper home and shop.jpg",
+        "File:Epiphytes growing on tree.jpg",
         "File:An African Woman, happily engaged in her palm oil processing 01.jpg",
         "File:Man watering the lawn beside the huts on Almat farm.jpg",
         "File:Ile Oodua - Directed by Adekolu Mojuba; Photographed by Adekunle Akapo.jpg"
@@ -283,14 +296,7 @@
       "Uganda": [
         "File:Homestead3.jpg",
         "File:Up and playing.jpg",
-        "File:A white colubus monkey looks on while nestled in the tree. Their natural habitats are forests and they can be found in Kibale National Forest in Uganda.jpg",
-        "File:It%E2%80%99s just the beginning.jpg",
-        "File:A spider and its web.jpg",
-        "File:The Nile Crocodile.jpg",
-        "File:Cooking Place.jpg",
-        "File:Iteso Homestead2.jpg",
-        "File:Makerere, Kikoni.jpg",
-        "File:Home Stead.jpg"
+        "File:A white colubus monkey looks on while nestled in the tree. Their natural habitats are forests and they can be found in Kibale National Forest in Uganda.jpg"
       ]
     }
   },

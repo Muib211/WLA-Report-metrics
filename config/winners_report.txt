@@ -1,9 +1,10 @@
-[2021] international: Category:Wiki Loves Africa 2021 winning pictures (6 files directly in it)
-[2021] national: Commons:Wiki Loves Africa 2021/National winners -> 7 countries, 21 files
-        Botswana: 3
+[2022] international: Category:Wiki Loves Africa 2022 winning pictures (22 files directly in it)
+[2022] national: Commons:Wiki Loves Africa 2022/National winners -> 8 countries, 27 files
+        Burundi: 3
         Cameroon: 3
+        Democratic Republic of the Congo: 3
         Guinea: 3
-        Nigeria: 3
+        Nigeria: 6
         Senegal: 3
+        Haiti: 3
         Uganda: 3
-        Rwanda: 3
