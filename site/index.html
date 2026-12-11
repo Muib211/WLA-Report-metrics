@@ -375,6 +375,36 @@ body.lb-open { overflow: hidden; }
 .ladder-track { height: 10px; background: var(--surface-2); border-radius: 5px; overflow: hidden; }
 .ladder-fill { height: 100%; border-radius: 5px; background: var(--e3); }
 .ladder-n { text-align: right; font-weight: 600; }
+/* roll of honour */
+:root { --gold: #b8860b; --gold-soft: #fdf3d8; --silver: #7a8794; --silver-soft: #eef1f4; --bronze: #a0522d; --bronze-soft: #f8e9df; }
+:root[data-theme="dark"] { --gold: #e8bd4f; --gold-soft: #2e2711; --silver: #b9c4ce; --silver-soft: #222c33; --bronze: #d99267; --bronze-soft: #2f2018; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --gold: #e8bd4f; --gold-soft: #2e2711; --silver: #b9c4ce; --silver-soft: #222c33; --bronze: #d99267; --bronze-soft: #2f2018; } }
+.hof-intro { display: flex; align-items: center; gap: var(--s4); margin-bottom: var(--s5); }
+.hof-laurel { flex: 0 0 auto; width: 64px; height: 64px; color: var(--gold); }
+.hof-intro .section-note { margin: 0; }
+.hof-tier { display: grid; grid-template-columns: 112px 1fr; gap: var(--s4); padding: var(--s4) 0; border-top: 1px solid var(--line); }
+.hof-tier:first-of-type { border-top: none; }
+.hof-badge { --tc: var(--brand); --ts: var(--brand-soft); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; }
+.hof-badge .n { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-size: 1.75rem; font-weight: 800; color: var(--tc); background: var(--ts); border: 3px solid var(--tc); box-shadow: var(--shadow-1); }
+.hof-badge .l { margin-top: var(--s2); font-size: var(--fs-xs); color: var(--ink-2); text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.hof-badge .c { font-size: var(--fs-xs); color: var(--ink-3); }
+.hof-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: var(--s3); align-content: start; }
+.hof-card { --tc: var(--brand); --ts: var(--brand-soft); display: flex; gap: var(--s3); align-items: center; padding: var(--s3); background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--tc); border-radius: var(--r-md); box-shadow: var(--shadow-1); transition: transform .15s, box-shadow .15s; min-width: 0; }
+.hof-t1 { --tc: var(--gold); --ts: var(--gold-soft); }
+.hof-t2 { --tc: var(--silver); --ts: var(--silver-soft); }
+.hof-t3 { --tc: var(--bronze); --ts: var(--bronze-soft); }
+.hof-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.hof-card.hof-t1 { background: linear-gradient(135deg, var(--gold-soft), var(--surface) 70%); }
+.hof-mono { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 1rem; color: var(--tc); background: var(--ts); border: 2px solid var(--tc); }
+.hof-body { min-width: 0; flex: 1; }
+.hof-name { display: block; font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: var(--fs-base); }
+.hof-name:hover, .hof-name:focus-visible { color: var(--brand); text-decoration: underline; }
+.hof-years { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 5px; }
+.hof-years span { font-size: 10px; line-height: 1; padding: 2px 3px; border-radius: 4px; border: 1px solid var(--line); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.hof-years span.on { background: var(--brand); border-color: var(--brand); color: var(--on-brand); font-weight: 700; }
+.hof-card.hof-t1 .hof-name { font-size: var(--fs-md); }
+.hof-more { margin-top: var(--s4); }
+@media (max-width: 640px) { .hof-tier { grid-template-columns: 1fr; } .hof-badge { flex-direction: row; gap: var(--s3); } .hof-badge .n { width: 48px; height: 48px; font-size: 1.3rem; } .hof-badge .l { margin-top: 0; } .hof-badge { text-align: left; } .hof-laurel { display: none; } }
 .recruit-bar { display: flex; gap: 2px; height: 14px; margin: 10px 0; border-radius: 4px; overflow: hidden; background: var(--surface-2); }
 .recruit-bar span { display: block; min-width: 3px; }
 .ctable-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--s2); margin: var(--s5) 0 var(--s2); font-weight: 600; font-size: var(--fs-md); }
@@ -531,6 +561,13 @@ var FR = {
   "Wiki Loves Africa contributors, all contests": "Contributeurs de Wiki Loves Africa, tous concours",
   "Took part in 2 or more contests": "Ont participé à 2 concours ou plus",
   "Most contests joined by one person": "Nombre maximal de concours pour une même personne",
+  "See the roll of honour": "Voir le tableau d’honneur",
+  "Roll of honour": "Tableau d’honneur",
+  "Roll of honour: our most loyal contributors": "Tableau d’honneur : nos contributeurs les plus fidèles",
+  "These people have come back to Wiki Loves Africa contest after contest. They are grouped by how many contests they have joined; the highlighted years show which ones. Click a name to open that person's page on Wikimedia Commons. Maintenance bots are left out.": "Ces personnes reviennent à Wiki Loves Africa concours après concours. Elles sont regroupées selon le nombre de concours auxquels elles ont participé ; les années en surbrillance indiquent lesquels. Cliquez sur un nom pour ouvrir la page de cette personne sur Wikimedia Commons. Les robots de maintenance sont exclus.",
+  "1 person": "1 personne",
+  "people": "personnes",
+  "Show only the top tiers": "N’afficher que les premiers rangs",
   "Contributors per Wiki Loves Africa contest": "Contributeurs par concours Wiki Loves Africa",
   "Engagement: how many contests has each contributor joined?": "Engagement : à combien de concours chaque contributeur a-t-il participé ?",
   "Recruitment: who joins each contest?": "Recrutement : qui rejoint chaque concours ?",
@@ -773,7 +810,10 @@ var FR_RULES = [
   [/^leads with ([\d,\u202f .]+) media contributions$/, "arrive en tête avec $1 fichiers médias"],
   [/^([\d,\u202f .]+) media contributions from places not shown on the map \((.+)\)\.$/, "$1 fichiers médias provenant de lieux absents de la carte ($2)."],
   [/^(.+) · (\d{4})$/, function (m, c, y) { return (FR[c] || c) + " · " + y; }],
-  [/^(\d[\d,. ]*) (contributors)$/, "$1 contributeurs"]
+  [/^(\d[\d,. ]*) (contributors)$/, "$1 contributeurs"],
+  [/^Took part in: (.+)$/, "A participé en : $1"],
+  [/^Show the ([\d,\u202f\u00a0 .]+) people with ([\d,\u202f\u00a0 .]+) contests$/, "Afficher les $1 personnes ayant participé à $2 concours"],
+  [/^Show the ([\d,\u202f\u00a0 .]+) people with ([\d,\u202f\u00a0 .]+) to ([\d,\u202f\u00a0 .]+) contests$/, "Afficher les $1 personnes ayant participé à $2 à $3 concours"]
 ];
 var _trCache = {};
 function trString(s) {
@@ -1655,6 +1695,7 @@ function dlSlug(t) { return String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").
 const DL_INFO = {
   "Media contributions by country": ["Media contributions by country", "Images, audio and video files contributed to Wikimedia Commons from each country during Wiki Loves Africa."],
   "Engagement by contest": ["Contributor engagement", "How many Wiki Loves Africa contests each contributor has taken part in, contest by contest."],
+  "Roll of honour": ["Roll of honour", "The people who have joined the most Wiki Loves Africa contests, with the years they took part."],
   "Recruitment by contest": ["Contributor recruitment", "Where each Wiki Loves Africa contest's contributors come from: new Wikimedians, established editors or returning contributors."],
   "Media types by contest": ["Images, videos and audio", "How the media files contributed during each Wiki Loves Africa contest split by type: images, videos, audio recordings and other files."],
   "Contest winners": ["Contest winners", "Pictures awarded in the Wiki Loves Africa contest."],
@@ -1916,12 +1957,13 @@ function renderContribOverview() {
   const latest = years[years.length - 1] || {};
   const r2 = (trends.contributor_retention || []).find(r => r.min_years === 2);
   const dist = trends.participation_distribution || [];
-  const maxC = dist.length ? dist[dist.length - 1].contests : 0;
+  const loyal = trends.loyal_contributors || [];
+  const maxC = loyal.length ? loyal[0].contests : (dist.length ? dist[dist.length - 1].contests : 0);
   document.getElementById("hero-stats-slot").innerHTML = `<div class="stats-row">
     ${tileHtml(fmt(trends.grand_total_unique_contributors), "Wiki Loves Africa contributors, all contests", "contributors_count", "contributors")}
     ${tileHtml(fmt(latest.contributors_count), "Contributors in the " + latest.year + " contest", "contributors_count", "contributors")}
     ${tileHtml(r2 ? r2.percentage + "%" : "–", "Took part in 2 or more contests", "returning_contributors_count", "returning contributors")}
-    ${maxC ? tileHtml(fmt(maxC), "Most contests joined by one person") : ""}
+    ${maxC ? tileHtml(fmt(maxC), "Most contests joined by one person", null, null, null, loyal.length ? `<div class="stat-extra"><a href="#roll-of-honour" onclick="document.getElementById('roll-of-honour').scrollIntoView({behavior:'smooth'});return false;">See the roll of honour</a></div>` : "") : ""}
   </div>`;
 
   const contributorsChart = buildColumnChart(years.map(y => y.year), years.map(y => y.contributors_count), "var(--ser2)", 150, "contributors", true);
@@ -1965,7 +2007,7 @@ function renderContribOverview() {
       <p class="section-note">Where each contest's contributors come from. <b>New Wikimedians</b> opened their account between one month before the contest started and the day it ended, so the contest brought them to Wikimedia. <b>Established editors</b> already had an older account but had not taken part in an earlier Wiki Loves Africa contest. <b>Returning contributors</b> took part in at least one earlier contest.</p>
       <div class="gap-items">${cards}</div>
     </div>
-    <div class="section" style="border-bottom:none;">
+    <div class="section">
       <div class="section-head"><h2 class="section-title">Engagement: how many contests has each contributor joined?</h2>${periodChip()}<span class="head-right">${dlBtn("Engagement by contest")}</span></div>
       <p class="section-note">Each column is one Wiki Loves Africa contest. It splits that contest's contributors by how many contests they have taken part in so far, counting that one. ${retentionMode === "percent" ? "Columns show shares of that contest's contributors; the number on top is the contributor count." : "Columns show head-counts."} Hover a segment for exact figures.</p>
       <div class="view-toggle">
@@ -1976,8 +2018,53 @@ function renderContribOverview() {
       ${stacked}
       <h3 class="winner-country-head" style="margin-top:var(--s5);">People by number of contests joined <span>all contests so far</span></h3>
       ${ladder}
+    </div>
+    ${rollOfHonourHtml()}`;
+}
+
+// ---- roll of honour: the people who joined the most contests ----
+let hofShowAll = false;
+const HOF_MIN_SHOWN = 24;   // show whole tiers from the top until at least this many names are on screen
+function rollOfHonourHtml() {
+  const loyal = trends.loyal_contributors;
+  if (!loyal) return `<div class="section" id="roll-of-honour" style="border-bottom:none;"><div class="section-head"><h2 class="section-title">Roll of honour</h2></div><div class="empty-note">Rebuild data/trends.json with the latest build_trends.py to see this.</div></div>`;
+  const allYears = trends.contest_years || (trends.years || []).map(y => y.year);
+  const tiersMap = new Map();
+  loyal.forEach(p => { if (!tiersMap.has(p.contests)) tiersMap.set(p.contests, []); tiersMap.get(p.contests).push(p); });
+  const tiers = [...tiersMap.entries()].sort((a, b) => b[0] - a[0]);
+  let shown = 0, cut = tiers.length;
+  for (let i = 0; i < tiers.length; i++) { shown += tiers[i][1].length; if (shown >= HOF_MIN_SHOWN) { cut = i + 1; break; } }
+  const visible = hofShowAll ? tiers : tiers.slice(0, cut);
+  const hidden = tiers.slice(cut);
+  const hiddenN = hidden.reduce((n, t) => n + t[1].length, 0);
+  const minHidden = hidden.length ? hidden[hidden.length - 1][0] : 0, maxHidden = hidden.length ? hidden[0][0] : 0;
+  const userUrl = u => "https://commons.wikimedia.org/wiki/User:" + encodeURIComponent(u.replace(/ /g, "_")).replace(/%2F/g, "/");
+  const initial = u => esc((Array.from(u.trim())[0] || "?").toUpperCase());
+  const card = (p, cls) => {
+    const set = new Set(p.years);
+    const strip = allYears.map(y => `<span class="${set.has(y) ? "on" : ""}">${String(y).slice(2)}</span>`).join("");
+    const tip = esc(T("Took part in: " + p.years.join(", ")));
+    return `<div class="hof-card ${cls}"><div class="hof-mono" aria-hidden="true">${initial(p.user)}</div><div class="hof-body">
+      <a class="hof-name" href="${userUrl(p.user)}" target="_blank" rel="noopener" title="${esc(p.user)}">${esc(p.user)}</a>
+      <div class="hof-years" title="${tip}" aria-label="${tip}">${strip}</div></div></div>`;
+  };
+  const tierHtml = ([n, people], i) => {
+    const cls = i < 3 ? "hof-t" + (i + 1) : "";
+    return `<div class="hof-tier"><div class="hof-badge ${cls}"><div class="n">${fmt(n)}</div><div><div class="l">${T("contests")}</div><div class="c">${people.length === 1 ? T("1 person") : fmt(people.length) + " " + T("people")}</div></div></div>
+      <div class="hof-grid">${people.map(p => card(p, cls)).join("")}</div></div>`;
+  };
+  const more = hidden.length ? `<div class="view-toggle hof-more"><button class="view-toggle-btn" onclick="toggleHof()">${hofShowAll
+      ? T("Show only the top tiers")
+      : (minHidden === maxHidden ? `Show the ${fmt(hiddenN)} people with ${fmt(minHidden)} contests` : `Show the ${fmt(hiddenN)} people with ${fmt(minHidden)} to ${fmt(maxHidden)} contests`)}</button></div>` : "";
+  const laurel = `<svg class="hof-laurel" viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><path d="M32 54c-9-1-17-8-19-18l2-.4c2 9 9 15 17 16.4z"/><path d="M32 54c9-1 17-8 19-18l-2-.4c-2 9-9 15-17 16.4z"/>${[[16,44,-40],[13,36,-20],[13,28,0],[15,20,20],[19,13,40]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="3.2" ry="6.4" transform="rotate(${r} ${x} ${y})"/><ellipse cx="${64 - x}" cy="${y}" rx="3.2" ry="6.4" transform="rotate(${-r} ${64 - x} ${y})"/>`).join("")}<path d="M32 22l2.6 5.4 5.9.8-4.3 4.1 1 5.9L32 35.4l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg>`;
+  return `<div class="section" id="roll-of-honour" style="border-bottom:none;">
+      <div class="section-head"><h2 class="section-title">Roll of honour: our most loyal contributors</h2>${periodChip()}<span class="head-right">${dlBtn("Roll of honour")}</span></div>
+      <div class="hof-intro">${laurel}<p class="section-note">These people have come back to Wiki Loves Africa contest after contest. They are grouped by how many contests they have joined; the highlighted years show which ones. Click a name to open that person's page on Wikimedia Commons. Maintenance bots are left out.</p></div>
+      ${visible.map(tierHtml).join("")}
+      ${more}
     </div>`;
 }
+function toggleHof() { hofShowAll = !hofShowAll; renderContribOverview(); if (!hofShowAll) document.getElementById("roll-of-honour").scrollIntoView(); }
 
 async function showYear(year) {
   let data = yearDataCache[year];
