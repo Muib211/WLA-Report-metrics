@@ -23,6 +23,10 @@ NON_ARTICLE = {"metawiki", "outreachwiki", "foundationwiki", "strategywiki", "wi
                "strategy.wikimedia.org", "wikimania.wikimedia.org", "wikitech.wikimedia.org"}
 INCUBATOR = {"incubatorwiki", "incubator.wikimedia.org"}
 
+# Maintenance bots that touch contest files (e.g. SteinsplitterBot) are not contributors to honour.
+BOT_RE = re.compile(r"(Bot|[ _-]bot)$")
+LOYAL_MIN_CONTESTS = 3  # roll of honour: everyone with at least this many contests (the dashboard picks the top tiers)
+
 
 _ARTICLE_DOMAIN_RE = re.compile(r"^[a-z0-9-]+\.(wikipedia|wiktionary|wikibooks|wikinews|wikiquote|wikisource|wikiversity|wikivoyage)\.org$")
 _ARTICLE_SPECIAL = {"commons.wikimedia.org", "www.wikidata.org", "species.wikimedia.org", "www.mediawiki.org",
@@ -73,6 +77,7 @@ def main():
     grand_country_types = {}
     grand_media = {"video": [], "audio": []}
     years_active = {}  # username -> count of years they contributed
+    years_of = {}  # username -> list of contest years they took part in
     seen_before = set()  # running set of everyone who's contributed in a prior year
     retention_by_year = []  # per contest: first-time / returning (2nd-4th) / loyal (5th+)
 
@@ -136,6 +141,7 @@ def main():
 
         for c in contributors_this_year:
             years_active[c] = years_active.get(c, 0) + 1
+            years_of.setdefault(c, []).append(snap["year"])
         seen_before |= contributors_this_year
         all_contributors.update(contributors_this_year)
 
@@ -189,6 +195,12 @@ def main():
     for k in range(1, (max(years_active.values()) if years_active else 0) + 1):
         participation_distribution.append({"contests": k, "count": sum(1 for v in years_active.values() if v == k)})
 
+    # Roll of honour: the people who joined the most contests, with the years they took part.
+    loyal_contributors = sorted(
+        ({"user": u, "contests": len(ys), "years": ys} for u, ys in years_of.items()
+         if len(ys) >= LOYAL_MIN_CONTESTS and not BOT_RE.search(u)),
+        key=lambda r: (-r["contests"], r["user"].casefold()))
+
     # Cumulative "top viewed" — merge every year's own top 20 (already the
     # highest-viewed files that year), tag each with its year, and re-rank
     # the combined pool. Built entirely from what each year's snapshot
@@ -229,6 +241,8 @@ def main():
         "contributor_retention": retention,
         "retention_by_year": retention_by_year,
         "participation_distribution": participation_distribution,
+        "contest_years": [snap["year"] for snap in snapshots],
+        "loyal_contributors": loyal_contributors,
         "grand_top_viewed": grand_top_viewed,
         "grand_top_viewed_useful": grand_top_viewed_useful,
         "grand_winners": grand_winners,
