@@ -190,10 +190,11 @@ def main():
             "percentage": round(count_at_least_k / total_contributors * 100, 1) if total_contributors else 0,
         })
 
-    # How many contests each person has taken part in (every snapshot so far).
+    # How many contests each person has taken part in (every snapshot so far). Bots left out, as in the roll of honour.
+    people_active = {u: v for u, v in years_active.items() if not BOT_RE.search(u)}
     participation_distribution = []
-    for k in range(1, (max(years_active.values()) if years_active else 0) + 1):
-        participation_distribution.append({"contests": k, "count": sum(1 for v in years_active.values() if v == k)})
+    for k in range(1, (max(people_active.values()) if people_active else 0) + 1):
+        participation_distribution.append({"contests": k, "count": sum(1 for v in people_active.values() if v == k)})
 
     # Roll of honour: the people who joined the most contests, with the years they took part.
     loyal_contributors = sorted(
