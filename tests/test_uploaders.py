@@ -8,7 +8,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from fetch_snapshot import CommonsClient, first_upload  # noqa: E402
+from datetime import datetime  # noqa: E402
+from fetch_snapshot import CommonsClient, first_upload, split_late_uploads  # noqa: E402
 
 
 class FakeClient(CommonsClient):
@@ -90,6 +91,28 @@ class UploadersBulkTest(unittest.TestCase):
     def test_failed_request_gives_nothing(self):
         c = FakeClient(lambda p: {})
         self.assertEqual(asyncio.run(c.uploaders_bulk(["File:A.jpg"])), {})
+
+
+class LateUploadsTest(unittest.TestCase):
+    def test_late_files_not_credited(self):
+        # Real case: 2015 Nigeria files first uploaded by Atibrarian in January 2022.
+        info = {
+            "File:Chizi.jpg": {"user": "Thompson success", "timestamp": "2015-10-02T07:55:55Z"},
+            "File:Kwara Mall.JPG": {"user": "Jamie Tubers", "timestamp": "2015-09-20T18:12:21Z"},
+            "File:Late judge upload.jpg": {"user": "X", "timestamp": "2016-01-15T00:00:00Z"},
+            "File:Abia state-contingent.jpg": {"user": "Atibrarian", "timestamp": "2022-01-07T09:02:06Z"},
+            "File:No date.jpg": {"user": "Y"},
+        }
+        end = datetime(2015, 11, 30, 23, 59, 59)
+        credited, late = split_late_uploads(info, end)
+        self.assertEqual(set(late), {"File:Abia state-contingent.jpg"})
+        self.assertIn("File:Late judge upload.jpg", credited)  # within the 60-day grace
+        self.assertIn("File:Kwara Mall.JPG", credited)  # before the start is fine
+        self.assertIn("File:No date.jpg", credited)
+
+    def test_no_window_keeps_everything(self):
+        info = {"File:A.jpg": {"user": "A", "timestamp": "2030-01-01T00:00:00Z"}}
+        self.assertEqual(split_late_uploads(info, None), (info, {}))
 
 
 if __name__ == "__main__":

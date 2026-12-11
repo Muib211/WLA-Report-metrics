@@ -60,6 +60,10 @@ CAMPAIGN_DATES = {
     2026: ("2026-03-01", "2026-04-30"),
 }
 NEWCOMER_LEAD_DAYS = 30  # accounts opened up to this long before the start also count
+# Files first uploaded more than this long after the campaign ended are later additions to the
+# contest category (crops, derivatives, re-uploads as a new file), not contest entries: they stay in
+# the media counts but their uploader is not credited as a contest contributor.
+LATE_UPLOAD_GRACE_DAYS = 60
 
 # Buckets that are not a country. "maintenance for" is a catch-all that can hold nearly every file of a year (2020), so it
 # must never be treated as a country: it would swallow the real country of each picture.
@@ -326,6 +330,21 @@ def first_upload(infos):
     ordered = sorted(with_user, key=lambda i: i.get("timestamp") or "")
     first, latest = ordered[0], ordered[-1]
     return {"user": first["user"], "timestamp": first.get("timestamp"), "latest_user": latest["user"]}
+
+
+def split_late_uploads(upload_info, campaign_end, grace_days=LATE_UPLOAD_GRACE_DAYS):
+    """Split {title: {"user", "timestamp"}} into (credited, late).
+
+    late = files whose original upload is more than grace_days after campaign_end; their uploaders
+    did not take part in that contest. Files without a readable timestamp stay credited."""
+    if not campaign_end:
+        return dict(upload_info), {}
+    limit = campaign_end + timedelta(days=grace_days)
+    credited, late = {}, {}
+    for title, info in upload_info.items():
+        ts = parse_mw_timestamp(info.get("timestamp"))
+        (late if ts and ts > limit else credited)[title] = info
+    return credited, late
 
 
 class CommonsClient:
@@ -761,7 +780,6 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
 
         print(f"[{year}] fetching contributor usernames and upload timestamps for {len(all_unique_files)} files...", file=sys.stderr)
         upload_info = await client.uploaders_bulk(sorted(all_unique_files))
-        contributors = sorted({v["user"] for v in upload_info.values() if v.get("user")})
         reuploaded = [v for v in upload_info.values() if v.get("latest_user") and v["latest_user"] != v.get("user")]
         if reuploaded:
             # Credit goes to the original uploader; these files have a newer version by someone else.
@@ -795,6 +813,16 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             campaign_start = timestamps[int(len(timestamps) * 0.05)]
             campaign_end = timestamps[min(len(timestamps) - 1, int(len(timestamps) * 0.95))]
             campaign_source = "estimated"
+        # Credit only files uploaded during (or shortly after) the contest.
+        upload_info, late_uploads = split_late_uploads(upload_info, campaign_end)
+        if late_uploads:
+            by_user = {}
+            for v in late_uploads.values():
+                by_user[v["user"]] = by_user.get(v["user"], 0) + 1
+            top = ", ".join(f"{u} ({n})" for u, n in sorted(by_user.items(), key=lambda kv: -kv[1])[:8])
+            print(f"[{year}] {len(late_uploads)} files were first uploaded more than {LATE_UPLOAD_GRACE_DAYS} days after the contest "
+                  f"(later additions to the category); counted as media, uploader not credited: {top}", file=sys.stderr)
+        contributors = sorted({v["user"] for v in upload_info.values() if v.get("user")})
         if campaign_start:
             cutoff_start = campaign_start - timedelta(days=NEWCOMER_LEAD_DAYS)
             print(f"[{year}] campaign window: {campaign_start.date()} to {campaign_end.date()} ({campaign_source})", file=sys.stderr)
@@ -1004,6 +1032,7 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             "sample_total_views": sample_total_views,
             "contributors_count": len(contributors),
             "contributors": contributors,
+            "late_uploads_not_credited": len(late_uploads),
             "campaign_start_estimate": campaign_start.isoformat() if campaign_start else None,
             "campaign_start": campaign_start.date().isoformat() if campaign_start else None,
             "campaign_end": campaign_end.date().isoformat() if campaign_end else None,
@@ -1047,7 +1076,7 @@ def main():
     ap.add_argument("--full-census", action="store_true", help="Kept for backwards compatibility; full census is now the default")
     ap.add_argument("--concurrency", type=int, default=3, help="Parallel API requests (raise carefully; too high triggers rate limits)")
     ap.add_argument("--fresh", action="store_true", help="Ignore and delete the resume cache, re-measuring every file")
-    ap.add_argument("--out-dir", type=Path, default=Path("data"))
+    ap.add_argument("--out-dir", type=Path, default=Path("docs/data"))
     ap.add_argument("--winners-config", type=Path, default=Path("config/winners_config.json"),
                     help="Hand-written list of international and national winners (see load_winners_config)")
     args = ap.parse_args()
