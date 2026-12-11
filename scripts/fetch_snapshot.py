@@ -316,6 +316,18 @@ def parse_mw_timestamp(s):
         return None
 
 
+def first_upload(infos):
+    """The original upload among a file's imageinfo versions: the oldest one with a visible user.
+
+    Returns {"user", "timestamp", "latest_user"} or None. latest_user is kept for checking only."""
+    with_user = [i for i in (infos or []) if i.get("user")]
+    if not with_user:
+        return None
+    ordered = sorted(with_user, key=lambda i: i.get("timestamp") or "")
+    first, latest = ordered[0], ordered[-1]
+    return {"user": first["user"], "timestamp": first.get("timestamp"), "latest_user": latest["user"]}
+
+
 class CommonsClient:
     def __init__(self, session: aiohttp.ClientSession, concurrency: int = 3, cache_path=None):
         self.session = session
@@ -418,20 +430,31 @@ class CommonsClient:
         return file_titles
 
     async def uploaders_bulk(self, titles: list) -> dict:
-        """Who uploaded each file and when — batched. Timestamp is used to estimate campaign start.
+        """Who first uploaded each file and when, batched 50 titles per request.
 
-        Note: this reflects the CURRENT file revision's uploader, which can differ from the
-        original submitter if a file was later re-uploaded by someone else. An attempt to match
-        the project's rev_parent_id=0 (first-revision) definition via prop=revisions failed in
-        testing (returned 0 contributors — likely an invalid parameter combination when batching
-        multiple titles with rvlimit), so it's reverted here pending a safer, isolated retest."""
+        Credits the ORIGINAL uploader (oldest file version), not whoever uploaded the
+        latest version: a later crop or fix by someone else must not give them a contest
+        they never entered (e.g. an account registered in 2020 credited with 2015 files).
+        prop=imageinfo with iilimit=max returns every version of each file (newest first),
+        and, unlike prop=revisions with rvlimit, it works with many titles per request.
+        Files with more versions than fit in one response are completed via iicontinue."""
         async def fetch_batch(batch):
-            data = await self.get_json({"action": "query", "prop": "imageinfo", "iiprop": "user|timestamp", "titles": "|".join(batch)})
+            versions = {}
+            params = {"action": "query", "prop": "imageinfo", "iiprop": "user|timestamp",
+                      "iilimit": "max", "titles": "|".join(batch)}
+            cont = {}
+            for _ in range(50):  # safety cap on continuation rounds
+                data = await self.get_json({**params, **cont})
+                for page in data.get("query", {}).get("pages", {}).values():
+                    versions.setdefault(page.get("title"), []).extend(page.get("imageinfo") or [])
+                cont = data.get("continue") or {}
+                if not cont:
+                    break
             out = {}
-            for page in data.get("query", {}).get("pages", {}).values():
-                info = page.get("imageinfo") or [{}]
-                if info and info[0].get("user"):
-                    out[page["title"]] = {"user": info[0]["user"], "timestamp": info[0].get("timestamp")}
+            for title, infos in versions.items():
+                first = first_upload(infos)
+                if first:
+                    out[title] = first
             return out
         batches = [titles[i:i + 50] for i in range(0, len(titles), 50)]
         merged = {}
@@ -739,6 +762,15 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
         print(f"[{year}] fetching contributor usernames and upload timestamps for {len(all_unique_files)} files...", file=sys.stderr)
         upload_info = await client.uploaders_bulk(sorted(all_unique_files))
         contributors = sorted({v["user"] for v in upload_info.values() if v.get("user")})
+        reuploaded = [v for v in upload_info.values() if v.get("latest_user") and v["latest_user"] != v.get("user")]
+        if reuploaded:
+            # Credit goes to the original uploader; these files have a newer version by someone else.
+            by_user = {}
+            for v in reuploaded:
+                by_user[v["latest_user"]] = by_user.get(v["latest_user"], 0) + 1
+            top = ", ".join(f"{u} ({n})" for u, n in sorted(by_user.items(), key=lambda kv: -kv[1])[:5])
+            print(f"[{year}] {len(reuploaded)} files have a newer version by another user; credited to the original uploader. "
+                  f"Re-uploaders not credited: {top}", file=sys.stderr)
 
         # Estimate campaign start AND end from real upload timestamps (skip a few
         # of the very earliest/latest in case of stray outlier uploads), so this
