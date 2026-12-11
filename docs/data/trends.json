@@ -2,68 +2,68 @@
   "years": [
     {
       "year": 2014,
-      "total_submissions": 6407,
+      "total_submissions": 6403,
       "media_types": {
-        "image": 6403,
+        "image": 6399,
         "video": 3,
         "audio": 0,
         "other": 1
       },
-      "countries_count": 47,
+      "countries_count": 46,
       "top_country": "Ivory Coast",
       "top_country_count": 997,
       "sample_method": "full_census",
-      "sample_total_views": 1202682,
-      "top_viewed_max_views": 18993,
-      "contributors_count": 878,
-      "usage_total": 5742,
-      "article_usage_total": 5113,
+      "sample_total_views": 1201652,
+      "top_viewed_max_views": 18987,
+      "contributors_count": 832,
+      "usage_total": 5749,
+      "article_usage_total": 5120,
       "files_used_article_percentage": 23.47,
       "files_used_percentage": 23.61,
-      "new_account_before_campaign_count": 711,
-      "new_account_before_campaign_percentage": 80.98,
-      "new_contributors_count": 878,
+      "new_account_before_campaign_count": 723,
+      "new_account_before_campaign_percentage": 86.9,
+      "new_contributors_count": 832,
       "new_contributors_percentage": 100.0,
       "returning_contributors_count": 0,
       "returning_contributors_percentage": 0.0,
       "winners_count": 4,
       "median_per_uploader": 2.0,
-      "gini": 0.749,
-      "top_uploader_share": 5.9,
-      "generated_at": "2026-12-04T14:35:35.530396+00:00",
+      "gini": 0.754,
+      "top_uploader_share": 6.1,
+      "generated_at": "2026-12-11T21:06:25.895931+00:00",
       "views_refreshed_at": null
     },
     {
       "year": 2015,
-      "total_submissions": 7179,
+      "total_submissions": 7160,
       "media_types": {
-        "image": 7177,
+        "image": 7158,
         "video": 2,
         "audio": 0,
         "other": 0
       },
-      "countries_count": 47,
+      "countries_count": 46,
       "top_country": "Tunisia",
       "top_country_count": 1237,
       "sample_method": "full_census",
-      "sample_total_views": 924611,
-      "top_viewed_max_views": 5686,
-      "contributors_count": 723,
-      "usage_total": 3965,
-      "article_usage_total": 3556,
-      "files_used_article_percentage": 15.18,
-      "files_used_percentage": 15.66,
-      "new_account_before_campaign_count": 575,
-      "new_account_before_campaign_percentage": 79.53,
-      "new_contributors_count": 686,
-      "new_contributors_percentage": 94.9,
-      "returning_contributors_count": 37,
-      "returning_contributors_percentage": 5.1,
+      "sample_total_views": 917091,
+      "top_viewed_max_views": 5536,
+      "contributors_count": 685,
+      "usage_total": 3730,
+      "article_usage_total": 3552,
+      "files_used_article_percentage": 15.21,
+      "files_used_percentage": 15.68,
+      "new_account_before_campaign_count": 574,
+      "new_account_before_campaign_percentage": 83.8,
+      "new_contributors_count": 656,
+      "new_contributors_percentage": 95.8,
+      "returning_contributors_count": 29,
+      "returning_contributors_percentage": 4.2,
       "winners_count": 4,
-      "median_per_uploader": 2,
-      "gini": 0.758,
-      "top_uploader_share": 11.8,
-      "generated_at": "2026-12-04T08:25:28.891270+00:00",
+      "median_per_uploader": 3,
+      "gini": 0.754,
+      "top_uploader_share": 12.1,
+      "generated_at": "2026-12-11T21:04:27.029979+00:00",
       "views_refreshed_at": null
     },
     {
@@ -81,22 +81,22 @@
       "sample_method": "full_census",
       "sample_total_views": 810760,
       "top_viewed_max_views": 34864,
-      "contributors_count": 826,
-      "usage_total": 4572,
-      "article_usage_total": 4307,
-      "files_used_article_percentage": 17.32,
-      "files_used_percentage": 17.6,
-      "new_account_before_campaign_count": 638,
-      "new_account_before_campaign_percentage": 77.24,
-      "new_contributors_count": 763,
-      "new_contributors_percentage": 92.4,
-      "returning_contributors_count": 63,
-      "returning_contributors_percentage": 7.6,
+      "contributors_count": 798,
+      "usage_total": 4577,
+      "article_usage_total": 4313,
+      "files_used_article_percentage": 17.34,
+      "files_used_percentage": 17.62,
+      "new_account_before_campaign_count": 650,
+      "new_account_before_campaign_percentage": 81.45,
+      "new_contributors_count": 750,
+      "new_contributors_percentage": 94.0,
+      "returning_contributors_count": 48,
+      "returning_contributors_percentage": 6.0,
       "winners_count": 4,
       "median_per_uploader": 3.0,
-      "gini": 0.724,
+      "gini": 0.723,
       "top_uploader_share": 4.6,
-      "generated_at": "2026-12-07T08:18:59.464985+00:00",
+      "generated_at": "2026-12-11T21:09:18.790526+00:00",
       "views_refreshed_at": null
     },
     {
@@ -114,22 +114,22 @@
       "sample_method": "full_census",
       "sample_total_views": 1515627,
       "top_viewed_max_views": 24260,
-      "contributors_count": 2400,
-      "usage_total": 7107,
-      "article_usage_total": 6758,
+      "contributors_count": 2402,
+      "usage_total": 7115,
+      "article_usage_total": 6766,
       "files_used_article_percentage": 13.71,
       "files_used_percentage": 14.05,
-      "new_account_before_campaign_count": 2098,
-      "new_account_before_campaign_percentage": 87.42,
-      "new_contributors_count": 2296,
-      "new_contributors_percentage": 95.7,
-      "returning_contributors_count": 104,
-      "returning_contributors_percentage": 4.3,
+      "new_account_before_campaign_count": 2143,
+      "new_account_before_campaign_percentage": 89.22,
+      "new_contributors_count": 2315,
+      "new_contributors_percentage": 96.4,
+      "returning_contributors_count": 87,
+      "returning_contributors_percentage": 3.6,
       "winners_count": 3,
       "median_per_uploader": 2.0,
-      "gini": 0.703,
-      "top_uploader_share": 3.7,
-      "generated_at": "2026-12-07T18:45:11.840324+00:00",
+      "gini": 0.694,
+      "top_uploader_share": 1.8,
+      "generated_at": "2026-12-11T21:14:36.295391+00:00",
       "views_refreshed_at": null
     },
     {
@@ -147,22 +147,22 @@
       "sample_method": "full_census",
       "sample_total_views": 886372,
       "top_viewed_max_views": 30675,
-      "contributors_count": 1319,
-      "usage_total": 4135,
-      "article_usage_total": 3950,
+      "contributors_count": 1285,
+      "usage_total": 4140,
+      "article_usage_total": 3955,
       "files_used_article_percentage": 16.43,
       "files_used_percentage": 16.63,
-      "new_account_before_campaign_count": 717,
-      "new_account_before_campaign_percentage": 54.36,
-      "new_contributors_count": 1238,
-      "new_contributors_percentage": 93.9,
-      "returning_contributors_count": 81,
-      "returning_contributors_percentage": 6.1,
+      "new_account_before_campaign_count": 721,
+      "new_account_before_campaign_percentage": 56.11,
+      "new_contributors_count": 1225,
+      "new_contributors_percentage": 95.3,
+      "returning_contributors_count": 60,
+      "returning_contributors_percentage": 4.7,
       "winners_count": 5,
       "median_per_uploader": 2,
-      "gini": 0.683,
-      "top_uploader_share": 2.8,
-      "generated_at": "2026-12-09T07:46:10.503885+00:00",
+      "gini": 0.681,
+      "top_uploader_share": 2.9,
+      "generated_at": "2026-12-11T21:18:29.223003+00:00",
       "views_refreshed_at": null
     },
     {
@@ -180,29 +180,29 @@
       "sample_method": "full_census",
       "sample_total_views": 1043231,
       "top_viewed_max_views": 24271,
-      "contributors_count": 1728,
-      "usage_total": 9687,
-      "article_usage_total": 9306,
+      "contributors_count": 1679,
+      "usage_total": 9683,
+      "article_usage_total": 9314,
       "files_used_article_percentage": 23.18,
       "files_used_percentage": 23.43,
-      "new_account_before_campaign_count": 1331,
-      "new_account_before_campaign_percentage": 77.03,
-      "new_contributors_count": 1571,
-      "new_contributors_percentage": 90.9,
-      "returning_contributors_count": 157,
-      "returning_contributors_percentage": 9.1,
+      "new_account_before_campaign_count": 1339,
+      "new_account_before_campaign_percentage": 79.75,
+      "new_contributors_count": 1553,
+      "new_contributors_percentage": 92.5,
+      "returning_contributors_count": 126,
+      "returning_contributors_percentage": 7.5,
       "winners_count": 94,
-      "median_per_uploader": 2.0,
+      "median_per_uploader": 3,
       "gini": 0.738,
       "top_uploader_share": 3.7,
-      "generated_at": "2026-12-07T20:56:36.695288+00:00",
+      "generated_at": "2026-12-11T21:23:28.337600+00:00",
       "views_refreshed_at": null
     },
     {
       "year": 2021,
-      "total_submissions": 8184,
+      "total_submissions": 8185,
       "media_types": {
-        "image": 8129,
+        "image": 8130,
         "video": 55,
         "audio": 0,
         "other": 0
@@ -211,24 +211,24 @@
       "top_country": "Nigeria",
       "top_country_count": 2309,
       "sample_method": "full_census",
-      "sample_total_views": 524530,
+      "sample_total_views": 524531,
       "top_viewed_max_views": 6624,
-      "contributors_count": 1105,
-      "usage_total": 3410,
-      "article_usage_total": 3166,
+      "contributors_count": 1067,
+      "usage_total": 3405,
+      "article_usage_total": 3165,
       "files_used_article_percentage": 17.19,
       "files_used_percentage": 18.0,
-      "new_account_before_campaign_count": 788,
-      "new_account_before_campaign_percentage": 71.31,
-      "new_contributors_count": 960,
-      "new_contributors_percentage": 86.9,
-      "returning_contributors_count": 145,
-      "returning_contributors_percentage": 13.1,
+      "new_account_before_campaign_count": 787,
+      "new_account_before_campaign_percentage": 73.76,
+      "new_contributors_count": 941,
+      "new_contributors_percentage": 88.2,
+      "returning_contributors_count": 126,
+      "returning_contributors_percentage": 11.8,
       "winners_count": 56,
       "median_per_uploader": 2,
-      "gini": 0.723,
+      "gini": 0.724,
       "top_uploader_share": 4.1,
-      "generated_at": "2026-12-09T22:48:08.098269+00:00",
+      "generated_at": "2026-12-11T21:25:34.684280+00:00",
       "views_refreshed_at": null
     },
     {
@@ -246,83 +246,83 @@
       "sample_method": "full_census",
       "sample_total_views": 542518,
       "top_viewed_max_views": 30823,
-      "contributors_count": 1119,
+      "contributors_count": 1094,
       "usage_total": 3731,
       "article_usage_total": 3578,
       "files_used_article_percentage": 9.22,
       "files_used_percentage": 9.44,
-      "new_account_before_campaign_count": 797,
-      "new_account_before_campaign_percentage": 71.22,
-      "new_contributors_count": 988,
-      "new_contributors_percentage": 88.3,
-      "returning_contributors_count": 131,
-      "returning_contributors_percentage": 11.7,
+      "new_account_before_campaign_count": 802,
+      "new_account_before_campaign_percentage": 73.31,
+      "new_contributors_count": 989,
+      "new_contributors_percentage": 90.4,
+      "returning_contributors_count": 105,
+      "returning_contributors_percentage": 9.6,
       "winners_count": 32,
-      "median_per_uploader": 2,
+      "median_per_uploader": 3.0,
       "gini": 0.817,
       "top_uploader_share": 15.7,
-      "generated_at": "2026-12-11T13:05:15.909238+00:00",
+      "generated_at": "2026-12-11T21:30:19.574885+00:00",
       "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 7450331,
-  "grand_total_unique_contributors": 9380,
-  "grand_total_usage_entries": 42349,
-  "grand_article_usage_entries": 39734,
-  "grand_incubator_usage_entries": 478,
-  "grand_docs_usage_entries": 2137,
+  "grand_total_sample_views": 7441782,
+  "grand_total_unique_contributors": 9261,
+  "grand_total_usage_entries": 42130,
+  "grand_article_usage_entries": 39763,
+  "grand_incubator_usage_entries": 462,
+  "grand_docs_usage_entries": 1905,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 6834,
+      "count": 6835,
       "group": "article",
-      "percentage": 16.14
+      "percentage": 16.22
     },
     {
       "wiki": "en.wikipedia.org",
-      "count": 4201,
+      "count": 4203,
       "group": "article",
-      "percentage": 9.92
+      "percentage": 9.98
     },
     {
       "wiki": "meta.wikimedia.org",
-      "count": 2074,
+      "count": 1843,
       "group": "docs",
-      "percentage": 4.9
+      "percentage": 4.37
     },
     {
       "wiki": "www.wikidata.org",
-      "count": 1804,
+      "count": 1803,
       "group": "article",
-      "percentage": 4.26
+      "percentage": 4.28
     },
     {
       "wiki": "ha.wikipedia.org",
-      "count": 1618,
+      "count": 1620,
       "group": "article",
-      "percentage": 3.82
+      "percentage": 3.85
     },
     {
       "wiki": "ar.wikipedia.org",
-      "count": 1226,
+      "count": 1230,
       "group": "article",
-      "percentage": 2.89
+      "percentage": 2.92
     },
     {
       "wiki": "es.wikipedia.org",
-      "count": 1161,
+      "count": 1162,
       "group": "article",
-      "percentage": 2.74
+      "percentage": 2.76
     },
     {
       "wiki": "rw.wikipedia.org",
       "count": 1100,
       "group": "article",
-      "percentage": 2.6
+      "percentage": 2.61
     },
     {
       "wiki": "de.wikipedia.org",
-      "count": 858,
+      "count": 857,
       "group": "article",
       "percentage": 2.03
     },
@@ -330,49 +330,49 @@
       "wiki": "it.wikipedia.org",
       "count": 766,
       "group": "article",
-      "percentage": 1.81
+      "percentage": 1.82
     },
     {
       "wiki": "ru.wikipedia.org",
-      "count": 560,
+      "count": 562,
       "group": "article",
-      "percentage": 1.32
+      "percentage": 1.33
     },
     {
       "wiki": "pt.wikipedia.org",
       "count": 521,
       "group": "article",
-      "percentage": 1.23
+      "percentage": 1.24
     },
     {
       "wiki": "uk.wikipedia.org",
-      "count": 509,
+      "count": 510,
       "group": "article",
-      "percentage": 1.2
+      "percentage": 1.21
     },
     {
       "wiki": "ko.wikipedia.org",
-      "count": 508,
+      "count": 509,
       "group": "article",
-      "percentage": 1.2
+      "percentage": 1.21
     },
     {
       "wiki": "ig.wikipedia.org",
       "count": 508,
       "group": "article",
-      "percentage": 1.2
-    },
-    {
-      "wiki": "incubator.wikimedia.org",
-      "count": 478,
-      "group": "incubator",
-      "percentage": 1.13
+      "percentage": 1.21
     },
     {
       "wiki": "sw.wikipedia.org",
       "count": 468,
       "group": "article",
       "percentage": 1.11
+    },
+    {
+      "wiki": "incubator.wikimedia.org",
+      "count": 462,
+      "group": "incubator",
+      "percentage": 1.1
     },
     {
       "wiki": "arz.wikipedia.org",
@@ -382,7 +382,7 @@
     },
     {
       "wiki": "en.wiktionary.org",
-      "count": 371,
+      "count": 372,
       "group": "article",
       "percentage": 0.88
     },
@@ -390,37 +390,37 @@
       "wiki": "nl.wikipedia.org",
       "count": 369,
       "group": "article",
-      "percentage": 0.87
+      "percentage": 0.88
     },
     {
       "wiki": "en.wikivoyage.org",
       "count": 362,
       "group": "article",
-      "percentage": 0.85
+      "percentage": 0.86
     },
     {
       "wiki": "ca.wikipedia.org",
-      "count": 339,
+      "count": 340,
       "group": "article",
-      "percentage": 0.8
+      "percentage": 0.81
     },
     {
       "wiki": "fr.wiktionary.org",
       "count": 314,
       "group": "article",
-      "percentage": 0.74
+      "percentage": 0.75
+    },
+    {
+      "wiki": "ja.wikipedia.org",
+      "count": 305,
+      "group": "article",
+      "percentage": 0.72
     },
     {
       "wiki": "pl.wikipedia.org",
       "count": 305,
       "group": "article",
       "percentage": 0.72
-    },
-    {
-      "wiki": "ja.wikipedia.org",
-      "count": 302,
-      "group": "article",
-      "percentage": 0.71
     },
     {
       "wiki": "fa.wikipedia.org",
@@ -456,17 +456,17 @@
       "wiki": "fi.wikipedia.org",
       "count": 260,
       "group": "article",
-      "percentage": 0.61
+      "percentage": 0.62
     },
     {
       "wiki": "dga.wikipedia.org",
-      "count": 251,
+      "count": 250,
       "group": "article",
       "percentage": 0.59
     },
     {
       "wiki": "af.wikipedia.org",
-      "count": 246,
+      "count": 245,
       "group": "article",
       "percentage": 0.58
     },
@@ -478,15 +478,15 @@
     },
     {
       "wiki": "simple.wikipedia.org",
-      "count": 237,
+      "count": 235,
       "group": "article",
       "percentage": 0.56
     },
     {
       "wiki": "cs.wikipedia.org",
-      "count": 229,
+      "count": 234,
       "group": "article",
-      "percentage": 0.54
+      "percentage": 0.56
     },
     {
       "wiki": "fr.wikivoyage.org",
@@ -498,7 +498,7 @@
       "wiki": "mdf.wikipedia.org",
       "count": 217,
       "group": "article",
-      "percentage": 0.51
+      "percentage": 0.52
     },
     {
       "wiki": "vi.wikipedia.org",
@@ -508,7 +508,7 @@
     },
     {
       "wiki": "ro.wikipedia.org",
-      "count": 210,
+      "count": 211,
       "group": "article",
       "percentage": 0.5
     },
@@ -516,7 +516,7 @@
       "wiki": "eu.wikipedia.org",
       "count": 209,
       "group": "article",
-      "percentage": 0.49
+      "percentage": 0.5
     },
     {
       "wiki": "he.wikipedia.org",
@@ -538,7 +538,7 @@
     },
     {
       "wiki": "hy.wikipedia.org",
-      "count": 199,
+      "count": 198,
       "group": "article",
       "percentage": 0.47
     },
@@ -564,7 +564,7 @@
       "wiki": "dag.wikipedia.org",
       "count": 163,
       "group": "article",
-      "percentage": 0.38
+      "percentage": 0.39
     },
     {
       "wiki": "lg.wikipedia.org",
@@ -576,7 +576,7 @@
       "wiki": "jv.wikipedia.org",
       "count": 154,
       "group": "article",
-      "percentage": 0.36
+      "percentage": 0.37
     },
     {
       "wiki": "da.wikipedia.org",
@@ -597,20 +597,20 @@
       "percentage": 0.32
     },
     {
+      "wiki": "ms.wikipedia.org",
+      "count": 134,
+      "group": "article",
+      "percentage": 0.32
+    },
+    {
       "wiki": "it.wikivoyage.org",
       "count": 134,
       "group": "article",
       "percentage": 0.32
     },
     {
-      "wiki": "ms.wikipedia.org",
-      "count": 133,
-      "group": "article",
-      "percentage": 0.31
-    },
-    {
       "wiki": "ur.wikipedia.org",
-      "count": 130,
+      "count": 131,
       "group": "article",
       "percentage": 0.31
     },
@@ -618,7 +618,7 @@
       "wiki": "gpe.wikipedia.org",
       "count": 129,
       "group": "article",
-      "percentage": 0.3
+      "percentage": 0.31
     },
     {
       "wiki": "hu.wikipedia.org",
@@ -645,6 +645,12 @@
       "percentage": 0.27
     },
     {
+      "wiki": "mk.wikipedia.org",
+      "count": 112,
+      "group": "article",
+      "percentage": 0.27
+    },
+    {
       "wiki": "en.wikibooks.org",
       "count": 111,
       "group": "article",
@@ -659,12 +665,6 @@
     {
       "wiki": "mg.wikipedia.org",
       "count": 110,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "mk.wikipedia.org",
-      "count": 109,
       "group": "article",
       "percentage": 0.26
     },
@@ -724,9 +724,9 @@
     },
     {
       "wiki": "tum.wikipedia.org",
-      "count": 84,
+      "count": 87,
       "group": "article",
-      "percentage": 0.2
+      "percentage": 0.21
     },
     {
       "wiki": "ht.wikipedia.org",
@@ -760,7 +760,7 @@
     },
     {
       "wiki": "mt.wikipedia.org",
-      "count": 76,
+      "count": 75,
       "group": "article",
       "percentage": 0.18
     },
@@ -768,25 +768,25 @@
       "wiki": "ka.wikipedia.org",
       "count": 74,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.18
     },
     {
       "wiki": "hr.wikipedia.org",
       "count": 74,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.18
     },
     {
       "wiki": "ig.wiktionary.org",
       "count": 74,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.18
     },
     {
       "wiki": "as.wikipedia.org",
       "count": 74,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.18
     },
     {
       "wiki": "ru.wiktionary.org",
@@ -876,7 +876,7 @@
       "wiki": "avk.wikipedia.org",
       "count": 57,
       "group": "article",
-      "percentage": 0.13
+      "percentage": 0.14
     },
     {
       "wiki": "de.wiktionary.org",
@@ -958,7 +958,7 @@
     },
     {
       "wiki": "ast.wikipedia.org",
-      "count": 42,
+      "count": 43,
       "group": "article",
       "percentage": 0.1
     },
@@ -1059,12 +1059,6 @@
       "percentage": 0.08
     },
     {
-      "wiki": "bol.wikipedia.org",
-      "count": 33,
-      "group": "article",
-      "percentage": 0.08
-    },
-    {
       "wiki": "el.wiktionary.org",
       "count": 32,
       "group": "article",
@@ -1078,6 +1072,12 @@
     },
     {
       "wiki": "nqo.wikipedia.org",
+      "count": 32,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "bol.wikipedia.org",
       "count": 32,
       "group": "article",
       "percentage": 0.08
@@ -1119,6 +1119,12 @@
       "percentage": 0.07
     },
     {
+      "wiki": "ki.wikipedia.org",
+      "count": 29,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
       "wiki": "la.wikipedia.org",
       "count": 28,
       "group": "article",
@@ -1132,12 +1138,6 @@
     },
     {
       "wiki": "en.wikiquote.org",
-      "count": 28,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "ki.wikipedia.org",
       "count": 28,
       "group": "article",
       "percentage": 0.07
@@ -1299,12 +1299,6 @@
       "percentage": 0.05
     },
     {
-      "wiki": "ia.wikipedia.org",
-      "count": 21,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
       "wiki": "zgh.wikipedia.org",
       "count": 21,
       "group": "article",
@@ -1317,31 +1311,49 @@
       "percentage": 0.05
     },
     {
+      "wiki": "ia.wikipedia.org",
+      "count": 20,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
       "wiki": "rn.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.05
     },
     {
       "wiki": "min.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.05
     },
     {
       "wiki": "shi.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.05
     },
     {
       "wiki": "vep.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.05
     },
     {
       "wiki": "fat.wikipedia.org",
+      "count": 18,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ce.wikipedia.org",
+      "count": 18,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "hyw.wikipedia.org",
       "count": 18,
       "group": "article",
       "percentage": 0.04
@@ -1354,6 +1366,12 @@
     },
     {
       "wiki": "am.wikipedia.org",
+      "count": 18,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "sq.wikipedia.org",
       "count": 18,
       "group": "article",
       "percentage": 0.04
@@ -1383,12 +1401,6 @@
       "percentage": 0.04
     },
     {
-      "wiki": "hyw.wikipedia.org",
-      "count": 17,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
       "wiki": "ba.wikipedia.org",
       "count": 17,
       "group": "article",
@@ -1402,12 +1414,6 @@
     },
     {
       "wiki": "kg.wikipedia.org",
-      "count": 17,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "sq.wikipedia.org",
       "count": 17,
       "group": "article",
       "percentage": 0.04
@@ -1431,12 +1437,6 @@
       "percentage": 0.04
     },
     {
-      "wiki": "ce.wikipedia.org",
-      "count": 16,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
       "wiki": "kw.wikipedia.org",
       "count": 16,
       "group": "article",
@@ -1455,7 +1455,7 @@
       "percentage": 0.04
     },
     {
-      "wiki": "ru.wikinews.org",
+      "wiki": "kaa.wikipedia.org",
       "count": 15,
       "group": "article",
       "percentage": 0.04
@@ -1471,6 +1471,12 @@
       "count": 15,
       "group": "article",
       "percentage": 0.04
+    },
+    {
+      "wiki": "ru.wikinews.org",
+      "count": 14,
+      "group": "article",
+      "percentage": 0.03
     },
     {
       "wiki": "csb.wikipedia.org",
@@ -1504,12 +1510,6 @@
     },
     {
       "wiki": "fr.wikiquote.org",
-      "count": 13,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "kaa.wikipedia.org",
       "count": 13,
       "group": "article",
       "percentage": 0.03
@@ -1809,12 +1809,6 @@
       "percentage": 0.02
     },
     {
-      "wiki": "wikimania2016.wikimedia.org",
-      "count": 7,
-      "group": "docs",
-      "percentage": 0.02
-    },
-    {
       "wiki": "tcy.wikipedia.org",
       "count": 7,
       "group": "article",
@@ -1891,6 +1885,12 @@
       "count": 7,
       "group": "article",
       "percentage": 0.02
+    },
+    {
+      "wiki": "wikimania2016.wikimedia.org",
+      "count": 6,
+      "group": "docs",
+      "percentage": 0.01
     },
     {
       "wiki": "ta.wiktionary.org",
@@ -2067,12 +2067,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "ve.wikipedia.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "os.wikipedia.org",
       "count": 5,
       "group": "article",
@@ -2176,6 +2170,12 @@
     },
     {
       "wiki": "sv.wiktionary.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ve.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.01
@@ -4182,9 +4182,9 @@
     },
     {
       "name": "Rwanda",
-      "count": 1268,
+      "count": 1269,
       "types": {
-        "image": 1263,
+        "image": 1264,
         "video": 5,
         "audio": 0,
         "other": 0
@@ -6221,30 +6221,6 @@
       ]
     },
     {
-      "name": "an unknown country",
-      "count": 23,
-      "types": {
-        "image": 23,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in an unknown country"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in an unknown country"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Réunion",
       "count": 22,
       "types": {
@@ -6668,53 +6644,48 @@
   "contributor_retention": [
     {
       "min_years": 1,
-      "count": 9380,
+      "count": 9261,
       "percentage": 100.0
     },
     {
       "min_years": 2,
-      "count": 467,
-      "percentage": 5.0
+      "count": 401,
+      "percentage": 4.3
     },
     {
       "min_years": 3,
-      "count": 135,
-      "percentage": 1.4
+      "count": 107,
+      "percentage": 1.2
     },
     {
       "min_years": 4,
-      "count": 59,
-      "percentage": 0.6
+      "count": 43,
+      "percentage": 0.5
     },
     {
       "min_years": 5,
-      "count": 33,
-      "percentage": 0.4
-    },
-    {
-      "min_years": 6,
-      "count": 15,
+      "count": 20,
       "percentage": 0.2
     },
     {
-      "min_years": 7,
+      "min_years": 6,
       "count": 7,
       "percentage": 0.1
     },
     {
-      "min_years": 8,
-      "count": 2,
+      "min_years": 7,
+      "count": 3,
       "percentage": 0.0
     }
   ],
   "retention_by_year": [
     {
       "year": 2014,
-      "first_time": 878,
+      "first_time": 832,
       "returning": 0,
       "loyal": 0,
       "bands": {
-        "1": 878,
+        "1": 832,
         "2": 0,
         "3-4": 0,
         "5-7": 0,
@@ -6724,12 +6695,12 @@
     },
     {
       "year": 2015,
-      "first_time": 686,
-      "returning": 37,
+      "first_time": 656,
+      "returning": 29,
       "loyal": 0,
       "bands": {
-        "1": 686,
-        "2": 37,
+        "1": 656,
+        "2": 29,
         "3-4": 0,
         "5-7": 0,
         "8+": 0
@@ -6738,13 +6709,13 @@
     },
     {
       "year": 2016,
-      "first_time": 763,
-      "returning": 63,
+      "first_time": 750,
+      "returning": 48,
       "loyal": 0,
       "bands": {
-        "1": 763,
-        "2": 42,
-        "3-4": 21,
+        "1": 750,
+        "2": 34,
+        "3-4": 14,
         "5-7": 0,
         "8+": 0
       },
@@ -6752,13 +6723,13 @@
     },
     {
       "year": 2017,
-      "first_time": 2296,
-      "returning": 104,
+      "first_time": 2315,
+      "returning": 87,
       "loyal": 0,
       "bands": {
-        "1": 2296,
-        "2": 66,
-        "3-4": 38,
+        "1": 2315,
+        "2": 57,
+        "3-4": 30,
         "5-7": 0,
         "8+": 0
       },
@@ -6766,93 +6737,89 @@
     },
     {
       "year": 2019,
-      "first_time": 1238,
-      "returning": 73,
-      "loyal": 8,
+      "first_time": 1225,
+      "returning": 56,
+      "loyal": 4,
       "bands": {
-        "1": 1238,
-        "2": 52,
-        "3-4": 21,
-        "5-7": 8,
+        "1": 1225,
+        "2": 43,
+        "3-4": 13,
+        "5-7": 4,
         "8+": 0
       },
       "most_contests": 5
     },
     {
       "year": 2020,
-      "first_time": 1571,
-      "returning": 143,
-      "loyal": 14,
+      "first_time": 1553,
+      "returning": 119,
+      "loyal": 7,
       "bands": {
-        "1": 1571,
-        "2": 110,
-        "3-4": 33,
-        "5-7": 14,
+        "1": 1553,
+        "2": 92,
+        "3-4": 27,
+        "5-7": 7,
         "8+": 0
       },
       "most_contests": 6
     },
     {
       "year": 2021,
-      "first_time": 960,
-      "returning": 127,
-      "loyal": 18,
+      "first_time": 941,
+      "returning": 115,
+      "loyal": 11,
       "bands": {
-        "1": 960,
-        "2": 87,
-        "3-4": 40,
-        "5-7": 18,
+        "1": 941,
+        "2": 82,
+        "3-4": 33,
+        "5-7": 11,
         "8+": 0
       },
       "most_contests": 7
     },
     {
       "year": 2022,
-      "first_time": 988,
-      "returning": 114,
-      "loyal": 17,
+      "first_time": 989,
+      "returning": 97,
+      "loyal": 8,
       "bands": {
-        "1": 988,
-        "2": 73,
-        "3-4": 41,
-        "5-7": 15,
-        "8+": 2
+        "1": 989,
+        "2": 64,
+        "3-4": 33,
+        "5-7": 8,
+        "8+": 0
       },
-      "most_contests": 8
+      "most_contests": 7
     }
   ],
   "participation_distribution": [
     {
       "contests": 1,
-      "count": 8913
+      "count": 8860
     },
     {
       "contests": 2,
-      "count": 331
+      "count": 294
     },
     {
       "contests": 3,
-      "count": 76
+      "count": 64
     },
     {
       "contests": 4,
-      "count": 26
+      "count": 23
     },
     {
       "contests": 5,
-      "count": 18
+      "count": 13
     },
     {
       "contests": 6,
-      "count": 8
+      "count": 4
     },
     {
       "contests": 7,
-      "count": 5
-    },
-    {
-      "contests": 8,
-      "count": 1
+      "count": 3
     }
   ],
   "contest_years": [
@@ -6866,20 +6833,6 @@
     2022
   ],
   "loyal_contributors": [
-    {
-      "user": "R8cocin8",
-      "contests": 8,
-      "years": [
-        2014,
-        2015,
-        2016,
-        2017,
-        2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
     {
       "user": "Dezedien",
       "contests": 7,
@@ -6907,48 +6860,10 @@
       ]
     },
     {
-      "user": "Ji-Elle",
-      "contests": 7,
-      "years": [
-        2014,
-        2015,
-        2016,
-        2017,
-        2019,
-        2020,
-        2022
-      ]
-    },
-    {
-      "user": "JMK",
-      "contests": 7,
-      "years": [
-        2015,
-        2016,
-        2017,
-        2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Rasheedhrasheed",
       "contests": 7,
       "years": [
         2015,
-        2016,
-        2017,
-        2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
-      "user": "Aboubacarkhoraa",
-      "contests": 6,
-      "years": [
         2016,
         2017,
         2019,
@@ -6967,18 +6882,6 @@
         2020,
         2021,
         2022
-      ]
-    },
-    {
-      "user": "Atibrarian",
-      "contests": 6,
-      "years": [
-        2015,
-        2016,
-        2017,
-        2019,
-        2020,
-        2021
       ]
     },
     {
@@ -7018,30 +6921,6 @@
       ]
     },
     {
-      "user": "Sebastian Wallroth",
-      "contests": 6,
-      "years": [
-        2014,
-        2015,
-        2017,
-        2019,
-        2020,
-        2022
-      ]
-    },
-    {
-      "user": "Thesupermat",
-      "contests": 6,
-      "years": [
-        2014,
-        2015,
-        2016,
-        2017,
-        2019,
-        2020
-      ]
-    },
-    {
       "user": "Amuzujoe",
       "contests": 5,
       "years": [
@@ -7049,17 +6928,6 @@
         2019,
         2020,
         2021,
-        2022
-      ]
-    },
-    {
-      "user": "Beao",
-      "contests": 5,
-      "years": [
-        2014,
-        2016,
-        2017,
-        2020,
         2022
       ]
     },
@@ -7083,17 +6951,6 @@
         2016,
         2017,
         2019
-      ]
-    },
-    {
-      "user": "Chiswick Chap",
-      "contests": 5,
-      "years": [
-        2014,
-        2016,
-        2019,
-        2021,
-        2022
       ]
     },
     {
@@ -7126,17 +6983,6 @@
         2016,
         2017,
         2019,
-        2021
-      ]
-    },
-    {
-      "user": "Ground Zero",
-      "contests": 5,
-      "years": [
-        2016,
-        2017,
-        2019,
-        2020,
         2021
       ]
     },
@@ -7185,28 +7031,6 @@
       ]
     },
     {
-      "user": "Moumou82",
-      "contests": 5,
-      "years": [
-        2014,
-        2015,
-        2016,
-        2017,
-        2020
-      ]
-    },
-    {
-      "user": "Mrkstvns",
-      "contests": 5,
-      "years": [
-        2016,
-        2017,
-        2019,
-        2020,
-        2022
-      ]
-    },
-    {
       "user": "Photokadaffi",
       "contests": 5,
       "years": [
@@ -7229,14 +7053,24 @@
       ]
     },
     {
-      "user": "SHB",
+      "user": "Thesupermat",
       "contests": 5,
       "years": [
-        2015,
+        2014,
+        2016,
         2017,
         2019,
+        2020
+      ]
+    },
+    {
+      "user": "Aboubacarkhoraa",
+      "contests": 4,
+      "years": [
+        2019,
         2020,
-        2021
+        2021,
+        2022
       ]
     },
     {
@@ -7264,16 +7098,6 @@
       "contests": 4,
       "years": [
         2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
-      "user": "DarwIn",
-      "contests": 4,
-      "years": [
-        2015,
         2020,
         2021,
         2022
@@ -7340,6 +7164,16 @@
       ]
     },
     {
+      "user": "Kateregga1",
+      "contests": 4,
+      "years": [
+        2014,
+        2015,
+        2017,
+        2020
+      ]
+    },
+    {
       "user": "Marwa elchazly",
       "contests": 4,
       "years": [
@@ -7357,16 +7191,6 @@
         2019,
         2020,
         2021
-      ]
-    },
-    {
-      "user": "Meneliq",
-      "contests": 4,
-      "years": [
-        2016,
-        2017,
-        2020,
-        2022
       ]
     },
     {
@@ -7420,16 +7244,6 @@
       ]
     },
     {
-      "user": "Rwebogora",
-      "contests": 4,
-      "years": [
-        2014,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Saintabdul06",
       "contests": 4,
       "years": [
@@ -7460,16 +7274,6 @@
       ]
     },
     {
-      "user": "Shoodho",
-      "contests": 4,
-      "years": [
-        2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Summering2018",
       "contests": 4,
       "years": [
@@ -7486,16 +7290,6 @@
         2014,
         2015,
         2016,
-        2022
-      ]
-    },
-    {
-      "user": "Verne Equinox",
-      "contests": 4,
-      "years": [
-        2017,
-        2019,
-        2020,
         2022
       ]
     },
@@ -7644,15 +7438,6 @@
       ]
     },
     {
-      "user": "Brycehughes",
-      "contests": 3,
-      "years": [
-        2017,
-        2020,
-        2022
-      ]
-    },
-    {
       "user": "CapitainAfrika",
       "contests": 3,
       "years": [
@@ -7694,24 +7479,6 @@
       "years": [
         2019,
         2020,
-        2021
-      ]
-    },
-    {
-      "user": "Dyolf77",
-      "contests": 3,
-      "years": [
-        2014,
-        2015,
-        2016
-      ]
-    },
-    {
-      "user": "Edithsme",
-      "contests": 3,
-      "years": [
-        2014,
-        2016,
         2021
       ]
     },
@@ -7824,19 +7591,10 @@
       ]
     },
     {
-      "user": "Jamie Tubers",
+      "user": "Ji-Elle",
       "contests": 3,
       "years": [
-        2015,
-        2017,
-        2019
-      ]
-    },
-    {
-      "user": "Jcornelius",
-      "contests": 3,
-      "years": [
-        2017,
+        2016,
         2019,
         2020
       ]
@@ -7887,15 +7645,6 @@
       ]
     },
     {
-      "user": "Kateregga1",
-      "contests": 3,
-      "years": [
-        2014,
-        2015,
-        2020
-      ]
-    },
-    {
       "user": "Kctzch",
       "contests": 3,
       "years": [
@@ -7914,12 +7663,12 @@
       ]
     },
     {
-      "user": "Lupe",
+      "user": "Meneliq",
       "contests": 3,
       "years": [
-        2020,
-        2021,
-        2022
+        2016,
+        2017,
+        2020
       ]
     },
     {
@@ -7995,30 +7744,12 @@
       ]
     },
     {
-      "user": "MPF",
-      "contests": 3,
-      "years": [
-        2019,
-        2020,
-        2022
-      ]
-    },
-    {
       "user": "Mutiganda",
       "contests": 3,
       "years": [
         2017,
         2020,
         2021
-      ]
-    },
-    {
-      "user": "Mx. Granger",
-      "contests": 3,
-      "years": [
-        2015,
-        2016,
-        2017
       ]
     },
     {
@@ -8067,20 +7798,11 @@
       ]
     },
     {
-      "user": "Reda Kerbouche",
+      "user": "Rwebogora",
       "contests": 3,
       "years": [
-        2014,
-        2015,
-        2016
-      ]
-    },
-    {
-      "user": "Rosiestep",
-      "contests": 3,
-      "years": [
-        2017,
-        2019,
+        2020,
+        2021,
         2022
       ]
     },
@@ -8094,30 +7816,12 @@
       ]
     },
     {
-      "user": "Samson Ssemakadde",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Sayd224",
       "contests": 3,
       "years": [
         2020,
         2021,
         2022
-      ]
-    },
-    {
-      "user": "SelfieCity",
-      "contests": 3,
-      "years": [
-        2015,
-        2020,
-        2021
       ]
     },
     {
@@ -8145,24 +7849,6 @@
         2016,
         2017,
         2019
-      ]
-    },
-    {
-      "user": "Teseo",
-      "contests": 3,
-      "years": [
-        2014,
-        2020,
-        2021
-      ]
-    },
-    {
-      "user": "The Supermind",
-      "contests": 3,
-      "years": [
-        2019,
-        2020,
-        2021
       ]
     },
     {
@@ -8248,10 +7934,10 @@
     {
       "title": "File:Egyptian food Koshary.jpg",
       "country": "Egypt",
-      "views": 18993,
-      "commons_views": 18993,
-      "total_views": 18993,
-      "used_on_count": 191,
+      "views": 18987,
+      "commons_views": 18987,
+      "total_views": 18987,
+      "used_on_count": 193,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Dina Said",
       "license": "CC BY-SA 4.0",
@@ -8284,9 +7970,9 @@
     {
       "title": "File:سمك المناني، تونس.jpg",
       "country": "Tunisia",
-      "views": 13011,
-      "commons_views": 13011,
-      "total_views": 13011,
+      "views": 13010,
+      "commons_views": 13010,
+      "total_views": 13010,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Habib M'henni",
@@ -8380,10 +8066,10 @@
     {
       "title": "File:Mazhanje or Sugar Fruit.jpg",
       "country": "Zimbabwe",
-      "views": 7789,
-      "commons_views": 7789,
-      "total_views": 7789,
-      "used_on_count": 2,
+      "views": 7786,
+      "commons_views": 7786,
+      "total_views": 7786,
+      "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "KuraMyasoFarsh",
       "license": "CC BY-SA 4.0",
@@ -8392,9 +8078,9 @@
     {
       "title": "File:Num num berry.JPG",
       "country": "South Africa",
-      "views": 7504,
-      "commons_views": 7504,
-      "total_views": 7504,
+      "views": 7494,
+      "commons_views": 7494,
+      "total_views": 7494,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Lucinda jolly",
@@ -8466,10 +8152,10 @@
     {
       "title": "File:Egyptian food Koshary.jpg",
       "country": "Egypt",
-      "views": 18993,
-      "commons_views": 18993,
-      "total_views": 18993,
-      "used_on_count": 191,
+      "views": 18987,
+      "commons_views": 18987,
+      "total_views": 18987,
+      "used_on_count": 193,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Egyptian_food_Koshary.jpg/500px-Egyptian_food_Koshary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Dina Said",
       "license": "CC BY-SA 4.0",
@@ -8490,9 +8176,9 @@
     {
       "title": "File:سمك المناني، تونس.jpg",
       "country": "Tunisia",
-      "views": 13011,
-      "commons_views": 13011,
-      "total_views": 13011,
+      "views": 13010,
+      "commons_views": 13010,
+      "total_views": 13010,
       "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg/500px-%D8%B3%D9%85%D9%83_%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%86%D9%8A%D8%8C_%D8%AA%D9%88%D9%86%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Habib M'henni",
@@ -8550,10 +8236,10 @@
     {
       "title": "File:Mazhanje or Sugar Fruit.jpg",
       "country": "Zimbabwe",
-      "views": 7789,
-      "commons_views": 7789,
-      "total_views": 7789,
-      "used_on_count": 2,
+      "views": 7786,
+      "commons_views": 7786,
+      "total_views": 7786,
+      "used_on_count": 1,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mazhanje_or_Sugar_Fruit.jpg/500px-Mazhanje_or_Sugar_Fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "KuraMyasoFarsh",
       "license": "CC BY-SA 4.0",
@@ -8562,9 +8248,9 @@
     {
       "title": "File:Num num berry.JPG",
       "country": "South Africa",
-      "views": 7504,
-      "commons_views": 7504,
-      "total_views": 7504,
+      "views": 7494,
+      "commons_views": 7494,
+      "total_views": 7494,
       "used_on_count": 2,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Num_num_berry.JPG/500px-Num_num_berry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Lucinda jolly",
@@ -8586,10 +8272,10 @@
     {
       "title": "File:Tajines in a pottery shop in Morocco.jpg",
       "country": "Morocco",
-      "views": 6166,
-      "commons_views": 6166,
-      "total_views": 6166,
-      "used_on_count": 23,
+      "views": 6164,
+      "commons_views": 6164,
+      "total_views": 6164,
+      "used_on_count": 24,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tajines_in_a_pottery_shop_in_Morocco.jpg/500px-Tajines_in_a_pottery_shop_in_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Jafri Ali",
       "license": "CC BY-SA 4.0",
@@ -8606,18 +8292,6 @@
       "author": "Brizzybett",
       "license": "CC BY-SA 4.0",
       "year": 2019
-    },
-    {
-      "title": "File:Ak55-Busy afternoon.jpg",
-      "country": "Kenya",
-      "views": 5686,
-      "commons_views": 5686,
-      "total_views": 5686,
-      "used_on_count": 268,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Zuraj studio",
-      "license": "CC BY-SA 4.0",
-      "year": 2015
     },
     {
       "title": "File:A drone footage of Accra central, Ghana.jpg",
@@ -8666,6 +8340,18 @@
       "author": "Mohamed Hozyen Ahmed",
       "license": "CC BY-SA 4.0",
       "year": 2019
+    },
+    {
+      "title": "File:Arafat Dj en prestation 4 (cropped).jpg",
+      "country": "Ivory Coast",
+      "views": 5102,
+      "commons_views": 5102,
+      "total_views": 5102,
+      "used_on_count": 12,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Arafat_Dj_en_prestation_4_%28cropped%29.jpg/500px-Arafat_Dj_en_prestation_4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jacquitoz",
+      "license": "CC BY-SA 4.0",
+      "year": 2016
     }
   ],
   "grand_winners": [
@@ -8674,10 +8360,11 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "ولاء",
+      "uploader": "Dinapriv",
       "country": "Egypt",
       "year": 2014,
       "license": "CC BY-SA 4.0",
+      "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egyptian_Grains.jpg/500px-Egyptian_Grains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -8981,8 +8668,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 13,
-      "author": "Dina Said . This photograph was made by Dina Said and released under the license(s) stated below. You are free to use it"
+      "core_usage_count": 13
     },
     {
       "title": "File:Girls cleaning coffee.JPG",
@@ -8993,6 +8679,7 @@
       "country": "Ethiopia",
       "year": 2014,
       "license": "CC BY-SA 4.0",
+      "author": "Natnael Tadele",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Girls_cleaning_coffee.JPG/500px-Girls_cleaning_coffee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -9024,8 +8711,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 3,
-      "author": "Natnael Tadele"
+      "core_usage_count": 3
     },
     {
       "title": "File:Kisra maker.jpeg",
@@ -9036,6 +8722,7 @@
       "country": "Sudan",
       "year": 2014,
       "license": "CC BY-SA 4.0",
+      "author": "Mohamed Elfatih Hamadien",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kisra_maker.jpeg/500px-Kisra_maker.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -10175,8 +9862,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 36,
-      "author": "Mohamed Elfatih Hamadien"
+      "core_usage_count": 36
     },
     {
       "title": "File:Nutmeg ready.jpg",
@@ -10187,6 +9873,7 @@
       "country": "Tanzania",
       "year": 2014,
       "license": "CC BY-SA 4.0",
+      "author": "Terrence Coombes",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nutmeg_ready.jpg/500px-Nutmeg_ready.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -10286,11 +9973,10 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 10,
-      "author": "Terrence Coombes"
+      "core_usage_count": 10
     },
     {
-      "title": "File:Ak55-Busy afternoon.jpg",
+      "title": "File:Another busy afternoon.jpg",
       "scope": "international",
       "prize_country": null,
       "prize": null,
@@ -10298,12 +9984,9 @@
       "country": "Kenya",
       "year": 2015,
       "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zuraj studio",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Another_busy_afternoon.jpg/500px-Another_busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
-        {
-          "wiki": "bol.wikipedia.org",
-          "title": "Kenya"
-        },
         {
           "wiki": "ca.wikipedia.org",
           "title": "Amistat"
@@ -10341,14 +10024,6 @@
           "title": "Afrika"
         },
         {
-          "wiki": "hy.wikipedia.org",
-          "title": "Սոցիալական_հմտություններ"
-        },
-        {
-          "wiki": "incubator.wikimedia.org",
-          "title": "Wp/bol/Kenya"
-        },
-        {
           "wiki": "incubator.wikimedia.org",
           "title": "Wp/ngi/Nairobi"
         },
@@ -10370,219 +10045,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/cs"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/el"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/gl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/lv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ur"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/bg"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ms"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/gu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/la"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/az"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/be-tarask"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/tl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pt-br"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mwl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ml"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/kn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/io"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/de-formal"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/da"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/or"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wiki_In_Africa/Wiki_Loves_Africa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/id"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -10590,223 +10053,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2021"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/he"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/gu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/bcl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ckb"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hyw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pap"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/min"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/io"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/be-tarask"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ur"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/arq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/su"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/su"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sat"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/el"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/cs"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/jv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/nan"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/nan"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ta"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/de"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -10814,211 +10061,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/he"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ta"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/my"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/mrh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ks-arab"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sat"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/as"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2023"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/kcg"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/fi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/kn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ig"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/uk"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -11030,123 +10073,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/dtp"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/pa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_In_Igbo_2024"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ff"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/aa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ko"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -11162,87 +10089,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/kr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ml"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ff"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/igl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pcm"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/guw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/kaa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/vi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ru"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -11250,87 +10097,11 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pt-br"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ps"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wiki_Loves_Africa_2026/Communication/Twelve_Years_of_Wiki_Loves_Africa"
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2026"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/nl"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -11349,10 +10120,6 @@
           "title": "Amistat"
         },
         {
-          "wiki": "ru.wikinews.org",
-          "title": "Статьи_Википедии_про_Дональда_Трампа_бьют_рекорды_посещаемости"
-        },
-        {
           "wiki": "rw.wikipedia.org",
           "title": "Uburanga_bw'umugore"
         },
@@ -11363,18 +10130,9 @@
         {
           "wiki": "vi.wikipedia.org",
           "title": "Tình_bạn"
-        },
-        {
-          "wiki": "www.wikidata.org",
-          "title": "Q1413287"
-        },
-        {
-          "wiki": "wikimania2016.wikimedia.org",
-          "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 20,
-      "author": "Zuraj studio"
+      "core_usage_count": 16
     },
     {
       "title": "File:Colors of africa.jpg",
@@ -11385,6 +10143,7 @@
       "country": "Ghana",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Dili Osuhor ( Teemages )",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Colors_of_africa.jpg/500px-Colors_of_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -11412,8 +10171,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 5,
-      "author": "Dili Osuhor ( Teemages )"
+      "core_usage_count": 5
     },
     {
       "title": "File:Djey.JPG",
@@ -11424,6 +10182,7 @@
       "country": "Senegal",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Lucas Takerkart",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Djey.JPG/500px-Djey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -11475,8 +10234,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 8,
-      "author": "Lucas Takerkart"
+      "core_usage_count": 8
     },
     {
       "title": "File:Nº 3 HAÏK alt version.jpg",
@@ -11487,6 +10245,7 @@
       "country": "Algeria",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Mus52 , small shadown fix by Wilfredor",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/N%C2%BA_3_HA%C3%8FK_alt_version.jpg/500px-N%C2%BA_3_HA%C3%8FK_alt_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -11546,8 +10305,7 @@
           "title": "Хайк_(одяг)"
         }
       ],
-      "core_usage_count": 14,
-      "author": "Mus52 , small shadown fix by Wilfredor"
+      "core_usage_count": 14
     },
     {
       "title": "File:Kiduku dance.jpg",
@@ -11974,7 +10732,7 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "Wilfredor",
+      "uploader": "Marco Gualazzini",
       "country": "Somalia",
       "year": 2017,
       "license": "CC BY-SA 4.0",
@@ -12049,7 +10807,7 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "Andrew J.Kurbiko",
+      "uploader": "Yann Macherez",
       "country": "Tanzania",
       "year": 2017,
       "license": "CC BY-SA 4.0",
@@ -12227,7 +10985,7 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "Yann",
+      "uploader": "Hozyen",
       "country": "Egypt",
       "year": 2019,
       "license": "CC BY-SA 4.0",
@@ -14972,7 +13730,7 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "Rhododendrites",
+      "uploader": "Amuzujoe",
       "country": "Ghana",
       "year": 2021,
       "license": "CC BY-SA 4.0",
@@ -15709,7 +14467,7 @@
       "scope": "national",
       "prize_country": "Nigeria",
       "prize": null,
-      "uploader": "Megb64",
+      "uploader": "Uniuyo Eyes",
       "country": "Nigeria",
       "year": 2021,
       "license": "CC BY-SA 4.0",
@@ -16375,7 +15133,7 @@
       "scope": "national",
       "prize_country": "Democratic Republic of the Congo",
       "prize": null,
-      "uploader": "IamMM",
+      "uploader": "Tyron Amanpour",
       "country": "the Democratic Republic of the Congo",
       "year": 2022,
       "license": "CC BY-SA 4.0",
@@ -16437,7 +15195,7 @@
       "scope": "national",
       "prize_country": "Democratic Republic of the Congo",
       "prize": null,
-      "uploader": "Pmau",
+      "uploader": "Serge HD",
       "country": "the Democratic Republic of the Congo",
       "year": 2022,
       "license": "CC BY-SA 4.0",

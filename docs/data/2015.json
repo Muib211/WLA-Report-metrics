@@ -1,636 +1,618 @@
 {
   "year": 2015,
-  "generated_at": "2026-12-04T08:25:28.891270+00:00",
-  "total_submissions": 7179,
+  "generated_at": "2026-12-11T21:04:27.029979+00:00",
+  "total_submissions": 7160,
   "root_category_direct_file_count": 7205,
   "sample_method": "full_census",
-  "sample_size": 7179,
+  "sample_size": 7160,
+  "media_types": {
+    "image": 7158,
+    "video": 2,
+    "audio": 0,
+    "other": 0
+  },
   "countries": [
     {
       "name": "Tunisia",
       "count": 1237,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Tunisia"
-      ],
       "types": {
         "image": 1237,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Tunisia"
+      ]
     },
     {
       "name": "Ivory Coast",
       "count": 1139,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
-      ],
       "types": {
         "image": 1139,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
+      ]
     },
     {
       "name": "Cameroon",
       "count": 849,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Cameroon"
-      ],
       "types": {
         "image": 849,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Cameroon"
+      ]
     },
     {
       "name": "Uganda",
       "count": 656,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Uganda"
-      ],
       "types": {
         "image": 654,
         "video": 2,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Uganda"
+      ]
     },
     {
       "name": "Tanzania",
       "count": 466,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Tanzania"
-      ],
       "types": {
         "image": 466,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Tanzania"
+      ]
     },
     {
       "name": "Egypt",
       "count": 434,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Egypt"
-      ],
       "types": {
         "image": 434,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Egypt"
+      ]
     },
     {
       "name": "Nigeria",
       "count": 420,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Nigeria"
-      ],
       "types": {
         "image": 420,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Nigeria"
+      ]
     },
     {
       "name": "Kenya",
       "count": 318,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Kenya"
-      ],
       "types": {
         "image": 318,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Kenya"
+      ]
     },
     {
       "name": "Algeria",
       "count": 273,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Algeria"
-      ],
       "types": {
         "image": 273,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Algeria"
+      ]
     },
     {
       "name": "Ghana",
       "count": 204,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Ghana"
-      ],
       "types": {
         "image": 204,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ghana"
+      ]
     },
     {
       "name": "South Africa",
       "count": 174,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in South Africa"
-      ],
       "types": {
         "image": 174,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in South Africa"
+      ]
     },
     {
       "name": "Morocco",
       "count": 163,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Morocco"
-      ],
       "types": {
         "image": 163,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Morocco"
+      ]
     },
     {
       "name": "Ethiopia",
       "count": 99,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Ethiopia"
-      ],
       "types": {
         "image": 99,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Ethiopia"
+      ]
     },
     {
       "name": "Senegal",
       "count": 81,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Senegal"
-      ],
       "types": {
         "image": 81,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Senegal"
+      ]
     },
     {
       "name": "the Democratic Republic of the Congo",
       "count": 76,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
-      ],
       "types": {
         "image": 76,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
+      ]
     },
     {
       "name": "the Central African Republic",
       "count": 62,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
-      ],
       "types": {
         "image": 62,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
+      ]
     },
     {
       "name": "Benin",
       "count": 50,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Benin"
-      ],
       "types": {
         "image": 50,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Benin"
+      ]
     },
     {
       "name": "Mali",
       "count": 44,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Mali"
-      ],
       "types": {
         "image": 44,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mali"
+      ]
     },
     {
       "name": "Zambia",
       "count": 44,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Zambia"
-      ],
       "types": {
         "image": 44,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Zambia"
+      ]
     },
     {
       "name": "Mozambique",
       "count": 40,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Mozambique"
-      ],
       "types": {
         "image": 40,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mozambique"
+      ]
     },
     {
       "name": "Gabon",
       "count": 32,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Gabon"
-      ],
       "types": {
         "image": 32,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Gabon"
+      ]
     },
     {
       "name": "Namibia",
       "count": 32,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Namibia"
-      ],
       "types": {
         "image": 32,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Namibia"
+      ]
     },
     {
       "name": "Togo",
       "count": 30,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Togo"
-      ],
       "types": {
         "image": 30,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Togo"
+      ]
     },
     {
       "name": "Malawi",
       "count": 28,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Malawi"
-      ],
       "types": {
         "image": 28,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Malawi"
+      ]
     },
     {
       "name": "Rwanda",
       "count": 24,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Rwanda"
-      ],
       "types": {
         "image": 24,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Rwanda"
+      ]
     },
     {
       "name": "Madagascar",
       "count": 23,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Madagascar"
-      ],
       "types": {
         "image": 23,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Madagascar"
+      ]
     },
     {
       "name": "Guinea-Bissau",
       "count": 22,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Guinea-Bissau"
-      ],
       "types": {
         "image": 22,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Guinea-Bissau"
+      ]
     },
     {
       "name": "Burkina Faso",
       "count": 20,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
-      ],
       "types": {
         "image": 20,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
-    },
-    {
-      "name": "an unknown country",
-      "count": 19,
+      },
       "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in an unknown country"
-      ],
-      "types": {
-        "image": 19,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      }
+        "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
+      ]
     },
     {
       "name": "Zimbabwe",
       "count": 16,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
-      ],
       "types": {
         "image": 16,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Zimbabwe"
+      ]
     },
     {
       "name": "France",
       "count": 12,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in France"
-      ],
       "types": {
         "image": 12,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in France"
+      ]
     },
     {
       "name": "Sudan",
       "count": 11,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Sudan"
-      ],
       "types": {
         "image": 11,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Sudan"
+      ]
     },
     {
       "name": "Eswatini",
       "count": 10,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Eswatini"
-      ],
       "types": {
         "image": 10,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Eswatini"
+      ]
     },
     {
       "name": "Somalia",
       "count": 10,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Somalia"
-      ],
       "types": {
         "image": 10,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Somalia"
+      ]
     },
     {
       "name": "South Sudan",
       "count": 9,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in South Sudan"
-      ],
       "types": {
         "image": 9,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in South Sudan"
+      ]
     },
     {
       "name": "Djibouti",
       "count": 8,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Djibouti"
-      ],
       "types": {
         "image": 8,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Djibouti"
+      ]
     },
     {
       "name": "Botswana",
       "count": 7,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Botswana"
-      ],
       "types": {
         "image": 7,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Botswana"
+      ]
     },
     {
       "name": "Réunion",
       "count": 7,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Réunion"
-      ],
       "types": {
         "image": 7,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Réunion"
+      ]
     },
     {
       "name": "Angola",
       "count": 6,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Angola"
-      ],
       "types": {
         "image": 6,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Angola"
+      ]
     },
     {
       "name": "Guinea",
       "count": 6,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Guinea"
-      ],
       "types": {
         "image": 6,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Guinea"
+      ]
     },
     {
       "name": "Mauritania",
       "count": 5,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Mauritania"
-      ],
       "types": {
         "image": 5,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mauritania"
+      ]
     },
     {
       "name": "the Comoros",
       "count": 3,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in the Comoros"
-      ],
       "types": {
         "image": 3,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in the Comoros"
+      ]
     },
     {
       "name": "Eritrea",
       "count": 3,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Eritrea"
-      ],
       "types": {
         "image": 3,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Eritrea"
+      ]
     },
     {
       "name": "Chad",
       "count": 2,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Chad"
-      ],
       "types": {
         "image": 2,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Chad"
+      ]
     },
     {
       "name": "Mauritius",
       "count": 2,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Mauritius"
-      ],
       "types": {
         "image": 2,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Mauritius"
+      ]
     },
     {
       "name": "Niger",
       "count": 2,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Niger"
-      ],
       "types": {
         "image": 2,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Niger"
+      ]
     },
     {
       "name": "Liberia",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2015 in Liberia"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2015 in Liberia"
+      ]
     }
   ],
-  "pending_uncategorized": 35,
+  "pending_uncategorized": 54,
   "top_viewed": [
-    {
-      "title": "File:Ak55-Busy afternoon.jpg",
-      "country": "Kenya",
-      "views": 5686,
-      "commons_views": 5686,
-      "total_views": 5686,
-      "used_on_count": 268,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Zuraj studio",
-      "license": "CC BY-SA 4.0"
-    },
     {
       "title": "File:Djey.JPG",
       "country": "Senegal",
@@ -839,20 +821,46 @@
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Men%27s_Sapeur_inspired_looks_from_SS_15_lookbook.jpg/500px-Men%27s_Sapeur_inspired_looks_from_SS_15_lookbook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Eguanakla",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "File:Girl wearing the traditional dress of Siwa Oasis grinding salt.jpg",
+      "country": "Egypt",
+      "views": 2411,
+      "commons_views": 2411,
+      "total_views": 2411,
+      "used_on_count": 13,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Girl_wearing_the_traditional_dress_of_Siwa_Oasis_grinding_salt.jpg/500px-Girl_wearing_the_traditional_dress_of_Siwa_Oasis_grinding_salt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ahmed Hamed Ahmed",
+      "license": "CC BY-SA 4.0"
     }
   ],
+  "top_media": {
+    "video": [
+      {
+        "title": "File:Achili traditional dance.webm",
+        "country": "Uganda",
+        "views": 317,
+        "commons_views": 317,
+        "total_views": 317,
+        "used_on_count": 2,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Achili_traditional_dance.webm/250px-Achili_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Ngumenawe",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Acholi moving to the stage to perform a traditional dance.webm",
+        "country": "Uganda",
+        "views": 203,
+        "commons_views": 203,
+        "total_views": 203,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm/500px-Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Ngumenawe",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
   "top_viewed_useful": [
-    {
-      "title": "File:Ak55-Busy afternoon.jpg",
-      "country": "Kenya",
-      "views": 5686,
-      "commons_views": 5686,
-      "total_views": 5686,
-      "used_on_count": 268,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "Zuraj studio",
-      "license": "CC BY-SA 4.0"
-    },
     {
       "title": "File:Djey.JPG",
       "country": "Senegal",
@@ -1061,10 +1069,21 @@
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ibibio_in_traditional_attire.jpg/500px-Ibibio_in_traditional_attire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Akan1",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "File:Kenyan Women in Nairobi 01.jpg",
+      "country": "Kenya",
+      "views": 1823,
+      "commons_views": 1823,
+      "total_views": 1823,
+      "used_on_count": 3,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kenyan_Women_in_Nairobi_01.jpg/500px-Kenyan_Women_in_Nairobi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ninara",
+      "license": "CC BY-SA 4.0"
     }
   ],
-  "sample_total_views": 924611,
-  "contributors_count": 723,
+  "sample_total_views": 917091,
+  "contributors_count": 685,
   "contributors": [
     "1000 thoughts",
     "ABir27",
@@ -1114,12 +1133,12 @@
     "Aliya anna",
     "Allanhao",
     "Alto vicky",
-    "Amada44",
     "AmarinAfrica",
     "Amethyst81",
     "Amine loua",
     "AminouT",
     "Amit.0091",
+    "Amna Abdelrahman Elshandaweely",
     "Amna1988",
     "Amqdof",
     "Amrabdellatief",
@@ -1133,9 +1152,7 @@
     "Anje cram kouassi",
     "Annadaou",
     "Anthemis15",
-    "AntonioK",
     "Anutawfiqah",
-    "Archaeodontosaurus",
     "Arcyax",
     "Armelneffala",
     "Artbermiss",
@@ -1143,7 +1160,6 @@
     "Asg nana",
     "Asubwa",
     "Asylvon",
-    "Atibrarian",
     "Atphalix",
     "Auchab",
     "Aureliedu22",
@@ -1204,20 +1220,18 @@
     "Clementalline",
     "Cleosexyb",
     "Coalrosa",
-    "Code jerry",
     "Colouriyo",
     "Colyns2012",
     "Conakry Fashion",
     "Coolysnation",
     "Crisalex37",
     "Cristabella2",
+    "DORINDO",
     "Dagiml",
-    "Dahmani amina",
     "Daniel Msirikale",
     "Danny proff",
     "Dannykitute",
     "Danslafrique",
-    "DarwIn",
     "Dauupicha",
     "Daveklual",
     "David Tamsey",
@@ -1273,7 +1287,6 @@
     "Emmanuelmalish",
     "Emnamizouni",
     "Entomolo",
-    "Ercé",
     "Eric mwazo",
     "Eric rakotomalala",
     "Ericmontanah",
@@ -1283,13 +1296,12 @@
     "Ewinosa",
     "Excellyn",
     "Exclusive by Tola",
-    "FMSky",
     "Factor boys",
     "Faintsmoke",
     "Famacam",
     "Farazmirzaagha",
+    "Fares R",
     "Farida Othman",
-    "FelipeRev",
     "Fhadekhemmy",
     "Fidelisblue",
     "Fifo2308",
@@ -1307,7 +1319,6 @@
     "Gaellepatricia",
     "Galkey",
     "Gamaliel02",
-    "Gameking69",
     "Gastonitos",
     "Gdaleu",
     "Geffka",
@@ -1321,7 +1332,6 @@
     "Guyfah",
     "Guéguémo",
     "Gêt Fenyan",
-    "HLHJ",
     "HOTWATERSA",
     "Habboub1988",
     "Hagargamal36",
@@ -1329,13 +1339,13 @@
     "Handaculture",
     "Happiness Stephen",
     "Happiraphael",
+    "Harissnassam",
     "Hasmody76",
     "Hassan panorama",
     "Hellomoh",
     "Hendirad",
     "Herdrik Rodink",
     "Hermance Koko",
-    "Hiddenhauser",
     "Hiker1960",
     "Hillewikimedia",
     "Hind996",
@@ -1359,7 +1369,6 @@
     "Iris Santos Design 2011",
     "Ishmael Muchena",
     "IssamBarhoumi",
-    "JMK",
     "JY midey",
     "Jacquier-roux",
     "Jacquitoz",
@@ -1371,7 +1380,6 @@
     "Jean Pierre Viljoen",
     "JeanMicheletAnne",
     "Jfoth",
-    "Ji-Elle",
     "JiJi vevo",
     "Jibofoto",
     "Jimmyking1",
@@ -1411,7 +1419,6 @@
     "Kaybass",
     "Kayiwa Allan Benjamin",
     "Kctzch",
-    "Kelechizuvaa",
     "Kenyacharcoal",
     "Kevoyugi",
     "Keziah Kabutu",
@@ -1423,12 +1430,10 @@
     "KiliKarsten",
     "Kinini91",
     "Kiriiah",
-    "Kittycataclysm",
     "Kmwende",
     "Knotty ix",
     "KolanutsKE",
     "Kone seyan",
-    "Koutchoro",
     "Ktserema",
     "Kwame Acheampong",
     "Kwameghana(Bright Kwame Ayisi)",
@@ -1451,7 +1456,6 @@
     "Lindamatsolo",
     "LizetteBuitendag",
     "Lollyday",
-    "Lomita",
     "Looremeta92",
     "Lorie queen",
     "Lotikiyya",
@@ -1462,12 +1466,10 @@
     "LungaKama",
     "Lutendo30",
     "Lynnwacu",
-    "MEKEM Z. Prosper",
     "MKwadyo",
     "MLFDN",
     "Macina1",
     "Mady-khoullé",
-    "Magedmegoemad",
     "Mahdiazouzi",
     "Mahevo Saima",
     "Maja67",
@@ -1478,6 +1480,7 @@
     "Manasechiwaya",
     "Marc Imhotep Cray, M.D.",
     "MarcJP46",
+    "Margarow",
     "Mariaaa009",
     "Mariahgreenstreet",
     "Marie Gaelle NGO NYEMECK",
@@ -1496,11 +1499,11 @@
     "Matthias.faure.27",
     "Mattjread",
     "Mauryn nakiyimba",
+    "Max mangeon",
     "Maxiemango",
     "Maximum avoidance",
     "Maytouna",
     "Medbrokl ertement",
-    "Medium69",
     "Medy georges",
     "Medyrache",
     "Mekem Zamboue Prosper",
@@ -1515,7 +1518,7 @@
     "Michaelpaultz",
     "Michaelphoya",
     "Mika.andrianoelison",
-    "Mngenag",
+    "Mmngoms",
     "MoAfrica123",
     "MoeSmarto",
     "Mohamed Ouda",
@@ -1527,7 +1530,6 @@
     "Morgane75",
     "Morinzel",
     "Moseslondo",
-    "Moumou82",
     "Mr.Evans Madugba",
     "MrSciComm",
     "Mrchinonso",
@@ -1535,7 +1537,6 @@
     "Mustapha BRAHIM DJELLOUL",
     "Muzungupeter",
     "Mwangi mungai",
-    "Mx. Granger",
     "NDEFRU ANGWAFO",
     "NTAKIRUTIMANA Assoumani",
     "Nacera neda",
@@ -1587,7 +1588,6 @@
     "Olowosimon",
     "OnduuLorna",
     "Oneinaquatrillion",
-    "Opencooper",
     "Osia",
     "Oubraaahim",
     "Oumounyvine",
@@ -1595,7 +1595,6 @@
     "Oyene benson",
     "Oyeronke",
     "PEGGYESSAME",
-    "PKM",
     "Pagnebaoule",
     "Pajoe mix",
     "PapaMulinge",
@@ -1619,11 +1618,9 @@
     "Princeo32",
     "PrintyKiss",
     "Pshegubj",
-    "Pticy uleteli",
     "Périscolaire974",
     "QuartierMozart",
     "R7oba.rere",
-    "R8cocin8",
     "Rabiu Kofar Mata",
     "Rachid annoub",
     "Rachidkaabi",
@@ -1639,18 +1636,15 @@
     "ReelikaLo",
     "RenetteLouwLouw",
     "Require Images",
-    "RiadS99",
     "Rifoebla",
-    "Ristiezze",
     "Ritbak",
     "Rkisuze",
     "Robertjohanbakker",
-    "Rodrigo.Argenton",
+    "Rocchi Christian",
     "Rookiewealth01",
     "Rwanyange",
     "Ryadh Gharbi",
     "SAID ISCO",
-    "SHB",
     "SUMAYIRE BOB",
     "SUPREME LACE",
     "Sahli Najla",
@@ -1667,11 +1661,8 @@
     "Sarahakeogh",
     "Saramahrous",
     "Seb Eko",
-    "Sebastian Wallroth",
-    "Secondarywaltz",
     "Sejir",
     "Selengoumadavid",
-    "SelfieCity",
     "Selly Awuor",
     "Serge Adam's",
     "Sharpaxe1055",
@@ -1698,14 +1689,11 @@
     "Soumaya boulati",
     "Spauladah",
     "Ssemujjubernard",
-    "SteinsplitterBot",
     "Stekary",
     "Stockhlm",
     "Stralitzia",
     "SuaveKevinKariuki",
-    "Sulov Jondauss 76",
     "SumuduDhanapala",
-    "Sunielle",
     "Supertangeni",
     "TEAMWEMAPUPPETS",
     "TOUMOU",
@@ -1721,7 +1709,6 @@
     "The Lexash",
     "The arabesk",
     "TheBillBandTheory",
-    "Thesupermat",
     "Thompson success",
     "Tibo IXI obiT",
     "Tlaite OUBADDI",
@@ -1729,12 +1716,10 @@
     "Tobbytex007",
     "Tokowetu",
     "Toto wrap",
-    "Traveler100",
     "Travis gaudence",
     "Tsidoti",
     "Ttarimin",
     "Ttz91",
-    "Tuvalkin",
     "Un tizio discreto",
     "Unphares",
     "Unstoppable Jennie",
@@ -1753,16 +1738,14 @@
     "Vitalis Barosse",
     "Vivaystn",
     "Vivideloquence",
-    "WEMBE RAOUL",
     "Wafwakoland",
     "Waledash",
-    "WanderingWanda",
     "Wanjikuthekenyangirl",
     "Wanjirakinyua",
     "Wassimboulouk",
-    "Wenliufour",
     "Wikibenja76",
     "Wilfredor",
+    "Wissow photographe",
     "Wistar92",
     "Wonanita",
     "Wyckie",
@@ -1774,7 +1757,6 @@
     "Yasield",
     "Yedidiamaureen",
     "Yelo Dizzy",
-    "Ymnes",
     "Yohannes Wondirad",
     "Yoka30",
     "Yotor",
@@ -1787,594 +1769,588 @@
     "Zaki.chicho",
     "Zediajaab",
     "Zuraj studio",
-    "ديفيد عادل وهبة خليل 2",
     "ولاء"
   ],
+  "late_uploads_not_credited": 158,
   "campaign_start_estimate": "2015-10-01T00:00:00",
   "campaign_start": "2015-10-01",
   "campaign_end": "2015-11-30",
   "campaign_window_source": "official",
-  "new_account_before_campaign_count": 575,
-  "new_account_before_campaign_percentage": 79.53,
+  "new_account_before_campaign_count": 574,
+  "new_account_before_campaign_percentage": 83.8,
   "usage": {
-    "total_usage_entries": 3965,
-    "files_used_count": 1124,
-    "files_used_percentage": 15.66,
-    "article_usage_entries": 3556,
-    "incubator_usage_entries": 46,
-    "docs_usage_entries": 363,
-    "files_used_article_count": 1090,
-    "files_used_article_percentage": 15.18,
+    "total_usage_entries": 3730,
+    "files_used_count": 1123,
+    "files_used_percentage": 15.68,
+    "article_usage_entries": 3552,
+    "incubator_usage_entries": 42,
+    "docs_usage_entries": 136,
+    "files_used_article_count": 1089,
+    "files_used_article_percentage": 15.21,
     "by_wiki": [
       {
         "wiki": "fr.wikipedia.org",
-        "count": 741,
+        "count": 740,
         "group": "article",
-        "percentage": 18.69
+        "percentage": 19.84
       },
       {
         "wiki": "en.wikipedia.org",
         "count": 385,
         "group": "article",
-        "percentage": 9.71
-      },
-      {
-        "wiki": "meta.wikimedia.org",
-        "count": 357,
-        "group": "docs",
-        "percentage": 9.0
+        "percentage": 10.32
       },
       {
         "wiki": "ar.wikipedia.org",
         "count": 153,
         "group": "article",
-        "percentage": 3.86
+        "percentage": 4.1
       },
       {
         "wiki": "www.wikidata.org",
-        "count": 136,
+        "count": 135,
         "group": "article",
-        "percentage": 3.43
+        "percentage": 3.62
       },
       {
         "wiki": "ha.wikipedia.org",
         "count": 131,
         "group": "article",
-        "percentage": 3.3
+        "percentage": 3.51
+      },
+      {
+        "wiki": "meta.wikimedia.org",
+        "count": 131,
+        "group": "docs",
+        "percentage": 3.51
       },
       {
         "wiki": "es.wikipedia.org",
         "count": 102,
         "group": "article",
-        "percentage": 2.57
+        "percentage": 2.73
       },
       {
         "wiki": "de.wikipedia.org",
         "count": 74,
         "group": "article",
-        "percentage": 1.87
+        "percentage": 1.98
       },
       {
         "wiki": "ru.wikipedia.org",
         "count": 73,
         "group": "article",
-        "percentage": 1.84
+        "percentage": 1.96
       },
       {
         "wiki": "uk.wikipedia.org",
         "count": 56,
         "group": "article",
-        "percentage": 1.41
+        "percentage": 1.5
       },
       {
         "wiki": "it.wikipedia.org",
         "count": 54,
         "group": "article",
-        "percentage": 1.36
+        "percentage": 1.45
       },
       {
         "wiki": "pt.wikipedia.org",
         "count": 47,
         "group": "article",
-        "percentage": 1.19
-      },
-      {
-        "wiki": "incubator.wikimedia.org",
-        "count": 46,
-        "group": "incubator",
-        "percentage": 1.16
+        "percentage": 1.26
       },
       {
         "wiki": "arz.wikipedia.org",
         "count": 42,
         "group": "article",
-        "percentage": 1.06
+        "percentage": 1.13
+      },
+      {
+        "wiki": "incubator.wikimedia.org",
+        "count": 42,
+        "group": "incubator",
+        "percentage": 1.13
       },
       {
         "wiki": "pl.wikipedia.org",
         "count": 40,
         "group": "article",
-        "percentage": 1.01
+        "percentage": 1.07
       },
       {
         "wiki": "eo.wikipedia.org",
         "count": 39,
         "group": "article",
-        "percentage": 0.98
+        "percentage": 1.05
       },
       {
         "wiki": "ig.wikipedia.org",
         "count": 38,
         "group": "article",
-        "percentage": 0.96
+        "percentage": 1.02
       },
       {
         "wiki": "tr.wikipedia.org",
         "count": 35,
         "group": "article",
-        "percentage": 0.88
+        "percentage": 0.94
       },
       {
         "wiki": "sw.wikipedia.org",
         "count": 33,
         "group": "article",
-        "percentage": 0.83
+        "percentage": 0.88
       },
       {
         "wiki": "lt.wikipedia.org",
         "count": 33,
         "group": "article",
-        "percentage": 0.83
+        "percentage": 0.88
       },
       {
         "wiki": "rw.wikipedia.org",
         "count": 33,
         "group": "article",
-        "percentage": 0.83
+        "percentage": 0.88
       },
       {
         "wiki": "en.wikivoyage.org",
         "count": 33,
         "group": "article",
-        "percentage": 0.83
+        "percentage": 0.88
       },
       {
         "wiki": "en.wiktionary.org",
         "count": 32,
         "group": "article",
-        "percentage": 0.81
+        "percentage": 0.86
       },
       {
         "wiki": "fa.wikipedia.org",
         "count": 32,
         "group": "article",
-        "percentage": 0.81
+        "percentage": 0.86
       },
       {
         "wiki": "id.wikipedia.org",
         "count": 32,
         "group": "article",
-        "percentage": 0.81
+        "percentage": 0.86
       },
       {
         "wiki": "ca.wikipedia.org",
         "count": 30,
         "group": "article",
-        "percentage": 0.76
+        "percentage": 0.8
       },
       {
         "wiki": "nl.wikipedia.org",
         "count": 30,
         "group": "article",
-        "percentage": 0.76
+        "percentage": 0.8
       },
       {
         "wiki": "fi.wikipedia.org",
         "count": 29,
         "group": "article",
-        "percentage": 0.73
+        "percentage": 0.78
       },
       {
         "wiki": "yo.wikipedia.org",
         "count": 27,
         "group": "article",
-        "percentage": 0.68
+        "percentage": 0.72
       },
       {
         "wiki": "ja.wikipedia.org",
         "count": 27,
         "group": "article",
-        "percentage": 0.68
-      },
-      {
-        "wiki": "af.wikipedia.org",
-        "count": 25,
-        "group": "article",
-        "percentage": 0.63
+        "percentage": 0.72
       },
       {
         "wiki": "fr.wiktionary.org",
         "count": 25,
         "group": "article",
-        "percentage": 0.63
+        "percentage": 0.67
+      },
+      {
+        "wiki": "af.wikipedia.org",
+        "count": 24,
+        "group": "article",
+        "percentage": 0.64
       },
       {
         "wiki": "pl.wiktionary.org",
         "count": 24,
         "group": "article",
-        "percentage": 0.61
+        "percentage": 0.64
       },
       {
         "wiki": "vi.wikipedia.org",
         "count": 21,
         "group": "article",
-        "percentage": 0.53
+        "percentage": 0.56
       },
       {
         "wiki": "kk.wikipedia.org",
         "count": 21,
         "group": "article",
-        "percentage": 0.53
+        "percentage": 0.56
       },
       {
         "wiki": "he.wikipedia.org",
         "count": 20,
         "group": "article",
-        "percentage": 0.5
+        "percentage": 0.54
       },
       {
         "wiki": "eu.wikipedia.org",
         "count": 20,
         "group": "article",
-        "percentage": 0.5
+        "percentage": 0.54
       },
       {
         "wiki": "bn.wikipedia.org",
         "count": 19,
         "group": "article",
-        "percentage": 0.48
+        "percentage": 0.51
       },
       {
         "wiki": "cs.wikipedia.org",
         "count": 19,
         "group": "article",
-        "percentage": 0.48
+        "percentage": 0.51
       },
       {
         "wiki": "simple.wikipedia.org",
         "count": 18,
         "group": "article",
-        "percentage": 0.45
+        "percentage": 0.48
       },
       {
         "wiki": "dga.wikipedia.org",
         "count": 18,
         "group": "article",
-        "percentage": 0.45
+        "percentage": 0.48
       },
       {
         "wiki": "zh.wikipedia.org",
         "count": 18,
         "group": "article",
-        "percentage": 0.45
+        "percentage": 0.48
       },
       {
         "wiki": "ko.wikipedia.org",
         "count": 18,
         "group": "article",
-        "percentage": 0.45
+        "percentage": 0.48
       },
       {
         "wiki": "sr.wikipedia.org",
         "count": 18,
         "group": "article",
-        "percentage": 0.45
+        "percentage": 0.48
       },
       {
         "wiki": "as.wikipedia.org",
         "count": 17,
         "group": "article",
-        "percentage": 0.43
+        "percentage": 0.46
       },
       {
         "wiki": "sh.wikipedia.org",
         "count": 17,
         "group": "article",
-        "percentage": 0.43
+        "percentage": 0.46
       },
       {
         "wiki": "lg.wikipedia.org",
         "count": 16,
         "group": "article",
-        "percentage": 0.4
+        "percentage": 0.43
       },
       {
         "wiki": "be.wikipedia.org",
         "count": 16,
         "group": "article",
-        "percentage": 0.4
-      },
-      {
-        "wiki": "hy.wikipedia.org",
-        "count": 16,
-        "group": "article",
-        "percentage": 0.4
+        "percentage": 0.43
       },
       {
         "wiki": "ceb.wikipedia.org",
         "count": 16,
         "group": "article",
-        "percentage": 0.4
+        "percentage": 0.43
       },
       {
         "wiki": "no.wikipedia.org",
         "count": 15,
         "group": "article",
-        "percentage": 0.38
+        "percentage": 0.4
+      },
+      {
+        "wiki": "hy.wikipedia.org",
+        "count": 15,
+        "group": "article",
+        "percentage": 0.4
       },
       {
         "wiki": "ro.wikipedia.org",
         "count": 15,
         "group": "article",
-        "percentage": 0.38
+        "percentage": 0.4
       },
       {
         "wiki": "sv.wikipedia.org",
         "count": 14,
         "group": "article",
-        "percentage": 0.35
+        "percentage": 0.38
       },
       {
         "wiki": "mk.wikipedia.org",
         "count": 13,
         "group": "article",
-        "percentage": 0.33
+        "percentage": 0.35
       },
       {
         "wiki": "it.wikivoyage.org",
         "count": 13,
         "group": "article",
-        "percentage": 0.33
+        "percentage": 0.35
       },
       {
         "wiki": "sg.wiktionary.org",
         "count": 13,
         "group": "article",
-        "percentage": 0.33
+        "percentage": 0.35
       },
       {
         "wiki": "nn.wikipedia.org",
         "count": 13,
         "group": "article",
-        "percentage": 0.33
+        "percentage": 0.35
       },
       {
         "wiki": "gpe.wikipedia.org",
         "count": 12,
         "group": "article",
-        "percentage": 0.3
+        "percentage": 0.32
       },
       {
         "wiki": "hr.wikipedia.org",
         "count": 12,
         "group": "article",
-        "percentage": 0.3
+        "percentage": 0.32
       },
       {
         "wiki": "jv.wikipedia.org",
         "count": 12,
         "group": "article",
-        "percentage": 0.3
+        "percentage": 0.32
       },
       {
         "wiki": "te.wikipedia.org",
         "count": 11,
         "group": "article",
-        "percentage": 0.28
+        "percentage": 0.29
+      },
+      {
+        "wiki": "ur.wikipedia.org",
+        "count": 11,
+        "group": "article",
+        "percentage": 0.29
       },
       {
         "wiki": "dag.wikipedia.org",
         "count": 11,
         "group": "article",
-        "percentage": 0.28
+        "percentage": 0.29
       },
       {
         "wiki": "da.wikipedia.org",
         "count": 11,
         "group": "article",
-        "percentage": 0.28
+        "percentage": 0.29
       },
       {
         "wiki": "ky.wikipedia.org",
         "count": 11,
         "group": "article",
-        "percentage": 0.28
-      },
-      {
-        "wiki": "ur.wikipedia.org",
-        "count": 10,
-        "group": "article",
-        "percentage": 0.25
+        "percentage": 0.29
       },
       {
         "wiki": "sn.wikipedia.org",
         "count": 10,
         "group": "article",
-        "percentage": 0.25
+        "percentage": 0.27
       },
       {
         "wiki": "si.wikipedia.org",
         "count": 10,
         "group": "article",
-        "percentage": 0.25
+        "percentage": 0.27
       },
       {
         "wiki": "mg.wikipedia.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "lv.wikipedia.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "hu.wikipedia.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "zu.wikipedia.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "el.wikipedia.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "fr.wikivoyage.org",
         "count": 9,
         "group": "article",
-        "percentage": 0.23
+        "percentage": 0.24
       },
       {
         "wiki": "gl.wikipedia.org",
         "count": 8,
         "group": "article",
-        "percentage": 0.2
+        "percentage": 0.21
       },
       {
         "wiki": "ka.wikipedia.org",
         "count": 8,
         "group": "article",
-        "percentage": 0.2
+        "percentage": 0.21
       },
       {
         "wiki": "kbp.wikipedia.org",
         "count": 8,
         "group": "article",
-        "percentage": 0.2
+        "percentage": 0.21
       },
       {
         "wiki": "az.wikipedia.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
       },
       {
         "wiki": "ff.wikipedia.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
+      },
+      {
+        "wiki": "hyw.wikipedia.org",
+        "count": 7,
+        "group": "article",
+        "percentage": 0.19
       },
       {
         "wiki": "azb.wikipedia.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
-      },
-      {
-        "wiki": "oc.wikipedia.org",
-        "count": 7,
-        "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
       },
       {
         "wiki": "igl.wikipedia.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
+      },
+      {
+        "wiki": "oc.wikipedia.org",
+        "count": 7,
+        "group": "article",
+        "percentage": 0.19
       },
       {
         "wiki": "de.wikivoyage.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
       },
       {
         "wiki": "tt.wikipedia.org",
         "count": 7,
         "group": "article",
-        "percentage": 0.18
+        "percentage": 0.19
       },
       {
         "wiki": "tl.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "als.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
-      },
-      {
-        "wiki": "hyw.wikipedia.org",
-        "count": 6,
-        "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "bg.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
-      },
-      {
-        "wiki": "bol.wikipedia.org",
-        "count": 6,
-        "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "et.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "kcg.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "bn.wikivoyage.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "it.wikiquote.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "uz.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "tum.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "sl.wikipedia.org",
         "count": 6,
         "group": "article",
-        "percentage": 0.15
+        "percentage": 0.16
       },
       {
         "wiki": "tw.wikipedia.org",
@@ -2402,6 +2378,12 @@
       },
       {
         "wiki": "en.wikiquote.org",
+        "count": 5,
+        "group": "article",
+        "percentage": 0.13
+      },
+      {
+        "wiki": "bol.wikipedia.org",
         "count": 5,
         "group": "article",
         "percentage": 0.13
@@ -2440,55 +2422,49 @@
         "wiki": "so.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
-      },
-      {
-        "wiki": "ru.wikinews.org",
-        "count": 4,
-        "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "hi.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "is.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "simple.wiktionary.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "ary.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "ba.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "pa.wikipedia.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "pl.wikivoyage.org",
         "count": 4,
         "group": "article",
-        "percentage": 0.1
+        "percentage": 0.11
       },
       {
         "wiki": "nl.wiktionary.org",
@@ -2506,12 +2482,6 @@
         "wiki": "shy.wiktionary.org",
         "count": 3,
         "group": "article",
-        "percentage": 0.08
-      },
-      {
-        "wiki": "wikimania2016.wikimedia.org",
-        "count": 3,
-        "group": "docs",
         "percentage": 0.08
       },
       {
@@ -2540,6 +2510,12 @@
       },
       {
         "wiki": "ms.wikipedia.org",
+        "count": 3,
+        "group": "article",
+        "percentage": 0.08
+      },
+      {
+        "wiki": "ru.wikinews.org",
         "count": 3,
         "group": "article",
         "percentage": 0.08
@@ -2692,6 +2668,12 @@
         "wiki": "it.wiktionary.org",
         "count": 2,
         "group": "article",
+        "percentage": 0.05
+      },
+      {
+        "wiki": "wikimania2016.wikimedia.org",
+        "count": 2,
+        "group": "docs",
         "percentage": 0.05
       },
       {
@@ -3172,58 +3154,52 @@
   },
   "uploader_stats": {
     "overall": {
-      "uploaders": 723,
-      "uploads": 7179,
-      "newcomers": 575,
-      "newcomer_percentage": 79.5,
-      "mean_per_uploader": 9.9,
-      "median_per_uploader": 2,
-      "max_per_uploader": 846,
-      "top_uploader_share": 11.8,
-      "single_upload_uploaders": 267,
-      "gini": 0.758,
+      "uploaders": 685,
+      "uploads": 7002,
+      "newcomers": 574,
+      "newcomer_percentage": 83.8,
+      "mean_per_uploader": 10.2,
+      "median_per_uploader": 3,
+      "max_per_uploader": 850,
+      "top_uploader_share": 12.1,
+      "single_upload_uploaders": 234,
+      "gini": 0.754,
       "users": [
         {
           "user": "TOUMOU",
-          "uploads": 846,
+          "uploads": 850,
           "newcomer": false,
           "registered": "2014-01-01"
         },
         {
           "user": "Photokadaffi",
-          "uploads": 465,
+          "uploads": 467,
           "newcomer": true,
           "registered": "2015-10-19"
         },
         {
           "user": "Papischou",
-          "uploads": 455,
+          "uploads": 459,
           "newcomer": false,
           "registered": "2014-04-26"
         },
         {
           "user": "Kamara kolo rachelle",
-          "uploads": 265,
+          "uploads": 269,
           "newcomer": true,
           "registered": "2015-10-08"
         },
         {
           "user": "ولاء",
-          "uploads": 228,
+          "uploads": 229,
           "newcomer": false,
           "registered": "2012-03-13"
         },
         {
           "user": "Ngumenawe",
-          "uploads": 125,
+          "uploads": 127,
           "newcomer": true,
           "registered": "2015-10-08"
-        },
-        {
-          "user": "Ercé",
-          "uploads": 118,
-          "newcomer": false,
-          "registered": "2012-11-05"
         },
         {
           "user": "Faintsmoke",
@@ -3245,7 +3221,7 @@
         },
         {
           "user": "Geugeor",
-          "uploads": 74,
+          "uploads": 77,
           "newcomer": false,
           "registered": "2013-03-21"
         },
@@ -3256,16 +3232,16 @@
           "registered": "2014-11-30"
         },
         {
-          "user": "SteinsplitterBot",
-          "uploads": 69,
-          "newcomer": false,
-          "registered": "2014-04-22"
-        },
-        {
           "user": "Douglaseru",
           "uploads": 59,
           "newcomer": false,
           "registered": "2014-04-30"
+        },
+        {
+          "user": "Neverdie225",
+          "uploads": 57,
+          "newcomer": true,
+          "registered": "2015-09-19"
         },
         {
           "user": "Maryam Mgonja",
@@ -3274,32 +3250,32 @@
           "registered": "2015-06-30"
         },
         {
-          "user": "Neverdie225",
-          "uploads": 56,
-          "newcomer": true,
-          "registered": "2015-09-19"
-        },
-        {
           "user": "Mauryn nakiyimba",
           "uploads": 53,
           "newcomer": true,
           "registered": "2015-09-25"
         },
         {
-          "user": "MKwadyo",
-          "uploads": 50,
-          "newcomer": false,
-          "registered": "2014-11-26"
-        },
-        {
           "user": "Selengoumadavid",
-          "uploads": 50,
+          "uploads": 53,
           "newcomer": true,
           "registered": "2015-10-04"
         },
         {
+          "user": "MKwadyo",
+          "uploads": 52,
+          "newcomer": false,
+          "registered": "2014-11-26"
+        },
+        {
+          "user": "Noomen9",
+          "uploads": 50,
+          "newcomer": false,
+          "registered": "2014-09-02"
+        },
+        {
           "user": "Dezedien",
-          "uploads": 48,
+          "uploads": 49,
           "newcomer": false,
           "registered": "2006-12-08"
         },
@@ -3338,12 +3314,6 @@
           "uploads": 45,
           "newcomer": false,
           "registered": "2015-07-01"
-        },
-        {
-          "user": "Ji-Elle",
-          "uploads": 44,
-          "newcomer": false,
-          "registered": "2006-03-03"
         },
         {
           "user": "IssamBarhoumi",
@@ -3394,6 +3364,18 @@
           "registered": "2014-09-10"
         },
         {
+          "user": "Farida Othman",
+          "uploads": 34,
+          "newcomer": true,
+          "registered": "2015-11-19"
+        },
+        {
+          "user": "Tobbytex007",
+          "uploads": 33,
+          "newcomer": true,
+          "registered": "2015-11-02"
+        },
+        {
           "user": "Cheima fezzani",
           "uploads": 32,
           "newcomer": true,
@@ -3412,24 +3394,6 @@
           "registered": "2014-11-05"
         },
         {
-          "user": "Moumou82",
-          "uploads": 31,
-          "newcomer": false,
-          "registered": "2006-11-22"
-        },
-        {
-          "user": "Noomen9",
-          "uploads": 31,
-          "newcomer": false,
-          "registered": "2014-09-02"
-        },
-        {
-          "user": "Tobbytex007",
-          "uploads": 31,
-          "newcomer": true,
-          "registered": "2015-11-02"
-        },
-        {
           "user": "Simivic",
           "uploads": 30,
           "newcomer": true,
@@ -3442,10 +3406,22 @@
           "registered": "2015-09-28"
         },
         {
+          "user": "Gdaleu",
+          "uploads": 29,
+          "newcomer": true,
+          "registered": "2015-11-16"
+        },
+        {
           "user": "Makangarajustin",
           "uploads": 29,
           "newcomer": true,
           "registered": "2015-11-06"
+        },
+        {
+          "user": "Vinod Narbar",
+          "uploads": 29,
+          "newcomer": true,
+          "registered": "2015-10-07"
         },
         {
           "user": "Jamie Tubers",
@@ -3454,16 +3430,16 @@
           "registered": "2014-07-14"
         },
         {
-          "user": "Vinod Narbar",
-          "uploads": 28,
-          "newcomer": true,
-          "registered": "2015-10-07"
-        },
-        {
           "user": "Yasield",
           "uploads": 27,
           "newcomer": false,
           "registered": "2013-11-06"
+        },
+        {
+          "user": "MarionLavabre",
+          "uploads": 26,
+          "newcomer": true,
+          "registered": "2015-11-22"
         },
         {
           "user": "OBERSON",
@@ -3472,22 +3448,16 @@
           "registered": "2015-10-13"
         },
         {
-          "user": "Gdaleu",
-          "uploads": 25,
-          "newcomer": true,
-          "registered": "2015-11-16"
-        },
-        {
           "user": "Eid John",
           "uploads": 24,
           "newcomer": true,
           "registered": "2015-09-16"
         },
         {
-          "user": "MarionLavabre",
+          "user": "MarwanAndrew",
           "uploads": 24,
           "newcomer": true,
-          "registered": "2015-11-22"
+          "registered": "2015-11-03"
         },
         {
           "user": "Njomgnam05",
@@ -3520,22 +3490,28 @@
           "registered": "2015-11-06"
         },
         {
-          "user": "MarwanAndrew",
-          "uploads": 23,
-          "newcomer": true,
-          "registered": "2015-11-03"
-        },
-        {
           "user": "Alidavid1986",
           "uploads": 22,
           "newcomer": true,
           "registered": "2015-11-28"
         },
         {
+          "user": "Pagnebaoule",
+          "uploads": 22,
+          "newcomer": true,
+          "registered": "2015-11-08"
+        },
+        {
           "user": "Smart villager",
           "uploads": 22,
           "newcomer": true,
           "registered": "2015-11-11"
+        },
+        {
+          "user": "Eguanakla",
+          "uploads": 21,
+          "newcomer": true,
+          "registered": "2015-10-04"
         },
         {
           "user": "JY midey",
@@ -3556,6 +3532,12 @@
           "registered": "2014-07-07"
         },
         {
+          "user": "Odile RAPEAU",
+          "uploads": 21,
+          "newcomer": true,
+          "registered": "2015-10-11"
+        },
+        {
           "user": "Boulati maya",
           "uploads": 20,
           "newcomer": true,
@@ -3568,22 +3550,10 @@
           "registered": "2015-10-30"
         },
         {
-          "user": "Odile RAPEAU",
+          "user": "Linda safta",
           "uploads": 20,
           "newcomer": true,
-          "registered": "2015-10-11"
-        },
-        {
-          "user": "Pagnebaoule",
-          "uploads": 20,
-          "newcomer": true,
-          "registered": "2015-11-08"
-        },
-        {
-          "user": "Eguanakla",
-          "uploads": 19,
-          "newcomer": true,
-          "registered": "2015-10-04"
+          "registered": "2015-11-13"
         },
         {
           "user": "Khamagama",
@@ -3604,16 +3574,16 @@
           "registered": "2015-10-15"
         },
         {
+          "user": "Bemmax",
+          "uploads": 18,
+          "newcomer": true,
+          "registered": "2015-10-28"
+        },
+        {
           "user": "Dejazzeez",
           "uploads": 18,
           "newcomer": true,
           "registered": "2015-11-06"
-        },
-        {
-          "user": "Linda safta",
-          "uploads": 18,
-          "newcomer": true,
-          "registered": "2015-11-13"
         },
         {
           "user": "Ahiaticourage",
@@ -3634,22 +3604,22 @@
           "registered": "2015-09-25"
         },
         {
-          "user": "Osia",
-          "uploads": 17,
-          "newcomer": false,
-          "registered": "2014-12-27"
-        },
-        {
-          "user": "Bemmax",
+          "user": "Djonilerou",
           "uploads": 16,
           "newcomer": true,
-          "registered": "2015-10-28"
+          "registered": "2015-11-01"
         },
         {
           "user": "Ewinosa",
           "uploads": 16,
           "newcomer": true,
           "registered": "2015-10-08"
+        },
+        {
+          "user": "Habboub1988",
+          "uploads": 16,
+          "newcomer": true,
+          "registered": "2015-11-01"
         },
         {
           "user": "Kanda batakila",
@@ -3662,6 +3632,18 @@
           "uploads": 16,
           "newcomer": true,
           "registered": "2015-10-16"
+        },
+        {
+          "user": "Osia",
+          "uploads": 16,
+          "newcomer": false,
+          "registered": "2014-12-27"
+        },
+        {
+          "user": "Sophie Graubert",
+          "uploads": 16,
+          "newcomer": false,
+          "registered": "2012-11-27"
         },
         {
           "user": "Acetise",
@@ -3682,22 +3664,16 @@
           "registered": "2015-11-23"
         },
         {
-          "user": "Habboub1988",
-          "uploads": 15,
-          "newcomer": true,
-          "registered": "2015-11-01"
-        },
-        {
           "user": "Sami Mlouhi",
           "uploads": 15,
           "newcomer": true,
           "registered": "2015-11-15"
         },
         {
-          "user": "Sophie Graubert",
+          "user": "Sejir",
           "uploads": 15,
           "newcomer": false,
-          "registered": "2012-11-27"
+          "registered": "2015-05-10"
         },
         {
           "user": "Iris Santos Design 2011",
@@ -3736,22 +3712,28 @@
           "registered": "2015-11-22"
         },
         {
-          "user": "Sejir",
-          "uploads": 14,
-          "newcomer": false,
-          "registered": "2015-05-10"
-        },
-        {
           "user": "Bertrandguegaba",
           "uploads": 13,
           "newcomer": false,
           "registered": "2015-07-25"
         },
         {
+          "user": "DistinctClothing",
+          "uploads": 13,
+          "newcomer": true,
+          "registered": "2015-10-06"
+        },
+        {
           "user": "Leunajones",
           "uploads": 13,
           "newcomer": false,
           "registered": "2015-05-27"
+        },
+        {
+          "user": "Mady-khoullé",
+          "uploads": 13,
+          "newcomer": true,
+          "registered": "2015-11-30"
         },
         {
           "user": "Tmwatha",
@@ -3796,12 +3778,6 @@
           "registered": "2015-11-30"
         },
         {
-          "user": "Mady-khoullé",
-          "uploads": 12,
-          "newcomer": true,
-          "registered": "2015-11-30"
-        },
-        {
           "user": "Mohamed Ouda",
           "uploads": 12,
           "newcomer": false,
@@ -3838,12 +3814,6 @@
           "registered": "2014-07-14"
         },
         {
-          "user": "DistinctClothing",
-          "uploads": 11,
-          "newcomer": true,
-          "registered": "2015-10-06"
-        },
-        {
           "user": "Handaculture",
           "uploads": 11,
           "newcomer": true,
@@ -3860,6 +3830,12 @@
           "uploads": 11,
           "newcomer": true,
           "registered": "2015-10-22"
+        },
+        {
+          "user": "Olaniyan Olushola",
+          "uploads": 11,
+          "newcomer": false,
+          "registered": "2014-06-19"
         },
         {
           "user": "Snapoutphoto",
@@ -3898,6 +3874,12 @@
           "registered": "2015-08-25"
         },
         {
+          "user": "Amine loua",
+          "uploads": 10,
+          "newcomer": true,
+          "registered": "2015-09-15"
+        },
+        {
           "user": "Chris Caby",
           "uploads": 10,
           "newcomer": true,
@@ -3914,12 +3896,6 @@
           "uploads": 10,
           "newcomer": true,
           "registered": "2015-10-16"
-        },
-        {
-          "user": "Farida Othman",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2015-11-19"
         },
         {
           "user": "Francesca augustin",
@@ -3958,28 +3934,22 @@
           "registered": "2015-10-23"
         },
         {
-          "user": "Olaniyan Olushola",
-          "uploads": 10,
-          "newcomer": false,
-          "registered": "2014-06-19"
-        },
-        {
           "user": "Sophiestolle",
           "uploads": 10,
           "newcomer": true,
           "registered": "2015-11-17"
         },
         {
+          "user": "Abdellahkhaled",
+          "uploads": 9,
+          "newcomer": true,
+          "registered": "2015-11-29"
+        },
+        {
           "user": "Akly",
           "uploads": 9,
           "newcomer": true,
           "registered": "2015-11-11"
-        },
-        {
-          "user": "Amine loua",
-          "uploads": 9,
-          "newcomer": true,
-          "registered": "2015-09-15"
         },
         {
           "user": "Annadaou",
@@ -3992,6 +3962,12 @@
           "uploads": 9,
           "newcomer": true,
           "registered": "2015-10-28"
+        },
+        {
+          "user": "Benmahjoub mohamed",
+          "uploads": 9,
+          "newcomer": false,
+          "registered": "2014-09-02"
         },
         {
           "user": "Chima222",
@@ -4036,16 +4012,16 @@
           "registered": "2015-11-06"
         },
         {
+          "user": "Samwan31",
+          "uploads": 9,
+          "newcomer": true,
+          "registered": "2015-10-12"
+        },
+        {
           "user": "Selly Awuor",
           "uploads": 9,
           "newcomer": true,
           "registered": "2015-11-10"
-        },
-        {
-          "user": "Abdellahkhaled",
-          "uploads": 8,
-          "newcomer": true,
-          "registered": "2015-11-29"
         },
         {
           "user": "Andreaambia",
@@ -4058,12 +4034,6 @@
           "uploads": 8,
           "newcomer": true,
           "registered": "2015-10-08"
-        },
-        {
-          "user": "Benmahjoub mohamed",
-          "uploads": 8,
-          "newcomer": false,
-          "registered": "2014-09-02"
         },
         {
           "user": "David cheyo",
@@ -4120,10 +4090,16 @@
           "registered": "2014-10-13"
         },
         {
-          "user": "R8cocin8",
+          "user": "Wissow photographe",
+          "uploads": 8,
+          "newcomer": true,
+          "registered": "2015-10-31"
+        },
+        {
+          "user": "Wistar92",
           "uploads": 8,
           "newcomer": false,
-          "registered": "2021-01-31"
+          "registered": "2011-05-12"
         },
         {
           "user": "Yaleyla",
@@ -4148,6 +4124,12 @@
           "uploads": 7,
           "newcomer": false,
           "registered": "2015-05-21"
+        },
+        {
+          "user": "Aureliedu22",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2015-11-24"
         },
         {
           "user": "Benita Nnachortam",
@@ -4186,6 +4168,12 @@
           "registered": "2006-01-01"
         },
         {
+          "user": "Ettaifour",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2015-11-21"
+        },
+        {
           "user": "Hasmody76",
           "uploads": 7,
           "newcomer": true,
@@ -4202,6 +4190,12 @@
           "uploads": 7,
           "newcomer": true,
           "registered": "2015-10-03"
+        },
+        {
+          "user": "Macina1",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2015-10-04"
         },
         {
           "user": "Mohamedazzi",
@@ -4240,6 +4234,12 @@
           "registered": "2015-10-11"
         },
         {
+          "user": "Vincetsr",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2015-11-17"
+        },
+        {
           "user": "Abdelhalim oukazi",
           "uploads": 6,
           "newcomer": true,
@@ -4258,28 +4258,22 @@
           "registered": "2015-11-02"
         },
         {
-          "user": "Aureliedu22",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2015-11-24"
-        },
-        {
           "user": "Bakbaloi",
           "uploads": 6,
           "newcomer": true,
           "registered": "2015-10-19"
         },
         {
+          "user": "Benlilkon93",
+          "uploads": 6,
+          "newcomer": true,
+          "registered": "2015-11-24"
+        },
+        {
           "user": "Chisness",
           "uploads": 6,
           "newcomer": true,
           "registered": "2015-10-19"
-        },
-        {
-          "user": "Ettaifour",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2015-11-21"
         },
         {
           "user": "Famacam",
@@ -4310,12 +4304,6 @@
           "uploads": 6,
           "newcomer": true,
           "registered": "2015-11-25"
-        },
-        {
-          "user": "Macina1",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2015-10-04"
         },
         {
           "user": "Matthias.faure.27",
@@ -4360,18 +4348,6 @@
           "registered": "2015-08-20"
         },
         {
-          "user": "Vincetsr",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2015-11-17"
-        },
-        {
-          "user": "Wistar92",
-          "uploads": 6,
-          "newcomer": false,
-          "registered": "2011-05-12"
-        },
-        {
           "user": "Zediajaab",
           "uploads": 6,
           "newcomer": true,
@@ -4384,10 +4360,10 @@
           "registered": "2015-11-04"
         },
         {
-          "user": "Aimty2015",
+          "user": "Akan1",
           "uploads": 5,
           "newcomer": true,
-          "registered": "2015-10-23"
+          "registered": "2015-11-20"
         },
         {
           "user": "Amethyst81",
@@ -4486,6 +4462,12 @@
           "registered": "2015-11-11"
         },
         {
+          "user": "Patrick Atonji",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2015-10-04"
+        },
+        {
           "user": "Prasadkrishnapn",
           "uploads": 5,
           "newcomer": true,
@@ -4498,6 +4480,12 @@
           "registered": "2013-10-07"
         },
         {
+          "user": "Périscolaire974",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2015-11-26"
+        },
+        {
           "user": "Rkisuze",
           "uploads": 5,
           "newcomer": true,
@@ -4508,12 +4496,6 @@
           "uploads": 5,
           "newcomer": true,
           "registered": "2015-10-29"
-        },
-        {
-          "user": "Rwanyange",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2015-10-13"
         },
         {
           "user": "Sahli Najla",
@@ -4564,6 +4546,12 @@
           "registered": "2015-11-24"
         },
         {
+          "user": "Abinami",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2015-10-24"
+        },
+        {
           "user": "Abir tb",
           "uploads": 4,
           "newcomer": false,
@@ -4582,34 +4570,16 @@
           "registered": "2015-11-05"
         },
         {
-          "user": "Akan1",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2015-11-20"
-        },
-        {
           "user": "Amrabdellatief",
           "uploads": 4,
           "newcomer": false,
           "registered": "2015-08-26"
         },
         {
-          "user": "Atibrarian",
-          "uploads": 4,
-          "newcomer": false,
-          "registered": "2020-05-22"
-        },
-        {
           "user": "Aziz.ait.banti",
           "uploads": 4,
           "newcomer": false,
           "registered": "2015-05-07"
-        },
-        {
-          "user": "Benlilkon93",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2015-11-24"
         },
         {
           "user": "Caroleina",
@@ -4726,16 +4696,10 @@
           "registered": "2015-10-02"
         },
         {
-          "user": "MEKEM Z. Prosper",
-          "uploads": 4,
-          "newcomer": false,
-          "registered": "2023-03-30"
-        },
-        {
-          "user": "Magedmegoemad",
+          "user": "Mahevo Saima",
           "uploads": 4,
           "newcomer": true,
-          "registered": "2015-10-14"
+          "registered": "2015-10-15"
         },
         {
           "user": "Mariahgreenstreet",
@@ -4754,12 +4718,6 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2015-10-19"
-        },
-        {
-          "user": "Mx. Granger",
-          "uploads": 4,
-          "newcomer": false,
-          "registered": "2013-01-20"
         },
         {
           "user": "Nacera neda",
@@ -4798,22 +4756,10 @@
           "registered": "2015-10-14"
         },
         {
-          "user": "Patrick Atonji",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2015-10-04"
-        },
-        {
           "user": "Pitchoon76",
           "uploads": 4,
           "newcomer": true,
           "registered": "2015-10-01"
-        },
-        {
-          "user": "Périscolaire974",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2015-11-26"
         },
         {
           "user": "Rifoebla",
@@ -4834,6 +4780,12 @@
           "registered": "2009-05-23"
         },
         {
+          "user": "SumuduDhanapala",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2015-10-24"
+        },
+        {
           "user": "TEAMWEMAPUPPETS",
           "uploads": 4,
           "newcomer": true,
@@ -4844,12 +4796,6 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2015-10-16"
-        },
-        {
-          "user": "Wenliufour",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2015-11-10"
         },
         {
           "user": "Wonanita",
@@ -4880,12 +4826,6 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2015-10-09"
-        },
-        {
-          "user": "Abinami",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2015-10-24"
         },
         {
           "user": "Achitate",
@@ -4924,10 +4864,10 @@
           "registered": "2015-10-22"
         },
         {
-          "user": "Archaeodontosaurus",
+          "user": "Amna Abdelrahman Elshandaweely",
           "uploads": 3,
-          "newcomer": false,
-          "registered": "2009-03-15"
+          "newcomer": true,
+          "registered": "2015-11-11"
         },
         {
           "user": "Bensombo",
@@ -5116,12 +5056,6 @@
           "registered": "2015-10-04"
         },
         {
-          "user": "Mahevo Saima",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2015-10-15"
-        },
-        {
           "user": "Malika ghotisse",
           "uploads": 3,
           "newcomer": true,
@@ -5150,6 +5084,12 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2015-11-20"
+        },
+        {
+          "user": "Medy georges",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2015-10-02"
         },
         {
           "user": "Nasro benko",
@@ -5188,6 +5128,12 @@
           "registered": "2015-11-30"
         },
         {
+          "user": "Paul MARRON",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2015-10-03"
+        },
+        {
           "user": "Pepeangola",
           "uploads": 3,
           "newcomer": true,
@@ -5212,6 +5158,12 @@
           "registered": "2015-10-04"
         },
         {
+          "user": "Rwanyange",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2015-10-13"
+        },
+        {
           "user": "Saraaahdz31",
           "uploads": 3,
           "newcomer": true,
@@ -5230,22 +5182,22 @@
           "registered": "2012-11-13"
         },
         {
-          "user": "SumuduDhanapala",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2015-10-24"
-        },
-        {
-          "user": "Sunielle",
-          "uploads": 3,
-          "newcomer": false,
-          "registered": "2024-12-24"
-        },
-        {
           "user": "Supertangeni",
           "uploads": 3,
           "newcomer": true,
           "registered": "2015-11-11"
+        },
+        {
+          "user": "Tanaka57",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2015-10-10"
+        },
+        {
+          "user": "Ttarimin",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2015-10-08"
         },
         {
           "user": "Usherreuben",
@@ -5290,12 +5242,6 @@
           "registered": "2015-11-11"
         },
         {
-          "user": "Ymnes",
-          "uploads": 3,
-          "newcomer": false,
-          "registered": "2013-09-14"
-        },
-        {
           "user": "ABir27",
           "uploads": 2,
           "newcomer": false,
@@ -5324,6 +5270,12 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-10-06"
+        },
+        {
+          "user": "Aimty2015",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-10-23"
         },
         {
           "user": "Akomeya Dya",
@@ -5416,12 +5368,6 @@
           "registered": "2015-10-18"
         },
         {
-          "user": "Dahmani amina",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2016-03-09"
-        },
-        {
           "user": "Daveklual",
           "uploads": 2,
           "newcomer": true,
@@ -5450,6 +5396,12 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-11-02"
+        },
+        {
+          "user": "Ducattony",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-10-06"
         },
         {
           "user": "Dudu.ehis",
@@ -5506,6 +5458,12 @@
           "registered": "2015-11-26"
         },
         {
+          "user": "Fares R",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-10-02"
+        },
+        {
           "user": "Fifo2308",
           "uploads": 2,
           "newcomer": true,
@@ -5524,10 +5482,28 @@
           "registered": "2015-10-30"
         },
         {
+          "user": "Galkey",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-10-25"
+        },
+        {
+          "user": "Ghachi Ishaq",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-11-24"
+        },
+        {
           "user": "Guyfah",
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-11-02"
+        },
+        {
+          "user": "Guéguémo",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-11-18"
         },
         {
           "user": "Gêt Fenyan",
@@ -5602,12 +5578,6 @@
           "registered": "2015-10-04"
         },
         {
-          "user": "Kelechizuvaa",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2015-11-20"
-        },
-        {
           "user": "Knotty ix",
           "uploads": 2,
           "newcomer": true,
@@ -5636,12 +5606,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-10-10"
-        },
-        {
-          "user": "Lomita",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2009-07-02"
         },
         {
           "user": "Ludovic Hirlimann",
@@ -5686,12 +5650,6 @@
           "registered": "2015-10-26"
         },
         {
-          "user": "Medy georges",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2015-10-02"
-        },
-        {
           "user": "Medyrache",
           "uploads": 2,
           "newcomer": false,
@@ -5702,6 +5660,12 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-10-30"
+        },
+        {
+          "user": "Mohcinemar",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-11-04"
         },
         {
           "user": "Morinzel",
@@ -5764,16 +5728,22 @@
           "registered": "2015-11-18"
         },
         {
+          "user": "Oyene benson",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2015-10-12"
+        },
+        {
           "user": "Pajoe mix",
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-10-14"
         },
         {
-          "user": "Paul MARRON",
+          "user": "Pedro TL Francisco",
           "uploads": 2,
           "newcomer": true,
-          "registered": "2015-10-03"
+          "registered": "2015-10-01"
         },
         {
           "user": "Prateek monro",
@@ -5798,12 +5768,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-10-25"
-        },
-        {
-          "user": "Samwan31",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2015-10-12"
         },
         {
           "user": "Sharpaxe1055",
@@ -5860,12 +5824,6 @@
           "registered": "2015-10-18"
         },
         {
-          "user": "Tanaka57",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2015-10-10"
-        },
-        {
           "user": "Taona Makunika",
           "uploads": 2,
           "newcomer": true,
@@ -5894,12 +5852,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2015-11-16"
-        },
-        {
-          "user": "Ttarimin",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2015-10-08"
         },
         {
           "user": "Yoka30",
@@ -6010,12 +5962,6 @@
           "registered": "2015-10-25"
         },
         {
-          "user": "Amada44",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2006-12-04"
-        },
-        {
           "user": "Amna1988",
           "uploads": 1,
           "newcomer": true,
@@ -6038,12 +5984,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-11-26"
-        },
-        {
-          "user": "AntonioK",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-01-03"
         },
         {
           "user": "Anutawfiqah",
@@ -6208,12 +6148,6 @@
           "registered": "2015-11-06"
         },
         {
-          "user": "Code jerry",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-15"
-        },
-        {
           "user": "Colouriyo",
           "uploads": 1,
           "newcomer": true,
@@ -6232,10 +6166,10 @@
           "registered": "2015-10-18"
         },
         {
-          "user": "DarwIn",
+          "user": "DORINDO",
           "uploads": 1,
-          "newcomer": false,
-          "registered": "2009-02-28"
+          "newcomer": true,
+          "registered": "2015-10-28"
         },
         {
           "user": "David Tamsey",
@@ -6262,12 +6196,6 @@
           "registered": "2015-11-29"
         },
         {
-          "user": "Djonilerou",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-11-01"
-        },
-        {
           "user": "Donadello",
           "uploads": 1,
           "newcomer": false,
@@ -6290,12 +6218,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2015-03-23"
-        },
-        {
-          "user": "Ducattony",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-06"
         },
         {
           "user": "Dunncan10",
@@ -6370,22 +6292,10 @@
           "registered": "2015-11-04"
         },
         {
-          "user": "FMSky",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-01-09"
-        },
-        {
           "user": "Factor boys",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-21"
-        },
-        {
-          "user": "FelipeRev",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2016-07-22"
         },
         {
           "user": "First sportDamanhour",
@@ -6418,22 +6328,10 @@
           "registered": "2015-10-12"
         },
         {
-          "user": "Galkey",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-25"
-        },
-        {
           "user": "Gamaliel02",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-11-19"
-        },
-        {
-          "user": "Gameking69",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2023-12-28"
         },
         {
           "user": "Geffka",
@@ -6446,12 +6344,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-19"
-        },
-        {
-          "user": "Ghachi Ishaq",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-11-24"
         },
         {
           "user": "Gnaallawayo",
@@ -6472,18 +6364,6 @@
           "registered": "2015-10-09"
         },
         {
-          "user": "Guéguémo",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-11-18"
-        },
-        {
-          "user": "HLHJ",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-04-20"
-        },
-        {
           "user": "Hagargamal36",
           "uploads": 1,
           "newcomer": true,
@@ -6496,6 +6376,12 @@
           "registered": "2015-11-02"
         },
         {
+          "user": "Harissnassam",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2015-10-19"
+        },
+        {
           "user": "Hassan panorama",
           "uploads": 1,
           "newcomer": true,
@@ -6506,12 +6392,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2015-05-17"
-        },
-        {
-          "user": "Hiddenhauser",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-09-05"
         },
         {
           "user": "Hind996",
@@ -6572,12 +6452,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-25"
-        },
-        {
-          "user": "JMK",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-05-30"
         },
         {
           "user": "Jaiyeyonmis",
@@ -6688,12 +6562,6 @@
           "registered": "2015-10-10"
         },
         {
-          "user": "Kittycataclysm",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2019-07-12"
-        },
-        {
           "user": "Kmwende",
           "uploads": 1,
           "newcomer": true,
@@ -6704,12 +6572,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-16"
-        },
-        {
-          "user": "Koutchoro",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-05"
         },
         {
           "user": "Ktserema",
@@ -6802,6 +6664,12 @@
           "registered": "2015-10-17"
         },
         {
+          "user": "Margarow",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2015-10-15"
+        },
+        {
           "user": "Marie Gaelle NGO NYEMECK",
           "uploads": 1,
           "newcomer": true,
@@ -6838,6 +6706,12 @@
           "registered": "2015-10-08"
         },
         {
+          "user": "Max mangeon",
+          "uploads": 1,
+          "newcomer": false,
+          "registered": "2016-01-15"
+        },
+        {
           "user": "Maximum avoidance",
           "uploads": 1,
           "newcomer": true,
@@ -6848,12 +6722,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-26"
-        },
-        {
-          "user": "Medium69",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2006-10-01"
         },
         {
           "user": "Menai med selim",
@@ -6910,10 +6778,10 @@
           "registered": "2014-04-23"
         },
         {
-          "user": "Mngenag",
+          "user": "Mmngoms",
           "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-11-11"
+          "newcomer": false,
+          "registered": "2013-02-01"
         },
         {
           "user": "MoAfrica123",
@@ -6938,12 +6806,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2015-05-01"
-        },
-        {
-          "user": "Mohcinemar",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-11-04"
         },
         {
           "user": "Moseslondo",
@@ -7066,34 +6928,16 @@
           "registered": "2015-11-03"
         },
         {
-          "user": "Opencooper",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-02-03"
-        },
-        {
           "user": "Oubraaahim",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-16"
         },
         {
-          "user": "Oyene benson",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-12"
-        },
-        {
           "user": "Oyeronke",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-21"
-        },
-        {
-          "user": "PKM",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2006-06-03"
         },
         {
           "user": "PapaMulinge",
@@ -7120,12 +6964,6 @@
           "registered": "2015-11-05"
         },
         {
-          "user": "Pedro TL Francisco",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-01"
-        },
-        {
           "user": "Penny worth 01",
           "uploads": 1,
           "newcomer": true,
@@ -7142,12 +6980,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-01"
-        },
-        {
-          "user": "Pticy uleteli",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-01-23"
         },
         {
           "user": "QuartierMozart",
@@ -7186,28 +7018,16 @@
           "registered": "2015-10-20"
         },
         {
-          "user": "RiadS99",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-04-13"
-        },
-        {
-          "user": "Ristiezze",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2015-10-18"
-        },
-        {
           "user": "Ritbak",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-09-26"
         },
         {
-          "user": "Rodrigo.Argenton",
+          "user": "Rocchi Christian",
           "uploads": 1,
           "newcomer": false,
-          "registered": "2007-01-15"
+          "registered": "2014-07-30"
         },
         {
           "user": "Rookiewealth01",
@@ -7220,12 +7040,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2015-06-01"
-        },
-        {
-          "user": "SHB",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-01-25"
         },
         {
           "user": "SUMAYIRE BOB",
@@ -7276,24 +7090,6 @@
           "registered": "2015-10-03"
         },
         {
-          "user": "Sebastian Wallroth",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": null
-        },
-        {
-          "user": "Secondarywaltz",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-11-15"
-        },
-        {
-          "user": "SelfieCity",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-12-16"
-        },
-        {
           "user": "Shividou",
           "uploads": 1,
           "newcomer": true,
@@ -7336,12 +7132,6 @@
           "registered": "2015-11-29"
         },
         {
-          "user": "Sulov Jondauss 76",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2025-03-20"
-        },
-        {
           "user": "Taban Phillip",
           "uploads": 1,
           "newcomer": true,
@@ -7360,12 +7150,6 @@
           "registered": "2015-11-12"
         },
         {
-          "user": "Thesupermat",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2006-08-17"
-        },
-        {
           "user": "Thompson success",
           "uploads": 1,
           "newcomer": false,
@@ -7378,22 +7162,10 @@
           "registered": "2015-10-09"
         },
         {
-          "user": "Traveler100",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-08-07"
-        },
-        {
           "user": "Travis gaudence",
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-11-07"
-        },
-        {
-          "user": "Tuvalkin",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-03-24"
         },
         {
           "user": "Un tizio discreto",
@@ -7438,22 +7210,10 @@
           "registered": "2015-11-28"
         },
         {
-          "user": "WEMBE RAOUL",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2016-06-26"
-        },
-        {
           "user": "Waledash",
           "uploads": 1,
           "newcomer": false,
           "registered": "2010-02-05"
-        },
-        {
-          "user": "WanderingWanda",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2016-05-31"
         },
         {
           "user": "Wanjikuthekenyangirl",
@@ -7514,34 +7274,34 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2015-10-20"
-        },
-        {
-          "user": "ديفيد عادل وهبة خليل 2",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2011-10-15"
         }
       ]
     },
     "countries": [
       {
         "name": "Tunisia",
-        "uploaders": 44,
-        "uploads": 1237,
-        "newcomers": 22,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 28.1,
-        "median_per_uploader": 4.5,
-        "max_per_uploader": 846,
-        "top_uploader_share": 68.4,
-        "single_upload_uploaders": 16,
-        "gini": 0.844,
+        "uploaders": 40,
+        "uploads": 1235,
+        "newcomers": 25,
+        "newcomer_percentage": 62.5,
+        "mean_per_uploader": 30.9,
+        "median_per_uploader": 5.5,
+        "max_per_uploader": 850,
+        "top_uploader_share": 68.8,
+        "single_upload_uploaders": 11,
+        "gini": 0.839,
         "users": [
           {
             "user": "TOUMOU",
-            "uploads": 846,
+            "uploads": 850,
             "newcomer": false,
             "registered": "2014-01-01"
+          },
+          {
+            "user": "Noomen9",
+            "uploads": 50,
+            "newcomer": false,
+            "registered": "2014-09-02"
           },
           {
             "user": "IssamBarhoumi",
@@ -7562,24 +7322,6 @@
             "registered": "2015-09-03"
           },
           {
-            "user": "Noomen9",
-            "uploads": 31,
-            "newcomer": false,
-            "registered": "2014-09-02"
-          },
-          {
-            "user": "Moumou82",
-            "uploads": 30,
-            "newcomer": false,
-            "registered": "2006-11-22"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 22,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Boulati maya",
             "uploads": 20,
             "newcomer": true,
@@ -7587,21 +7329,27 @@
           },
           {
             "user": "Linda safta",
-            "uploads": 18,
+            "uploads": 20,
             "newcomer": true,
             "registered": "2015-11-13"
+          },
+          {
+            "user": "Djonilerou",
+            "uploads": 16,
+            "newcomer": true,
+            "registered": "2015-11-01"
+          },
+          {
+            "user": "Habboub1988",
+            "uploads": 16,
+            "newcomer": true,
+            "registered": "2015-11-01"
           },
           {
             "user": "Bacimov Nefzi",
             "uploads": 15,
             "newcomer": true,
             "registered": "2015-11-23"
-          },
-          {
-            "user": "Habboub1988",
-            "uploads": 15,
-            "newcomer": true,
-            "registered": "2015-11-01"
           },
           {
             "user": "Sami Mlouhi",
@@ -7611,7 +7359,7 @@
           },
           {
             "user": "Sejir",
-            "uploads": 14,
+            "uploads": 15,
             "newcomer": false,
             "registered": "2015-05-10"
           },
@@ -7629,13 +7377,13 @@
           },
           {
             "user": "Abdellahkhaled",
-            "uploads": 8,
+            "uploads": 9,
             "newcomer": true,
             "registered": "2015-11-29"
           },
           {
             "user": "Benmahjoub mohamed",
-            "uploads": 8,
+            "uploads": 9,
             "newcomer": false,
             "registered": "2014-09-02"
           },
@@ -7650,6 +7398,12 @@
             "uploads": 8,
             "newcomer": false,
             "registered": "2013-08-19"
+          },
+          {
+            "user": "Wissow photographe",
+            "uploads": 8,
+            "newcomer": true,
+            "registered": "2015-10-31"
           },
           {
             "user": "Ryadh Gharbi",
@@ -7688,6 +7442,12 @@
             "registered": "2014-03-15"
           },
           {
+            "user": "Fares R",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-10-02"
+          },
+          {
             "user": "Mahdiazouzi",
             "uploads": 2,
             "newcomer": true,
@@ -7712,22 +7472,10 @@
             "registered": "2015-11-01"
           },
           {
-            "user": "AntonioK",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-01-03"
-          },
-          {
             "user": "Bibimamia",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-09-06"
-          },
-          {
-            "user": "Djonilerou",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-11-01"
           },
           {
             "user": "Donadello",
@@ -7748,16 +7496,16 @@
             "registered": "2010-04-03"
           },
           {
-            "user": "Hiddenhauser",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-09-05"
-          },
-          {
             "user": "Houssem.dafdouf",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-09-25"
+          },
+          {
+            "user": "Margarow",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2015-10-15"
           },
           {
             "user": "Mariemirou",
@@ -7772,71 +7520,53 @@
             "registered": "2015-10-26"
           },
           {
-            "user": "Medium69",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-10-01"
-          },
-          {
             "user": "Menai med selim",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-31"
           },
           {
-            "user": "PKM",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-06-03"
-          },
-          {
             "user": "Salwa2015",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-25"
-          },
-          {
-            "user": "ديفيد عادل وهبة خليل 2",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-10-15"
           }
         ]
       },
       {
         "name": "Ivory Coast",
-        "uploaders": 43,
-        "uploads": 1139,
+        "uploaders": 39,
+        "uploads": 1136,
         "newcomers": 25,
-        "newcomer_percentage": 58.1,
-        "mean_per_uploader": 26.5,
-        "median_per_uploader": 3,
-        "max_per_uploader": 455,
-        "top_uploader_share": 39.9,
-        "single_upload_uploaders": 7,
-        "gini": 0.811,
+        "newcomer_percentage": 64.1,
+        "mean_per_uploader": 29.1,
+        "median_per_uploader": 4,
+        "max_per_uploader": 459,
+        "top_uploader_share": 40.4,
+        "single_upload_uploaders": 6,
+        "gini": 0.81,
         "users": [
           {
             "user": "Papischou",
-            "uploads": 455,
+            "uploads": 459,
             "newcomer": false,
             "registered": "2014-04-26"
           },
           {
             "user": "Kamara kolo rachelle",
-            "uploads": 265,
+            "uploads": 269,
             "newcomer": true,
             "registered": "2015-10-08"
           },
           {
             "user": "Neverdie225",
-            "uploads": 56,
+            "uploads": 57,
             "newcomer": true,
             "registered": "2015-09-19"
           },
           {
             "user": "MKwadyo",
-            "uploads": 50,
+            "uploads": 52,
             "newcomer": false,
             "registered": "2014-11-26"
           },
@@ -7866,7 +7596,7 @@
           },
           {
             "user": "Pagnebaoule",
-            "uploads": 20,
+            "uploads": 22,
             "newcomer": true,
             "registered": "2015-11-08"
           },
@@ -7887,12 +7617,6 @@
             "uploads": 10,
             "newcomer": true,
             "registered": "2015-11-21"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 9,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "MrSciComm",
@@ -7979,18 +7703,6 @@
             "registered": "2015-10-04"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
-            "user": "Ymnes",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2013-09-14"
-          },
-          {
             "user": "Akomeya Dya",
             "uploads": 2,
             "newcomer": true,
@@ -8015,6 +7727,12 @@
             "registered": "2014-02-17"
           },
           {
+            "user": "Guéguémo",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-11-18"
+          },
+          {
             "user": "Kone seyan",
             "uploads": 2,
             "newcomer": true,
@@ -8025,12 +7743,6 @@
             "uploads": 2,
             "newcomer": false,
             "registered": "2014-12-24"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2021-01-31"
           },
           {
             "user": "Alfredwilfried",
@@ -8057,12 +7769,6 @@
             "registered": "2015-10-27"
           },
           {
-            "user": "Guéguémo",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-11-18"
-          },
-          {
             "user": "Patcojazz",
             "uploads": 1,
             "newcomer": true,
@@ -8078,26 +7784,26 @@
       },
       {
         "name": "Cameroon",
-        "uploaders": 52,
-        "uploads": 849,
-        "newcomers": 39,
-        "newcomer_percentage": 75.0,
-        "mean_per_uploader": 16.3,
+        "uploaders": 48,
+        "uploads": 843,
+        "newcomers": 40,
+        "newcomer_percentage": 83.3,
+        "mean_per_uploader": 17.6,
         "median_per_uploader": 3.0,
-        "max_per_uploader": 464,
-        "top_uploader_share": 54.7,
-        "single_upload_uploaders": 17,
-        "gini": 0.814,
+        "max_per_uploader": 466,
+        "top_uploader_share": 55.3,
+        "single_upload_uploaders": 15,
+        "gini": 0.819,
         "users": [
           {
             "user": "Photokadaffi",
-            "uploads": 464,
+            "uploads": 466,
             "newcomer": true,
             "registered": "2015-10-19"
           },
           {
             "user": "Geugeor",
-            "uploads": 74,
+            "uploads": 77,
             "newcomer": false,
             "registered": "2013-03-21"
           },
@@ -8109,7 +7815,7 @@
           },
           {
             "user": "Gdaleu",
-            "uploads": 25,
+            "uploads": 29,
             "newcomer": true,
             "registered": "2015-11-16"
           },
@@ -8168,12 +7874,6 @@
             "registered": "2015-11-22"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 8,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
             "user": "Marie-jo09",
             "uploads": 8,
             "newcomer": true,
@@ -8192,10 +7892,10 @@
             "registered": "2015-10-13"
           },
           {
-            "user": "SteinsplitterBot",
+            "user": "Patrick Atonji",
             "uploads": 5,
-            "newcomer": false,
-            "registered": "2014-04-22"
+            "newcomer": true,
+            "registered": "2015-10-04"
           },
           {
             "user": "Vanessa korie",
@@ -8208,18 +7908,6 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2015-10-06"
-          },
-          {
-            "user": "MEKEM Z. Prosper",
-            "uploads": 4,
-            "newcomer": false,
-            "registered": "2023-03-30"
-          },
-          {
-            "user": "Patrick Atonji",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2015-10-04"
           },
           {
             "user": "Rifoebla",
@@ -8246,6 +7934,12 @@
             "registered": "2015-10-09"
           },
           {
+            "user": "Medy georges",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2015-10-02"
+          },
+          {
             "user": "Ngoua jean marcel",
             "uploads": 3,
             "newcomer": true,
@@ -8270,6 +7964,12 @@
             "registered": "2015-10-07"
           },
           {
+            "user": "Ducattony",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-10-06"
+          },
+          {
             "user": "Frederic PAPY",
             "uploads": 2,
             "newcomer": false,
@@ -8286,12 +7986,6 @@
             "uploads": 2,
             "newcomer": false,
             "registered": "2012-09-29"
-          },
-          {
-            "user": "Medy georges",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-02"
           },
           {
             "user": "Shelhashem",
@@ -8318,16 +8012,10 @@
             "registered": "2015-09-26"
           },
           {
-            "user": "Ducattony",
+            "user": "DORINDO",
             "uploads": 1,
             "newcomer": true,
-            "registered": "2015-10-06"
-          },
-          {
-            "user": "FelipeRev",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2016-07-22"
+            "registered": "2015-10-28"
           },
           {
             "user": "Françoise ENGOULOU",
@@ -8394,31 +8082,25 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-28"
-          },
-          {
-            "user": "WEMBE RAOUL",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2016-06-26"
           }
         ]
       },
       {
         "name": "Uganda",
-        "uploaders": 37,
+        "uploaders": 33,
         "uploads": 656,
         "newcomers": 27,
-        "newcomer_percentage": 73.0,
-        "mean_per_uploader": 17.7,
-        "median_per_uploader": 3,
-        "max_per_uploader": 125,
-        "top_uploader_share": 19.1,
-        "single_upload_uploaders": 11,
-        "gini": 0.73,
+        "newcomer_percentage": 81.8,
+        "mean_per_uploader": 19.9,
+        "median_per_uploader": 5,
+        "max_per_uploader": 127,
+        "top_uploader_share": 19.4,
+        "single_upload_uploaders": 7,
+        "gini": 0.709,
         "users": [
           {
             "user": "Ngumenawe",
-            "uploads": 125,
+            "uploads": 127,
             "newcomer": true,
             "registered": "2015-10-08"
           },
@@ -8460,7 +8142,7 @@
           },
           {
             "user": "Eguanakla",
-            "uploads": 19,
+            "uploads": 21,
             "newcomer": true,
             "registered": "2015-10-04"
           },
@@ -8591,12 +8273,6 @@
             "registered": "2015-10-12"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
             "user": "KarstenWerner",
             "uploads": 1,
             "newcomer": true,
@@ -8615,24 +8291,6 @@
             "registered": "2012-09-04"
           },
           {
-            "user": "Opencooper",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-02-03"
-          },
-          {
-            "user": "Sebastian Wallroth",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": null
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Un tizio discreto",
             "uploads": 1,
             "newcomer": true,
@@ -8642,16 +8300,16 @@
       },
       {
         "name": "Tanzania",
-        "uploaders": 47,
+        "uploaders": 46,
         "uploads": 466,
         "newcomers": 42,
-        "newcomer_percentage": 89.4,
-        "mean_per_uploader": 9.9,
-        "median_per_uploader": 5,
+        "newcomer_percentage": 91.3,
+        "mean_per_uploader": 10.1,
+        "median_per_uploader": 5.0,
         "max_per_uploader": 85,
         "top_uploader_share": 18.2,
         "single_upload_uploaders": 11,
-        "gini": 0.615,
+        "gini": 0.626,
         "users": [
           {
             "user": "Bukulu Steven",
@@ -8672,10 +8330,10 @@
             "registered": "2015-10-01"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 24,
-            "newcomer": false,
-            "registered": "2014-04-22"
+            "user": "Farida Othman",
+            "uploads": 34,
+            "newcomer": true,
+            "registered": "2015-11-19"
           },
           {
             "user": "Eid John",
@@ -8718,12 +8376,6 @@
             "uploads": 10,
             "newcomer": true,
             "registered": "2015-10-16"
-          },
-          {
-            "user": "Farida Othman",
-            "uploads": 10,
-            "newcomer": true,
-            "registered": "2015-11-19"
           },
           {
             "user": "Sophiestolle",
@@ -8939,28 +8591,22 @@
       },
       {
         "name": "Egypt",
-        "uploaders": 31,
-        "uploads": 434,
-        "newcomers": 22,
-        "newcomer_percentage": 71.0,
-        "mean_per_uploader": 14.0,
-        "median_per_uploader": 1,
-        "max_per_uploader": 228,
-        "top_uploader_share": 52.5,
-        "single_upload_uploaders": 16,
-        "gini": 0.846,
+        "uploaders": 28,
+        "uploads": 311,
+        "newcomers": 23,
+        "newcomer_percentage": 82.1,
+        "mean_per_uploader": 11.1,
+        "median_per_uploader": 1.0,
+        "max_per_uploader": 229,
+        "top_uploader_share": 73.6,
+        "single_upload_uploaders": 15,
+        "gini": 0.844,
         "users": [
           {
             "user": "ولاء",
-            "uploads": 228,
+            "uploads": 229,
             "newcomer": false,
             "registered": "2012-03-13"
-          },
-          {
-            "user": "Ercé",
-            "uploads": 118,
-            "newcomer": false,
-            "registered": "2012-11-05"
           },
           {
             "user": "Zakaria Rabia",
@@ -8981,28 +8627,16 @@
             "registered": "2015-11-14"
           },
           {
-            "user": "Aimty2015",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2015-10-23"
-          },
-          {
             "user": "Amrabdellatief",
             "uploads": 4,
             "newcomer": false,
             "registered": "2015-08-26"
           },
           {
-            "user": "Archaeodontosaurus",
+            "user": "Amna Abdelrahman Elshandaweely",
             "uploads": 3,
-            "newcomer": false,
-            "registered": "2009-03-15"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2021-01-31"
+            "newcomer": true,
+            "registered": "2015-11-11"
           },
           {
             "user": "Ahmed.aldahshoury",
@@ -9015,6 +8649,12 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2015-10-06"
+          },
+          {
+            "user": "Aimty2015",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-10-23"
           },
           {
             "user": "Fifo2308",
@@ -9125,12 +8765,6 @@
             "registered": "2015-11-27"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Tsidoti",
             "uploads": 1,
             "newcomer": true,
@@ -9140,20 +8774,20 @@
       },
       {
         "name": "Nigeria",
-        "uploaders": 105,
-        "uploads": 420,
+        "uploaders": 97,
+        "uploads": 412,
         "newcomers": 85,
-        "newcomer_percentage": 81.0,
-        "mean_per_uploader": 4.0,
+        "newcomer_percentage": 87.6,
+        "mean_per_uploader": 4.2,
         "median_per_uploader": 2,
-        "max_per_uploader": 31,
-        "top_uploader_share": 7.4,
-        "single_upload_uploaders": 47,
-        "gini": 0.553,
+        "max_per_uploader": 33,
+        "top_uploader_share": 8.0,
+        "single_upload_uploaders": 41,
+        "gini": 0.557,
         "users": [
           {
             "user": "Tobbytex007",
-            "uploads": 31,
+            "uploads": 33,
             "newcomer": true,
             "registered": "2015-11-02"
           },
@@ -9164,16 +8798,16 @@
             "registered": "2014-07-14"
           },
           {
+            "user": "Bemmax",
+            "uploads": 18,
+            "newcomer": true,
+            "registered": "2015-10-28"
+          },
+          {
             "user": "Dejazzeez",
             "uploads": 18,
             "newcomer": true,
             "registered": "2015-11-06"
-          },
-          {
-            "user": "Bemmax",
-            "uploads": 16,
-            "newcomer": true,
-            "registered": "2015-10-28"
           },
           {
             "user": "Acetise",
@@ -9218,16 +8852,16 @@
             "registered": "2014-10-20"
           },
           {
+            "user": "Olaniyan Olushola",
+            "uploads": 11,
+            "newcomer": false,
+            "registered": "2014-06-19"
+          },
+          {
             "user": "Vivideloquence",
             "uploads": 11,
             "newcomer": true,
             "registered": "2015-11-28"
-          },
-          {
-            "user": "Olaniyan Olushola",
-            "uploads": 10,
-            "newcomer": false,
-            "registered": "2014-06-19"
           },
           {
             "user": "Chima222",
@@ -9272,6 +8906,12 @@
             "registered": "2015-11-04"
           },
           {
+            "user": "Akan1",
+            "uploads": 5,
+            "newcomer": true,
+            "registered": "2015-11-20"
+          },
+          {
             "user": "Cestmoicarisse",
             "uploads": 5,
             "newcomer": true,
@@ -9282,12 +8922,6 @@
             "uploads": 5,
             "newcomer": true,
             "registered": "2015-10-20"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 5,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "Jibofoto",
@@ -9308,16 +8942,10 @@
             "registered": "2015-11-19"
           },
           {
-            "user": "Akan1",
+            "user": "Abinami",
             "uploads": 4,
             "newcomer": true,
-            "registered": "2015-11-20"
-          },
-          {
-            "user": "Atibrarian",
-            "uploads": 4,
-            "newcomer": false,
-            "registered": "2020-05-22"
+            "registered": "2015-10-24"
           },
           {
             "user": "Chetanna",
@@ -9348,12 +8976,6 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2015-10-28"
-          },
-          {
-            "user": "Abinami",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2015-10-24"
           },
           {
             "user": "Aiyeyonmi john lucky",
@@ -9392,10 +9014,10 @@
             "registered": "2015-10-20"
           },
           {
-            "user": "SteinsplitterBot",
+            "user": "Ttarimin",
             "uploads": 3,
-            "newcomer": false,
-            "registered": "2014-04-22"
+            "newcomer": true,
+            "registered": "2015-10-08"
           },
           {
             "user": "Victor1716",
@@ -9476,6 +9098,12 @@
             "registered": "2015-09-28"
           },
           {
+            "user": "Oyene benson",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-10-12"
+          },
+          {
             "user": "Papito Bozner",
             "uploads": 2,
             "newcomer": true,
@@ -9492,12 +9120,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2015-11-14"
-          },
-          {
-            "user": "Ttarimin",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-08"
           },
           {
             "user": "Agunghague",
@@ -9596,12 +9218,6 @@
             "registered": "2015-10-04"
           },
           {
-            "user": "Kittycataclysm",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2019-07-12"
-          },
-          {
             "user": "Lanreal29",
             "uploads": 1,
             "newcomer": true,
@@ -9650,12 +9266,6 @@
             "registered": "2015-10-14"
           },
           {
-            "user": "Mx. Granger",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-20"
-          },
-          {
             "user": "Neec imagery",
             "uploads": 1,
             "newcomer": true,
@@ -9692,12 +9302,6 @@
             "registered": "2015-05-28"
           },
           {
-            "user": "Oyene benson",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-12"
-          },
-          {
             "user": "Oyeronke",
             "uploads": 1,
             "newcomer": true,
@@ -9716,12 +9320,6 @@
             "registered": "2015-10-01"
           },
           {
-            "user": "R8cocin8",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-01-31"
-          },
-          {
             "user": "Rabiu Kofar Mata",
             "uploads": 1,
             "newcomer": true,
@@ -9732,12 +9330,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-02"
-          },
-          {
-            "user": "SHB",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-01-25"
           },
           {
             "user": "SUPREME LACE",
@@ -9764,12 +9356,6 @@
             "registered": "2015-10-27"
           },
           {
-            "user": "Sulov Jondauss 76",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2025-03-20"
-          },
-          {
             "user": "Thompson success",
             "uploads": 1,
             "newcomer": false,
@@ -9785,16 +9371,16 @@
       },
       {
         "name": "Kenya",
-        "uploaders": 64,
+        "uploaders": 62,
         "uploads": 318,
         "newcomers": 57,
-        "newcomer_percentage": 89.1,
-        "mean_per_uploader": 5.0,
+        "newcomer_percentage": 91.9,
+        "mean_per_uploader": 5.1,
         "median_per_uploader": 2.0,
         "max_per_uploader": 38,
         "top_uploader_share": 11.9,
-        "single_upload_uploaders": 27,
-        "gini": 0.595,
+        "single_upload_uploaders": 25,
+        "gini": 0.592,
         "users": [
           {
             "user": "SuaveKevinKariuki",
@@ -9863,6 +9449,12 @@
             "registered": "2015-10-28"
           },
           {
+            "user": "Samwan31",
+            "uploads": 9,
+            "newcomer": true,
+            "registered": "2015-10-12"
+          },
+          {
             "user": "Selly Awuor",
             "uploads": 9,
             "newcomer": true,
@@ -9885,12 +9477,6 @@
             "uploads": 7,
             "newcomer": false,
             "registered": "2012-09-04"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 7,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Pitix",
@@ -9971,6 +9557,12 @@
             "registered": "2015-10-08"
           },
           {
+            "user": "Galkey",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-10-25"
+          },
+          {
             "user": "Ikwetta",
             "uploads": 2,
             "newcomer": true,
@@ -9993,12 +9585,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2015-10-26"
-          },
-          {
-            "user": "Samwan31",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-12"
           },
           {
             "user": "Shopobatala",
@@ -10053,12 +9639,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-12"
-          },
-          {
-            "user": "Galkey",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-25"
           },
           {
             "user": "Jfoth",
@@ -10157,12 +9737,6 @@
             "registered": "2015-11-12"
           },
           {
-            "user": "Thesupermat",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-08-17"
-          },
-          {
             "user": "Victor Abedi",
             "uploads": 1,
             "newcomer": true,
@@ -10184,16 +9758,16 @@
       },
       {
         "name": "Algeria",
-        "uploaders": 35,
-        "uploads": 273,
+        "uploaders": 30,
+        "uploads": 270,
         "newcomers": 19,
-        "newcomer_percentage": 54.3,
-        "mean_per_uploader": 7.8,
-        "median_per_uploader": 2,
+        "newcomer_percentage": 63.3,
+        "mean_per_uploader": 9.0,
+        "median_per_uploader": 3.0,
         "max_per_uploader": 71,
-        "top_uploader_share": 26.0,
-        "single_upload_uploaders": 14,
-        "gini": 0.704,
+        "top_uploader_share": 26.3,
+        "single_upload_uploaders": 9,
+        "gini": 0.689,
         "users": [
           {
             "user": "Flouer",
@@ -10203,7 +9777,7 @@
           },
           {
             "user": "Dezedien",
-            "uploads": 48,
+            "uploads": 49,
             "newcomer": false,
             "registered": "2006-12-08"
           },
@@ -10226,16 +9800,16 @@
             "registered": "2013-09-29"
           },
           {
+            "user": "Amine loua",
+            "uploads": 10,
+            "newcomer": true,
+            "registered": "2015-09-15"
+          },
+          {
             "user": "Akly",
             "uploads": 9,
             "newcomer": true,
             "registered": "2015-11-11"
-          },
-          {
-            "user": "Amine loua",
-            "uploads": 9,
-            "newcomer": true,
-            "registered": "2015-09-15"
           },
           {
             "user": "Abdelhalim oukazi",
@@ -10298,10 +9872,10 @@
             "registered": "2015-10-06"
           },
           {
-            "user": "Dahmani amina",
+            "user": "Ghachi Ishaq",
             "uploads": 2,
-            "newcomer": false,
-            "registered": "2016-03-09"
+            "newcomer": true,
+            "registered": "2015-11-24"
           },
           {
             "user": "Gêt Fenyan",
@@ -10340,12 +9914,6 @@
             "registered": "2015-11-24"
           },
           {
-            "user": "Ghachi Ishaq",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-11-24"
-          },
-          {
             "user": "Great11",
             "uploads": 1,
             "newcomer": false,
@@ -10356,18 +9924,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-25"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
-            "user": "Lomita",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-07-02"
           },
           {
             "user": "Mezoued ahlem",
@@ -10382,22 +9938,10 @@
             "registered": "2015-10-17"
           },
           {
-            "user": "RiadS99",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-13"
-          },
-          {
             "user": "Sarah gribi",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-20"
-          },
-          {
-            "user": "Secondarywaltz",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-11-15"
           },
           {
             "user": "Wilfredor",
@@ -10409,16 +9953,16 @@
       },
       {
         "name": "Ghana",
-        "uploaders": 34,
-        "uploads": 204,
+        "uploaders": 32,
+        "uploads": 202,
         "newcomers": 27,
-        "newcomer_percentage": 79.4,
-        "mean_per_uploader": 6.0,
+        "newcomer_percentage": 84.4,
+        "mean_per_uploader": 6.3,
         "median_per_uploader": 3.0,
         "max_per_uploader": 28,
-        "top_uploader_share": 13.7,
-        "single_upload_uploaders": 11,
-        "gini": 0.574,
+        "top_uploader_share": 13.9,
+        "single_upload_uploaders": 9,
+        "gini": 0.564,
         "users": [
           {
             "user": "Laetirenew",
@@ -10589,12 +10133,6 @@
             "registered": "2015-10-19"
           },
           {
-            "user": "HLHJ",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-20"
-          },
-          {
             "user": "Jynja",
             "uploads": 1,
             "newcomer": true,
@@ -10605,12 +10143,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-12"
-          },
-          {
-            "user": "Mx. Granger",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-20"
           },
           {
             "user": "NanaFiifi",
@@ -10628,16 +10160,16 @@
       },
       {
         "name": "South Africa",
-        "uploaders": 40,
-        "uploads": 174,
+        "uploaders": 37,
+        "uploads": 173,
         "newcomers": 35,
-        "newcomer_percentage": 87.5,
-        "mean_per_uploader": 4.3,
-        "median_per_uploader": 2.0,
+        "newcomer_percentage": 94.6,
+        "mean_per_uploader": 4.7,
+        "median_per_uploader": 3,
         "max_per_uploader": 18,
-        "top_uploader_share": 10.3,
-        "single_upload_uploaders": 15,
-        "gini": 0.508,
+        "top_uploader_share": 10.4,
+        "single_upload_uploaders": 13,
+        "gini": 0.501,
         "users": [
           {
             "user": "Alex Floyd-Douglass",
@@ -10652,16 +10184,16 @@
             "registered": "2015-11-22"
           },
           {
+            "user": "DistinctClothing",
+            "uploads": 13,
+            "newcomer": true,
+            "registered": "2015-10-06"
+          },
+          {
             "user": "Lindamatsolo",
             "uploads": 12,
             "newcomer": true,
             "registered": "2015-11-30"
-          },
-          {
-            "user": "DistinctClothing",
-            "uploads": 11,
-            "newcomer": true,
-            "registered": "2015-10-06"
           },
           {
             "user": "NontobekoMakhukhula",
@@ -10748,6 +10280,12 @@
             "registered": "2015-10-04"
           },
           {
+            "user": "Tanaka57",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2015-10-10"
+          },
+          {
             "user": "EdwardBerridge",
             "uploads": 2,
             "newcomer": true,
@@ -10772,19 +10310,7 @@
             "registered": "2015-11-05"
           },
           {
-            "user": "R8cocin8",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2021-01-31"
-          },
-          {
             "user": "Sharpaxe1055",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-10"
-          },
-          {
-            "user": "Tanaka57",
             "uploads": 2,
             "newcomer": true,
             "registered": "2015-10-10"
@@ -10812,12 +10338,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-27"
-          },
-          {
-            "user": "JMK",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-05-30"
           },
           {
             "user": "Kasiwired",
@@ -10856,12 +10376,6 @@
             "registered": "2015-10-02"
           },
           {
-            "user": "Mx. Granger",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-20"
-          },
-          {
             "user": "Ravykyran",
             "uploads": 1,
             "newcomer": true,
@@ -10883,20 +10397,20 @@
       },
       {
         "name": "Morocco",
-        "uploaders": 56,
+        "uploaders": 52,
         "uploads": 163,
         "newcomers": 41,
-        "newcomer_percentage": 73.2,
-        "mean_per_uploader": 2.9,
+        "newcomer_percentage": 78.8,
+        "mean_per_uploader": 3.1,
         "median_per_uploader": 1.0,
-        "max_per_uploader": 23,
-        "top_uploader_share": 14.1,
-        "single_upload_uploaders": 32,
-        "gini": 0.512,
+        "max_per_uploader": 24,
+        "top_uploader_share": 14.7,
+        "single_upload_uploaders": 27,
+        "gini": 0.517,
         "users": [
           {
             "user": "MarwanAndrew",
-            "uploads": 23,
+            "uploads": 24,
             "newcomer": true,
             "registered": "2015-11-03"
           },
@@ -10913,6 +10427,12 @@
             "registered": "2015-11-06"
           },
           {
+            "user": "Macina1",
+            "uploads": 7,
+            "newcomer": true,
+            "registered": "2015-10-04"
+          },
+          {
             "user": "Mohamedazzi",
             "uploads": 7,
             "newcomer": true,
@@ -10925,22 +10445,16 @@
             "registered": "2015-11-30"
           },
           {
+            "user": "Ettaifour",
+            "uploads": 6,
+            "newcomer": true,
+            "registered": "2015-11-21"
+          },
+          {
             "user": "Imenemellal",
             "uploads": 6,
             "newcomer": true,
             "registered": "2015-11-24"
-          },
-          {
-            "user": "Macina1",
-            "uploads": 6,
-            "newcomer": true,
-            "registered": "2015-10-04"
-          },
-          {
-            "user": "Ettaifour",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2015-11-21"
           },
           {
             "user": "Sara.y",
@@ -11033,6 +10547,12 @@
             "registered": "2015-11-20"
           },
           {
+            "user": "Mohcinemar",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2015-11-04"
+          },
+          {
             "user": "Tlaite OUBADDI",
             "uploads": 2,
             "newcomer": true,
@@ -11087,12 +10607,6 @@
             "registered": "2014-09-21"
           },
           {
-            "user": "FMSky",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-01-09"
-          },
-          {
             "user": "Hellomoh",
             "uploads": 1,
             "newcomer": false,
@@ -11109,12 +10623,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-25"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "Karbal aziz",
@@ -11165,18 +10673,6 @@
             "registered": "2015-05-01"
           },
           {
-            "user": "Mohcinemar",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-11-04"
-          },
-          {
-            "user": "Moumou82",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-11-22"
-          },
-          {
             "user": "Oubraaahim",
             "uploads": 1,
             "newcomer": true,
@@ -11213,12 +10709,6 @@
             "registered": "2015-10-05"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "YASSINE OUMACHRA",
             "uploads": 1,
             "newcomer": true,
@@ -11234,15 +10724,15 @@
       },
       {
         "name": "Ethiopia",
-        "uploaders": 27,
-        "uploads": 99,
+        "uploaders": 26,
+        "uploads": 98,
         "newcomers": 23,
-        "newcomer_percentage": 85.2,
-        "mean_per_uploader": 3.7,
-        "median_per_uploader": 2,
+        "newcomer_percentage": 88.5,
+        "mean_per_uploader": 3.8,
+        "median_per_uploader": 2.0,
         "max_per_uploader": 32,
-        "top_uploader_share": 32.3,
-        "single_upload_uploaders": 12,
+        "top_uploader_share": 32.7,
+        "single_upload_uploaders": 11,
         "gini": 0.57,
         "users": [
           {
@@ -11378,12 +10868,6 @@
             "registered": "2015-11-30"
           },
           {
-            "user": "SelfieCity",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-12-16"
-          },
-          {
             "user": "Teemages",
             "uploads": 1,
             "newcomer": true,
@@ -11411,16 +10895,16 @@
       },
       {
         "name": "Senegal",
-        "uploaders": 19,
-        "uploads": 81,
+        "uploaders": 15,
+        "uploads": 80,
         "newcomers": 13,
-        "newcomer_percentage": 68.4,
-        "mean_per_uploader": 4.3,
-        "median_per_uploader": 2,
+        "newcomer_percentage": 86.7,
+        "mean_per_uploader": 5.3,
+        "median_per_uploader": 3,
         "max_per_uploader": 23,
-        "top_uploader_share": 28.4,
-        "single_upload_uploaders": 7,
-        "gini": 0.551,
+        "top_uploader_share": 28.7,
+        "single_upload_uploaders": 3,
+        "gini": 0.515,
         "users": [
           {
             "user": "Amytou",
@@ -11430,7 +10914,7 @@
           },
           {
             "user": "Mady-khoullé",
-            "uploads": 12,
+            "uploads": 13,
             "newcomer": true,
             "registered": "2015-11-30"
           },
@@ -11448,7 +10932,7 @@
           },
           {
             "user": "Vincetsr",
-            "uploads": 6,
+            "uploads": 7,
             "newcomer": true,
             "registered": "2015-11-17"
           },
@@ -11463,6 +10947,12 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-16"
+          },
+          {
+            "user": "Paul MARRON",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2015-10-03"
           },
           {
             "user": "Berangerelacour",
@@ -11483,12 +10973,6 @@
             "registered": "2015-10-02"
           },
           {
-            "user": "Paul MARRON",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-03"
-          },
-          {
             "user": "Pshegubj",
             "uploads": 2,
             "newcomer": false,
@@ -11507,34 +10991,10 @@
             "registered": "2015-10-08"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
-            "user": "Rodrigo.Argenton",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-01-15"
-          },
-          {
             "user": "Sophie Graubert",
             "uploads": 1,
             "newcomer": false,
             "registered": "2012-11-27"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
-            "user": "Tuvalkin",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-03-24"
           }
         ]
       },
@@ -11618,16 +11078,16 @@
             "registered": "2015-09-22"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
             "user": "Lecatapilteur",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-04"
+          },
+          {
+            "user": "Mmngoms",
+            "uploads": 1,
+            "newcomer": false,
+            "registered": "2013-02-01"
           },
           {
             "user": "Patrick KALUTA",
@@ -11639,20 +11099,20 @@
       },
       {
         "name": "the Central African Republic",
-        "uploaders": 5,
+        "uploaders": 3,
         "uploads": 62,
         "newcomers": 3,
-        "newcomer_percentage": 60.0,
-        "mean_per_uploader": 12.4,
-        "median_per_uploader": 3,
-        "max_per_uploader": 50,
-        "top_uploader_share": 80.6,
-        "single_upload_uploaders": 1,
-        "gini": 0.658,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 20.7,
+        "median_per_uploader": 6,
+        "max_per_uploader": 53,
+        "top_uploader_share": 85.5,
+        "single_upload_uploaders": 0,
+        "gini": 0.538,
         "users": [
           {
             "user": "Selengoumadavid",
-            "uploads": 50,
+            "uploads": 53,
             "newcomer": true,
             "registered": "2015-10-04"
           },
@@ -11667,33 +11127,21 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-13"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           }
         ]
       },
       {
         "name": "Benin",
-        "uploaders": 8,
+        "uploaders": 7,
         "uploads": 50,
         "newcomers": 4,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 6.2,
-        "median_per_uploader": 4.0,
+        "newcomer_percentage": 57.1,
+        "mean_per_uploader": 7.1,
+        "median_per_uploader": 4,
         "max_per_uploader": 16,
         "top_uploader_share": 32.0,
-        "single_upload_uploaders": 1,
-        "gini": 0.435,
+        "single_upload_uploaders": 0,
+        "gini": 0.389,
         "users": [
           {
             "user": "Osia",
@@ -11703,7 +11151,7 @@
           },
           {
             "user": "Sophie Graubert",
-            "uploads": 14,
+            "uploads": 15,
             "newcomer": false,
             "registered": "2012-11-27"
           },
@@ -11736,27 +11184,21 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2015-10-05"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           }
         ]
       },
       {
         "name": "Mali",
-        "uploaders": 8,
-        "uploads": 44,
+        "uploaders": 7,
+        "uploads": 43,
         "newcomers": 5,
-        "newcomer_percentage": 62.5,
-        "mean_per_uploader": 5.5,
-        "median_per_uploader": 2.0,
+        "newcomer_percentage": 71.4,
+        "mean_per_uploader": 6.1,
+        "median_per_uploader": 2,
         "max_per_uploader": 26,
-        "top_uploader_share": 59.1,
-        "single_upload_uploaders": 3,
-        "gini": 0.608,
+        "top_uploader_share": 60.5,
+        "single_upload_uploaders": 2,
+        "gini": 0.591,
         "users": [
           {
             "user": "OBERSON",
@@ -11793,12 +11235,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-06"
-          },
-          {
-            "user": "WanderingWanda",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2016-05-31"
           },
           {
             "user": "Youssefdb18",
@@ -11936,20 +11372,20 @@
       },
       {
         "name": "Gabon",
-        "uploaders": 3,
+        "uploaders": 2,
         "uploads": 32,
         "newcomers": 2,
-        "newcomer_percentage": 66.7,
-        "mean_per_uploader": 10.7,
-        "median_per_uploader": 3,
-        "max_per_uploader": 28,
-        "top_uploader_share": 87.5,
-        "single_upload_uploaders": 1,
-        "gini": 0.562,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 16.0,
+        "median_per_uploader": 16.0,
+        "max_per_uploader": 29,
+        "top_uploader_share": 90.6,
+        "single_upload_uploaders": 0,
+        "gini": 0.406,
         "users": [
           {
             "user": "Vinod Narbar",
-            "uploads": 28,
+            "uploads": 29,
             "newcomer": true,
             "registered": "2015-10-07"
           },
@@ -11958,27 +11394,21 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-20"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           }
         ]
       },
       {
         "name": "Namibia",
-        "uploaders": 10,
+        "uploaders": 9,
         "uploads": 32,
         "newcomers": 8,
-        "newcomer_percentage": 80.0,
-        "mean_per_uploader": 3.2,
-        "median_per_uploader": 3.0,
+        "newcomer_percentage": 88.9,
+        "mean_per_uploader": 3.6,
+        "median_per_uploader": 3,
         "max_per_uploader": 12,
         "top_uploader_share": 37.5,
-        "single_upload_uploaders": 4,
-        "gini": 0.425,
+        "single_upload_uploaders": 3,
+        "gini": 0.41,
         "users": [
           {
             "user": "Auchab",
@@ -11994,7 +11424,7 @@
           },
           {
             "user": "Mahevo Saima",
-            "uploads": 3,
+            "uploads": 4,
             "newcomer": true,
             "registered": "2015-10-15"
           },
@@ -12015,12 +11445,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-15"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "Maja67",
@@ -12146,16 +11570,16 @@
       },
       {
         "name": "Rwanda",
-        "uploaders": 10,
-        "uploads": 24,
+        "uploaders": 9,
+        "uploads": 23,
         "newcomers": 8,
-        "newcomer_percentage": 80.0,
-        "mean_per_uploader": 2.4,
-        "median_per_uploader": 1.5,
+        "newcomer_percentage": 88.9,
+        "mean_per_uploader": 2.6,
+        "median_per_uploader": 2,
         "max_per_uploader": 8,
-        "top_uploader_share": 33.3,
-        "single_upload_uploaders": 5,
-        "gini": 0.417,
+        "top_uploader_share": 34.8,
+        "single_upload_uploaders": 4,
+        "gini": 0.415,
         "users": [
           {
             "user": "FlorianRenaux",
@@ -12210,27 +11634,21 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-17"
-          },
-          {
-            "user": "Traveler100",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-08-07"
           }
         ]
       },
       {
         "name": "Madagascar",
-        "uploaders": 11,
-        "uploads": 23,
+        "uploaders": 10,
+        "uploads": 20,
         "newcomers": 9,
-        "newcomer_percentage": 81.8,
-        "mean_per_uploader": 2.1,
-        "median_per_uploader": 2,
+        "newcomer_percentage": 90.0,
+        "mean_per_uploader": 2.0,
+        "median_per_uploader": 1.5,
         "max_per_uploader": 6,
-        "top_uploader_share": 26.1,
+        "top_uploader_share": 30.0,
         "single_upload_uploaders": 5,
-        "gini": 0.332,
+        "gini": 0.34,
         "users": [
           {
             "user": "Matthias.faure.27",
@@ -12243,12 +11661,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-24"
-          },
-          {
-            "user": "Sunielle",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2024-12-24"
           },
           {
             "user": "Aureliedu22",
@@ -12302,67 +11714,61 @@
       },
       {
         "name": "Guinea-Bissau",
-        "uploaders": 3,
+        "uploaders": 2,
         "uploads": 22,
         "newcomers": 1,
-        "newcomer_percentage": 33.3,
-        "mean_per_uploader": 7.3,
-        "median_per_uploader": 1,
-        "max_per_uploader": 20,
-        "top_uploader_share": 90.9,
-        "single_upload_uploaders": 2,
-        "gini": 0.576,
+        "newcomer_percentage": 50.0,
+        "mean_per_uploader": 11.0,
+        "median_per_uploader": 11.0,
+        "max_per_uploader": 21,
+        "top_uploader_share": 95.5,
+        "single_upload_uploaders": 1,
+        "gini": 0.455,
         "users": [
           {
             "user": "Odile RAPEAU",
-            "uploads": 20,
+            "uploads": 21,
             "newcomer": true,
             "registered": "2015-10-11"
           },
           {
-            "user": "DarwIn",
+            "user": "Max mangeon",
             "uploads": 1,
             "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
+            "registered": "2016-01-15"
           }
         ]
       },
       {
         "name": "Burkina Faso",
-        "uploaders": 6,
+        "uploaders": 5,
         "uploads": 20,
         "newcomers": 3,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 3.3,
-        "median_per_uploader": 3.0,
-        "max_per_uploader": 6,
-        "top_uploader_share": 30.0,
+        "newcomer_percentage": 60.0,
+        "mean_per_uploader": 4.0,
+        "median_per_uploader": 3,
+        "max_per_uploader": 8,
+        "top_uploader_share": 40.0,
         "single_upload_uploaders": 1,
-        "gini": 0.3,
+        "gini": 0.36,
         "users": [
           {
             "user": "Wistar92",
-            "uploads": 6,
+            "uploads": 8,
             "newcomer": false,
             "registered": "2011-05-12"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 5,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
             "user": "MarionLavabre",
-            "uploads": 4,
+            "uploads": 6,
             "newcomer": true,
             "registered": "2015-11-22"
+          },
+          {
+            "user": "SumuduDhanapala",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2015-10-24"
           },
           {
             "user": "Dissian",
@@ -12371,97 +11777,10 @@
             "registered": "2014-10-31"
           },
           {
-            "user": "SumuduDhanapala",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-24"
-          },
-          {
             "user": "Laura266",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-30"
-          }
-        ]
-      },
-      {
-        "name": "an unknown country",
-        "uploaders": 11,
-        "uploads": 19,
-        "newcomers": 9,
-        "newcomer_percentage": 81.8,
-        "mean_per_uploader": 1.7,
-        "median_per_uploader": 1,
-        "max_per_uploader": 4,
-        "top_uploader_share": 21.1,
-        "single_upload_uploaders": 7,
-        "gini": 0.306,
-        "users": [
-          {
-            "user": "Magedmegoemad",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2015-10-14"
-          },
-          {
-            "user": "Wenliufour",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2015-11-10"
-          },
-          {
-            "user": "Kelechizuvaa",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-11-20"
-          },
-          {
-            "user": "Rwanyange",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2015-10-13"
-          },
-          {
-            "user": "Aimty2015",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-23"
-          },
-          {
-            "user": "Amada44",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-12-04"
-          },
-          {
-            "user": "Code jerry",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-15"
-          },
-          {
-            "user": "Koutchoro",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-05"
-          },
-          {
-            "user": "Mngenag",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-11-11"
-          },
-          {
-            "user": "Osia",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-12-27"
-          },
-          {
-            "user": "Ristiezze",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2015-10-18"
           }
         ]
       },
@@ -12542,10 +11861,10 @@
             "registered": "2015-10-06"
           },
           {
-            "user": "Lomita",
+            "user": "Rocchi Christian",
             "uploads": 1,
             "newcomer": false,
-            "registered": "2009-07-02"
+            "registered": "2014-07-30"
           },
           {
             "user": "Stockhlm",
@@ -12614,16 +11933,16 @@
       },
       {
         "name": "Eswatini",
-        "uploaders": 5,
-        "uploads": 10,
+        "uploaders": 4,
+        "uploads": 9,
         "newcomers": 4,
-        "newcomer_percentage": 80.0,
-        "mean_per_uploader": 2.0,
-        "median_per_uploader": 2,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 2.2,
+        "median_per_uploader": 2.0,
         "max_per_uploader": 4,
-        "top_uploader_share": 40.0,
-        "single_upload_uploaders": 2,
-        "gini": 0.28,
+        "top_uploader_share": 44.4,
+        "single_upload_uploaders": 1,
+        "gini": 0.25,
         "users": [
           {
             "user": "MonkeyM3000",
@@ -12648,12 +11967,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-13"
-          },
-          {
-            "user": "Mx. Granger",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-20"
           }
         ]
       },
@@ -12731,40 +12044,28 @@
       },
       {
         "name": "Djibouti",
-        "uploaders": 4,
-        "uploads": 8,
+        "uploaders": 2,
+        "uploads": 7,
         "newcomers": 2,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 2.0,
-        "median_per_uploader": 1.5,
-        "max_per_uploader": 4,
-        "top_uploader_share": 50.0,
-        "single_upload_uploaders": 2,
-        "gini": 0.312,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 3.5,
+        "median_per_uploader": 3.5,
+        "max_per_uploader": 6,
+        "top_uploader_share": 85.7,
+        "single_upload_uploaders": 1,
+        "gini": 0.357,
         "users": [
           {
             "user": "Benlilkon93",
-            "uploads": 4,
+            "uploads": 6,
             "newcomer": true,
             "registered": "2015-11-24"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "Aden Samos",
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-11-10"
-          },
-          {
-            "user": "Pticy uleteli",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-01-23"
           }
         ]
       },
@@ -12797,20 +12098,20 @@
       },
       {
         "name": "Réunion",
-        "uploaders": 4,
+        "uploaders": 3,
         "uploads": 7,
         "newcomers": 3,
-        "newcomer_percentage": 75.0,
-        "mean_per_uploader": 1.8,
-        "median_per_uploader": 1.0,
-        "max_per_uploader": 4,
-        "top_uploader_share": 57.1,
-        "single_upload_uploaders": 3,
-        "gini": 0.321,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 2.3,
+        "median_per_uploader": 1,
+        "max_per_uploader": 5,
+        "top_uploader_share": 71.4,
+        "single_upload_uploaders": 2,
+        "gini": 0.381,
         "users": [
           {
             "user": "Périscolaire974",
-            "uploads": 4,
+            "uploads": 5,
             "newcomer": true,
             "registered": "2015-11-26"
           },
@@ -12819,12 +12120,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2015-10-21"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           },
           {
             "user": "JiJi vevo",
@@ -12838,8 +12133,8 @@
         "name": "Angola",
         "uploaders": 3,
         "uploads": 6,
-        "newcomers": 2,
-        "newcomer_percentage": 66.7,
+        "newcomers": 3,
+        "newcomer_percentage": 100.0,
         "mean_per_uploader": 2.0,
         "median_per_uploader": 2,
         "max_per_uploader": 3,
@@ -12854,16 +12149,16 @@
             "registered": "2015-11-26"
           },
           {
-            "user": "Ji-Elle",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2006-03-03"
-          },
-          {
             "user": "Pedro TL Francisco",
-            "uploads": 1,
+            "uploads": 2,
             "newcomer": true,
             "registered": "2015-10-01"
+          },
+          {
+            "user": "Harissnassam",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2015-10-19"
           }
         ]
       },
@@ -12929,55 +12224,43 @@
       },
       {
         "name": "the Comoros",
-        "uploaders": 2,
+        "uploaders": 1,
         "uploads": 3,
         "newcomers": 1,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 1.5,
-        "median_per_uploader": 1.5,
-        "max_per_uploader": 2,
-        "top_uploader_share": 66.7,
-        "single_upload_uploaders": 1,
-        "gini": 0.167,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 3.0,
+        "median_per_uploader": 3,
+        "max_per_uploader": 3,
+        "top_uploader_share": 100.0,
+        "single_upload_uploaders": 0,
+        "gini": 0.0,
         "users": [
           {
             "user": "Aureliedu22",
-            "uploads": 2,
+            "uploads": 3,
             "newcomer": true,
             "registered": "2015-11-24"
-          },
-          {
-            "user": "Ji-Elle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
           }
         ]
       },
       {
         "name": "Eritrea",
-        "uploaders": 2,
-        "uploads": 3,
+        "uploaders": 1,
+        "uploads": 2,
         "newcomers": 0,
         "newcomer_percentage": 0.0,
-        "mean_per_uploader": 1.5,
-        "median_per_uploader": 1.5,
+        "mean_per_uploader": 2.0,
+        "median_per_uploader": 2,
         "max_per_uploader": 2,
-        "top_uploader_share": 66.7,
-        "single_upload_uploaders": 1,
-        "gini": 0.167,
+        "top_uploader_share": 100.0,
+        "single_upload_uploaders": 0,
+        "gini": 0.0,
         "users": [
           {
             "user": "Ninaras",
             "uploads": 2,
             "newcomer": false,
             "registered": "2014-11-05"
-          },
-          {
-            "user": "Gameking69",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2023-12-28"
           }
         ]
       },
@@ -13087,7 +12370,7 @@
   },
   "winners": [
     {
-      "title": "File:Ak55-Busy afternoon.jpg",
+      "title": "File:Another busy afternoon.jpg",
       "scope": "international",
       "prize_country": null,
       "prize": null,
@@ -13095,12 +12378,9 @@
       "country": "Kenya",
       "year": 2015,
       "license": "CC BY-SA 4.0",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ak55-Busy_afternoon.jpg/500px-Ak55-Busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zuraj studio",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Another_busy_afternoon.jpg/500px-Another_busy_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
-        {
-          "wiki": "bol.wikipedia.org",
-          "title": "Kenya"
-        },
         {
           "wiki": "ca.wikipedia.org",
           "title": "Amistat"
@@ -13138,14 +12418,6 @@
           "title": "Afrika"
         },
         {
-          "wiki": "hy.wikipedia.org",
-          "title": "Սոցիալական_հմտություններ"
-        },
-        {
-          "wiki": "incubator.wikimedia.org",
-          "title": "Wp/bol/Kenya"
-        },
-        {
           "wiki": "incubator.wikimedia.org",
           "title": "Wp/ngi/Nairobi"
         },
@@ -13167,219 +12439,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/cs"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/el"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/gl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/lv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ur"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/bg"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ms"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/gu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/la"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/az"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/be-tarask"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/tl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/pt-br"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/mwl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ml"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/kn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/io"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/de-formal"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/da"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/or"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wiki_In_Africa/Wiki_Loves_Africa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/id"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -13387,223 +12447,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/sh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2021"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/he"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/gu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/bcl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ckb"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hyw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pap"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/min"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/io"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/be-tarask"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ur"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/arq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/su"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/su"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sat"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/el"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/cs"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/jv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/nan"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/nan"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/ta"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/de"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -13611,211 +12455,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/he"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ta"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sv"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/pt"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/my"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/mrh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ks-arab"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/sat"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/as"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_Photo_Talk/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2023"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/eo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/kcg"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ro"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/fi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/si"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/kn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/mk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/bn"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/ig"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/th"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/uk"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -13827,123 +12467,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/dtp"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/pa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/it"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/tr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_In_Igbo_2024"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ff"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/aa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ru"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/id"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/yo"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/te"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2021/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/ko"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -13959,87 +12483,7 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ja"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/uk"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/sq"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/kr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ml"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ff"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/igl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pcm"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/guw"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ar"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/kaa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ha"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/vi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/sr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ru"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -14047,87 +12491,11 @@
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/es"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/fr"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/zh"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/fa"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/pt-br"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/uz"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/hi"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2025/ps"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wiki_Loves_Africa_2026/Communication/Twelve_Years_of_Wiki_Loves_Africa"
         },
         {
           "wiki": "meta.wikimedia.org",
-          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/ko"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2022/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2023/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2024/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_in_the_Philippines_2025/nl"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
           "title": "Wikipedia_Pages_Wanting_Photos_2026"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/hu"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/en"
-        },
-        {
-          "wiki": "meta.wikimedia.org",
-          "title": "Wikipedia_Pages_Wanting_Photos_2026/nl"
         },
         {
           "wiki": "meta.wikimedia.org",
@@ -14146,10 +12514,6 @@
           "title": "Amistat"
         },
         {
-          "wiki": "ru.wikinews.org",
-          "title": "Статьи_Википедии_про_Дональда_Трампа_бьют_рекорды_посещаемости"
-        },
-        {
           "wiki": "rw.wikipedia.org",
           "title": "Uburanga_bw'umugore"
         },
@@ -14160,18 +12524,9 @@
         {
           "wiki": "vi.wikipedia.org",
           "title": "Tình_bạn"
-        },
-        {
-          "wiki": "www.wikidata.org",
-          "title": "Q1413287"
-        },
-        {
-          "wiki": "wikimania2016.wikimedia.org",
-          "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 20,
-      "author": "Zuraj studio"
+      "core_usage_count": 16
     },
     {
       "title": "File:Colors of africa.jpg",
@@ -14182,6 +12537,7 @@
       "country": "Ghana",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Dili Osuhor ( Teemages )",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Colors_of_africa.jpg/500px-Colors_of_africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -14209,8 +12565,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 5,
-      "author": "Dili Osuhor ( Teemages )"
+      "core_usage_count": 5
     },
     {
       "title": "File:Djey.JPG",
@@ -14221,6 +12576,7 @@
       "country": "Senegal",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Lucas Takerkart",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Djey.JPG/500px-Djey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -14272,8 +12628,7 @@
           "title": "Programme/Exhibition_Wiki_Loves_Africa_winners"
         }
       ],
-      "core_usage_count": 8,
-      "author": "Lucas Takerkart"
+      "core_usage_count": 8
     },
     {
       "title": "File:Nº 3 HAÏK alt version.jpg",
@@ -14284,6 +12639,7 @@
       "country": "Algeria",
       "year": 2015,
       "license": "CC BY-SA 4.0",
+      "author": "Mus52 , small shadown fix by Wilfredor",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/N%C2%BA_3_HA%C3%8FK_alt_version.jpg/500px-N%C2%BA_3_HA%C3%8FK_alt_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [
         {
@@ -14343,8 +12699,7 @@
           "title": "Хайк_(одяг)"
         }
       ],
-      "core_usage_count": 14,
-      "author": "Mus52 , small shadown fix by Wilfredor"
+      "core_usage_count": 14
     }
   ],
   "winners_source_category": "config\\winners_config.json",
@@ -35302,10 +33657,6 @@
       "country": "Kenya"
     },
     {
-      "title": "File:Ak55-Busy afternoon.jpg",
-      "country": "Kenya"
-    },
-    {
       "title": "File:Ak56-African lady.jpg",
       "country": "Kenya"
     },
@@ -35319,6 +33670,10 @@
     },
     {
       "title": "File:Ann In Wonderland.jpg",
+      "country": "Kenya"
+    },
+    {
+      "title": "File:Another busy afternoon.jpg",
       "country": "Kenya"
     },
     {
@@ -42510,82 +40865,6 @@
       "country": "Burkina Faso"
     },
     {
-      "title": "File:African Fashion in the City 3.JPG",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:African Fashion in the City 5.JPG",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:African art1.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:African art3.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:African art4.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:African art5.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:BURDEAN.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Balloon dress 2.JPG",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Cave on the river.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Commercia Potrait.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Célébration de ma communion 2.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Hakima rhalid.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Hoodie 2.JPG",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:MUSILIUM.JPG",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Sur les coline.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:The child play the stone game.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Traditional African hut Wiki loves Africa 2015-11-09.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Traditional beer.jpg",
-      "country": "an unknown country"
-    },
-    {
-      "title": "File:Woman carrying wood in head in mountain.jpg",
-      "country": "an unknown country"
-    },
-    {
       "title": "File:African Art Zimbabwe.jpg",
       "country": "Zimbabwe"
     },
@@ -43069,37 +41348,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 1743.5,
-  "media_types": {
-    "image": 7177,
-    "video": 2,
-    "audio": 0,
-    "other": 0
-  },
-  "top_media": {
-    "video": [
-      {
-        "title": "File:Achili traditional dance.webm",
-        "country": "Uganda",
-        "views": 317,
-        "commons_views": 317,
-        "total_views": 317,
-        "used_on_count": 2,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Achili_traditional_dance.webm/250px-Achili_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Ngumenawe",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Acholi moving to the stage to perform a traditional dance.webm",
-        "country": "Uganda",
-        "views": 203,
-        "commons_views": 203,
-        "total_views": 203,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm/500px-Acholi_moving_to_the_stage_to_perform_a_traditional_dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Ngumenawe",
-        "license": "CC BY-SA 4.0"
-      }
-    ]
-  }
+  "elapsed_seconds": 128.9
 }

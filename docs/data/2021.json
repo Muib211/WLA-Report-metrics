@@ -1,12 +1,12 @@
 {
   "year": 2021,
-  "generated_at": "2026-12-09T22:48:08.098269+00:00",
-  "total_submissions": 8184,
-  "root_category_direct_file_count": 8063,
+  "generated_at": "2026-12-11T21:25:34.684280+00:00",
+  "total_submissions": 8185,
+  "root_category_direct_file_count": 8064,
   "sample_method": "full_census",
-  "sample_size": 8187,
+  "sample_size": 8188,
   "media_types": {
-    "image": 8129,
+    "image": 8130,
     "video": 55,
     "audio": 0,
     "other": 0
@@ -92,9 +92,9 @@
     },
     {
       "name": "Rwanda",
-      "count": 341,
+      "count": 342,
       "types": {
-        "image": 338,
+        "image": 339,
         "video": 3,
         "audio": 0,
         "other": 0
@@ -1214,7 +1214,7 @@
       "views": 985,
       "commons_views": 985,
       "total_views": 985,
-      "used_on_count": 9,
+      "used_on_count": 10,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Dance_With_Waves.jpg/500px-Dance_With_Waves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "author": "Myousry6666",
       "license": "CC BY-SA 4.0"
@@ -1231,8 +1231,8 @@
       "license": "CC BY-SA 4.0"
     }
   ],
-  "sample_total_views": 524530,
-  "contributors_count": 1105,
+  "sample_total_views": 524531,
+  "contributors_count": 1067,
   "contributors": [
     "1dtysd",
     "21rara2021",
@@ -1268,7 +1268,6 @@
     "Abouali youness",
     "Aboubacarkhoraa",
     "Abubakarkukawa",
-    "Abza1",
     "Achile Pipon Mbuyi",
     "Adefanike",
     "Adeiza Zulfah",
@@ -1290,15 +1289,12 @@
     "Ahmedelsakhawy1997",
     "Ahmedsalahemam",
     "Ahmedtahrir",
-    "Aimeabibis",
     "Aishamed2021",
     "Ajinga",
     "AkinlolaSelime",
-    "Akintundedaniel",
     "Alaa ahmed4890",
     "Alamirazizsamy",
     "Alas chris",
-    "AlasdairW",
     "Albert Abaho",
     "Aldari84",
     "Alfred2710",
@@ -1359,7 +1355,6 @@
     "Asap Kamal",
     "Asterlegorch367",
     "Athi22",
-    "Atibrarian",
     "Atima12",
     "Atospal",
     "Auiuitrev",
@@ -1397,7 +1392,6 @@
     "Bedanmwathi",
     "Bedouin119",
     "Beevlee",
-    "Belbury",
     "Ben.zlastghost",
     "Benbeezy",
     "Benjamin Korankye",
@@ -1416,7 +1410,6 @@
     "Bissayar",
     "Blaqempress",
     "BlessNathan",
-    "Blockhaj",
     "Blueraymedicalcenter",
     "Bmazh",
     "Boamaeric1",
@@ -1458,10 +1451,9 @@
     "Che Ashu Loveline",
     "Check Medical Missions",
     "Chefmouhcine",
+    "Cherish Aurora",
     "Chiboolamanoongo",
     "Chibuikem Obi",
-    "Chickenpox4dinner",
-    "Chiswick Chap",
     "Chocupine",
     "Chukwuma princeo",
     "Chuvine",
@@ -1498,7 +1490,6 @@
     "Dariemjnr",
     "Darkwah Mark",
     "Darling Reigns",
-    "DarwIn",
     "DaveAyo",
     "DaveRastaman69",
     "David Eunice",
@@ -1560,7 +1551,6 @@
     "Echatina",
     "Ecobrown",
     "Edithobayaa1",
-    "Edithsme",
     "Edson Osmond",
     "Effectzda Change",
     "Efojulius",
@@ -1612,12 +1602,10 @@
     "Farida Takenzo",
     "Fatou kine doucoure",
     "Fatoumata Fodé Sylla",
-    "Favourdare123",
     "Fawaz.tairou",
     "Faysal yerrou",
     "Felcy14",
     "Fiktube",
-    "Finavon",
     "Finearts443",
     "FiossifrejusduBénin",
     "FiqKay",
@@ -1657,7 +1645,6 @@
     "Goldenkavishe",
     "Gracenaisimoilema",
     "Great11",
-    "Ground Zero",
     "Gthuita",
     "Guedaliah",
     "GuillaumeG",
@@ -1698,7 +1685,6 @@
     "Hobah 1",
     "Hodge120",
     "HoffmanetSeth",
-    "Hopilo12",
     "Hossamvolley",
     "Houssembo",
     "Houssemharounanfel",
@@ -1732,7 +1718,6 @@
     "Ivannasasira",
     "Iziina",
     "JGovemnment",
-    "JMK",
     "JOSUE KAMARA",
     "JacobOcenFay",
     "Jade0905",
@@ -1750,7 +1735,6 @@
     "Jerry Wamani",
     "Jerry245",
     "Jimmie44",
-    "Jmarchn",
     "Joekyabby1",
     "Joel mun jay",
     "JoelMuika",
@@ -1771,7 +1755,6 @@
     "Joy Agyepong",
     "Joygirl1111",
     "Jozef020",
-    "JuTa",
     "Juniormabaso",
     "JustSwanzy",
     "Justin ABADJAYE",
@@ -1789,6 +1772,7 @@
     "Kamboo19",
     "Kameni Deumega Lea Ines",
     "Kamilionea",
+    "Kangwa C",
     "Karim bouchareb",
     "Kasmir kasmir Rogath",
     "Katabarwa",
@@ -1840,8 +1824,6 @@
     "Le Boss Frantz",
     "Leo T Lucas",
     "Leonard Kisuu",
-    "Leuwec",
-    "Lewispouho",
     "Leynamly",
     "Libamba",
     "Libyanmedia",
@@ -1863,10 +1845,8 @@
     "Lucius Onye",
     "Luiana Antonio",
     "LungileKunene",
-    "Lupe",
     "Lusubilo FM",
     "Lydia Borkai Ainoo",
-    "M0tty",
     "MARCELSPES",
     "MBA ABESS",
     "MBATAKA",
@@ -1898,7 +1878,6 @@
     "Mamoudou hawa Diakité",
     "Manalrayan",
     "Manhix",
-    "Marbletan",
     "Marionne.mweza",
     "MarouaAbdelliMaroua",
     "MartinsJohn1",
@@ -1923,7 +1902,6 @@
     "Me Blessa",
     "Medahi46",
     "Meddou.abdou",
-    "Megb64",
     "Melad emado",
     "Melekrebii",
     "Mgalal20",
@@ -1960,6 +1938,7 @@
     "Mostafa ali 96",
     "MostafaMohamed2055",
     "Mostshine",
+    "Motaz salah abrahim",
     "Motoyakala 1964",
     "Moƒyas",
     "Mpele Thokozane",
@@ -2001,7 +1980,6 @@
     "Ngostary2k",
     "Nicemusana",
     "Nicholas Najuna",
-    "Niiarmahktagoe",
     "Nimah salihu",
     "Nirmalravi2",
     "Niyigenachristian",
@@ -2036,7 +2014,6 @@
     "Ogunkorode adeyemi Peter",
     "Ojile Samuel",
     "Okae Ambrose Otee",
-    "Ola2ng",
     "Ola4wealth",
     "Olameemoses",
     "Olawalash",
@@ -2095,25 +2072,20 @@
     "Preciousbatlokwa",
     "Princekoen",
     "Princess of Ara",
-    "Profayobami",
     "Profnkoro",
     "Ptinphusmia",
     "Queen Derani",
     "Queen rita24",
-    "R8cocin8",
     "RALAIMANGA",
     "REV AAMPAIRE",
     "RMuasa",
     "RWAYITARE250",
-    "Racconish",
     "RafaEdem",
     "Ragabhisham",
     "Rahma tamim",
     "Rajab8",
-    "Rakielle",
     "Rama mô goulo",
     "Ramalan780",
-    "Rancherscuckoo",
     "Rasheedhrasheed",
     "Rashid Sizi Wabwana",
     "Rawan.Ashraf19",
@@ -2122,7 +2094,6 @@
     "Rezux",
     "Rfosu2",
     "Rhodadara",
-    "Rhododendrites",
     "Richard gbènagnon",
     "Ricki Vic",
     "Ricsarati",
@@ -2145,7 +2116,6 @@
     "SAgbley",
     "SCAIVILLE",
     "SERGE MBULA",
-    "SHB",
     "Safa.borgi",
     "Safae ennani",
     "Safari Doctors",
@@ -2162,7 +2132,6 @@
     "Sam Aikulola",
     "Samicupid",
     "Samiwest",
-    "Samson Ssemakadde",
     "Samuelbab",
     "Samy dono",
     "SamyMbaru",
@@ -2170,12 +2139,10 @@
     "SaveEarthnow",
     "Sayd224",
     "Sayhi2kojo",
-    "Scudsvlad",
     "Seif omary",
     "SeifSafe",
     "Selavanis1",
     "Seldonslukoye",
-    "SelfieCity",
     "Selumunbunde",
     "Sergiomacore",
     "Serieminou",
@@ -2193,7 +2160,6 @@
     "SicoJD",
     "Silimane Djibril",
     "Similitude01",
-    "Sintegrity",
     "Siouata",
     "Sivudlerk",
     "Slakbibi",
@@ -2210,7 +2176,6 @@
     "Soumon98",
     "Sow Thierno saidou",
     "Spontaneous k",
-    "SteinsplitterBot",
     "Stine fredd",
     "Stonyrock",
     "Stubbornsoloom",
@@ -2220,7 +2185,6 @@
     "Sunnyjoe035",
     "Sushil Dawka",
     "Swiftmedics",
-    "T Cells",
     "T-Norba",
     "TARHEMBA6",
     "Tabbyras007",
@@ -2232,6 +2196,7 @@
     "Taofeeq Abdulkareem",
     "TarangaSEN",
     "Tawfik Elsayed",
+    "Tawil81",
     "Tebeman",
     "Tekletsadik",
     "Temitope1985",
@@ -2239,12 +2204,10 @@
     "Temmydolph",
     "Terrafka",
     "Terryngari",
-    "Teseo",
     "TeslimOlakunle",
     "ThandekaPGqunta",
     "Thatkaguruguy",
     "The Dyslexia Coach",
-    "The Supermind",
     "Thegr8jasen",
     "Theindigochxld",
     "Thekoboko",
@@ -2333,26 +2296,26 @@
     "Zongo salif",
     "Zulekha2021",
     "Étienne Talla",
-    "Денис1980м",
     "ابوسفيان123",
     "سمير مصطفى هلال",
     "علي محمد درير ابوعيشة",
     "مصطفى الشربجى",
     "يوسف راضي ٢٢"
   ],
+  "late_uploads_not_credited": 88,
   "campaign_start_estimate": "2021-02-15T00:00:00",
   "campaign_start": "2021-02-15",
   "campaign_end": "2021-04-15",
   "campaign_window_source": "official",
-  "new_account_before_campaign_count": 788,
-  "new_account_before_campaign_percentage": 71.31,
+  "new_account_before_campaign_count": 787,
+  "new_account_before_campaign_percentage": 73.76,
   "usage": {
-    "total_usage_entries": 3410,
+    "total_usage_entries": 3405,
     "files_used_count": 1473,
     "files_used_percentage": 18.0,
-    "article_usage_entries": 3166,
+    "article_usage_entries": 3165,
     "incubator_usage_entries": 73,
-    "docs_usage_entries": 171,
+    "docs_usage_entries": 167,
     "files_used_article_count": 1407,
     "files_used_article_percentage": 17.19,
     "by_wiki": [
@@ -2360,37 +2323,37 @@
         "wiki": "rw.wikipedia.org",
         "count": 391,
         "group": "article",
-        "percentage": 11.47
+        "percentage": 11.48
       },
       {
         "wiki": "en.wikipedia.org",
         "count": 335,
         "group": "article",
-        "percentage": 9.82
+        "percentage": 9.84
       },
       {
         "wiki": "fr.wikipedia.org",
         "count": 329,
         "group": "article",
-        "percentage": 9.65
+        "percentage": 9.66
       },
       {
         "wiki": "www.wikidata.org",
-        "count": 180,
+        "count": 179,
         "group": "article",
-        "percentage": 5.28
+        "percentage": 5.26
       },
       {
         "wiki": "ha.wikipedia.org",
         "count": 174,
         "group": "article",
-        "percentage": 5.1
+        "percentage": 5.11
       },
       {
         "wiki": "meta.wikimedia.org",
-        "count": 169,
+        "count": 165,
         "group": "docs",
-        "percentage": 4.96
+        "percentage": 4.85
       },
       {
         "wiki": "en.wiktionary.org",
@@ -2414,7 +2377,7 @@
         "wiki": "ig.wikipedia.org",
         "count": 67,
         "group": "article",
-        "percentage": 1.96
+        "percentage": 1.97
       },
       {
         "wiki": "de.wikipedia.org",
@@ -2444,7 +2407,7 @@
         "wiki": "ko.wikipedia.org",
         "count": 38,
         "group": "article",
-        "percentage": 1.11
+        "percentage": 1.12
       },
       {
         "wiki": "uk.wikipedia.org",
@@ -2507,34 +2470,34 @@
         "percentage": 0.79
       },
       {
-        "wiki": "simple.wikipedia.org",
-        "count": 26,
-        "group": "article",
-        "percentage": 0.76
-      },
-      {
         "wiki": "yo.wikipedia.org",
         "count": 26,
         "group": "article",
         "percentage": 0.76
       },
       {
+        "wiki": "simple.wikipedia.org",
+        "count": 25,
+        "group": "article",
+        "percentage": 0.73
+      },
+      {
         "wiki": "en.wikiversity.org",
         "count": 23,
         "group": "article",
-        "percentage": 0.67
+        "percentage": 0.68
       },
       {
         "wiki": "sr.wikipedia.org",
         "count": 23,
         "group": "article",
-        "percentage": 0.67
+        "percentage": 0.68
       },
       {
         "wiki": "lg.wikipedia.org",
         "count": 23,
         "group": "article",
-        "percentage": 0.67
+        "percentage": 0.68
       },
       {
         "wiki": "fa.wikipedia.org",
@@ -2753,6 +2716,12 @@
         "percentage": 0.23
       },
       {
+        "wiki": "ki.wikipedia.org",
+        "count": 7,
+        "group": "article",
+        "percentage": 0.21
+      },
+      {
         "wiki": "fi.wiktionary.org",
         "count": 7,
         "group": "article",
@@ -2808,12 +2777,6 @@
       },
       {
         "wiki": "si.wikipedia.org",
-        "count": 6,
-        "group": "article",
-        "percentage": 0.18
-      },
-      {
-        "wiki": "ki.wikipedia.org",
         "count": 6,
         "group": "article",
         "percentage": 0.18
@@ -2999,12 +2962,6 @@
         "percentage": 0.09
       },
       {
-        "wiki": "ia.wikipedia.org",
-        "count": 3,
-        "group": "article",
-        "percentage": 0.09
-      },
-      {
         "wiki": "new.wikipedia.org",
         "count": 3,
         "group": "article",
@@ -3096,6 +3053,12 @@
       },
       {
         "wiki": "tl.wikipedia.org",
+        "count": 2,
+        "group": "article",
+        "percentage": 0.06
+      },
+      {
+        "wiki": "ia.wikipedia.org",
         "count": 2,
         "group": "article",
         "percentage": 0.06
@@ -3515,6 +3478,12 @@
         "percentage": 0.03
       },
       {
+        "wiki": "kaa.wikipedia.org",
+        "count": 1,
+        "group": "article",
+        "percentage": 0.03
+      },
+      {
         "wiki": "sco.wikipedia.org",
         "count": 1,
         "group": "article",
@@ -3824,38 +3793,38 @@
   },
   "uploader_stats": {
     "overall": {
-      "uploaders": 1105,
-      "uploads": 8184,
-      "newcomers": 788,
-      "newcomer_percentage": 71.3,
-      "mean_per_uploader": 7.4,
+      "uploaders": 1067,
+      "uploads": 8097,
+      "newcomers": 787,
+      "newcomer_percentage": 73.8,
+      "mean_per_uploader": 7.6,
       "median_per_uploader": 2,
-      "max_per_uploader": 332,
+      "max_per_uploader": 333,
       "top_uploader_share": 4.1,
-      "single_upload_uploaders": 468,
-      "gini": 0.723,
+      "single_upload_uploaders": 442,
+      "gini": 0.724,
       "users": [
         {
           "user": "James Moore200",
-          "uploads": 332,
+          "uploads": 333,
           "newcomer": false,
           "registered": "2019-09-01"
         },
         {
           "user": "Adoscam",
-          "uploads": 290,
+          "uploads": 295,
           "newcomer": false,
           "registered": "2018-03-24"
         },
         {
           "user": "Bukky658",
-          "uploads": 268,
+          "uploads": 270,
           "newcomer": false,
           "registered": "2020-05-25"
         },
         {
           "user": "Happiraphael",
-          "uploads": 175,
+          "uploads": 187,
           "newcomer": false,
           "registered": "2015-09-11"
         },
@@ -3867,21 +3836,21 @@
         },
         {
           "user": "DaSupremo",
-          "uploads": 134,
+          "uploads": 135,
           "newcomer": false,
           "registered": "2014-05-15"
+        },
+        {
+          "user": "Max MBAKOP",
+          "uploads": 127,
+          "newcomer": false,
+          "registered": "2013-05-08"
         },
         {
           "user": "Edithobayaa1",
           "uploads": 126,
           "newcomer": false,
           "registered": "2020-08-01"
-        },
-        {
-          "user": "Max MBAKOP",
-          "uploads": 126,
-          "newcomer": false,
-          "registered": "2013-05-08"
         },
         {
           "user": "Serieminou",
@@ -3897,19 +3866,19 @@
         },
         {
           "user": "Justmee3001",
-          "uploads": 94,
+          "uploads": 95,
           "newcomer": false,
           "registered": "2020-02-15"
         },
         {
           "user": "Kwabenabaop",
-          "uploads": 92,
+          "uploads": 93,
           "newcomer": false,
           "registered": "2020-09-06"
         },
         {
           "user": "MDK-MUSO",
-          "uploads": 91,
+          "uploads": 92,
           "newcomer": true,
           "registered": "2021-02-27"
         },
@@ -3927,7 +3896,7 @@
         },
         {
           "user": "Costawood",
-          "uploads": 83,
+          "uploads": 84,
           "newcomer": true,
           "registered": "2021-01-23"
         },
@@ -3975,7 +3944,7 @@
         },
         {
           "user": "Alvinategyeka",
-          "uploads": 61,
+          "uploads": 60,
           "newcomer": false,
           "registered": "2019-03-02"
         },
@@ -3986,18 +3955,6 @@
           "registered": "2017-09-27"
         },
         {
-          "user": "Dammy Kaka",
-          "uploads": 56,
-          "newcomer": false,
-          "registered": "2020-02-26"
-        },
-        {
-          "user": "GATETE Pacifique",
-          "uploads": 53,
-          "newcomer": false,
-          "registered": "2020-02-18"
-        },
-        {
           "user": "Nshemeire Addah",
           "uploads": 53,
           "newcomer": true,
@@ -4005,7 +3962,7 @@
         },
         {
           "user": "SAgbley",
-          "uploads": 52,
+          "uploads": 53,
           "newcomer": false,
           "registered": "2015-07-04"
         },
@@ -4028,16 +3985,28 @@
           "registered": "2021-04-10"
         },
         {
+          "user": "Brahim fadel",
+          "uploads": 49,
+          "newcomer": false,
+          "registered": "2019-09-10"
+        },
+        {
           "user": "Muhirehussein12",
           "uploads": 49,
           "newcomer": false,
           "registered": "2020-10-20"
         },
         {
-          "user": "Brahim fadel",
+          "user": "Dammy Kaka",
           "uploads": 48,
           "newcomer": false,
-          "registered": "2019-09-10"
+          "registered": "2020-02-26"
+        },
+        {
+          "user": "GATETE Pacifique",
+          "uploads": 48,
+          "newcomer": false,
+          "registered": "2020-02-18"
         },
         {
           "user": "Adewuyi Israel",
@@ -4184,10 +4153,22 @@
           "registered": "2020-09-29"
         },
         {
+          "user": "Nimah salihu",
+          "uploads": 27,
+          "newcomer": false,
+          "registered": "2020-02-21"
+        },
+        {
           "user": "Sayd224",
           "uploads": 27,
           "newcomer": false,
           "registered": "2018-11-18"
+        },
+        {
+          "user": "Vivien Paul",
+          "uploads": 27,
+          "newcomer": true,
+          "registered": "2021-02-26"
         },
         {
           "user": "Babacar Dioum",
@@ -4202,28 +4183,10 @@
           "registered": "2020-05-31"
         },
         {
-          "user": "Nimah salihu",
-          "uploads": 26,
-          "newcomer": false,
-          "registered": "2020-02-21"
-        },
-        {
           "user": "Niyigenachristian",
           "uploads": 26,
           "newcomer": false,
           "registered": "2020-09-19"
-        },
-        {
-          "user": "Vivien Paul",
-          "uploads": 26,
-          "newcomer": true,
-          "registered": "2021-02-26"
-        },
-        {
-          "user": "Fiktube",
-          "uploads": 25,
-          "newcomer": false,
-          "registered": "2019-03-02"
         },
         {
           "user": "Olameemoses",
@@ -4232,22 +4195,16 @@
           "registered": "2021-02-20"
         },
         {
-          "user": "SteinsplitterBot",
-          "uploads": 25,
+          "user": "Fiktube",
+          "uploads": 24,
           "newcomer": false,
-          "registered": "2014-04-22"
+          "registered": "2019-03-02"
         },
         {
           "user": "Kgara Kevin Rack",
           "uploads": 24,
           "newcomer": true,
           "registered": "2021-03-06"
-        },
-        {
-          "user": "Saliousoft",
-          "uploads": 24,
-          "newcomer": false,
-          "registered": "2019-02-02"
         },
         {
           "user": "Dromedar61",
@@ -4406,6 +4363,12 @@
           "registered": "2021-03-07"
         },
         {
+          "user": "Fawaz.tairou",
+          "uploads": 16,
+          "newcomer": false,
+          "registered": "2013-10-14"
+        },
+        {
           "user": "Nounahon",
           "uploads": 16,
           "newcomer": true,
@@ -4418,10 +4381,10 @@
           "registered": "2021-03-08"
         },
         {
-          "user": "DarwIn",
-          "uploads": 15,
+          "user": "Yasminelkassem",
+          "uploads": 16,
           "newcomer": false,
-          "registered": "2009-02-28"
+          "registered": "2021-04-30"
         },
         {
           "user": "Dolphyb",
@@ -4434,12 +4397,6 @@
           "uploads": 15,
           "newcomer": false,
           "registered": "2013-02-21"
-        },
-        {
-          "user": "Fawaz.tairou",
-          "uploads": 15,
-          "newcomer": false,
-          "registered": "2013-10-14"
         },
         {
           "user": "Gerhard Holub",
@@ -4458,12 +4415,6 @@
           "uploads": 15,
           "newcomer": true,
           "registered": "2021-04-15"
-        },
-        {
-          "user": "Yasminelkassem",
-          "uploads": 15,
-          "newcomer": false,
-          "registered": "2021-04-30"
         },
         {
           "user": "AnikaMeyer",
@@ -4550,6 +4501,12 @@
           "registered": "2021-03-19"
         },
         {
+          "user": "Njeleka Lungu",
+          "uploads": 13,
+          "newcomer": true,
+          "registered": "2021-03-24"
+        },
+        {
           "user": "Ahmedsalahemam",
           "uploads": 12,
           "newcomer": false,
@@ -4575,12 +4532,6 @@
         },
         {
           "user": "Joel mun jay",
-          "uploads": 12,
-          "newcomer": true,
-          "registered": "2021-03-24"
-        },
-        {
-          "user": "Njeleka Lungu",
           "uploads": 12,
           "newcomer": true,
           "registered": "2021-03-24"
@@ -4628,6 +4579,12 @@
           "registered": "2021-03-27"
         },
         {
+          "user": "Ahmed Elshehaly",
+          "uploads": 11,
+          "newcomer": true,
+          "registered": "2021-02-28"
+        },
+        {
           "user": "Amal Aglan",
           "uploads": 11,
           "newcomer": false,
@@ -4644,6 +4601,12 @@
           "uploads": 11,
           "newcomer": false,
           "registered": "2016-08-10"
+        },
+        {
+          "user": "Elgabarty2002",
+          "uploads": 11,
+          "newcomer": true,
+          "registered": "2021-03-16"
         },
         {
           "user": "Hodge120",
@@ -4664,6 +4627,12 @@
           "registered": "2021-03-14"
         },
         {
+          "user": "Itaisibanda",
+          "uploads": 11,
+          "newcomer": true,
+          "registered": "2021-04-10"
+        },
+        {
           "user": "MatthiasChurchill",
           "uploads": 11,
           "newcomer": true,
@@ -4676,6 +4645,18 @@
           "registered": "2021-04-15"
         },
         {
+          "user": "Praty Perch",
+          "uploads": 11,
+          "newcomer": true,
+          "registered": "2021-02-22"
+        },
+        {
+          "user": "Tz drunk poet",
+          "uploads": 11,
+          "newcomer": false,
+          "registered": "2021-04-26"
+        },
+        {
           "user": "Victorbraimoh",
           "uploads": 11,
           "newcomer": true,
@@ -4686,18 +4667,6 @@
           "uploads": 11,
           "newcomer": false,
           "registered": "2020-10-25"
-        },
-        {
-          "user": "Ahmed Elshehaly",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2021-02-28"
-        },
-        {
-          "user": "Aimeabibis",
-          "uploads": 10,
-          "newcomer": false,
-          "registered": "2021-05-15"
         },
         {
           "user": "Blaqempress",
@@ -4718,12 +4687,6 @@
           "registered": "2019-08-25"
         },
         {
-          "user": "Elgabarty2002",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2021-03-16"
-        },
-        {
           "user": "Eman abdelkader",
           "uploads": 10,
           "newcomer": false,
@@ -4734,12 +4697,6 @@
           "uploads": 10,
           "newcomer": true,
           "registered": "2021-02-20"
-        },
-        {
-          "user": "Itaisibanda",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2021-04-10"
         },
         {
           "user": "Justin ABADJAYE",
@@ -4772,18 +4729,6 @@
           "registered": "2014-09-26"
         },
         {
-          "user": "Praty Perch",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2021-02-22"
-        },
-        {
-          "user": "Tz drunk poet",
-          "uploads": 10,
-          "newcomer": false,
-          "registered": "2021-04-26"
-        },
-        {
           "user": "Alice.Mukesh",
           "uploads": 9,
           "newcomer": false,
@@ -4802,6 +4747,12 @@
           "registered": "2021-04-23"
         },
         {
+          "user": "CapitainAfrika",
+          "uploads": 9,
+          "newcomer": false,
+          "registered": "2018-07-18"
+        },
+        {
           "user": "Demba digital",
           "uploads": 9,
           "newcomer": true,
@@ -4812,6 +4763,12 @@
           "uploads": 9,
           "newcomer": false,
           "registered": "2018-09-05"
+        },
+        {
+          "user": "Ekhator Efosa",
+          "uploads": 9,
+          "newcomer": true,
+          "registered": "2021-02-20"
         },
         {
           "user": "Joekyabby1",
@@ -4916,22 +4873,10 @@
           "registered": "2021-04-14"
         },
         {
-          "user": "CapitainAfrika",
-          "uploads": 8,
-          "newcomer": false,
-          "registered": "2018-07-18"
-        },
-        {
           "user": "Dodobelal",
           "uploads": 8,
           "newcomer": false,
           "registered": "2021-04-30"
-        },
-        {
-          "user": "Ekhator Efosa",
-          "uploads": 8,
-          "newcomer": true,
-          "registered": "2021-02-20"
         },
         {
           "user": "Eman arab 2020",
@@ -4982,12 +4927,6 @@
           "registered": "2021-04-19"
         },
         {
-          "user": "Kyakwera",
-          "uploads": 8,
-          "newcomer": false,
-          "registered": "2020-02-20"
-        },
-        {
           "user": "Lilianfeliz",
           "uploads": 8,
           "newcomer": true,
@@ -5012,10 +4951,22 @@
           "registered": "2015-11-25"
         },
         {
+          "user": "MUTMUS28",
+          "uploads": 8,
+          "newcomer": true,
+          "registered": "2021-02-17"
+        },
+        {
           "user": "Magessa george",
           "uploads": 8,
           "newcomer": true,
           "registered": "2021-02-22"
+        },
+        {
+          "user": "Mwita Ramadhan",
+          "uploads": 8,
+          "newcomer": true,
+          "registered": "2021-03-18"
         },
         {
           "user": "Oloyedegk",
@@ -5028,6 +4979,12 @@
           "uploads": 8,
           "newcomer": true,
           "registered": "2021-03-31"
+        },
+        {
+          "user": "Shoodho",
+          "uploads": 8,
+          "newcomer": false,
+          "registered": "2011-10-19"
         },
         {
           "user": "Achile Pipon Mbuyi",
@@ -5096,6 +5053,12 @@
           "registered": "2021-02-25"
         },
         {
+          "user": "Freddi Ngoro",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2021-04-09"
+        },
+        {
           "user": "Gathonimash",
           "uploads": 7,
           "newcomer": true,
@@ -5138,16 +5101,16 @@
           "registered": "2021-03-26"
         },
         {
+          "user": "Kyakwera",
+          "uploads": 7,
+          "newcomer": false,
+          "registered": "2020-02-20"
+        },
+        {
           "user": "MBA ABESS",
           "uploads": 7,
           "newcomer": true,
           "registered": "2021-04-10"
-        },
-        {
-          "user": "MUTMUS28",
-          "uploads": 7,
-          "newcomer": true,
-          "registered": "2021-02-17"
         },
         {
           "user": "Marwa elchazly",
@@ -5160,12 +5123,6 @@
           "uploads": 7,
           "newcomer": true,
           "registered": "2021-02-24"
-        },
-        {
-          "user": "Mwita Ramadhan",
-          "uploads": 7,
-          "newcomer": true,
-          "registered": "2021-03-18"
         },
         {
           "user": "Ngesawaokoth",
@@ -5196,12 +5153,6 @@
           "uploads": 7,
           "newcomer": true,
           "registered": "2021-03-20"
-        },
-        {
-          "user": "Shoodho",
-          "uploads": 7,
-          "newcomer": false,
-          "registered": "2011-10-19"
         },
         {
           "user": "Theindigochxld",
@@ -5288,12 +5239,6 @@
           "registered": "2021-03-20"
         },
         {
-          "user": "Freddi Ngoro",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2021-04-09"
-        },
-        {
           "user": "Gamu Ndawana",
           "uploads": 6,
           "newcomer": true,
@@ -5348,6 +5293,12 @@
           "registered": "2021-04-30"
         },
         {
+          "user": "Ngostary2k",
+          "uploads": 6,
+          "newcomer": false,
+          "registered": "2020-06-17"
+        },
+        {
           "user": "Noha Rayan",
           "uploads": 6,
           "newcomer": false,
@@ -5370,6 +5321,12 @@
           "uploads": 6,
           "newcomer": true,
           "registered": "2021-04-12"
+        },
+        {
+          "user": "Shalom Oyinkansola",
+          "uploads": 6,
+          "newcomer": true,
+          "registered": "2021-03-27"
         },
         {
           "user": "Tabrice",
@@ -5444,10 +5401,22 @@
           "registered": "2021-03-29"
         },
         {
+          "user": "AzyObirieze",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2021-03-03"
+        },
+        {
           "user": "BONGINKOSI",
           "uploads": 5,
           "newcomer": false,
           "registered": "2018-05-16"
+        },
+        {
+          "user": "Benbeezy",
+          "uploads": 5,
+          "newcomer": false,
+          "registered": "2020-02-15"
         },
         {
           "user": "Bento Guirrugo",
@@ -5510,12 +5479,6 @@
           "registered": "2021-04-10"
         },
         {
-          "user": "Favourdare123",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2021-04-12"
-        },
-        {
           "user": "Hamid gharras",
           "uploads": 5,
           "newcomer": true,
@@ -5570,12 +5533,6 @@
           "registered": "2017-09-06"
         },
         {
-          "user": "Ngostary2k",
-          "uploads": 5,
-          "newcomer": false,
-          "registered": "2020-06-17"
-        },
-        {
           "user": "OT Flow",
           "uploads": 5,
           "newcomer": false,
@@ -5612,6 +5569,12 @@
           "registered": "2021-04-10"
         },
         {
+          "user": "Papaawe",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2021-03-27"
+        },
+        {
           "user": "Patrick Magnifique",
           "uploads": 5,
           "newcomer": true,
@@ -5636,16 +5599,16 @@
           "registered": "2021-02-28"
         },
         {
+          "user": "Saliousoft",
+          "uploads": 5,
+          "newcomer": false,
+          "registered": "2019-02-02"
+        },
+        {
           "user": "Salmaaaz",
           "uploads": 5,
           "newcomer": false,
           "registered": "2021-04-21"
-        },
-        {
-          "user": "Shalom Oyinkansola",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2021-03-27"
         },
         {
           "user": "Shreen106",
@@ -5726,12 +5689,6 @@
           "registered": "2021-02-16"
         },
         {
-          "user": "AzyObirieze",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2021-03-03"
-        },
-        {
           "user": "Babafemi Kolawole",
           "uploads": 4,
           "newcomer": true,
@@ -5742,12 +5699,6 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2021-03-19"
-        },
-        {
-          "user": "Benbeezy",
-          "uploads": 4,
-          "newcomer": false,
-          "registered": "2020-02-15"
         },
         {
           "user": "Bigdogg313",
@@ -5796,12 +5747,6 @@
           "uploads": 4,
           "newcomer": false,
           "registered": "2020-02-16"
-        },
-        {
-          "user": "Famlix",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2021-03-19"
         },
         {
           "user": "Farajacancersupport",
@@ -5928,12 +5873,6 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2021-03-23"
-        },
-        {
-          "user": "Papaawe",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2021-03-27"
         },
         {
           "user": "Patricia Debinta",
@@ -6140,12 +6079,6 @@
           "registered": "2021-03-15"
         },
         {
-          "user": "Chiswick Chap",
-          "uploads": 3,
-          "newcomer": false,
-          "registered": "2011-03-03"
-        },
-        {
           "user": "Covenant Olusegun",
           "uploads": 3,
           "newcomer": true,
@@ -6222,6 +6155,12 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2021-04-01"
+        },
+        {
+          "user": "Famlix",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2021-03-19"
         },
         {
           "user": "Fatou kine doucoure",
@@ -6342,12 +6281,6 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2021-02-23"
-        },
-        {
-          "user": "M0tty",
-          "uploads": 3,
-          "newcomer": false,
-          "registered": "2008-03-02"
         },
         {
           "user": "Madumejah",
@@ -6500,12 +6433,6 @@
           "registered": "2021-02-26"
         },
         {
-          "user": "R8cocin8",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2021-01-31"
-        },
-        {
           "user": "RWAYITARE250",
           "uploads": 3,
           "newcomer": true,
@@ -6644,6 +6571,12 @@
           "registered": "2021-04-06"
         },
         {
+          "user": "Abdelaziz errami",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2021-03-15"
+        },
+        {
           "user": "Abdelrahman.Osmanh",
           "uploads": 2,
           "newcomer": false,
@@ -6726,12 +6659,6 @@
           "uploads": 2,
           "newcomer": false,
           "registered": "2018-09-01"
-        },
-        {
-          "user": "Amuzujoe",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2017-09-29"
         },
         {
           "user": "Amynamusende",
@@ -6852,12 +6779,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-02-16"
-        },
-        {
-          "user": "Chickenpox4dinner",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2025-05-09"
         },
         {
           "user": "Chocupine",
@@ -7010,6 +6931,12 @@
           "registered": "2021-02-25"
         },
         {
+          "user": "Emmanuelcams",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2021-03-29"
+        },
+        {
           "user": "Enefola",
           "uploads": 2,
           "newcomer": true,
@@ -7020,6 +6947,12 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-04-06"
+        },
+        {
+          "user": "Fadsrqew1234",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2021-04-07"
         },
         {
           "user": "Farajiibrahim",
@@ -7076,12 +7009,6 @@
           "registered": "2021-04-03"
         },
         {
-          "user": "Ground Zero",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2015-01-28"
-        },
-        {
           "user": "Gthuita",
           "uploads": 2,
           "newcomer": false,
@@ -7092,12 +7019,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-03-02"
-        },
-        {
-          "user": "Hopilo12",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2021-10-20"
         },
         {
           "user": "IBRAHOUA",
@@ -7140,12 +7061,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-04-09"
-        },
-        {
-          "user": "JMK",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2007-05-30"
         },
         {
           "user": "Jonmere",
@@ -7232,22 +7147,10 @@
           "registered": "2021-04-13"
         },
         {
-          "user": "Lupe",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2006-01-16"
-        },
-        {
           "user": "Malumbo Simwaka",
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-04-14"
-        },
-        {
-          "user": "Marbletan",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2020-10-12"
         },
         {
           "user": "MarouaAbdelliMaroua",
@@ -7278,12 +7181,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-02-19"
-        },
-        {
-          "user": "Megb64",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2022-07-12"
         },
         {
           "user": "MicahTanchel123",
@@ -7368,12 +7265,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2021-03-01"
-        },
-        {
-          "user": "Ola2ng",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2021-03-26"
         },
         {
           "user": "Ola4wealth",
@@ -7574,6 +7465,12 @@
           "registered": "2021-03-11"
         },
         {
+          "user": "Uniuyo Eyes",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2021-03-18"
+        },
+        {
           "user": "Virimai Chigariro",
           "uploads": 2,
           "newcomer": true,
@@ -7700,12 +7597,6 @@
           "registered": "2021-02-21"
         },
         {
-          "user": "Abdelaziz errami",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2021-03-15"
-        },
-        {
           "user": "Abderraouf BENLARBI",
           "uploads": 1,
           "newcomer": true,
@@ -7784,12 +7675,6 @@
           "registered": "2021-02-24"
         },
         {
-          "user": "Abza1",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-02-24"
-        },
-        {
           "user": "Adelphe KONAN",
           "uploads": 1,
           "newcomer": true,
@@ -7832,12 +7717,6 @@
           "registered": "2021-04-01"
         },
         {
-          "user": "Akintundedaniel",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-02-11"
-        },
-        {
           "user": "Alaa ahmed4890",
           "uploads": 1,
           "newcomer": false,
@@ -7848,12 +7727,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-19"
-        },
-        {
-          "user": "AlasdairW",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2013-05-11"
         },
         {
           "user": "Aldari84",
@@ -7970,6 +7843,12 @@
           "registered": "2021-03-12"
         },
         {
+          "user": "Amuzujoe",
+          "uploads": 1,
+          "newcomer": false,
+          "registered": "2017-09-29"
+        },
+        {
           "user": "Anamzooya",
           "uploads": 1,
           "newcomer": false,
@@ -7992,12 +7871,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-19"
-        },
-        {
-          "user": "Atibrarian",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2020-05-22"
         },
         {
           "user": "Atima12",
@@ -8078,12 +7951,6 @@
           "registered": "2021-04-13"
         },
         {
-          "user": "Belbury",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2018-02-01"
-        },
-        {
           "user": "Ben.zlastghost",
           "uploads": 1,
           "newcomer": false,
@@ -8112,12 +7979,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-19"
-        },
-        {
-          "user": "Blockhaj",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2016-12-13"
         },
         {
           "user": "Blueraymedicalcenter",
@@ -8232,6 +8093,12 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-25"
+        },
+        {
+          "user": "Cherish Aurora",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2021-03-16"
         },
         {
           "user": "Chiboolamanoongo",
@@ -8492,12 +8359,6 @@
           "registered": "2021-03-04"
         },
         {
-          "user": "Edithsme",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2012-06-04"
-        },
-        {
           "user": "Edson Osmond",
           "uploads": 1,
           "newcomer": true,
@@ -8540,12 +8401,6 @@
           "registered": "2020-03-12"
         },
         {
-          "user": "Emmanuelcams",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2021-03-29"
-        },
-        {
           "user": "Emperorwind",
           "uploads": 1,
           "newcomer": false,
@@ -8580,18 +8435,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-16"
-        },
-        {
-          "user": "Fadsrqew1234",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2021-04-07"
-        },
-        {
-          "user": "Finavon",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": null
         },
         {
           "user": "Finearts443",
@@ -8966,12 +8809,6 @@
           "registered": "2021-04-07"
         },
         {
-          "user": "Jmarchn",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2008-10-02"
-        },
-        {
           "user": "JoelMuika",
           "uploads": 1,
           "newcomer": true,
@@ -9020,12 +8857,6 @@
           "registered": "2021-02-15"
         },
         {
-          "user": "JuTa",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": null
-        },
-        {
           "user": "Jwale2",
           "uploads": 1,
           "newcomer": false,
@@ -9054,6 +8885,12 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2020-03-27"
+        },
+        {
+          "user": "Kangwa C",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2021-04-13"
         },
         {
           "user": "Karim bouchareb",
@@ -9180,18 +9017,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-17"
-        },
-        {
-          "user": "Leuwec",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2015-03-18"
-        },
-        {
-          "user": "Lewispouho",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-07-02"
         },
         {
           "user": "Leynamly",
@@ -9524,6 +9349,12 @@
           "registered": "2021-04-09"
         },
         {
+          "user": "Motaz salah abrahim",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2021-03-14"
+        },
+        {
           "user": "Moƒyas",
           "uploads": 1,
           "newcomer": false,
@@ -9636,12 +9467,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-23"
-        },
-        {
-          "user": "Niiarmahktagoe",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-08-10"
         },
         {
           "user": "Nirmalravi2",
@@ -9806,22 +9631,10 @@
           "registered": "2021-03-13"
         },
         {
-          "user": "Profayobami",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-05-27"
-        },
-        {
           "user": "Queen rita24",
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-02-27"
-        },
-        {
-          "user": "Racconish",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2008-09-26"
         },
         {
           "user": "Rajab8",
@@ -9830,22 +9643,10 @@
           "registered": "2021-04-06"
         },
         {
-          "user": "Rakielle",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-10-18"
-        },
-        {
           "user": "Rama mô goulo",
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-19"
-        },
-        {
-          "user": "Rancherscuckoo",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-09-03"
         },
         {
           "user": "Rashid Sizi Wabwana",
@@ -9870,12 +9671,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-16"
-        },
-        {
-          "user": "Rhododendrites",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2012-04-18"
         },
         {
           "user": "Ricsarati",
@@ -9920,12 +9715,6 @@
           "registered": "2021-03-03"
         },
         {
-          "user": "SHB",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2021-01-25"
-        },
-        {
           "user": "Safa.borgi",
           "uploads": 1,
           "newcomer": false,
@@ -9956,12 +9745,6 @@
           "registered": "2021-03-22"
         },
         {
-          "user": "Samson Ssemakadde",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-03-30"
-        },
-        {
           "user": "Samy dono",
           "uploads": 1,
           "newcomer": true,
@@ -9986,22 +9769,10 @@
           "registered": "2021-03-15"
         },
         {
-          "user": "Scudsvlad",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2020-08-27"
-        },
-        {
           "user": "Seif omary",
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-15"
-        },
-        {
-          "user": "SelfieCity",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-12-16"
         },
         {
           "user": "Selumunbunde",
@@ -10050,12 +9821,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-19"
-        },
-        {
-          "user": "Sintegrity",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2022-03-08"
         },
         {
           "user": "Siouata",
@@ -10130,12 +9895,6 @@
           "registered": "2021-04-06"
         },
         {
-          "user": "T Cells",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2014-07-29"
-        },
-        {
           "user": "T-Norba",
           "uploads": 1,
           "newcomer": true,
@@ -10178,6 +9937,12 @@
           "registered": "2021-04-30"
         },
         {
+          "user": "Tawil81",
+          "uploads": 1,
+          "newcomer": false,
+          "registered": "2014-11-09"
+        },
+        {
           "user": "Tebeman",
           "uploads": 1,
           "newcomer": true,
@@ -10190,22 +9955,10 @@
           "registered": "2021-04-04"
         },
         {
-          "user": "Teseo",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2008-03-13"
-        },
-        {
           "user": "Thatkaguruguy",
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-04-12"
-        },
-        {
-          "user": "The Supermind",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2020-01-07"
         },
         {
           "user": "Thegr8jasen",
@@ -10266,12 +10019,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2021-03-27"
-        },
-        {
-          "user": "Uniuyo Eyes",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2021-03-18"
         },
         {
           "user": "Useinibnououmar",
@@ -10448,12 +10195,6 @@
           "registered": "2021-04-26"
         },
         {
-          "user": "Денис1980м",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2021-11-28"
-        },
-        {
           "user": "سمير مصطفى هلال",
           "uploads": 1,
           "newcomer": false,
@@ -10470,26 +10211,26 @@
     "countries": [
       {
         "name": "Nigeria",
-        "uploaders": 258,
-        "uploads": 2309,
-        "newcomers": 193,
-        "newcomer_percentage": 74.8,
-        "mean_per_uploader": 8.9,
-        "median_per_uploader": 2.0,
-        "max_per_uploader": 332,
-        "top_uploader_share": 14.4,
-        "single_upload_uploaders": 94,
-        "gini": 0.754,
+        "uploaders": 237,
+        "uploads": 2279,
+        "newcomers": 190,
+        "newcomer_percentage": 80.2,
+        "mean_per_uploader": 9.6,
+        "median_per_uploader": 2,
+        "max_per_uploader": 333,
+        "top_uploader_share": 14.6,
+        "single_upload_uploaders": 79,
+        "gini": 0.753,
         "users": [
           {
             "user": "James Moore200",
-            "uploads": 332,
+            "uploads": 333,
             "newcomer": false,
             "registered": "2019-09-01"
           },
           {
             "user": "Bukky658",
-            "uploads": 268,
+            "uploads": 270,
             "newcomer": false,
             "registered": "2020-05-25"
           },
@@ -10501,7 +10242,7 @@
           },
           {
             "user": "Justmee3001",
-            "uploads": 94,
+            "uploads": 95,
             "newcomer": false,
             "registered": "2020-02-15"
           },
@@ -10531,7 +10272,7 @@
           },
           {
             "user": "Dammy Kaka",
-            "uploads": 56,
+            "uploads": 48,
             "newcomer": false,
             "registered": "2020-02-26"
           },
@@ -10561,7 +10302,7 @@
           },
           {
             "user": "Nimah salihu",
-            "uploads": 26,
+            "uploads": 27,
             "newcomer": false,
             "registered": "2020-02-21"
           },
@@ -10668,10 +10409,22 @@
             "registered": "2019-06-07"
           },
           {
+            "user": "Elgabarty2002",
+            "uploads": 11,
+            "newcomer": true,
+            "registered": "2021-03-16"
+          },
+          {
             "user": "MatthiasChurchill",
             "uploads": 11,
             "newcomer": true,
             "registered": "2021-04-07"
+          },
+          {
+            "user": "Praty Perch",
+            "uploads": 11,
+            "newcomer": true,
+            "registered": "2021-02-22"
           },
           {
             "user": "Victorbraimoh",
@@ -10692,12 +10445,6 @@
             "registered": "2021-04-12"
           },
           {
-            "user": "Elgabarty2002",
-            "uploads": 10,
-            "newcomer": true,
-            "registered": "2021-03-16"
-          },
-          {
             "user": "Emmanuel Obiajulu",
             "uploads": 10,
             "newcomer": true,
@@ -10710,16 +10457,16 @@
             "registered": "2021-03-25"
           },
           {
-            "user": "Praty Perch",
-            "uploads": 10,
-            "newcomer": true,
-            "registered": "2021-02-22"
-          },
-          {
             "user": "Effectzda Change",
             "uploads": 9,
             "newcomer": false,
             "registered": "2018-09-05"
+          },
+          {
+            "user": "Ekhator Efosa",
+            "uploads": 9,
+            "newcomer": true,
+            "registered": "2021-02-20"
           },
           {
             "user": "PhoToria",
@@ -10738,12 +10485,6 @@
             "uploads": 8,
             "newcomer": false,
             "registered": "2015-03-07"
-          },
-          {
-            "user": "Ekhator Efosa",
-            "uploads": 8,
-            "newcomer": true,
-            "registered": "2021-02-20"
           },
           {
             "user": "Henny07",
@@ -10848,6 +10589,18 @@
             "registered": "2021-03-10"
           },
           {
+            "user": "Ngostary2k",
+            "uploads": 6,
+            "newcomer": false,
+            "registered": "2020-06-17"
+          },
+          {
+            "user": "Shalom Oyinkansola",
+            "uploads": 6,
+            "newcomer": true,
+            "registered": "2021-03-27"
+          },
+          {
             "user": "Unlimitedstarplus",
             "uploads": 6,
             "newcomer": true,
@@ -10866,22 +10619,22 @@
             "registered": "2021-04-06"
           },
           {
-            "user": "DarwIn",
+            "user": "AzyObirieze",
+            "uploads": 5,
+            "newcomer": true,
+            "registered": "2021-03-03"
+          },
+          {
+            "user": "Benbeezy",
             "uploads": 5,
             "newcomer": false,
-            "registered": "2009-02-28"
+            "registered": "2020-02-15"
           },
           {
             "user": "Exaltography",
             "uploads": 5,
             "newcomer": true,
             "registered": "2021-04-10"
-          },
-          {
-            "user": "Favourdare123",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2021-04-12"
           },
           {
             "user": "Kjay images",
@@ -10900,12 +10653,6 @@
             "uploads": 5,
             "newcomer": true,
             "registered": "2021-04-05"
-          },
-          {
-            "user": "Ngostary2k",
-            "uploads": 5,
-            "newcomer": false,
-            "registered": "2020-06-17"
           },
           {
             "user": "OT Flow",
@@ -10932,22 +10679,10 @@
             "registered": "2021-04-10"
           },
           {
-            "user": "Shalom Oyinkansola",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2021-03-27"
-          },
-          {
             "user": "Adefanike",
             "uploads": 4,
             "newcomer": false,
             "registered": "2018-08-28"
-          },
-          {
-            "user": "AzyObirieze",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2021-03-03"
           },
           {
             "user": "Babafemi Kolawole",
@@ -10960,12 +10695,6 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2021-03-19"
-          },
-          {
-            "user": "Benbeezy",
-            "uploads": 4,
-            "newcomer": false,
-            "registered": "2020-02-15"
           },
           {
             "user": "Creativity special",
@@ -11148,12 +10877,6 @@
             "registered": "2018-08-05"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Stonyrock",
             "uploads": 3,
             "newcomer": true,
@@ -11250,12 +10973,6 @@
             "registered": "2021-02-16"
           },
           {
-            "user": "Chickenpox4dinner",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2025-05-09"
-          },
-          {
             "user": "Comradeayobami",
             "uploads": 2,
             "newcomer": false,
@@ -11280,16 +10997,16 @@
             "registered": "2021-02-19"
           },
           {
+            "user": "Emmanuelcams",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2021-03-29"
+          },
+          {
             "user": "Enefola",
             "uploads": 2,
             "newcomer": true,
             "registered": "2021-03-26"
-          },
-          {
-            "user": "Hopilo12",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2021-10-20"
           },
           {
             "user": "Iamvirtuousven",
@@ -11310,22 +11027,10 @@
             "registered": "2021-03-10"
           },
           {
-            "user": "Marbletan",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2020-10-12"
-          },
-          {
             "user": "MartinsJohn1",
             "uploads": 2,
             "newcomer": true,
             "registered": "2021-03-12"
-          },
-          {
-            "user": "Megb64",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2022-07-12"
           },
           {
             "user": "Michael Makky",
@@ -11356,12 +11061,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2021-03-20"
-          },
-          {
-            "user": "Ola2ng",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2021-03-26"
           },
           {
             "user": "Ola4wealth",
@@ -11460,6 +11159,12 @@
             "registered": "2021-02-19"
           },
           {
+            "user": "Uniuyo Eyes",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2021-03-18"
+          },
+          {
             "user": "Zeemahgan",
             "uploads": 2,
             "newcomer": false,
@@ -11490,22 +11195,10 @@
             "registered": "2020-05-08"
           },
           {
-            "user": "Akintundedaniel",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-02-11"
-          },
-          {
             "user": "Alas chris",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-19"
-          },
-          {
-            "user": "AlasdairW",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-05-11"
           },
           {
             "user": "Alfred2710",
@@ -11544,34 +11237,16 @@
             "registered": "2021-02-24"
           },
           {
-            "user": "Atibrarian",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2020-05-22"
-          },
-          {
             "user": "Bababiliki",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-13"
           },
           {
-            "user": "Belbury",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2018-02-01"
-          },
-          {
             "user": "Bismarck 11",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-19"
-          },
-          {
-            "user": "Blockhaj",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2016-12-13"
           },
           {
             "user": "C.I.I.Umeh",
@@ -11584,6 +11259,12 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-15"
+          },
+          {
+            "user": "Cherish Aurora",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2021-03-16"
           },
           {
             "user": "Chukwuma princeo",
@@ -11664,28 +11345,10 @@
             "registered": "2021-04-02"
           },
           {
-            "user": "Edithsme",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2012-06-04"
-          },
-          {
-            "user": "Emmanuelcams",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-03-29"
-          },
-          {
             "user": "GhodzModhel",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-09"
-          },
-          {
-            "user": "Ground Zero",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2015-01-28"
           },
           {
             "user": "Henry Kelechi Onyemeze",
@@ -11856,34 +11519,10 @@
             "registered": "2021-03-01"
           },
           {
-            "user": "Profayobami",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-05-27"
-          },
-          {
             "user": "Queen rita24",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-27"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-01-31"
-          },
-          {
-            "user": "Rakielle",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-10-18"
-          },
-          {
-            "user": "SHB",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-01-25"
           },
           {
             "user": "Sam Aikulola",
@@ -11902,18 +11541,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-15"
-          },
-          {
-            "user": "Scudsvlad",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2020-08-27"
-          },
-          {
-            "user": "SelfieCity",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-12-16"
           },
           {
             "user": "Selumunbunde",
@@ -11938,12 +11565,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-06"
-          },
-          {
-            "user": "T Cells",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-07-29"
           },
           {
             "user": "Tabbyras007",
@@ -11988,12 +11609,6 @@
             "registered": "2021-03-27"
           },
           {
-            "user": "Uniuyo Eyes",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-03-18"
-          },
-          {
             "user": "Xilo1717",
             "uploads": 1,
             "newcomer": true,
@@ -12033,26 +11648,26 @@
       },
       {
         "name": "Cameroon",
-        "uploaders": 53,
-        "uploads": 846,
+        "uploaders": 46,
+        "uploads": 842,
         "newcomers": 32,
-        "newcomer_percentage": 60.4,
-        "mean_per_uploader": 16.0,
-        "median_per_uploader": 3,
-        "max_per_uploader": 174,
-        "top_uploader_share": 20.6,
-        "single_upload_uploaders": 16,
-        "gini": 0.763,
+        "newcomer_percentage": 69.6,
+        "mean_per_uploader": 18.3,
+        "median_per_uploader": 4.0,
+        "max_per_uploader": 186,
+        "top_uploader_share": 22.1,
+        "single_upload_uploaders": 10,
+        "gini": 0.754,
         "users": [
           {
             "user": "Happiraphael",
-            "uploads": 174,
+            "uploads": 186,
             "newcomer": false,
             "registered": "2015-09-11"
           },
           {
             "user": "Max MBAKOP",
-            "uploads": 126,
+            "uploads": 127,
             "newcomer": false,
             "registered": "2013-05-08"
           },
@@ -12064,7 +11679,7 @@
           },
           {
             "user": "Costawood",
-            "uploads": 83,
+            "uploads": 84,
             "newcomer": true,
             "registered": "2021-01-23"
           },
@@ -12097,12 +11712,6 @@
             "uploads": 13,
             "newcomer": true,
             "registered": "2021-01-23"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 12,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Bile rene",
@@ -12273,12 +11882,6 @@
             "registered": "2015-09-26"
           },
           {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
             "user": "EiramShots",
             "uploads": 1,
             "newcomer": true,
@@ -12295,18 +11898,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-27"
-          },
-          {
-            "user": "Jmarchn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2008-10-02"
-          },
-          {
-            "user": "Leuwec",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2015-03-18"
           },
           {
             "user": "Libamba",
@@ -12333,28 +11924,10 @@
             "registered": "2021-03-21"
           },
           {
-            "user": "Racconish",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2008-09-26"
-          },
-          {
-            "user": "Rancherscuckoo",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-09-03"
-          },
-          {
             "user": "Samy dono",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-23"
-          },
-          {
-            "user": "Sintegrity",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-03-08"
           },
           {
             "user": "Useinibnououmar",
@@ -12366,20 +11939,20 @@
       },
       {
         "name": "Ghana",
-        "uploaders": 62,
-        "uploads": 729,
+        "uploaders": 56,
+        "uploads": 724,
         "newcomers": 38,
-        "newcomer_percentage": 61.3,
-        "mean_per_uploader": 11.8,
+        "newcomer_percentage": 67.9,
+        "mean_per_uploader": 12.9,
         "median_per_uploader": 2.0,
-        "max_per_uploader": 134,
-        "top_uploader_share": 18.4,
-        "single_upload_uploaders": 26,
-        "gini": 0.763,
+        "max_per_uploader": 135,
+        "top_uploader_share": 18.6,
+        "single_upload_uploaders": 21,
+        "gini": 0.756,
         "users": [
           {
             "user": "DaSupremo",
-            "uploads": 134,
+            "uploads": 135,
             "newcomer": false,
             "registered": "2014-05-15"
           },
@@ -12391,13 +11964,13 @@
           },
           {
             "user": "Kwabenabaop",
-            "uploads": 92,
+            "uploads": 93,
             "newcomer": false,
             "registered": "2020-09-06"
           },
           {
             "user": "SAgbley",
-            "uploads": 52,
+            "uploads": 53,
             "newcomer": false,
             "registered": "2015-07-04"
           },
@@ -12498,12 +12071,6 @@
             "registered": "2021-03-20"
           },
           {
-            "user": "Famlix",
-            "uploads": 4,
-            "newcomer": true,
-            "registered": "2021-03-19"
-          },
-          {
             "user": "Salotte",
             "uploads": 4,
             "newcomer": true,
@@ -12514,6 +12081,12 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2021-03-29"
+          },
+          {
+            "user": "Famlix",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2021-03-19"
           },
           {
             "user": "JustSwanzy",
@@ -12538,12 +12111,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2021-04-09"
-          },
-          {
-            "user": "Amuzujoe",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2017-09-29"
           },
           {
             "user": "Daniel Wiafe",
@@ -12606,6 +12173,12 @@
             "registered": "2020-11-04"
           },
           {
+            "user": "Amuzujoe",
+            "uploads": 1,
+            "newcomer": false,
+            "registered": "2017-09-29"
+          },
+          {
             "user": "Anamzooya",
             "uploads": 1,
             "newcomer": false,
@@ -12624,12 +12197,6 @@
             "registered": "2021-02-17"
           },
           {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
             "user": "Dede maxwell",
             "uploads": 1,
             "newcomer": true,
@@ -12642,12 +12209,6 @@
             "registered": "2020-03-12"
           },
           {
-            "user": "Ground Zero",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2015-01-28"
-          },
-          {
             "user": "Healthy Jaguar",
             "uploads": 1,
             "newcomer": true,
@@ -12658,12 +12219,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-09"
-          },
-          {
-            "user": "JMK",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-05-30"
           },
           {
             "user": "Jefferen Jonas",
@@ -12714,28 +12269,10 @@
             "registered": "2021-02-19"
           },
           {
-            "user": "Niiarmahktagoe",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-08-10"
-          },
-          {
             "user": "Rfosu2",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-16"
-          },
-          {
-            "user": "Rhododendrites",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2012-04-18"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Tonyranking45",
@@ -12753,16 +12290,16 @@
       },
       {
         "name": "Egypt",
-        "uploaders": 87,
-        "uploads": 609,
+        "uploaders": 84,
+        "uploads": 607,
         "newcomers": 31,
-        "newcomer_percentage": 35.6,
-        "mean_per_uploader": 7.0,
-        "median_per_uploader": 4,
+        "newcomer_percentage": 36.9,
+        "mean_per_uploader": 7.2,
+        "median_per_uploader": 4.0,
         "max_per_uploader": 75,
-        "top_uploader_share": 12.3,
-        "single_upload_uploaders": 28,
-        "gini": 0.596,
+        "top_uploader_share": 12.4,
+        "single_upload_uploaders": 26,
+        "gini": 0.592,
         "users": [
           {
             "user": "Mona Hassan Abo-Abda",
@@ -12795,16 +12332,16 @@
             "registered": "2021-04-05"
           },
           {
+            "user": "Yasminelkassem",
+            "uploads": 16,
+            "newcomer": false,
+            "registered": "2021-04-30"
+          },
+          {
             "user": "Muhammad Sawan",
             "uploads": 15,
             "newcomer": true,
             "registered": "2021-04-15"
-          },
-          {
-            "user": "Yasminelkassem",
-            "uploads": 15,
-            "newcomer": false,
-            "registered": "2021-04-30"
           },
           {
             "user": "Mohamedwardany",
@@ -12843,6 +12380,12 @@
             "registered": "2021-04-13"
           },
           {
+            "user": "Ahmed Elshehaly",
+            "uploads": 11,
+            "newcomer": true,
+            "registered": "2021-02-28"
+          },
+          {
             "user": "Amal Aglan",
             "uploads": 11,
             "newcomer": false,
@@ -12853,12 +12396,6 @@
             "uploads": 11,
             "newcomer": false,
             "registered": "2020-10-25"
-          },
-          {
-            "user": "Ahmed Elshehaly",
-            "uploads": 10,
-            "newcomer": true,
-            "registered": "2021-02-28"
           },
           {
             "user": "Eman abdelkader",
@@ -13071,16 +12608,16 @@
             "registered": "2018-09-01"
           },
           {
-            "user": "Chiswick Chap",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2011-03-03"
-          },
-          {
             "user": "Eimy Eldeeb",
             "uploads": 2,
             "newcomer": false,
             "registered": "2020-10-26"
+          },
+          {
+            "user": "Fadsrqew1234",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2021-04-07"
           },
           {
             "user": "LMohamed Abdelzaher",
@@ -13093,12 +12630,6 @@
             "uploads": 2,
             "newcomer": false,
             "registered": "2021-04-30"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Younis077",
@@ -13167,22 +12698,10 @@
             "registered": "2019-09-10"
           },
           {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
             "user": "Doaa A.Hassan",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-08"
-          },
-          {
-            "user": "Fadsrqew1234",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-04-07"
           },
           {
             "user": "Finearts443",
@@ -13290,20 +12809,20 @@
       },
       {
         "name": "Benin",
-        "uploaders": 30,
-        "uploads": 600,
+        "uploaders": 26,
+        "uploads": 571,
         "newcomers": 15,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 20.0,
+        "newcomer_percentage": 57.7,
+        "mean_per_uploader": 22.0,
         "median_per_uploader": 3.0,
-        "max_per_uploader": 290,
-        "top_uploader_share": 48.3,
-        "single_upload_uploaders": 6,
-        "gini": 0.772,
+        "max_per_uploader": 295,
+        "top_uploader_share": 51.7,
+        "single_upload_uploaders": 5,
+        "gini": 0.781,
         "users": [
           {
             "user": "Adoscam",
-            "uploads": 290,
+            "uploads": 295,
             "newcomer": false,
             "registered": "2018-03-24"
           },
@@ -13318,12 +12837,6 @@
             "uploads": 28,
             "newcomer": false,
             "registered": "2020-09-29"
-          },
-          {
-            "user": "Saliousoft",
-            "uploads": 24,
-            "newcomer": false,
-            "registered": "2019-02-02"
           },
           {
             "user": "Oziaslevieux",
@@ -13344,16 +12857,16 @@
             "registered": "2020-09-30"
           },
           {
+            "user": "Fawaz.tairou",
+            "uploads": 16,
+            "newcomer": false,
+            "registered": "2013-10-14"
+          },
+          {
             "user": "Nounahon",
             "uploads": 16,
             "newcomer": true,
             "registered": "2021-04-03"
-          },
-          {
-            "user": "Fawaz.tairou",
-            "uploads": 15,
-            "newcomer": false,
-            "registered": "2013-10-14"
           },
           {
             "user": "AkinlolaSelime",
@@ -13362,16 +12875,16 @@
             "registered": "2021-04-03"
           },
           {
-            "user": "Aimeabibis",
-            "uploads": 10,
-            "newcomer": false,
-            "registered": "2021-05-15"
-          },
-          {
             "user": "Justin ABADJAYE",
             "uploads": 10,
             "newcomer": true,
             "registered": "2021-03-03"
+          },
+          {
+            "user": "Saliousoft",
+            "uploads": 5,
+            "newcomer": false,
+            "registered": "2019-02-02"
           },
           {
             "user": "Yhaou",
@@ -13396,12 +12909,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2021-02-24"
-          },
-          {
-            "user": "M0tty",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2008-03-02"
           },
           {
             "user": "Richard gbènagnon",
@@ -13440,22 +12947,10 @@
             "registered": "2012-11-27"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Carine stéphania",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-11"
-          },
-          {
-            "user": "JuTa",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": null
           },
           {
             "user": "Le Boss Frantz",
@@ -13485,26 +12980,26 @@
       },
       {
         "name": "Uganda",
-        "uploaders": 59,
-        "uploads": 502,
+        "uploaders": 57,
+        "uploads": 498,
         "newcomers": 39,
-        "newcomer_percentage": 66.1,
-        "mean_per_uploader": 8.5,
+        "newcomer_percentage": 68.4,
+        "mean_per_uploader": 8.7,
         "median_per_uploader": 2,
-        "max_per_uploader": 87,
-        "top_uploader_share": 17.3,
-        "single_upload_uploaders": 24,
-        "gini": 0.701,
+        "max_per_uploader": 88,
+        "top_uploader_share": 17.7,
+        "single_upload_uploaders": 22,
+        "gini": 0.698,
         "users": [
           {
             "user": "MDK-MUSO",
-            "uploads": 87,
+            "uploads": 88,
             "newcomer": true,
             "registered": "2021-02-27"
           },
           {
             "user": "Alvinategyeka",
-            "uploads": 61,
+            "uploads": 60,
             "newcomer": false,
             "registered": "2019-03-02"
           },
@@ -13534,7 +13029,7 @@
           },
           {
             "user": "Fiktube",
-            "uploads": 25,
+            "uploads": 24,
             "newcomer": false,
             "registered": "2019-03-02"
           },
@@ -13575,12 +13070,6 @@
             "registered": "2021-03-01"
           },
           {
-            "user": "Kyakwera",
-            "uploads": 8,
-            "newcomer": false,
-            "registered": "2020-02-20"
-          },
-          {
             "user": "Esther Banyenzaki Kalanzi",
             "uploads": 7,
             "newcomer": true,
@@ -13597,6 +13086,12 @@
             "uploads": 7,
             "newcomer": true,
             "registered": "2021-03-31"
+          },
+          {
+            "user": "Kyakwera",
+            "uploads": 7,
+            "newcomer": false,
+            "registered": "2020-02-20"
           },
           {
             "user": "Wabyona Bingi",
@@ -13719,12 +13214,6 @@
             "registered": "2021-03-12"
           },
           {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
             "user": "Dixon099",
             "uploads": 1,
             "newcomer": false,
@@ -13833,12 +13322,6 @@
             "registered": "2021-03-22"
           },
           {
-            "user": "Samson Ssemakadde",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-03-30"
-          },
-          {
             "user": "Wako Muhamed",
             "uploads": 1,
             "newcomer": true,
@@ -13854,16 +13337,16 @@
       },
       {
         "name": "Rwanda",
-        "uploaders": 31,
-        "uploads": 341,
+        "uploaders": 29,
+        "uploads": 333,
         "newcomers": 16,
-        "newcomer_percentage": 51.6,
-        "mean_per_uploader": 11.0,
-        "median_per_uploader": 3,
+        "newcomer_percentage": 55.2,
+        "mean_per_uploader": 11.5,
+        "median_per_uploader": 4,
         "max_per_uploader": 70,
-        "top_uploader_share": 20.5,
-        "single_upload_uploaders": 11,
-        "gini": 0.679,
+        "top_uploader_share": 21.0,
+        "single_upload_uploaders": 10,
+        "gini": 0.667,
         "users": [
           {
             "user": "Germain92",
@@ -13872,16 +13355,16 @@
             "registered": "2020-08-20"
           },
           {
-            "user": "GATETE Pacifique",
-            "uploads": 53,
-            "newcomer": false,
-            "registered": "2020-02-18"
-          },
-          {
             "user": "Muhirehussein12",
             "uploads": 49,
             "newcomer": false,
             "registered": "2020-10-20"
+          },
+          {
+            "user": "GATETE Pacifique",
+            "uploads": 48,
+            "newcomer": false,
+            "registered": "2020-02-18"
           },
           {
             "user": "Claude Nizeyimana",
@@ -13980,12 +13463,6 @@
             "registered": "2020-06-29"
           },
           {
-            "user": "Lupe",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2006-01-16"
-          },
-          {
             "user": "Axola loves wiki",
             "uploads": 1,
             "newcomer": true,
@@ -14044,27 +13521,21 @@
             "uploads": 1,
             "newcomer": false,
             "registered": "2017-10-21"
-          },
-          {
-            "user": "Денис1980м",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-11-28"
           }
         ]
       },
       {
         "name": "Kenya",
-        "uploaders": 114,
+        "uploaders": 112,
         "uploads": 334,
         "newcomers": 101,
-        "newcomer_percentage": 88.6,
-        "mean_per_uploader": 2.9,
+        "newcomer_percentage": 90.2,
+        "mean_per_uploader": 3.0,
         "median_per_uploader": 2.0,
         "max_per_uploader": 43,
         "top_uploader_share": 12.9,
-        "single_upload_uploaders": 56,
-        "gini": 0.498,
+        "single_upload_uploaders": 55,
+        "gini": 0.503,
         "users": [
           {
             "user": "Njoki ngari",
@@ -14097,6 +13568,18 @@
             "registered": "2020-03-30"
           },
           {
+            "user": "MUTMUS28",
+            "uploads": 8,
+            "newcomer": true,
+            "registered": "2021-02-17"
+          },
+          {
+            "user": "Mwita Ramadhan",
+            "uploads": 8,
+            "newcomer": true,
+            "registered": "2021-03-18"
+          },
+          {
             "user": "SCAIVILLE",
             "uploads": 8,
             "newcomer": true,
@@ -14107,6 +13590,12 @@
             "uploads": 7,
             "newcomer": true,
             "registered": "2021-03-29"
+          },
+          {
+            "user": "Freddi Ngoro",
+            "uploads": 7,
+            "newcomer": true,
+            "registered": "2021-04-09"
           },
           {
             "user": "Gathonimash",
@@ -14121,28 +13610,10 @@
             "registered": "2021-04-04"
           },
           {
-            "user": "MUTMUS28",
-            "uploads": 7,
-            "newcomer": true,
-            "registered": "2021-02-17"
-          },
-          {
-            "user": "Mwita Ramadhan",
-            "uploads": 7,
-            "newcomer": true,
-            "registered": "2021-03-18"
-          },
-          {
             "user": "Ngesawaokoth",
             "uploads": 7,
             "newcomer": true,
             "registered": "2021-04-06"
-          },
-          {
-            "user": "Freddi Ngoro",
-            "uploads": 6,
-            "newcomer": true,
-            "registered": "2021-04-09"
           },
           {
             "user": "Kristinabudiati",
@@ -14323,12 +13794,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2021-02-26"
-          },
-          {
-            "user": "DarwIn",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2009-02-28"
           },
           {
             "user": "DaveRastaman69",
@@ -14697,12 +14162,6 @@
             "registered": "2021-04-05"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Thegr8jasen",
             "uploads": 1,
             "newcomer": true,
@@ -14754,16 +14213,16 @@
       },
       {
         "name": "Tanzania",
-        "uploaders": 48,
+        "uploaders": 47,
         "uploads": 311,
         "newcomers": 29,
-        "newcomer_percentage": 60.4,
-        "mean_per_uploader": 6.5,
-        "median_per_uploader": 1.5,
+        "newcomer_percentage": 61.7,
+        "mean_per_uploader": 6.6,
+        "median_per_uploader": 2,
         "max_per_uploader": 74,
         "top_uploader_share": 23.8,
-        "single_upload_uploaders": 24,
-        "gini": 0.722,
+        "single_upload_uploaders": 23,
+        "gini": 0.721,
         "users": [
           {
             "user": "Rasheedhrasheed",
@@ -14803,7 +14262,7 @@
           },
           {
             "user": "Tz drunk poet",
-            "uploads": 10,
+            "uploads": 11,
             "newcomer": false,
             "registered": "2021-04-26"
           },
@@ -14946,12 +14405,6 @@
             "registered": "2019-02-25"
           },
           {
-            "user": "Chiswick Chap",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-03-03"
-          },
-          {
             "user": "Crutopless",
             "uploads": 1,
             "newcomer": true,
@@ -15057,16 +14510,16 @@
       },
       {
         "name": "Morocco",
-        "uploaders": 49,
+        "uploaders": 47,
         "uploads": 234,
-        "newcomers": 38,
-        "newcomer_percentage": 77.6,
-        "mean_per_uploader": 4.8,
-        "median_per_uploader": 1,
+        "newcomers": 37,
+        "newcomer_percentage": 78.7,
+        "mean_per_uploader": 5.0,
+        "median_per_uploader": 2,
         "max_per_uploader": 51,
         "top_uploader_share": 21.8,
-        "single_upload_uploaders": 25,
-        "gini": 0.652,
+        "single_upload_uploaders": 22,
+        "gini": 0.65,
         "users": [
           {
             "user": "Khadija Sadek Moudafi",
@@ -15076,7 +14529,7 @@
           },
           {
             "user": "Brahim fadel",
-            "uploads": 47,
+            "uploads": 48,
             "newcomer": false,
             "registered": "2019-09-10"
           },
@@ -15177,6 +14630,12 @@
             "registered": "2018-09-30"
           },
           {
+            "user": "Abdelaziz errami",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2021-03-15"
+          },
+          {
             "user": "Anas.dbr",
             "uploads": 2,
             "newcomer": true,
@@ -15219,12 +14678,6 @@
             "registered": "2021-02-27"
           },
           {
-            "user": "Abdelaziz errami",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-03-15"
-          },
-          {
             "user": "Abdullah zimam",
             "uploads": 1,
             "newcomer": true,
@@ -15253,12 +14706,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-02-25"
-          },
-          {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
           },
           {
             "user": "Djafs",
@@ -15325,12 +14772,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-04-07"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-01-31"
           },
           {
             "user": "Shakespeare+moi=toi",
@@ -15942,16 +15383,16 @@
       },
       {
         "name": "Botswana",
-        "uploaders": 19,
-        "uploads": 134,
+        "uploaders": 17,
+        "uploads": 133,
         "newcomers": 11,
-        "newcomer_percentage": 57.9,
-        "mean_per_uploader": 7.1,
-        "median_per_uploader": 4,
+        "newcomer_percentage": 64.7,
+        "mean_per_uploader": 7.8,
+        "median_per_uploader": 5,
         "max_per_uploader": 38,
-        "top_uploader_share": 28.4,
-        "single_upload_uploaders": 6,
-        "gini": 0.593,
+        "top_uploader_share": 28.6,
+        "single_upload_uploaders": 4,
+        "gini": 0.571,
         "users": [
           {
             "user": "Kolobetsoo",
@@ -15972,16 +15413,16 @@
             "registered": "2021-02-20"
           },
           {
+            "user": "Shoodho",
+            "uploads": 8,
+            "newcomer": false,
+            "registered": "2011-10-19"
+          },
+          {
             "user": "BameSanah88",
             "uploads": 7,
             "newcomer": false,
             "registered": "2021-04-25"
-          },
-          {
-            "user": "Shoodho",
-            "uploads": 7,
-            "newcomer": false,
-            "registered": "2011-10-19"
           },
           {
             "user": "Donald Rantsudu",
@@ -16032,12 +15473,6 @@
             "registered": "2021-02-19"
           },
           {
-            "user": "Abza1",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-02-24"
-          },
-          {
             "user": "Bertrand Lacote",
             "uploads": 1,
             "newcomer": false,
@@ -16060,12 +15495,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-07"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           }
         ]
       },
@@ -16377,15 +15806,15 @@
       },
       {
         "name": "the Democratic Republic of the Congo",
-        "uploaders": 22,
+        "uploaders": 21,
         "uploads": 94,
         "newcomers": 16,
-        "newcomer_percentage": 72.7,
-        "mean_per_uploader": 4.3,
-        "median_per_uploader": 1.5,
+        "newcomer_percentage": 76.2,
+        "mean_per_uploader": 4.5,
+        "median_per_uploader": 2,
         "max_per_uploader": 36,
         "top_uploader_share": 38.3,
-        "single_upload_uploaders": 11,
+        "single_upload_uploaders": 10,
         "gini": 0.599,
         "users": [
           {
@@ -16395,16 +15824,16 @@
             "registered": "2020-04-09"
           },
           {
+            "user": "CapitainAfrika",
+            "uploads": 9,
+            "newcomer": false,
+            "registered": "2018-07-18"
+          },
+          {
             "user": "SERGE MBULA",
             "uploads": 9,
             "newcomer": true,
             "registered": "2021-02-26"
-          },
-          {
-            "user": "CapitainAfrika",
-            "uploads": 8,
-            "newcomer": false,
-            "registered": "2018-07-18"
           },
           {
             "user": "Achile Pipon Mbuyi",
@@ -16513,27 +15942,21 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-22"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           }
         ]
       },
       {
         "name": "Zimbabwe",
-        "uploaders": 12,
+        "uploaders": 11,
         "uploads": 63,
         "newcomers": 10,
-        "newcomer_percentage": 83.3,
-        "mean_per_uploader": 5.2,
-        "median_per_uploader": 2.0,
+        "newcomer_percentage": 90.9,
+        "mean_per_uploader": 5.7,
+        "median_per_uploader": 2,
         "max_per_uploader": 29,
         "top_uploader_share": 46.0,
-        "single_upload_uploaders": 5,
-        "gini": 0.604,
+        "single_upload_uploaders": 4,
+        "gini": 0.597,
         "users": [
           {
             "user": "Mabossi",
@@ -16543,7 +15966,7 @@
           },
           {
             "user": "Itaisibanda",
-            "uploads": 10,
+            "uploads": 11,
             "newcomer": true,
             "registered": "2021-04-10"
           },
@@ -16596,12 +16019,6 @@
             "registered": "2021-03-28"
           },
           {
-            "user": "JMK",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-05-30"
-          },
-          {
             "user": "MissMakhanya89",
             "uploads": 1,
             "newcomer": true,
@@ -16611,16 +16028,16 @@
       },
       {
         "name": "Zambia",
-        "uploaders": 20,
+        "uploaders": 19,
         "uploads": 60,
-        "newcomers": 17,
-        "newcomer_percentage": 85.0,
-        "mean_per_uploader": 3.0,
-        "median_per_uploader": 1.0,
+        "newcomers": 18,
+        "newcomer_percentage": 94.7,
+        "mean_per_uploader": 3.2,
+        "median_per_uploader": 1,
         "max_per_uploader": 17,
         "top_uploader_share": 28.3,
-        "single_upload_uploaders": 13,
-        "gini": 0.553,
+        "single_upload_uploaders": 12,
+        "gini": 0.561,
         "users": [
           {
             "user": "Yarchie",
@@ -16630,7 +16047,7 @@
           },
           {
             "user": "Njeleka Lungu",
-            "uploads": 12,
+            "uploads": 13,
             "newcomer": true,
             "registered": "2021-03-24"
           },
@@ -16683,12 +16100,6 @@
             "registered": "2021-04-09"
           },
           {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
             "user": "Eugene Kalunga",
             "uploads": 1,
             "newcomer": true,
@@ -16705,6 +16116,12 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-02"
+          },
+          {
+            "user": "Kangwa C",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2021-04-13"
           },
           {
             "user": "Mabvuto B",
@@ -16731,12 +16148,6 @@
             "registered": "2021-04-13"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Titus Phiri",
             "uploads": 1,
             "newcomer": false,
@@ -16748,8 +16159,8 @@
         "name": "Sudan",
         "uploaders": 19,
         "uploads": 49,
-        "newcomers": 16,
-        "newcomer_percentage": 84.2,
+        "newcomers": 17,
+        "newcomer_percentage": 89.5,
         "mean_per_uploader": 2.6,
         "median_per_uploader": 2,
         "max_per_uploader": 9,
@@ -16848,16 +16259,16 @@
             "registered": "2021-04-15"
           },
           {
+            "user": "Motaz salah abrahim",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2021-03-14"
+          },
+          {
             "user": "Omer bsheer",
             "uploads": 1,
             "newcomer": true,
             "registered": "2021-03-10"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Suada Awad",
@@ -16875,16 +16286,16 @@
       },
       {
         "name": "Ethiopia",
-        "uploaders": 30,
-        "uploads": 44,
+        "uploaders": 29,
+        "uploads": 43,
         "newcomers": 24,
-        "newcomer_percentage": 80.0,
+        "newcomer_percentage": 82.8,
         "mean_per_uploader": 1.5,
-        "median_per_uploader": 1.0,
+        "median_per_uploader": 1,
         "max_per_uploader": 8,
-        "top_uploader_share": 18.2,
-        "single_upload_uploaders": 25,
-        "gini": 0.286,
+        "top_uploader_share": 18.6,
+        "single_upload_uploaders": 24,
+        "gini": 0.292,
         "users": [
           {
             "user": "Gutu4488",
@@ -17049,12 +16460,6 @@
             "registered": "2021-03-07"
           },
           {
-            "user": "The Supermind",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2020-01-07"
-          },
-          {
             "user": "Uvalem5678",
             "uploads": 1,
             "newcomer": true,
@@ -17217,15 +16622,15 @@
       },
       {
         "name": "Ivory Coast",
-        "uploaders": 14,
-        "uploads": 24,
+        "uploaders": 12,
+        "uploads": 22,
         "newcomers": 6,
-        "newcomer_percentage": 42.9,
-        "mean_per_uploader": 1.7,
-        "median_per_uploader": 1.0,
+        "newcomer_percentage": 50.0,
+        "mean_per_uploader": 1.8,
+        "median_per_uploader": 1.5,
         "max_per_uploader": 4,
-        "top_uploader_share": 16.7,
-        "single_upload_uploaders": 8,
+        "top_uploader_share": 18.2,
+        "single_upload_uploaders": 6,
         "gini": 0.28,
         "users": [
           {
@@ -17289,22 +16694,10 @@
             "registered": "2020-03-27"
           },
           {
-            "user": "Lewispouho",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2022-07-02"
-          },
-          {
             "user": "Serieminou",
             "uploads": 1,
             "newcomer": false,
             "registered": "2016-03-30"
-          },
-          {
-            "user": "Teseo",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2008-03-13"
           },
           {
             "user": "Yapo Assi Estelin",
@@ -17373,16 +16766,16 @@
       },
       {
         "name": "Angola",
-        "uploaders": 4,
-        "uploads": 17,
+        "uploaders": 3,
+        "uploads": 16,
         "newcomers": 2,
-        "newcomer_percentage": 50.0,
-        "mean_per_uploader": 4.2,
-        "median_per_uploader": 3.5,
+        "newcomer_percentage": 66.7,
+        "mean_per_uploader": 5.3,
+        "median_per_uploader": 6,
         "max_per_uploader": 9,
-        "top_uploader_share": 52.9,
-        "single_upload_uploaders": 2,
-        "gini": 0.426,
+        "top_uploader_share": 56.2,
+        "single_upload_uploaders": 1,
+        "gini": 0.333,
         "users": [
           {
             "user": "Paul Holden Lubango Angola",
@@ -17395,12 +16788,6 @@
             "uploads": 6,
             "newcomer": false,
             "registered": "2021-04-17"
-          },
-          {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
           },
           {
             "user": "Luiana Antonio",
@@ -17498,8 +16885,8 @@
         "name": "Libya",
         "uploaders": 7,
         "uploads": 14,
-        "newcomers": 4,
-        "newcomer_percentage": 57.1,
+        "newcomers": 3,
+        "newcomer_percentage": 42.9,
         "mean_per_uploader": 2.0,
         "median_per_uploader": 2,
         "max_per_uploader": 4,
@@ -17544,10 +16931,10 @@
             "registered": "2012-09-20"
           },
           {
-            "user": "R8cocin8",
+            "user": "Tawil81",
             "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-01-31"
+            "newcomer": false,
+            "registered": "2014-11-09"
           }
         ]
       },
@@ -17625,16 +17012,16 @@
       },
       {
         "name": "the Gambia",
-        "uploaders": 4,
+        "uploaders": 3,
         "uploads": 13,
         "newcomers": 3,
-        "newcomer_percentage": 75.0,
-        "mean_per_uploader": 3.2,
-        "median_per_uploader": 2.5,
+        "newcomer_percentage": 100.0,
+        "mean_per_uploader": 4.3,
+        "median_per_uploader": 5,
         "max_per_uploader": 7,
         "top_uploader_share": 53.8,
-        "single_upload_uploaders": 2,
-        "gini": 0.404,
+        "single_upload_uploaders": 1,
+        "gini": 0.308,
         "users": [
           {
             "user": "Haddy.sowe",
@@ -17644,15 +17031,9 @@
           },
           {
             "user": "Papaawe",
-            "uploads": 4,
+            "uploads": 5,
             "newcomer": true,
             "registered": "2021-03-27"
-          },
-          {
-            "user": "Finavon",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": null
           },
           {
             "user": "Sheikh.sanneh",
@@ -17973,34 +17354,28 @@
       },
       {
         "name": "Djibouti",
-        "uploaders": 3,
+        "uploaders": 2,
         "uploads": 3,
         "newcomers": 1,
-        "newcomer_percentage": 33.3,
-        "mean_per_uploader": 1.0,
-        "median_per_uploader": 1,
-        "max_per_uploader": 1,
-        "top_uploader_share": 33.3,
-        "single_upload_uploaders": 3,
-        "gini": 0.0,
+        "newcomer_percentage": 50.0,
+        "mean_per_uploader": 1.5,
+        "median_per_uploader": 1.5,
+        "max_per_uploader": 2,
+        "top_uploader_share": 66.7,
+        "single_upload_uploaders": 1,
+        "gini": 0.167,
         "users": [
+          {
+            "user": "Vivien Paul",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2021-02-26"
+          },
           {
             "user": "Daoud Ali Kamil",
             "uploads": 1,
             "newcomer": false,
             "registered": "2020-03-22"
-          },
-          {
-            "user": "DarwIn",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-02-28"
-          },
-          {
-            "user": "Vivien Paul",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2021-02-26"
           }
         ]
       },
@@ -18350,7 +17725,7 @@
       "scope": "international",
       "prize_country": null,
       "prize": null,
-      "uploader": "Rhododendrites",
+      "uploader": "Amuzujoe",
       "country": "Ghana",
       "year": 2021,
       "license": "CC BY-SA 4.0",
@@ -19087,7 +18462,7 @@
       "scope": "national",
       "prize_country": "Nigeria",
       "prize": null,
-      "uploader": "Megb64",
+      "uploader": "Uniuyo Eyes",
       "country": "Nigeria",
       "year": 2021,
       "license": "CC BY-SA 4.0",
@@ -42855,6 +42230,10 @@
       "country": "Rwanda"
     },
     {
+      "title": "File:Rwandan family birthday.jpg",
+      "country": "Rwanda"
+    },
+    {
       "title": "File:Rwandan family.jpg",
       "country": "Rwanda"
     },
@@ -52166,5 +51545,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 2564.3
+  "elapsed_seconds": 115.9
 }

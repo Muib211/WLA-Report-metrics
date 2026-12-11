@@ -1,647 +1,653 @@
 {
   "year": 2016,
-  "generated_at": "2026-12-07T08:18:59.464985+00:00",
+  "generated_at": "2026-12-11T21:09:18.790526+00:00",
   "total_submissions": 7796,
   "root_category_direct_file_count": 7752,
   "sample_method": "full_census",
   "sample_size": 7796,
+  "media_types": {
+    "image": 7665,
+    "video": 117,
+    "audio": 14,
+    "other": 0
+  },
   "countries": [
     {
       "name": "Ivory Coast",
       "count": 1170,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Ivory Coast"
-      ],
       "types": {
         "image": 1169,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Ivory Coast"
+      ]
     },
     {
       "name": "Cameroon",
       "count": 875,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Cameroon"
-      ],
       "types": {
         "image": 872,
         "video": 1,
         "audio": 2,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Cameroon"
+      ]
     },
     {
       "name": "Tunisia",
       "count": 725,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Tunisia"
-      ],
       "types": {
         "image": 724,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Tunisia"
+      ]
     },
     {
       "name": "Egypt",
       "count": 720,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Egypt"
-      ],
       "types": {
         "image": 716,
         "video": 4,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Egypt"
+      ]
     },
     {
       "name": "Nigeria",
       "count": 719,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Nigeria"
-      ],
       "types": {
         "image": 663,
         "video": 46,
         "audio": 10,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Nigeria"
+      ]
     },
     {
       "name": "Ghana",
       "count": 594,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Ghana"
-      ],
       "types": {
         "image": 556,
         "video": 38,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Ghana"
+      ]
     },
     {
       "name": "Uganda",
       "count": 513,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Uganda"
-      ],
       "types": {
         "image": 512,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Uganda"
+      ]
     },
     {
       "name": "Kenya",
       "count": 373,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Kenya"
-      ],
       "types": {
         "image": 370,
         "video": 3,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Kenya"
+      ]
     },
     {
       "name": "South Africa",
       "count": 298,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in South Africa"
-      ],
       "types": {
         "image": 297,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in South Africa"
+      ]
     },
     {
       "name": "Morocco",
       "count": 250,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Morocco"
-      ],
       "types": {
         "image": 250,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Morocco"
+      ]
     },
     {
       "name": "Tanzania",
       "count": 225,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Tanzania"
-      ],
       "types": {
         "image": 223,
         "video": 2,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Tanzania"
+      ]
     },
     {
       "name": "Algeria",
       "count": 202,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Algeria"
-      ],
       "types": {
         "image": 193,
         "video": 9,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Algeria"
+      ]
     },
     {
       "name": "France",
       "count": 121,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in France"
-      ],
       "types": {
         "image": 121,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in France"
+      ]
     },
     {
       "name": "Botswana",
       "count": 113,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Botswana"
-      ],
       "types": {
         "image": 113,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Botswana"
+      ]
     },
     {
       "name": "Ethiopia",
       "count": 100,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Ethiopia"
-      ],
       "types": {
         "image": 100,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Ethiopia"
+      ]
     },
     {
       "name": "Liberia",
       "count": 88,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Liberia"
-      ],
       "types": {
         "image": 85,
         "video": 3,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Liberia"
+      ]
     },
     {
       "name": "Senegal",
       "count": 74,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Senegal"
-      ],
       "types": {
         "image": 73,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Senegal"
+      ]
     },
     {
       "name": "Zimbabwe",
       "count": 72,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Zimbabwe"
-      ],
       "types": {
         "image": 72,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Zimbabwe"
+      ]
     },
     {
       "name": "Benin",
       "count": 71,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Benin"
-      ],
       "types": {
         "image": 71,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Benin"
+      ]
     },
     {
       "name": "Zambia",
       "count": 58,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Zambia"
-      ],
       "types": {
         "image": 58,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Zambia"
+      ]
     },
     {
       "name": "Mali",
       "count": 52,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Mali"
-      ],
       "types": {
         "image": 52,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Mali"
+      ]
     },
     {
       "name": "Madagascar",
       "count": 42,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Madagascar"
-      ],
       "types": {
         "image": 41,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Madagascar"
+      ]
     },
     {
       "name": "Togo",
       "count": 37,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Togo"
-      ],
       "types": {
         "image": 35,
         "video": 1,
         "audio": 1,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Togo"
+      ]
     },
     {
       "name": "South Sudan",
       "count": 32,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in South Sudan"
-      ],
       "types": {
         "image": 32,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in South Sudan"
+      ]
     },
     {
       "name": "Namibia",
       "count": 30,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Namibia"
-      ],
       "types": {
         "image": 30,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Namibia"
+      ]
     },
     {
       "name": "the Democratic Republic of the Congo",
       "count": 28,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in the Democratic Republic of the Congo"
-      ],
       "types": {
         "image": 28,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in the Democratic Republic of the Congo"
+      ]
     },
     {
       "name": "Malawi",
       "count": 25,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Malawi"
-      ],
       "types": {
         "image": 25,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Malawi"
+      ]
     },
     {
       "name": "Angola",
       "count": 22,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Angola"
-      ],
       "types": {
         "image": 21,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Angola"
+      ]
     },
     {
       "name": "Sudan",
       "count": 20,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Sudan"
-      ],
       "types": {
         "image": 20,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Sudan"
+      ]
     },
     {
       "name": "Burundi",
       "count": 19,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Burundi"
-      ],
       "types": {
         "image": 18,
         "video": 1,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Burundi"
+      ]
     },
     {
       "name": "Lesotho",
       "count": 17,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Lesotho"
-      ],
       "types": {
         "image": 17,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Lesotho"
+      ]
     },
     {
       "name": "Rwanda",
       "count": 15,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Rwanda"
-      ],
       "types": {
         "image": 15,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Rwanda"
+      ]
     },
     {
       "name": "Somalia",
       "count": 15,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Somalia"
-      ],
       "types": {
         "image": 15,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Somalia"
+      ]
     },
     {
       "name": "Chad",
       "count": 13,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Chad"
-      ],
       "types": {
         "image": 12,
         "video": 0,
         "audio": 1,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Chad"
+      ]
     },
     {
       "name": "the Gambia",
       "count": 13,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in the Gambia"
-      ],
       "types": {
         "image": 13,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in the Gambia"
+      ]
     },
     {
       "name": "Cape Verde",
       "count": 11,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Cape Verde"
-      ],
       "types": {
         "image": 11,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Cape Verde"
+      ]
     },
     {
       "name": "Mozambique",
       "count": 11,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Mozambique"
-      ],
       "types": {
         "image": 11,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Mozambique"
+      ]
     },
     {
       "name": "Seychelles",
       "count": 6,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Seychelles"
-      ],
       "types": {
         "image": 6,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Seychelles"
+      ]
     },
     {
       "name": "Burkina Faso",
       "count": 5,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Burkina Faso"
-      ],
       "types": {
         "image": 5,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Burkina Faso"
+      ]
     },
     {
       "name": "Eswatini",
       "count": 5,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Eswatini"
-      ],
       "types": {
         "image": 3,
         "video": 2,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Eswatini"
+      ]
     },
     {
       "name": "Mauritania",
       "count": 4,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Mauritania"
-      ],
       "types": {
         "image": 4,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Mauritania"
+      ]
     },
     {
       "name": "Libya",
       "count": 3,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Libya"
-      ],
       "types": {
         "image": 3,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Libya"
+      ]
     },
     {
       "name": "Niger",
       "count": 3,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Niger"
-      ],
       "types": {
         "image": 3,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Niger"
+      ]
     },
     {
       "name": "Sierra Leone",
       "count": 2,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Sierra Leone"
-      ],
       "types": {
         "image": 2,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Sierra Leone"
+      ]
     },
     {
       "name": "Djibouti",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Djibouti"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Djibouti"
+      ]
     },
     {
       "name": "Gabon",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Gabon"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Gabon"
+      ]
     },
     {
       "name": "Guinea",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Guinea"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Guinea"
+      ]
     },
     {
       "name": "Mauritius",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in Mauritius"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in Mauritius"
+      ]
     },
     {
       "name": "the Republic of the Congo",
       "count": 1,
-      "categories": [
-        "Category:Images from Wiki Loves Africa 2016 in the Republic of the Congo"
-      ],
       "types": {
         "image": 1,
         "video": 0,
         "audio": 0,
         "other": 0
-      }
+      },
+      "categories": [
+        "Category:Images from Wiki Loves Africa 2016 in the Republic of the Congo"
+      ]
     }
   ],
   "pending_uncategorized": 32,
@@ -867,6 +873,276 @@
       "license": "CC BY-SA 4.0"
     }
   ],
+  "top_media": {
+    "video": [
+      {
+        "title": "File:Mumuye flutes.webm",
+        "country": "Nigeria",
+        "views": 34864,
+        "commons_views": 34864,
+        "total_views": 34864,
+        "used_on_count": 2,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mumuye_flutes.webm/500px-Mumuye_flutes.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Lawal sani kona",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Wurkum Gada with drum.webm",
+        "country": "Nigeria",
+        "views": 7078,
+        "commons_views": 7078,
+        "total_views": 7078,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wurkum_Gada_with_drum.webm/500px-Wurkum_Gada_with_drum.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Lawal sani kona",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Kuduro - One of the Angolan National Dances.webm",
+        "country": "Angola",
+        "views": 2195,
+        "commons_views": 2195,
+        "total_views": 2195,
+        "used_on_count": 5,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm/500px-Kuduro_-_One_of_the_Angolan_National_Dances.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Dorivaldo de C. M. dos Santos",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Krindjabo- Where Michael Jackson was crowned \"King Sani\".webm",
+        "country": "Ivory Coast",
+        "views": 2109,
+        "commons_views": 2109,
+        "total_views": 2109,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Krindjabo-_Where_Michael_Jackson_was_crowned_%22King_Sani%22.webm/500px-Krindjabo-_Where_Michael_Jackson_was_crowned_%22King_Sani%22.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Ekeoba",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:More wurkum Gada Dance.webm",
+        "country": "Nigeria",
+        "views": 1003,
+        "commons_views": 1003,
+        "total_views": 1003,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/More_wurkum_Gada_Dance.webm/500px-More_wurkum_Gada_Dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Lawal sani kona",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Female Makossa Dancer - Enugu State - Nigeria.webm",
+        "country": "Nigeria",
+        "views": 789,
+        "commons_views": 789,
+        "total_views": 789,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Female_Makossa_Dancer_-_Enugu_State_-_Nigeria.webm/500px-Female_Makossa_Dancer_-_Enugu_State_-_Nigeria.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Live Band Performing at a Funeral (Burial) Ceremony - Nike, Local Government Area - Enugu State - Nigeria.webm",
+        "country": "Nigeria",
+        "views": 761,
+        "commons_views": 761,
+        "total_views": 761,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Live_Band_Performing_at_a_Funeral_%28Burial%29_Ceremony_-_Nike%2C_Local_Government_Area_-_Enugu_State_-_Nigeria.webm/500px-Live_Band_Performing_at_a_Funeral_%28Burial%29_Ceremony_-_Nike%2C_Local_Government_Area_-_Enugu_State_-_Nigeria.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Southern Ndebele music video .ogv",
+        "country": "South Africa",
+        "views": 641,
+        "commons_views": 641,
+        "total_views": 641,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Southern_Ndebele_music_video_.ogv/500px-Southern_Ndebele_music_video_.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "PIERRE ANDRE LECLERCQ",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Zarna.webm",
+        "country": "Algeria",
+        "views": 633,
+        "commons_views": 633,
+        "total_views": 633,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Faiza Hamdad",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Zulu dancing in Mantenga Village.ogv",
+        "country": "Eswatini",
+        "views": 503,
+        "commons_views": 503,
+        "total_views": 503,
+        "used_on_count": 1,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zulu_dancing_in_Mantenga_Village.ogv/500px-Zulu_dancing_in_Mantenga_Village.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "PIERRE ANDRE LECLERCQ",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Dance music North Africa.webm",
+        "country": "Tunisia",
+        "views": 496,
+        "commons_views": 496,
+        "total_views": 496,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Dance_music_North_Africa.webm/500px-Dance_music_North_Africa.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "Nizar Louhichi",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Kenyan grandmother in rural kitchen.webm",
+        "country": "Kenya",
+        "views": 465,
+        "commons_views": 465,
+        "total_views": 465,
+        "used_on_count": 0,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kenyan_grandmother_in_rural_kitchen.webm/500px-Kenyan_grandmother_in_rural_kitchen.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "author": "AUGUSTINE KIAGO",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "audio": [
+      {
+        "title": "File:Traditional Sounds - Igbo Language - Nsukka - Enugu State - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 1047,
+        "commons_views": 1047,
+        "total_views": 1047,
+        "used_on_count": 8,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Praise and Worship - Igbo Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria (2).ogg",
+        "country": "Nigeria",
+        "views": 788,
+        "commons_views": 788,
+        "total_views": 788,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:The sound of the talking drum when its been played.ogg",
+        "country": "Nigeria",
+        "views": 648,
+        "commons_views": 648,
+        "total_views": 648,
+        "used_on_count": 10,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Bamidele S. Ajayi",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Youths Gyration - Igbo Language - Nike - Enugu State - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 440,
+        "commons_views": 440,
+        "total_views": 440,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Praise and Worship - Ibibio Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 305,
+        "commons_views": 305,
+        "total_views": 305,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Praise and Worship - Hausa Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 269,
+        "commons_views": 269,
+        "total_views": 269,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Blekete rhythm.wav",
+        "country": "Togo",
+        "views": 216,
+        "commons_views": 216,
+        "total_views": 216,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Natascia Silverio",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Live Band at a Traditional Marriage - Igbo Tribe - Imo State - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 214,
+        "commons_views": 214,
+        "total_views": 214,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Praise and Worship - Igbo Tribe - Nike - Enugu State - Nigeria.ogg",
+        "country": "Nigeria",
+        "views": 185,
+        "commons_views": 185,
+        "total_views": 185,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Ngambay traditionalsong.ogg",
+        "country": "Chad",
+        "views": 178,
+        "commons_views": 178,
+        "total_views": 178,
+        "used_on_count": 1,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Mayaf",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Ibassa.wav",
+        "country": "Cameroon",
+        "views": 133,
+        "commons_views": 133,
+        "total_views": 133,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "MBATAKA",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Praise and Worship - Igbo Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria (4).ogg",
+        "country": "Nigeria",
+        "views": 130,
+        "commons_views": 130,
+        "total_views": 130,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Arch-Angel Raphael the Artist",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
   "top_viewed_useful": [
     {
       "title": "File:Mumuye flutes.webm",
@@ -1090,7 +1366,7 @@
     }
   ],
   "sample_total_views": 810760,
-  "contributors_count": 826,
+  "contributors_count": 798,
   "contributors": [
     "9jaolodo",
     "AGGREY NASASIRA",
@@ -1106,10 +1382,8 @@
     "Abdulrhman Salem",
     "Abdussamad yusuf",
     "Abed Ayabei",
-    "Abeltrust",
     "Abir Ghorab",
     "Abir Kamel",
-    "Aboubacarkhoraa",
     "Abro22",
     "Adamsetenda",
     "Adebimbo",
@@ -1174,10 +1448,9 @@
     "Appleslerp",
     "Arch-Angel Raphael the Artist",
     "Aromatsuit",
-    "Asma1chaffai",
+    "AsmaNasri",
     "Asmaa ga3frie",
     "At2106",
-    "Atibrarian",
     "Aty Jorbes",
     "Aubry Arihona",
     "AugustusBill",
@@ -1193,7 +1466,6 @@
     "Babyspagetti1",
     "Badrdjemoui",
     "Bassilois",
-    "Beao",
     "BeghdadiWalid",
     "Beljohn Dean",
     "Benailla19811",
@@ -1235,8 +1507,8 @@
     "Cheima fezzani",
     "Cherinet Banksira",
     "Cherno Amadou",
+    "Chiemela Peter",
     "ChikoMwamba",
-    "Chiswick Chap",
     "Chouaibse",
     "Chrisrosenk",
     "Christine Nyaruiru",
@@ -1245,7 +1517,6 @@
     "Collins Obonyo",
     "Cosmodammy",
     "Cris maine",
-    "Cristiano Tomás",
     "DC Kush Tinny",
     "DEANinitiative",
     "DMplusJ",
@@ -1284,13 +1555,11 @@
     "Drinkup23",
     "Drminashoky",
     "Dwighmegon22",
-    "Dyolf77",
     "ESmael Hassen",
     "Ebameful",
     "Ebrahim mhdy",
     "Eca Nkono",
     "Edith Violet Naisubi",
-    "Edithsme",
     "Edmond burundi",
     "Efe2000",
     "Effsamuel3",
@@ -1303,7 +1572,6 @@
     "Elnanex",
     "Ema El-tokhy",
     "Emadmankousa",
-    "Embedded Data Bot",
     "Emebiriodo",
     "Emmanuel Adiba",
     "Emmanuel Ogabi",
@@ -1325,7 +1593,6 @@
     "Etinosaivy",
     "Eugene.were",
     "Eustusm10",
-    "FMSky",
     "FRANCIS NKRUMAH",
     "FSouici",
     "Faceofculturenigeria",
@@ -1344,10 +1611,7 @@
     "Figlio di dio",
     "Figuo82",
     "Fikirtadesse",
-    "Finavon",
-    "Fjmustak",
     "Fkinuthia",
-    "FlickreviewR 2",
     "Floralesta",
     "FraWanMalE",
     "Frankbonge",
@@ -1373,12 +1637,10 @@
     "GrantHillebrand",
     "Great11",
     "Griffinphoenixlove",
-    "Ground Zero",
     "Guinivere Pedro",
     "Guojun Yang",
     "Gvmore",
     "Gwamaka Charles",
-    "GwendoCrno",
     "Gxmania",
     "HMUNACHI",
     "HOCINE MESTOUR",
@@ -1411,7 +1673,6 @@
     "IFemora",
     "IMbaliYamaMbatha",
     "Ibou SENE",
-    "Ibrahim.ID",
     "Ibrahimrisho",
     "Ibrasky",
     "Idriss Meliani",
@@ -1435,7 +1696,6 @@
     "JAMES HEUREUX",
     "JDDBOSS",
     "JKvanWyk",
-    "JMK",
     "JOVINJOSEPHAT",
     "JTeessen",
     "Jack273",
@@ -1446,7 +1706,6 @@
     "Jamieleematthews",
     "JanaR123",
     "Javascripta",
-    "Javidd",
     "Jdannybites",
     "Jeff patient",
     "Jekwot",
@@ -1463,6 +1722,7 @@
     "Johnolajide",
     "Johnopus2210",
     "Johntez",
+    "Joirene7",
     "Jonid89",
     "Joshnjiruh",
     "Joshua Agusiobo",
@@ -1476,7 +1736,6 @@
     "Just1gift",
     "Justicefromafrica",
     "Justkc",
-    "Justlettersandnumbers",
     "Jwamuyu",
     "K15photos",
     "KalMo",
@@ -1547,7 +1806,6 @@
     "MSBAHY",
     "Mabjwang",
     "MacDonald Nyirenda",
-    "Macholi",
     "Mackennah00",
     "Madakiadang",
     "Madou Daban",
@@ -1575,9 +1833,11 @@
     "Maryam Mgonja",
     "Mashallo Samilo",
     "Masseni",
+    "Matandi",
     "Mathaz",
     "Maxtashley",
     "Mayada Marrom",
+    "Mayafthecool",
     "MduKhanyile",
     "MedCher07",
     "Medo kahla",
@@ -1596,7 +1856,6 @@
     "Miez 01",
     "Mika.andrianoelison",
     "Miss Lindsey Abudei",
-    "Mitar",
     "Mjemma18",
     "Mjikou.zakaria",
     "Mm musana",
@@ -1621,7 +1880,6 @@
     "Motoyakala 1964",
     "Mouadmoutaoukil",
     "Mouahé",
-    "Moumou82",
     "Moussaoui amine",
     "Mplanetech",
     "Mr-Abdo",
@@ -1629,7 +1887,6 @@
     "MrSciComm",
     "Mrfrosh",
     "Mriri",
-    "Mrkstvns",
     "MsaniiMoja",
     "Muhammad Kabo",
     "Mukhtarnuur",
@@ -1639,7 +1896,6 @@
     "Mustapha BRAHIM DJELLOUL",
     "Mwintirew",
     "Mwiri Stephen",
-    "Mx. Granger",
     "Myfiles15",
     "Myraclera",
     "NAWANAWA",
@@ -1659,6 +1915,7 @@
     "Nekisvincent",
     "Nermineenab",
     "Neverdie225",
+    "NewBrian",
     "Ngarii",
     "Nghidipohamba",
     "Ngumenawesamson",
@@ -1671,10 +1928,12 @@
     "Nizar Louhichi",
     "Nizarkalech",
     "Njialege",
+    "Nkghislain",
     "Nkwelle Clinton Itoe",
     "Nnoutaa",
     "Noelcmn",
     "Nogieru",
+    "Nomwindé",
     "Nonso001",
     "Noomen9",
     "Nouha staili",
@@ -1687,11 +1946,12 @@
     "OGELE",
     "OLordson",
     "Obe Images",
-    "Obsidian Soul",
     "Okpor Leonard",
+    "Okwyjoe",
     "Olashxs",
     "Olbaz",
     "Oldblacker",
+    "Olubunmi1",
     "Olusola D, Ayibiowu",
     "Omar Adel Ragab",
     "Omar elhachmi",
@@ -1707,6 +1967,7 @@
     "Osho ridwan",
     "Otegawhitley",
     "OthmanELBOUNI",
+    "Oulyazid",
     "Oussmaspectro",
     "Ovva olfa",
     "Owesoweshi",
@@ -1718,7 +1979,6 @@
     "Paronia",
     "PaulGovender",
     "Paulfreed",
-    "Pelikana",
     "Pepita Krystal",
     "Philipsakwari",
     "Photokadaffi",
@@ -1729,16 +1989,13 @@
     "Prillytee",
     "Prince Yahaya Ibrahim Akapo",
     "Priscanawelwa",
-    "Pristurus",
     "ProfEfree",
     "Prosper Pérez",
     "Psu.bridget",
     "Queen-Meries",
     "Qweshypedia",
     "R dfawn",
-    "R8cocin8",
     "RMO GANG",
-    "Rafic.Mufid",
     "Rafiki Theatre",
     "Raji kunle",
     "Rania.h6",
@@ -1747,7 +2004,6 @@
     "Rayleigh21",
     "Rberchie",
     "Rebel voice",
-    "Reda Kerbouche",
     "Reda benkhadra",
     "Rex41e",
     "Rhodaaa",
@@ -1778,7 +2034,6 @@
     "SanDanceVR",
     "Sara Nabih",
     "SaraElborei",
-    "Sarah SchneiderCH",
     "Sarahkatx",
     "Saxes K",
     "Schaulinda",
@@ -1806,18 +2061,15 @@
     "Simonchihanga",
     "Sisi la famille",
     "Skarfmacaronne",
-    "Skinamarink",
     "Skyph 18",
     "Smrkrmll",
     "Sostoli",
-    "SteinsplitterBot",
     "Sterra on Percussion",
     "Stevevi",
     "Suleiman Amin",
     "Sunride1980",
     "Surajmcc02",
     "TAKOUTI",
-    "TDKR Chicago 101",
     "TJ Maposhere",
     "TOUMOU",
     "Tabwoch",
@@ -1842,21 +2094,18 @@
     "Tonche mosidila",
     "Torahman1",
     "Toumaba",
-    "Tricholome",
     "Tshepo Mohlabane",
     "Tupilike",
     "Tuyizep",
     "Twiggalite",
     "Twomw",
     "Tzb8060",
-    "UWMKEgypt",
     "Ulrich legbanon",
     "Umaruyusuf",
     "UmmiBee",
     "Umoz",
     "UnaswiM",
     "Usacin",
-    "User-duck",
     "Uvavo",
     "Vachigunwe",
     "Vinakoko",
@@ -1887,6 +2136,7 @@
     "Woyne",
     "Xmoncee",
     "Xolanene",
+    "Xtianboy5",
     "Yahya ahdi",
     "Yasield",
     "Yasmineziat",
@@ -1897,6 +2147,7 @@
     "Yedidiamaureen",
     "Yeey me",
     "Youneshb",
+    "Youngsasa",
     "Youssef toubri",
     "Youssefbensaad",
     "Yowamca",
@@ -1908,56 +2159,54 @@
     "Zenman",
     "Zevyah",
     "Zezeprincess",
-    "Zhuyifei1999",
     "Znnoubia",
     "Zouhairswitzerland",
     "Zraouti",
-    "ויקיג'אנקי",
-    "ديفيد عادل وهبة خليل 2",
     "طه ابوالحجاج عبدالحليم",
     "نورة ايت واحي",
     "وعد صابر",
     "ⴱⵔⴳⵎⴰⵏ"
   ],
+  "late_uploads_not_credited": 39,
   "campaign_start_estimate": "2016-12-01T00:00:00",
   "campaign_start": "2016-12-01",
   "campaign_end": "2017-01-31",
   "campaign_window_source": "official",
-  "new_account_before_campaign_count": 638,
-  "new_account_before_campaign_percentage": 77.24,
+  "new_account_before_campaign_count": 650,
+  "new_account_before_campaign_percentage": 81.45,
   "usage": {
-    "total_usage_entries": 4572,
-    "files_used_count": 1372,
-    "files_used_percentage": 17.6,
-    "article_usage_entries": 4307,
-    "incubator_usage_entries": 26,
+    "total_usage_entries": 4577,
+    "files_used_count": 1374,
+    "files_used_percentage": 17.62,
+    "article_usage_entries": 4313,
+    "incubator_usage_entries": 25,
     "docs_usage_entries": 239,
-    "files_used_article_count": 1350,
-    "files_used_article_percentage": 17.32,
+    "files_used_article_count": 1352,
+    "files_used_article_percentage": 17.34,
     "by_wiki": [
       {
         "wiki": "fr.wikipedia.org",
-        "count": 1028,
+        "count": 1030,
         "group": "article",
-        "percentage": 22.48
+        "percentage": 22.5
       },
       {
         "wiki": "en.wikipedia.org",
         "count": 595,
         "group": "article",
-        "percentage": 13.01
+        "percentage": 13.0
       },
       {
         "wiki": "meta.wikimedia.org",
         "count": 235,
         "group": "docs",
-        "percentage": 5.14
+        "percentage": 5.13
       },
       {
         "wiki": "www.wikidata.org",
         "count": 212,
         "group": "article",
-        "percentage": 4.64
+        "percentage": 4.63
       },
       {
         "wiki": "it.wikipedia.org",
@@ -1967,9 +2216,9 @@
       },
       {
         "wiki": "ha.wikipedia.org",
-        "count": 164,
+        "count": 163,
         "group": "article",
-        "percentage": 3.59
+        "percentage": 3.56
       },
       {
         "wiki": "ar.wikipedia.org",
@@ -1981,7 +2230,7 @@
         "wiki": "es.wikipedia.org",
         "count": 121,
         "group": "article",
-        "percentage": 2.65
+        "percentage": 2.64
       },
       {
         "wiki": "de.wikipedia.org",
@@ -2014,22 +2263,22 @@
         "percentage": 1.09
       },
       {
+        "wiki": "uk.wikipedia.org",
+        "count": 46,
+        "group": "article",
+        "percentage": 1.01
+      },
+      {
         "wiki": "sw.wikipedia.org",
         "count": 45,
         "group": "article",
         "percentage": 0.98
       },
       {
-        "wiki": "uk.wikipedia.org",
-        "count": 45,
-        "group": "article",
-        "percentage": 0.98
-      },
-      {
         "wiki": "ca.wikipedia.org",
-        "count": 43,
+        "count": 44,
         "group": "article",
-        "percentage": 0.94
+        "percentage": 0.96
       },
       {
         "wiki": "pt.wikipedia.org",
@@ -2045,27 +2294,27 @@
       },
       {
         "wiki": "ja.wikipedia.org",
-        "count": 39,
+        "count": 40,
         "group": "article",
-        "percentage": 0.85
+        "percentage": 0.87
       },
       {
         "wiki": "dga.wikipedia.org",
-        "count": 39,
+        "count": 38,
         "group": "article",
-        "percentage": 0.85
+        "percentage": 0.83
       },
       {
         "wiki": "as.wikipedia.org",
         "count": 35,
         "group": "article",
-        "percentage": 0.77
+        "percentage": 0.76
       },
       {
         "wiki": "id.wikipedia.org",
         "count": 35,
         "group": "article",
-        "percentage": 0.77
+        "percentage": 0.76
       },
       {
         "wiki": "tr.wikipedia.org",
@@ -2092,15 +2341,15 @@
         "percentage": 0.57
       },
       {
-        "wiki": "incubator.wikimedia.org",
-        "count": 26,
-        "group": "incubator",
-        "percentage": 0.57
-      },
-      {
         "wiki": "eo.wikipedia.org",
         "count": 25,
         "group": "article",
+        "percentage": 0.55
+      },
+      {
+        "wiki": "incubator.wikimedia.org",
+        "count": 25,
+        "group": "incubator",
         "percentage": 0.55
       },
       {
@@ -2290,6 +2539,12 @@
         "percentage": 0.24
       },
       {
+        "wiki": "tum.wikipedia.org",
+        "count": 11,
+        "group": "article",
+        "percentage": 0.24
+      },
+      {
         "wiki": "no.wikipedia.org",
         "count": 11,
         "group": "article",
@@ -2351,12 +2606,6 @@
       },
       {
         "wiki": "hr.wikipedia.org",
-        "count": 9,
-        "group": "article",
-        "percentage": 0.2
-      },
-      {
-        "wiki": "tum.wikipedia.org",
         "count": 9,
         "group": "article",
         "percentage": 0.2
@@ -2848,6 +3097,12 @@
         "percentage": 0.04
       },
       {
+        "wiki": "ce.wikipedia.org",
+        "count": 2,
+        "group": "article",
+        "percentage": 0.04
+      },
+      {
         "wiki": "he.wikivoyage.org",
         "count": 2,
         "group": "article",
@@ -3071,12 +3326,6 @@
       },
       {
         "wiki": "cdo.wikipedia.org",
-        "count": 1,
-        "group": "article",
-        "percentage": 0.02
-      },
-      {
-        "wiki": "ce.wikipedia.org",
         "count": 1,
         "group": "article",
         "percentage": 0.02
@@ -3343,26 +3592,26 @@
   },
   "uploader_stats": {
     "overall": {
-      "uploaders": 826,
-      "uploads": 7796,
-      "newcomers": 638,
-      "newcomer_percentage": 77.2,
-      "mean_per_uploader": 9.4,
+      "uploaders": 798,
+      "uploads": 7757,
+      "newcomers": 650,
+      "newcomer_percentage": 81.5,
+      "mean_per_uploader": 9.7,
       "median_per_uploader": 3.0,
-      "max_per_uploader": 355,
+      "max_per_uploader": 356,
       "top_uploader_share": 4.6,
-      "single_upload_uploaders": 285,
-      "gini": 0.724,
+      "single_upload_uploaders": 267,
+      "gini": 0.723,
       "users": [
         {
           "user": "Happiraphael",
-          "uploads": 355,
+          "uploads": 356,
           "newcomer": false,
           "registered": "2015-09-11"
         },
         {
           "user": "TAKOUTI",
-          "uploads": 252,
+          "uploads": 261,
           "newcomer": false,
           "registered": "2014-08-21"
         },
@@ -3380,7 +3629,7 @@
         },
         {
           "user": "African Hope",
-          "uploads": 175,
+          "uploads": 188,
           "newcomer": false,
           "registered": "2010-02-25"
         },
@@ -3392,7 +3641,7 @@
         },
         {
           "user": "Michaelill16",
-          "uploads": 147,
+          "uploads": 148,
           "newcomer": false,
           "registered": "2016-10-21"
         },
@@ -3404,7 +3653,7 @@
         },
         {
           "user": "Bwabo",
-          "uploads": 115,
+          "uploads": 116,
           "newcomer": true,
           "registered": "2017-01-31"
         },
@@ -3415,14 +3664,8 @@
           "registered": "2017-01-31"
         },
         {
-          "user": "Embedded Data Bot",
-          "uploads": 107,
-          "newcomer": true,
-          "registered": "2016-12-29"
-        },
-        {
           "user": "Mouahé",
-          "uploads": 103,
+          "uploads": 104,
           "newcomer": false,
           "registered": "2015-06-09"
         },
@@ -3431,6 +3674,12 @@
           "uploads": 99,
           "newcomer": false,
           "registered": "2014-03-28"
+        },
+        {
+          "user": "Gogeafrica",
+          "uploads": 91,
+          "newcomer": false,
+          "registered": "2012-02-10"
         },
         {
           "user": "Osama Awny",
@@ -3443,12 +3692,6 @@
           "uploads": 83,
           "newcomer": false,
           "registered": "2006-08-17"
-        },
-        {
-          "user": "Gogeafrica",
-          "uploads": 80,
-          "newcomer": false,
-          "registered": "2012-02-10"
         },
         {
           "user": "Imani selemani Nsamila",
@@ -3493,6 +3736,12 @@
           "registered": "2014-09-30"
         },
         {
+          "user": "Nizarkalech",
+          "uploads": 63,
+          "newcomer": false,
+          "registered": "2013-09-18"
+        },
+        {
           "user": "Papischou",
           "uploads": 63,
           "newcomer": false,
@@ -3505,14 +3754,14 @@
           "registered": "2016-09-03"
         },
         {
-          "user": "Nizarkalech",
-          "uploads": 56,
+          "user": "SAgbley",
+          "uploads": 55,
           "newcomer": false,
-          "registered": "2013-09-18"
+          "registered": "2015-07-04"
         },
         {
           "user": "TOUMOU",
-          "uploads": 54,
+          "uploads": 55,
           "newcomer": false,
           "registered": "2014-01-01"
         },
@@ -3529,16 +3778,16 @@
           "registered": "2014-11-26"
         },
         {
+          "user": "Prillytee",
+          "uploads": 52,
+          "newcomer": true,
+          "registered": "2017-01-24"
+        },
+        {
           "user": "Myraclera",
           "uploads": 51,
           "newcomer": false,
           "registered": "2015-02-17"
-        },
-        {
-          "user": "Prillytee",
-          "uploads": 51,
-          "newcomer": true,
-          "registered": "2017-01-24"
         },
         {
           "user": "Olashxs",
@@ -3553,10 +3802,10 @@
           "registered": "2015-06-10"
         },
         {
-          "user": "SteinsplitterBot",
+          "user": "Rafiki Theatre",
           "uploads": 48,
-          "newcomer": false,
-          "registered": "2014-04-22"
+          "newcomer": true,
+          "registered": "2016-12-29"
         },
         {
           "user": "Johnkekam",
@@ -3566,7 +3815,7 @@
         },
         {
           "user": "M mousa 86",
-          "uploads": 45,
+          "uploads": 46,
           "newcomer": false,
           "registered": "2013-09-16"
         },
@@ -3578,7 +3827,7 @@
         },
         {
           "user": "Kalungi Nathan",
-          "uploads": 42,
+          "uploads": 43,
           "newcomer": false,
           "registered": "2014-08-25"
         },
@@ -3589,16 +3838,16 @@
           "registered": "2016-12-06"
         },
         {
-          "user": "Dezedien",
-          "uploads": 40,
-          "newcomer": false,
-          "registered": "2006-12-08"
+          "user": "Menyea",
+          "uploads": 41,
+          "newcomer": true,
+          "registered": "2016-12-19"
         },
         {
-          "user": "Rafiki Theatre",
-          "uploads": 40,
-          "newcomer": true,
-          "registered": "2016-12-29"
+          "user": "Dezedien",
+          "uploads": 39,
+          "newcomer": false,
+          "registered": "2006-12-08"
         },
         {
           "user": "Als33120",
@@ -3617,6 +3866,12 @@
           "uploads": 36,
           "newcomer": true,
           "registered": "2017-01-30"
+        },
+        {
+          "user": "AliceW2017",
+          "uploads": 35,
+          "newcomer": true,
+          "registered": "2017-01-29"
         },
         {
           "user": "La suave de la jugeote",
@@ -3697,16 +3952,16 @@
           "registered": "2014-04-30"
         },
         {
+          "user": "Great11",
+          "uploads": 29,
+          "newcomer": false,
+          "registered": "2015-05-23"
+        },
+        {
           "user": "Kofiadzamli",
           "uploads": 29,
           "newcomer": false,
           "registered": "2013-01-16"
-        },
-        {
-          "user": "AliceW2017",
-          "uploads": 28,
-          "newcomer": true,
-          "registered": "2017-01-29"
         },
         {
           "user": "Lawkinjo",
@@ -3719,6 +3974,12 @@
           "uploads": 27,
           "newcomer": false,
           "registered": "2015-10-08"
+        },
+        {
+          "user": "Karama ben amor",
+          "uploads": 27,
+          "newcomer": false,
+          "registered": "2014-08-20"
         },
         {
           "user": "Guinivere Pedro",
@@ -3745,6 +4006,12 @@
           "registered": "2017-01-03"
         },
         {
+          "user": "Yowamca",
+          "uploads": 26,
+          "newcomer": true,
+          "registered": "2016-12-27"
+        },
+        {
           "user": "Amhat",
           "uploads": 25,
           "newcomer": true,
@@ -3769,12 +4036,6 @@
           "registered": "2016-12-29"
         },
         {
-          "user": "Yowamca",
-          "uploads": 25,
-          "newcomer": true,
-          "registered": "2016-12-27"
-        },
-        {
           "user": "TJ Maposhere",
           "uploads": 24,
           "newcomer": true,
@@ -3793,16 +4054,16 @@
           "registered": "2017-01-06"
         },
         {
+          "user": "Mustapha BRAHIM DJELLOUL",
+          "uploads": 23,
+          "newcomer": false,
+          "registered": "2008-09-11"
+        },
+        {
           "user": "WebcIT",
           "uploads": 23,
           "newcomer": true,
           "registered": "2017-01-24"
-        },
-        {
-          "user": "Karama ben amor",
-          "uploads": 22,
-          "newcomer": false,
-          "registered": "2014-08-20"
         },
         {
           "user": "Magicc0077",
@@ -3829,10 +4090,10 @@
           "registered": "2016-01-17"
         },
         {
-          "user": "Mustapha BRAHIM DJELLOUL",
+          "user": "Sarahkatx",
           "uploads": 21,
-          "newcomer": false,
-          "registered": "2008-09-11"
+          "newcomer": true,
+          "registered": "2017-01-07"
         },
         {
           "user": "Cheic D",
@@ -3859,14 +4120,8 @@
           "registered": "2016-12-29"
         },
         {
-          "user": "Sarahkatx",
-          "uploads": 20,
-          "newcomer": true,
-          "registered": "2017-01-07"
-        },
-        {
           "user": "Amandanyoni",
-          "uploads": 18,
+          "uploads": 19,
           "newcomer": false,
           "registered": "2016-04-25"
         },
@@ -3875,24 +4130,6 @@
           "uploads": 18,
           "newcomer": false,
           "registered": "2014-01-10"
-        },
-        {
-          "user": "FlickreviewR 2",
-          "uploads": 18,
-          "newcomer": false,
-          "registered": "2013-11-13"
-        },
-        {
-          "user": "Moumou82",
-          "uploads": 18,
-          "newcomer": false,
-          "registered": "2006-11-22"
-        },
-        {
-          "user": "SAgbley",
-          "uploads": 18,
-          "newcomer": false,
-          "registered": "2015-07-04"
         },
         {
           "user": "BRAHIM DJELLOUL Mustapha",
@@ -3905,6 +4142,24 @@
           "uploads": 17,
           "newcomer": false,
           "registered": "2015-09-19"
+        },
+        {
+          "user": "Noomen9",
+          "uploads": 17,
+          "newcomer": false,
+          "registered": "2014-09-02"
+        },
+        {
+          "user": "Nows92",
+          "uploads": 17,
+          "newcomer": true,
+          "registered": "2016-12-21"
+        },
+        {
+          "user": "Abdulrhman Salem",
+          "uploads": 16,
+          "newcomer": true,
+          "registered": "2016-12-10"
         },
         {
           "user": "Abdussamad yusuf",
@@ -3931,22 +4186,10 @@
           "registered": "2017-01-04"
         },
         {
-          "user": "Nows92",
-          "uploads": 16,
-          "newcomer": true,
-          "registered": "2016-12-21"
-        },
-        {
           "user": "Sergelowe",
           "uploads": 16,
           "newcomer": true,
           "registered": "2017-01-18"
-        },
-        {
-          "user": "Abdulrhman Salem",
-          "uploads": 15,
-          "newcomer": true,
-          "registered": "2016-12-10"
         },
         {
           "user": "Aty Jorbes",
@@ -3961,10 +4204,16 @@
           "registered": "2017-01-02"
         },
         {
-          "user": "Menyea",
+          "user": "Githithudanjsef",
           "uploads": 15,
           "newcomer": true,
-          "registered": "2016-12-19"
+          "registered": "2016-12-08"
+        },
+        {
+          "user": "Meshackbartplange",
+          "uploads": 15,
+          "newcomer": true,
+          "registered": "2017-01-21"
         },
         {
           "user": "Moeketsi Mothebe",
@@ -3991,12 +4240,6 @@
           "registered": "2016-09-24"
         },
         {
-          "user": "Githithudanjsef",
-          "uploads": 14,
-          "newcomer": true,
-          "registered": "2016-12-08"
-        },
-        {
           "user": "HTwabi",
           "uploads": 14,
           "newcomer": true,
@@ -4013,12 +4256,6 @@
           "uploads": 14,
           "newcomer": true,
           "registered": "2017-01-25"
-        },
-        {
-          "user": "Meshackbartplange",
-          "uploads": 14,
-          "newcomer": true,
-          "registered": "2017-01-21"
         },
         {
           "user": "Muhammad Kabo",
@@ -4069,6 +4306,12 @@
           "registered": "2017-01-11"
         },
         {
+          "user": "Myfiles15",
+          "uploads": 13,
+          "newcomer": true,
+          "registered": "2017-01-15"
+        },
+        {
           "user": "Naima aguous",
           "uploads": 13,
           "newcomer": true,
@@ -4081,12 +4324,6 @@
           "registered": "2016-12-29"
         },
         {
-          "user": "Noomen9",
-          "uploads": 13,
-          "newcomer": false,
-          "registered": "2014-09-02"
-        },
-        {
           "user": "UmmiBee",
           "uploads": 13,
           "newcomer": true,
@@ -4097,6 +4334,12 @@
           "uploads": 12,
           "newcomer": true,
           "registered": "2017-01-23"
+        },
+        {
+          "user": "Locally225",
+          "uploads": 12,
+          "newcomer": true,
+          "registered": "2016-12-07"
         },
         {
           "user": "Moussaoui amine",
@@ -4153,12 +4396,6 @@
           "registered": "2016-12-31"
         },
         {
-          "user": "Great11",
-          "uploads": 11,
-          "newcomer": false,
-          "registered": "2015-05-23"
-        },
-        {
           "user": "Joshnjiruh",
           "uploads": 11,
           "newcomer": true,
@@ -4183,12 +4420,6 @@
           "registered": "2017-01-28"
         },
         {
-          "user": "Myfiles15",
-          "uploads": 11,
-          "newcomer": true,
-          "registered": "2017-01-15"
-        },
-        {
           "user": "Nduza",
           "uploads": 11,
           "newcomer": true,
@@ -4207,10 +4438,22 @@
           "registered": "2017-01-07"
         },
         {
+          "user": "Ab salah",
+          "uploads": 10,
+          "newcomer": true,
+          "registered": "2016-12-07"
+        },
+        {
           "user": "AustynZOGS",
           "uploads": 10,
           "newcomer": true,
           "registered": "2017-01-20"
+        },
+        {
+          "user": "Chrisrosenk",
+          "uploads": 10,
+          "newcomer": true,
+          "registered": "2017-01-24"
         },
         {
           "user": "Daoudaloveafrica",
@@ -4255,12 +4498,6 @@
           "registered": "2017-01-20"
         },
         {
-          "user": "Locally225",
-          "uploads": 10,
-          "newcomer": true,
-          "registered": "2016-12-07"
-        },
-        {
           "user": "Morycee",
           "uploads": 10,
           "newcomer": true,
@@ -4271,6 +4508,12 @@
           "uploads": 10,
           "newcomer": true,
           "registered": "2016-12-13"
+        },
+        {
+          "user": "Okpor Leonard",
+          "uploads": 10,
+          "newcomer": true,
+          "registered": "2017-01-21"
         },
         {
           "user": "Shhassan123",
@@ -4309,12 +4552,6 @@
           "registered": "2015-07-01"
         },
         {
-          "user": "Ab salah",
-          "uploads": 9,
-          "newcomer": true,
-          "registered": "2016-12-07"
-        },
-        {
           "user": "Benailla19811",
           "uploads": 9,
           "newcomer": true,
@@ -4343,12 +4580,6 @@
           "uploads": 9,
           "newcomer": true,
           "registered": "2016-12-26"
-        },
-        {
-          "user": "Chrisrosenk",
-          "uploads": 9,
-          "newcomer": true,
-          "registered": "2017-01-24"
         },
         {
           "user": "Edmond burundi",
@@ -4405,12 +4636,6 @@
           "registered": "2017-01-07"
         },
         {
-          "user": "Okpor Leonard",
-          "uploads": 9,
-          "newcomer": true,
-          "registered": "2017-01-21"
-        },
-        {
           "user": "Paulfreed",
           "uploads": 9,
           "newcomer": true,
@@ -4421,6 +4646,12 @@
           "uploads": 9,
           "newcomer": true,
           "registered": "2017-01-27"
+        },
+        {
+          "user": "Sherif217",
+          "uploads": 9,
+          "newcomer": true,
+          "registered": "2017-01-10"
         },
         {
           "user": "Sherryabd",
@@ -4483,10 +4714,10 @@
           "registered": "2017-01-19"
         },
         {
-          "user": "GwendoCrno",
+          "user": "Hamedgamaoun",
           "uploads": 8,
           "newcomer": false,
-          "registered": "2020-02-20"
+          "registered": "2013-12-30"
         },
         {
           "user": "Hermannkojo",
@@ -4513,16 +4744,16 @@
           "registered": "2016-11-16"
         },
         {
+          "user": "Marinda.Mostert",
+          "uploads": 8,
+          "newcomer": true,
+          "registered": "2017-01-06"
+        },
+        {
           "user": "NICPA",
           "uploads": 8,
           "newcomer": true,
           "registered": "2017-01-31"
-        },
-        {
-          "user": "Sherif217",
-          "uploads": 8,
-          "newcomer": true,
-          "registered": "2017-01-10"
         },
         {
           "user": "Tewodros Kassa",
@@ -4535,6 +4766,12 @@
           "uploads": 8,
           "newcomer": true,
           "registered": "2016-12-23"
+        },
+        {
+          "user": "Youssef toubri",
+          "uploads": 8,
+          "newcomer": true,
+          "registered": "2017-01-31"
         },
         {
           "user": "Abdo fathi",
@@ -4565,18 +4802,6 @@
           "uploads": 7,
           "newcomer": true,
           "registered": "2017-01-25"
-        },
-        {
-          "user": "Dyolf77",
-          "uploads": 7,
-          "newcomer": false,
-          "registered": "2010-04-03"
-        },
-        {
-          "user": "Hamedgamaoun",
-          "uploads": 7,
-          "newcomer": false,
-          "registered": "2013-12-30"
         },
         {
           "user": "IFemora",
@@ -4625,6 +4850,12 @@
           "uploads": 7,
           "newcomer": true,
           "registered": "2016-12-29"
+        },
+        {
+          "user": "Ndzali",
+          "uploads": 7,
+          "newcomer": true,
+          "registered": "2017-01-26"
         },
         {
           "user": "Osamuyi.okpame",
@@ -4681,10 +4912,10 @@
           "registered": "2016-12-20"
         },
         {
-          "user": "Atibrarian",
+          "user": "Andrew Owuor",
           "uploads": 6,
-          "newcomer": false,
-          "registered": "2020-05-22"
+          "newcomer": true,
+          "registered": "2016-12-07"
         },
         {
           "user": "Dariiusmutamba",
@@ -4723,6 +4954,12 @@
           "registered": "2016-12-19"
         },
         {
+          "user": "Fayçal Rezkallah",
+          "uploads": 6,
+          "newcomer": true,
+          "registered": "2017-01-31"
+        },
+        {
           "user": "Generalsadiki",
           "uploads": 6,
           "newcomer": true,
@@ -4739,6 +4976,12 @@
           "uploads": 6,
           "newcomer": true,
           "registered": "2016-12-29"
+        },
+        {
+          "user": "Gildasdoba",
+          "uploads": 6,
+          "newcomer": true,
+          "registered": "2017-01-26"
         },
         {
           "user": "Gracakullo",
@@ -4781,12 +5024,6 @@
           "uploads": 6,
           "newcomer": true,
           "registered": "2017-01-29"
-        },
-        {
-          "user": "Ndzali",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2017-01-26"
         },
         {
           "user": "Philipsakwari",
@@ -4855,22 +5092,16 @@
           "registered": "2017-01-13"
         },
         {
-          "user": "Youssef toubri",
-          "uploads": 6,
-          "newcomer": true,
-          "registered": "2017-01-31"
-        },
-        {
           "user": "Znnoubia",
           "uploads": 6,
           "newcomer": true,
           "registered": "2016-12-24"
         },
         {
-          "user": "Andrew Owuor",
+          "user": "Alexamanuel9",
           "uploads": 5,
           "newcomer": true,
-          "registered": "2016-12-07"
+          "registered": "2017-01-03"
         },
         {
           "user": "AymenAlgeria",
@@ -4921,28 +5152,22 @@
           "registered": "2016-12-05"
         },
         {
+          "user": "Enzo d9",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2016-12-02"
+        },
+        {
           "user": "Faphi",
           "uploads": 5,
           "newcomer": true,
           "registered": "2017-01-19"
         },
         {
-          "user": "Fayçal Rezkallah",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2017-01-31"
-        },
-        {
           "user": "Frederic PAPY",
           "uploads": 5,
           "newcomer": false,
           "registered": "2015-07-25"
-        },
-        {
-          "user": "Gildasdoba",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2017-01-26"
         },
         {
           "user": "Hamdanmourad",
@@ -5017,12 +5242,6 @@
           "registered": "2017-01-21"
         },
         {
-          "user": "Marinda.Mostert",
-          "uploads": 5,
-          "newcomer": true,
-          "registered": "2017-01-06"
-        },
-        {
           "user": "Maryam Mgonja",
           "uploads": 5,
           "newcomer": false,
@@ -5033,6 +5252,12 @@
           "uploads": 5,
           "newcomer": true,
           "registered": "2016-12-04"
+        },
+        {
+          "user": "Mouadmoutaoukil",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2016-12-07"
         },
         {
           "user": "Mustafaelnooby",
@@ -5063,6 +5288,12 @@
           "uploads": 5,
           "newcomer": true,
           "registered": "2017-01-21"
+        },
+        {
+          "user": "Rough shizo",
+          "uploads": 5,
+          "newcomer": true,
+          "registered": "2017-01-03"
         },
         {
           "user": "Weaverlink",
@@ -5119,6 +5350,18 @@
           "registered": "2017-01-18"
         },
         {
+          "user": "At2106",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2017-01-30"
+        },
+        {
+          "user": "Babic nj",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2016-12-15"
+        },
+        {
           "user": "Badrdjemoui",
           "uploads": 4,
           "newcomer": false,
@@ -5159,12 +5402,6 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2017-01-31"
-        },
-        {
-          "user": "Enzo d9",
-          "uploads": 4,
-          "newcomer": true,
-          "registered": "2016-12-02"
         },
         {
           "user": "Er-rady bassma",
@@ -5227,6 +5464,12 @@
           "registered": "2016-12-04"
         },
         {
+          "user": "Mahdiazouzi",
+          "uploads": 4,
+          "newcomer": false,
+          "registered": "2015-09-14"
+        },
+        {
           "user": "Malante",
           "uploads": 4,
           "newcomer": true,
@@ -5245,6 +5488,12 @@
           "registered": "2016-09-05"
         },
         {
+          "user": "Merna Taha98",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2016-12-10"
+        },
+        {
           "user": "Miez 01",
           "uploads": 4,
           "newcomer": true,
@@ -5261,6 +5510,12 @@
           "uploads": 4,
           "newcomer": true,
           "registered": "2017-01-11"
+        },
+        {
+          "user": "Omeresansutherland",
+          "uploads": 4,
+          "newcomer": true,
+          "registered": "2017-01-08"
         },
         {
           "user": "Orbitrasen",
@@ -5449,22 +5704,10 @@
           "registered": "2017-01-28"
         },
         {
-          "user": "At2106",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2017-01-30"
-        },
-        {
           "user": "Ayshafii",
           "uploads": 3,
           "newcomer": true,
           "registered": "2017-01-16"
-        },
-        {
-          "user": "Babic nj",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2016-12-15"
         },
         {
           "user": "Babyspagetti1",
@@ -5623,6 +5866,12 @@
           "registered": "2016-12-27"
         },
         {
+          "user": "Kamila ould larbi",
+          "uploads": 3,
+          "newcomer": false,
+          "registered": "2015-11-27"
+        },
+        {
           "user": "Kelby Boateng",
           "uploads": 3,
           "newcomer": true,
@@ -5671,12 +5920,6 @@
           "registered": "2017-01-18"
         },
         {
-          "user": "Mahdiazouzi",
-          "uploads": 3,
-          "newcomer": false,
-          "registered": "2015-09-14"
-        },
-        {
           "user": "Mahjoub El Houssaini",
           "uploads": 3,
           "newcomer": true,
@@ -5701,12 +5944,6 @@
           "registered": "2016-12-26"
         },
         {
-          "user": "Merna Taha98",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2016-12-10"
-        },
-        {
           "user": "Mjemma18",
           "uploads": 3,
           "newcomer": true,
@@ -5719,10 +5956,10 @@
           "registered": "2016-12-27"
         },
         {
-          "user": "Mrkstvns",
+          "user": "Motez slama",
           "uploads": 3,
-          "newcomer": false,
-          "registered": "2014-01-01"
+          "newcomer": true,
+          "registered": "2017-01-28"
         },
         {
           "user": "Nadir-houboub",
@@ -5741,6 +5978,12 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2017-01-27"
+        },
+        {
+          "user": "Nizar Louhichi",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2016-12-25"
         },
         {
           "user": "Nourhan Moubarak",
@@ -5795,12 +6038,6 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2016-12-22"
-        },
-        {
-          "user": "Rough shizo",
-          "uploads": 3,
-          "newcomer": true,
-          "registered": "2017-01-03"
         },
         {
           "user": "SIMIVIJAY",
@@ -5861,6 +6098,12 @@
           "uploads": 3,
           "newcomer": true,
           "registered": "2017-01-08"
+        },
+        {
+          "user": "Zouhairswitzerland",
+          "uploads": 3,
+          "newcomer": true,
+          "registered": "2017-01-14"
         },
         {
           "user": "ANDREW KATUMBA",
@@ -5953,12 +6196,6 @@
           "registered": "2016-12-23"
         },
         {
-          "user": "Beao",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2009-07-05"
-        },
-        {
           "user": "Bogard SEBUSHISHI",
           "uploads": 2,
           "newcomer": true,
@@ -5993,12 +6230,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2016-12-19"
-        },
-        {
-          "user": "Cristiano Tomás",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2015-03-14"
         },
         {
           "user": "Dalyomba",
@@ -6091,10 +6322,10 @@
           "registered": "2017-01-23"
         },
         {
-          "user": "FMSky",
+          "user": "FRANCIS NKRUMAH",
           "uploads": 2,
-          "newcomer": false,
-          "registered": "2021-01-09"
+          "newcomer": true,
+          "registered": "2016-12-01"
         },
         {
           "user": "FSouici",
@@ -6211,12 +6442,6 @@
           "registered": "2016-12-08"
         },
         {
-          "user": "Ji-Elle",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2006-03-03"
-        },
-        {
           "user": "Jimiwriter",
           "uploads": 2,
           "newcomer": true,
@@ -6227,12 +6452,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2016-12-16"
-        },
-        {
-          "user": "Kamila ould larbi",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2015-11-27"
         },
         {
           "user": "Kaouter.rdi",
@@ -6355,12 +6574,6 @@
           "registered": "2013-09-09"
         },
         {
-          "user": "Mouadmoutaoukil",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2016-12-07"
-        },
-        {
           "user": "Mr.Weke",
           "uploads": 2,
           "newcomer": true,
@@ -6377,12 +6590,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2017-01-29"
-        },
-        {
-          "user": "Nizar Louhichi",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2016-12-25"
         },
         {
           "user": "Nkwelle Clinton Itoe",
@@ -6407,12 +6614,6 @@
           "uploads": 2,
           "newcomer": false,
           "registered": "2015-05-06"
-        },
-        {
-          "user": "Omeresansutherland",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2017-01-08"
         },
         {
           "user": "Oryang.J",
@@ -6463,12 +6664,6 @@
           "registered": "2016-12-07"
         },
         {
-          "user": "R8cocin8",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2021-01-31"
-        },
-        {
           "user": "RMO GANG",
           "uploads": 2,
           "newcomer": true,
@@ -6491,12 +6686,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2016-12-04"
-        },
-        {
-          "user": "Sarah SchneiderCH",
-          "uploads": 2,
-          "newcomer": false,
-          "registered": "2017-03-16"
         },
         {
           "user": "Sidneypwil",
@@ -6583,6 +6772,12 @@
           "registered": "2017-01-25"
         },
         {
+          "user": "Wodaj",
+          "uploads": 2,
+          "newcomer": true,
+          "registered": "2017-01-04"
+        },
+        {
           "user": "Woyne",
           "uploads": 2,
           "newcomer": true,
@@ -6593,12 +6788,6 @@
           "uploads": 2,
           "newcomer": true,
           "registered": "2016-12-25"
-        },
-        {
-          "user": "Zouhairswitzerland",
-          "uploads": 2,
-          "newcomer": true,
-          "registered": "2017-01-14"
         },
         {
           "user": "9jaolodo",
@@ -6643,12 +6832,6 @@
           "registered": "2016-12-31"
         },
         {
-          "user": "Abeltrust",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2024-07-31"
-        },
-        {
           "user": "Abir Ghorab",
           "uploads": 1,
           "newcomer": true,
@@ -6659,12 +6842,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2016-10-04"
-        },
-        {
-          "user": "Aboubacarkhoraa",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-04-01"
         },
         {
           "user": "Abro22",
@@ -6739,12 +6916,6 @@
           "registered": "2017-01-05"
         },
         {
-          "user": "Alexamanuel9",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2017-01-03"
-        },
-        {
           "user": "AlfredAndiva",
           "uploads": 1,
           "newcomer": true,
@@ -6817,10 +6988,10 @@
           "registered": "2017-01-30"
         },
         {
-          "user": "Asma1chaffai",
+          "user": "AsmaNasri",
           "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-05-12"
+          "newcomer": true,
+          "registered": "2017-01-20"
         },
         {
           "user": "Ayoub Migo",
@@ -6931,16 +7102,16 @@
           "registered": "2017-01-29"
         },
         {
+          "user": "Chiemela Peter",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-01"
+        },
+        {
           "user": "ChikoMwamba",
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-07"
-        },
-        {
-          "user": "Chiswick Chap",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2011-03-03"
         },
         {
           "user": "CiskoBecaye",
@@ -6989,12 +7160,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-31"
-        },
-        {
-          "user": "Edithsme",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2012-06-04"
         },
         {
           "user": "Efe2000",
@@ -7057,12 +7222,6 @@
           "registered": "2016-12-15"
         },
         {
-          "user": "FRANCIS NKRUMAH",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2016-12-01"
-        },
-        {
           "user": "Faiza Hamdad",
           "uploads": 1,
           "newcomer": true,
@@ -7085,18 +7244,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-21"
-        },
-        {
-          "user": "Finavon",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": null
-        },
-        {
-          "user": "Fjmustak",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": null
         },
         {
           "user": "Floralesta",
@@ -7139,12 +7286,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-21"
-        },
-        {
-          "user": "Ground Zero",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2015-01-28"
         },
         {
           "user": "Gvmore",
@@ -7231,12 +7372,6 @@
           "registered": "2017-01-19"
         },
         {
-          "user": "Ibrahim.ID",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2011-06-19"
-        },
-        {
           "user": "Ibrahimrisho",
           "uploads": 1,
           "newcomer": true,
@@ -7303,12 +7438,6 @@
           "registered": "2017-01-17"
         },
         {
-          "user": "JMK",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2007-05-30"
-        },
-        {
           "user": "Jack273",
           "uploads": 1,
           "newcomer": false,
@@ -7325,12 +7454,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-30"
-        },
-        {
-          "user": "Javidd",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2020-10-06"
         },
         {
           "user": "Jdannybites",
@@ -7357,6 +7480,12 @@
           "registered": "2016-12-30"
         },
         {
+          "user": "Ji-Elle",
+          "uploads": 1,
+          "newcomer": false,
+          "registered": "2006-03-03"
+        },
+        {
           "user": "Jimola",
           "uploads": 1,
           "newcomer": true,
@@ -7367,6 +7496,12 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-29"
+        },
+        {
+          "user": "Joirene7",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-29"
         },
         {
           "user": "Joshua Agusiobo",
@@ -7391,12 +7526,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-10"
-        },
-        {
-          "user": "Justlettersandnumbers",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2011-03-22"
         },
         {
           "user": "KalMo",
@@ -7537,12 +7666,6 @@
           "registered": "2017-01-04"
         },
         {
-          "user": "Macholi",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2023-03-25"
-        },
-        {
           "user": "Madakiadang",
           "uploads": 1,
           "newcomer": true,
@@ -7589,6 +7712,18 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2015-09-06"
+        },
+        {
+          "user": "Matandi",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-26"
+        },
+        {
+          "user": "Mayafthecool",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2016-12-30"
         },
         {
           "user": "MedCher07",
@@ -7639,12 +7774,6 @@
           "registered": "2014-04-23"
         },
         {
-          "user": "Mitar",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2009-05-10"
-        },
-        {
           "user": "Mjikou.zakaria",
           "uploads": 1,
           "newcomer": true,
@@ -7679,12 +7808,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-22"
-        },
-        {
-          "user": "Motez slama",
-          "uploads": 1,
-          "newcomer": true,
-          "registered": "2017-01-28"
         },
         {
           "user": "Mr-Abdo",
@@ -7723,12 +7846,6 @@
           "registered": "2017-01-23"
         },
         {
-          "user": "Mx. Granger",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2013-01-20"
-        },
-        {
           "user": "NAWANAWA",
           "uploads": 1,
           "newcomer": true,
@@ -7751,6 +7868,12 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-24"
+        },
+        {
+          "user": "NewBrian",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-12"
         },
         {
           "user": "Ngarii",
@@ -7795,10 +7918,22 @@
           "registered": "2016-12-29"
         },
         {
+          "user": "Nkghislain",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2016-12-20"
+        },
+        {
           "user": "Nnoutaa",
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-11"
+        },
+        {
+          "user": "Nomwindé",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-24"
         },
         {
           "user": "Nonso001",
@@ -7825,16 +7960,22 @@
           "registered": "2017-01-28"
         },
         {
-          "user": "Obsidian Soul",
+          "user": "Okwyjoe",
           "uploads": 1,
-          "newcomer": false,
-          "registered": "2009-12-05"
+          "newcomer": true,
+          "registered": "2017-01-18"
         },
         {
           "user": "Olbaz",
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-10"
+        },
+        {
+          "user": "Olubunmi1",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-12"
         },
         {
           "user": "Omar Adel Ragab",
@@ -7855,6 +7996,12 @@
           "registered": "2017-01-25"
         },
         {
+          "user": "Oulyazid",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2017-01-05"
+        },
+        {
           "user": "Page Tsewinor",
           "uploads": 1,
           "newcomer": true,
@@ -7865,12 +8012,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-18"
-        },
-        {
-          "user": "Pelikana",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2006-12-14"
         },
         {
           "user": "Pepita Krystal",
@@ -7885,22 +8026,10 @@
           "registered": "2017-01-05"
         },
         {
-          "user": "Pristurus",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2009-12-21"
-        },
-        {
           "user": "ProfEfree",
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-30"
-        },
-        {
-          "user": "Rafic.Mufid",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-09-27"
         },
         {
           "user": "Rasheedhrasheed",
@@ -7913,12 +8042,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-13"
-        },
-        {
-          "user": "Reda Kerbouche",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2010-01-14"
         },
         {
           "user": "Reda benkhadra",
@@ -8065,12 +8188,6 @@
           "registered": "2016-12-30"
         },
         {
-          "user": "Skinamarink",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2024-07-28"
-        },
-        {
           "user": "Smrkrmll",
           "uploads": 1,
           "newcomer": false,
@@ -8087,12 +8204,6 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2017-01-18"
-        },
-        {
-          "user": "TDKR Chicago 101",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2013-02-10"
         },
         {
           "user": "Tanalanga",
@@ -8143,22 +8254,10 @@
           "registered": "2016-12-05"
         },
         {
-          "user": "Tricholome",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2020-01-21"
-        },
-        {
           "user": "Tzb8060",
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-29"
-        },
-        {
-          "user": "UWMKEgypt",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2025-10-20"
         },
         {
           "user": "Umaruyusuf",
@@ -8177,12 +8276,6 @@
           "uploads": 1,
           "newcomer": false,
           "registered": "2016-04-28"
-        },
-        {
-          "user": "User-duck",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2017-06-16"
         },
         {
           "user": "Uvavo",
@@ -8251,10 +8344,10 @@
           "registered": "2017-01-24"
         },
         {
-          "user": "Wodaj",
+          "user": "Xtianboy5",
           "uploads": 1,
           "newcomer": true,
-          "registered": "2017-01-04"
+          "registered": "2017-01-10"
         },
         {
           "user": "Yahya ahdi",
@@ -8267,6 +8360,12 @@
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-20"
+        },
+        {
+          "user": "Youngsasa",
+          "uploads": 1,
+          "newcomer": true,
+          "registered": "2016-12-16"
         },
         {
           "user": "Zakaria Azzaz",
@@ -8287,44 +8386,26 @@
           "registered": "2016-12-13"
         },
         {
-          "user": "Zhuyifei1999",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2013-03-09"
-        },
-        {
           "user": "Zraouti",
           "uploads": 1,
           "newcomer": true,
           "registered": "2016-12-28"
-        },
-        {
-          "user": "ויקיג'אנקי",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2013-01-21"
-        },
-        {
-          "user": "ديفيد عادل وهبة خليل 2",
-          "uploads": 1,
-          "newcomer": false,
-          "registered": "2011-10-15"
         }
       ]
     },
     "countries": [
       {
         "name": "Ivory Coast",
-        "uploaders": 35,
-        "uploads": 1170,
-        "newcomers": 14,
-        "newcomer_percentage": 40.0,
-        "mean_per_uploader": 33.4,
-        "median_per_uploader": 10,
+        "uploaders": 30,
+        "uploads": 1161,
+        "newcomers": 13,
+        "newcomer_percentage": 43.3,
+        "mean_per_uploader": 38.7,
+        "median_per_uploader": 14.5,
         "max_per_uploader": 234,
-        "top_uploader_share": 20.0,
-        "single_upload_uploaders": 5,
-        "gini": 0.677,
+        "top_uploader_share": 20.2,
+        "single_upload_uploaders": 3,
+        "gini": 0.652,
         "users": [
           {
             "user": "Modjou",
@@ -8334,19 +8415,19 @@
           },
           {
             "user": "African Hope",
-            "uploads": 175,
+            "uploads": 188,
             "newcomer": false,
             "registered": "2010-02-25"
           },
           {
             "user": "Michaelill16",
-            "uploads": 147,
+            "uploads": 148,
             "newcomer": false,
             "registered": "2016-10-21"
           },
           {
             "user": "Mouahé",
-            "uploads": 103,
+            "uploads": 104,
             "newcomer": false,
             "registered": "2015-06-09"
           },
@@ -8417,14 +8498,8 @@
             "registered": "2015-09-19"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 15,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Locally225",
-            "uploads": 10,
+            "uploads": 12,
             "newcomer": true,
             "registered": "2016-12-07"
           },
@@ -8447,12 +8522,6 @@
             "registered": "2014-07-14"
           },
           {
-            "user": "GwendoCrno",
-            "uploads": 8,
-            "newcomer": false,
-            "registered": "2020-02-20"
-          },
-          {
             "user": "Masseni",
             "uploads": 8,
             "newcomer": true,
@@ -8460,7 +8529,7 @@
           },
           {
             "user": "Gildasdoba",
-            "uploads": 5,
+            "uploads": 6,
             "newcomer": true,
             "registered": "2017-01-26"
           },
@@ -8495,12 +8564,6 @@
             "registered": "2016-12-15"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "Navigue",
             "uploads": 2,
             "newcomer": true,
@@ -8523,43 +8586,31 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-14"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-01-31"
-          },
-          {
-            "user": "TDKR Chicago 101",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-02-10"
           }
         ]
       },
       {
         "name": "Cameroon",
-        "uploaders": 27,
+        "uploaders": 26,
         "uploads": 875,
-        "newcomers": 17,
-        "newcomer_percentage": 63.0,
-        "mean_per_uploader": 32.4,
-        "median_per_uploader": 5,
-        "max_per_uploader": 354,
-        "top_uploader_share": 40.5,
+        "newcomers": 18,
+        "newcomer_percentage": 69.2,
+        "mean_per_uploader": 33.7,
+        "median_per_uploader": 5.5,
+        "max_per_uploader": 355,
+        "top_uploader_share": 40.6,
         "single_upload_uploaders": 4,
-        "gini": 0.767,
+        "gini": 0.763,
         "users": [
           {
             "user": "Happiraphael",
-            "uploads": 354,
+            "uploads": 355,
             "newcomer": false,
             "registered": "2015-09-11"
           },
           {
             "user": "Bwabo",
-            "uploads": 115,
+            "uploads": 116,
             "newcomer": true,
             "registered": "2017-01-31"
           },
@@ -8588,16 +8639,16 @@
             "registered": "2017-01-30"
           },
           {
+            "user": "Nows92",
+            "uploads": 17,
+            "newcomer": true,
+            "registered": "2016-12-21"
+          },
+          {
             "user": "Bobyphoto",
             "uploads": 16,
             "newcomer": false,
             "registered": "2017-02-01"
-          },
-          {
-            "user": "Nows92",
-            "uploads": 16,
-            "newcomer": true,
-            "registered": "2016-12-21"
           },
           {
             "user": "Sergelowe",
@@ -8666,12 +8717,6 @@
             "registered": "2016-12-04"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 3,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Lexy Tchuileu",
             "uploads": 2,
             "newcomer": true,
@@ -8690,16 +8735,16 @@
             "registered": "2017-01-16"
           },
           {
-            "user": "Beao",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-07-05"
-          },
-          {
             "user": "Bissayar",
             "uploads": 1,
             "newcomer": false,
             "registered": "2016-06-03"
+          },
+          {
+            "user": "Nkghislain",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2016-12-20"
           },
           {
             "user": "Torahman1",
@@ -8717,20 +8762,20 @@
       },
       {
         "name": "Tunisia",
-        "uploaders": 33,
-        "uploads": 725,
-        "newcomers": 7,
-        "newcomer_percentage": 21.2,
-        "mean_per_uploader": 22.0,
-        "median_per_uploader": 6,
-        "max_per_uploader": 250,
-        "top_uploader_share": 34.5,
-        "single_upload_uploaders": 11,
-        "gini": 0.731,
+        "uploaders": 26,
+        "uploads": 721,
+        "newcomers": 8,
+        "newcomer_percentage": 30.8,
+        "mean_per_uploader": 27.7,
+        "median_per_uploader": 7.5,
+        "max_per_uploader": 259,
+        "top_uploader_share": 35.9,
+        "single_upload_uploaders": 6,
+        "gini": 0.7,
         "users": [
           {
             "user": "TAKOUTI",
-            "uploads": 250,
+            "uploads": 259,
             "newcomer": false,
             "registered": "2014-08-21"
           },
@@ -8748,13 +8793,13 @@
           },
           {
             "user": "Nizarkalech",
-            "uploads": 56,
+            "uploads": 63,
             "newcomer": false,
             "registered": "2013-09-18"
           },
           {
             "user": "TOUMOU",
-            "uploads": 54,
+            "uploads": 55,
             "newcomer": false,
             "registered": "2014-01-01"
           },
@@ -8771,16 +8816,16 @@
             "registered": "2015-09-03"
           },
           {
+            "user": "Karama ben amor",
+            "uploads": 27,
+            "newcomer": false,
+            "registered": "2014-08-20"
+          },
+          {
             "user": "Hn Khaoula",
             "uploads": 25,
             "newcomer": false,
             "registered": "2015-06-03"
-          },
-          {
-            "user": "Karama ben amor",
-            "uploads": 22,
-            "newcomer": false,
-            "registered": "2014-08-20"
           },
           {
             "user": "Hassene nostra",
@@ -8789,22 +8834,10 @@
             "registered": "2016-01-17"
           },
           {
-            "user": "Moumou82",
-            "uploads": 18,
-            "newcomer": false,
-            "registered": "2006-11-22"
-          },
-          {
             "user": "Noomen9",
-            "uploads": 13,
+            "uploads": 17,
             "newcomer": false,
             "registered": "2014-09-02"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 10,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Boulati maya",
@@ -8814,7 +8847,7 @@
           },
           {
             "user": "Hamedgamaoun",
-            "uploads": 7,
+            "uploads": 8,
             "newcomer": false,
             "registered": "2013-12-30"
           },
@@ -8831,22 +8864,28 @@
             "registered": "2016-01-22"
           },
           {
+            "user": "Mahdiazouzi",
+            "uploads": 4,
+            "newcomer": false,
+            "registered": "2015-09-14"
+          },
+          {
             "user": "Dalizzoo",
             "uploads": 3,
             "newcomer": true,
             "registered": "2017-01-17"
           },
           {
-            "user": "Dyolf77",
+            "user": "Motez slama",
             "uploads": 3,
-            "newcomer": false,
-            "registered": "2010-04-03"
+            "newcomer": true,
+            "registered": "2017-01-28"
           },
           {
-            "user": "Mahdiazouzi",
+            "user": "Nizar Louhichi",
             "uploads": 3,
-            "newcomer": false,
-            "registered": "2015-09-14"
+            "newcomer": true,
+            "registered": "2016-12-25"
           },
           {
             "user": "Afek91",
@@ -8855,28 +8894,16 @@
             "registered": "2016-01-24"
           },
           {
-            "user": "Nizar Louhichi",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2016-12-25"
-          },
-          {
             "user": "AmiraaGbsi",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-01"
           },
           {
-            "user": "Asma1chaffai",
+            "user": "AsmaNasri",
             "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-05-12"
-          },
-          {
-            "user": "Fjmustak",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": null
+            "newcomer": true,
+            "registered": "2017-01-20"
           },
           {
             "user": "Ihabsouey",
@@ -8885,40 +8912,16 @@
             "registered": "2017-01-20"
           },
           {
-            "user": "Justlettersandnumbers",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-03-22"
-          },
-          {
             "user": "Medraissi",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-27"
           },
           {
-            "user": "Motez slama",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2017-01-28"
-          },
-          {
-            "user": "Pristurus",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-12-21"
-          },
-          {
             "user": "Sam Dre",
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-31"
-          },
-          {
-            "user": "Skinamarink",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2024-07-28"
           },
           {
             "user": "Zeinebtakouti",
@@ -8930,16 +8933,16 @@
       },
       {
         "name": "Egypt",
-        "uploaders": 88,
-        "uploads": 720,
-        "newcomers": 60,
-        "newcomer_percentage": 68.2,
-        "mean_per_uploader": 8.2,
-        "median_per_uploader": 2.5,
+        "uploaders": 79,
+        "uploads": 714,
+        "newcomers": 59,
+        "newcomer_percentage": 74.7,
+        "mean_per_uploader": 9.0,
+        "median_per_uploader": 3,
         "max_per_uploader": 168,
-        "top_uploader_share": 23.3,
-        "single_upload_uploaders": 32,
-        "gini": 0.713,
+        "top_uploader_share": 23.5,
+        "single_upload_uploaders": 25,
+        "gini": 0.706,
         "users": [
           {
             "user": "Ahmed Younis Sif",
@@ -8961,7 +8964,7 @@
           },
           {
             "user": "M mousa 86",
-            "uploads": 44,
+            "uploads": 45,
             "newcomer": false,
             "registered": "2013-09-16"
           },
@@ -8973,7 +8976,7 @@
           },
           {
             "user": "Abdulrhman Salem",
-            "uploads": 15,
+            "uploads": 16,
             "newcomer": true,
             "registered": "2016-12-10"
           },
@@ -9008,6 +9011,12 @@
             "registered": "2016-12-28"
           },
           {
+            "user": "Ab salah",
+            "uploads": 10,
+            "newcomer": true,
+            "registered": "2016-12-07"
+          },
+          {
             "user": "Enas El Masry",
             "uploads": 10,
             "newcomer": true,
@@ -9026,10 +9035,10 @@
             "registered": "2016-12-15"
           },
           {
-            "user": "Ab salah",
+            "user": "Sherif217",
             "uploads": 9,
             "newcomer": true,
-            "registered": "2016-12-07"
+            "registered": "2017-01-10"
           },
           {
             "user": "Sherryabd",
@@ -9042,12 +9051,6 @@
             "uploads": 8,
             "newcomer": false,
             "registered": "2016-09-30"
-          },
-          {
-            "user": "Sherif217",
-            "uploads": 8,
-            "newcomer": true,
-            "registered": "2017-01-10"
           },
           {
             "user": "Amira Abdelrazek",
@@ -9128,6 +9131,12 @@
             "registered": "2016-09-28"
           },
           {
+            "user": "Merna Taha98",
+            "uploads": 4,
+            "newcomer": true,
+            "registered": "2016-12-10"
+          },
+          {
             "user": "Mohamedosam",
             "uploads": 4,
             "newcomer": true,
@@ -9168,12 +9177,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2016-12-20"
-          },
-          {
-            "user": "Merna Taha98",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2016-12-10"
           },
           {
             "user": "Mohamed 2016",
@@ -9230,12 +9233,6 @@
             "registered": "2016-12-04"
           },
           {
-            "user": "Dyolf77",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2010-04-03"
-          },
-          {
             "user": "Islamkamouh",
             "uploads": 2,
             "newcomer": true,
@@ -9264,12 +9261,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2016-12-13"
-          },
-          {
-            "user": "Sarah SchneiderCH",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2017-03-16"
           },
           {
             "user": "Yasser Elrasoul",
@@ -9308,12 +9299,6 @@
             "registered": "2017-01-31"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "EslamAdel",
             "uploads": 1,
             "newcomer": true,
@@ -9330,12 +9315,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-31"
-          },
-          {
-            "user": "Ibrahim.ID",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-06-19"
           },
           {
             "user": "Ibrahimrisho",
@@ -9392,22 +9371,10 @@
             "registered": "2017-01-25"
           },
           {
-            "user": "Obsidian Soul",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-12-05"
-          },
-          {
             "user": "Omar Adel Ragab",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-25"
-          },
-          {
-            "user": "Rafic.Mufid",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-09-27"
           },
           {
             "user": "Salah hamad",
@@ -9440,53 +9407,35 @@
             "registered": "2017-01-28"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Suleiman Amin",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-18"
           },
           {
-            "user": "UWMKEgypt",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2025-10-20"
-          },
-          {
             "user": "Weshho",
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-14"
-          },
-          {
-            "user": "ויקיג'אנקי",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-21"
           }
         ]
       },
       {
         "name": "Nigeria",
-        "uploaders": 143,
-        "uploads": 719,
-        "newcomers": 121,
-        "newcomer_percentage": 84.6,
-        "mean_per_uploader": 5.0,
-        "median_per_uploader": 2,
-        "max_per_uploader": 80,
-        "top_uploader_share": 11.1,
-        "single_upload_uploaders": 57,
-        "gini": 0.61,
+        "uploaders": 134,
+        "uploads": 706,
+        "newcomers": 125,
+        "newcomer_percentage": 93.3,
+        "mean_per_uploader": 5.3,
+        "median_per_uploader": 2.0,
+        "max_per_uploader": 91,
+        "top_uploader_share": 12.9,
+        "single_upload_uploaders": 53,
+        "gini": 0.62,
         "users": [
           {
             "user": "Gogeafrica",
-            "uploads": 80,
+            "uploads": 91,
             "newcomer": false,
             "registered": "2012-02-10"
           },
@@ -9504,7 +9453,7 @@
           },
           {
             "user": "Yowamca",
-            "uploads": 25,
+            "uploads": 26,
             "newcomer": true,
             "registered": "2016-12-27"
           },
@@ -9545,6 +9494,12 @@
             "registered": "2017-01-11"
           },
           {
+            "user": "Myfiles15",
+            "uploads": 13,
+            "newcomer": true,
+            "registered": "2017-01-15"
+          },
+          {
             "user": "UmmiBee",
             "uploads": 13,
             "newcomer": true,
@@ -9563,22 +9518,10 @@
             "registered": "2017-01-18"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 11,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "EmmanuelOEmmanuel",
             "uploads": 11,
             "newcomer": true,
             "registered": "2017-01-06"
-          },
-          {
-            "user": "Myfiles15",
-            "uploads": 11,
-            "newcomer": true,
-            "registered": "2017-01-15"
           },
           {
             "user": "Taiwoayanleye",
@@ -9600,7 +9543,7 @@
           },
           {
             "user": "Okpor Leonard",
-            "uploads": 9,
+            "uploads": 10,
             "newcomer": true,
             "registered": "2017-01-21"
           },
@@ -9677,12 +9620,6 @@
             "registered": "2016-12-30"
           },
           {
-            "user": "Atibrarian",
-            "uploads": 6,
-            "newcomer": false,
-            "registered": "2020-05-22"
-          },
-          {
             "user": "Emmanuel Ogabi",
             "uploads": 6,
             "newcomer": true,
@@ -9713,12 +9650,6 @@
             "registered": "2017-01-31"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 5,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Anextro okeke",
             "uploads": 4,
             "newcomer": true,
@@ -9741,6 +9672,12 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2016-12-04"
+          },
+          {
+            "user": "Omeresansutherland",
+            "uploads": 4,
+            "newcomer": true,
+            "registered": "2017-01-08"
           },
           {
             "user": "Surajmcc02",
@@ -9923,12 +9860,6 @@
             "registered": "2017-01-23"
           },
           {
-            "user": "FMSky",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2021-01-09"
-          },
-          {
             "user": "Ifeanyi Uzochukwu",
             "uploads": 2,
             "newcomer": true,
@@ -9947,12 +9878,6 @@
             "registered": "2016-12-08"
           },
           {
-            "user": "Mrkstvns",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2014-01-01"
-          },
-          {
             "user": "Ngwumartin",
             "uploads": 2,
             "newcomer": true,
@@ -9969,12 +9894,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2017-01-24"
-          },
-          {
-            "user": "Omeresansutherland",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2017-01-08"
           },
           {
             "user": "Osho ridwan",
@@ -10007,12 +9926,6 @@
             "registered": "2017-01-08"
           },
           {
-            "user": "Abeltrust",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2024-07-31"
-          },
-          {
             "user": "AdedapoX",
             "uploads": 1,
             "newcomer": true,
@@ -10041,12 +9954,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-31"
-          },
-          {
-            "user": "Beao",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-07-05"
           },
           {
             "user": "Bigfootafrika",
@@ -10079,10 +9986,10 @@
             "registered": "2016-12-14"
           },
           {
-            "user": "Chiswick Chap",
+            "user": "Chiemela Peter",
             "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-03-03"
+            "newcomer": true,
+            "registered": "2017-01-01"
           },
           {
             "user": "Cosmodammy",
@@ -10101,12 +10008,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-06"
-          },
-          {
-            "user": "Edithsme",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2012-06-04"
           },
           {
             "user": "Goldenwriter",
@@ -10155,12 +10056,6 @@
             "uploads": 1,
             "newcomer": false,
             "registered": "2016-04-12"
-          },
-          {
-            "user": "Javidd",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2020-10-06"
           },
           {
             "user": "Jenifer Dyege",
@@ -10241,12 +10136,6 @@
             "registered": "2016-12-22"
           },
           {
-            "user": "Mx. Granger",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-01-20"
-          },
-          {
             "user": "Nonso001",
             "uploads": 1,
             "newcomer": true,
@@ -10259,28 +10148,28 @@
             "registered": "2017-01-28"
           },
           {
+            "user": "Okwyjoe",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-18"
+          },
+          {
+            "user": "Olubunmi1",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-12"
+          },
+          {
             "user": "Page Tsewinor",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-07"
           },
           {
-            "user": "Pelikana",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-12-14"
-          },
-          {
             "user": "ProfEfree",
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-30"
-          },
-          {
-            "user": "R8cocin8",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2021-01-31"
           },
           {
             "user": "Rex41e",
@@ -10337,25 +10226,31 @@
             "registered": "2017-01-21"
           },
           {
-            "user": "ديفيد عادل وهبة خليل 2",
+            "user": "Xtianboy5",
             "uploads": 1,
-            "newcomer": false,
-            "registered": "2011-10-15"
+            "newcomer": true,
+            "registered": "2017-01-10"
+          },
+          {
+            "user": "Youngsasa",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2016-12-16"
           }
         ]
       },
       {
         "name": "Ghana",
-        "uploaders": 37,
+        "uploaders": 35,
         "uploads": 594,
-        "newcomers": 25,
-        "newcomer_percentage": 67.6,
-        "mean_per_uploader": 16.1,
+        "newcomers": 24,
+        "newcomer_percentage": 68.6,
+        "mean_per_uploader": 17.0,
         "median_per_uploader": 3,
         "max_per_uploader": 203,
         "top_uploader_share": 34.2,
-        "single_upload_uploaders": 12,
-        "gini": 0.727,
+        "single_upload_uploaders": 11,
+        "gini": 0.734,
         "users": [
           {
             "user": "Celestinesucess",
@@ -10370,16 +10265,16 @@
             "registered": "2016-09-03"
           },
           {
+            "user": "SAgbley",
+            "uploads": 55,
+            "newcomer": false,
+            "registered": "2015-07-04"
+          },
+          {
             "user": "Myraclera",
             "uploads": 51,
             "newcomer": false,
             "registered": "2015-02-17"
-          },
-          {
-            "user": "Embedded Data Bot",
-            "uploads": 37,
-            "newcomer": true,
-            "registered": "2016-12-29"
           },
           {
             "user": "Joy Agyepong",
@@ -10406,10 +10301,10 @@
             "registered": "2016-08-05"
           },
           {
-            "user": "SAgbley",
-            "uploads": 18,
-            "newcomer": false,
-            "registered": "2015-07-04"
+            "user": "Meshackbartplange",
+            "uploads": 15,
+            "newcomer": true,
+            "registered": "2017-01-21"
           },
           {
             "user": "Samuel Debrah Adams",
@@ -10422,12 +10317,6 @@
             "uploads": 14,
             "newcomer": false,
             "registered": "2016-09-24"
-          },
-          {
-            "user": "Meshackbartplange",
-            "uploads": 14,
-            "newcomer": true,
-            "registered": "2017-01-21"
           },
           {
             "user": "Stevevi",
@@ -10490,6 +10379,12 @@
             "registered": "2017-01-26"
           },
           {
+            "user": "FRANCIS NKRUMAH",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2016-12-01"
+          },
+          {
             "user": "Ima Okyr",
             "uploads": 2,
             "newcomer": true,
@@ -10500,12 +10395,6 @@
             "uploads": 2,
             "newcomer": false,
             "registered": "2015-11-14"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Abdul Wahab Issifu",
@@ -10524,12 +10413,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-10"
-          },
-          {
-            "user": "FRANCIS NKRUMAH",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2016-12-01"
           },
           {
             "user": "Gloeva25o",
@@ -10583,16 +10466,16 @@
       },
       {
         "name": "Uganda",
-        "uploaders": 42,
-        "uploads": 513,
+        "uploaders": 39,
+        "uploads": 512,
         "newcomers": 30,
-        "newcomer_percentage": 71.4,
-        "mean_per_uploader": 12.2,
-        "median_per_uploader": 3.0,
+        "newcomer_percentage": 76.9,
+        "mean_per_uploader": 13.1,
+        "median_per_uploader": 3,
         "max_per_uploader": 119,
         "top_uploader_share": 23.2,
-        "single_upload_uploaders": 10,
-        "gini": 0.694,
+        "single_upload_uploaders": 8,
+        "gini": 0.683,
         "users": [
           {
             "user": "Aubry Arihona",
@@ -10608,7 +10491,7 @@
           },
           {
             "user": "Kalungi Nathan",
-            "uploads": 42,
+            "uploads": 43,
             "newcomer": false,
             "registered": "2014-08-25"
           },
@@ -10638,21 +10521,21 @@
           },
           {
             "user": "Sarahkatx",
-            "uploads": 20,
+            "uploads": 21,
             "newcomer": true,
             "registered": "2017-01-07"
+          },
+          {
+            "user": "Rafiki Theatre",
+            "uploads": 19,
+            "newcomer": true,
+            "registered": "2016-12-29"
           },
           {
             "user": "Faintsmoke",
             "uploads": 18,
             "newcomer": false,
             "registered": "2014-01-10"
-          },
-          {
-            "user": "Rafiki Theatre",
-            "uploads": 18,
-            "newcomer": true,
-            "registered": "2016-12-29"
           },
           {
             "user": "Llalenoh",
@@ -10763,12 +10646,6 @@
             "registered": "2017-01-03"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "Kayiwa Allan Benjamin",
             "uploads": 2,
             "newcomer": false,
@@ -10799,10 +10676,10 @@
             "registered": "2017-01-14"
           },
           {
-            "user": "Macholi",
+            "user": "Joirene7",
             "uploads": 1,
-            "newcomer": false,
-            "registered": "2023-03-25"
+            "newcomer": true,
+            "registered": "2017-01-29"
           },
           {
             "user": "Mm musana",
@@ -10829,36 +10706,24 @@
             "registered": "2016-12-19"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Zevyah",
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-13"
-          },
-          {
-            "user": "Zhuyifei1999",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2013-03-09"
           }
         ]
       },
       {
         "name": "Kenya",
-        "uploaders": 80,
+        "uploaders": 78,
         "uploads": 373,
         "newcomers": 76,
-        "newcomer_percentage": 95.0,
-        "mean_per_uploader": 4.7,
+        "newcomer_percentage": 97.4,
+        "mean_per_uploader": 4.8,
         "median_per_uploader": 2.0,
         "max_per_uploader": 44,
         "top_uploader_share": 11.8,
-        "single_upload_uploaders": 30,
+        "single_upload_uploaders": 29,
         "gini": 0.553,
         "users": [
           {
@@ -10881,7 +10746,7 @@
           },
           {
             "user": "Githithudanjsef",
-            "uploads": 14,
+            "uploads": 15,
             "newcomer": true,
             "registered": "2016-12-08"
           },
@@ -10952,6 +10817,12 @@
             "registered": "2017-01-25"
           },
           {
+            "user": "Andrew Owuor",
+            "uploads": 6,
+            "newcomer": true,
+            "registered": "2016-12-07"
+          },
+          {
             "user": "GeorgeMasila",
             "uploads": 6,
             "newcomer": true,
@@ -10968,12 +10839,6 @@
             "uploads": 6,
             "newcomer": true,
             "registered": "2017-01-25"
-          },
-          {
-            "user": "Andrew Owuor",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2016-12-07"
           },
           {
             "user": "Catherinexx",
@@ -11004,6 +10869,12 @@
             "uploads": 5,
             "newcomer": true,
             "registered": "2016-12-02"
+          },
+          {
+            "user": "Rough shizo",
+            "uploads": 5,
+            "newcomer": true,
+            "registered": "2017-01-03"
           },
           {
             "user": "Weaverlink",
@@ -11060,12 +10931,6 @@
             "registered": "2017-01-11"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "Fkinuthia",
             "uploads": 3,
             "newcomer": true,
@@ -11082,12 +10947,6 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2016-12-29"
-          },
-          {
-            "user": "Rough shizo",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2017-01-03"
           },
           {
             "user": "Christine Nyaruiru",
@@ -11222,12 +11081,6 @@
             "registered": "2017-01-26"
           },
           {
-            "user": "Finavon",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": null
-          },
-          {
             "user": "Gerald.karanja",
             "uploads": 1,
             "newcomer": true,
@@ -11276,6 +11129,12 @@
             "registered": "2017-01-01"
           },
           {
+            "user": "Matandi",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-26"
+          },
+          {
             "user": "MsaniiMoja",
             "uploads": 1,
             "newcomer": true,
@@ -11312,12 +11171,6 @@
             "registered": "2016-12-30"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Uvavo",
             "uploads": 1,
             "newcomer": true,
@@ -11345,20 +11198,20 @@
       },
       {
         "name": "South Africa",
-        "uploaders": 53,
-        "uploads": 298,
+        "uploaders": 51,
+        "uploads": 297,
         "newcomers": 43,
-        "newcomer_percentage": 81.1,
-        "mean_per_uploader": 5.6,
+        "newcomer_percentage": 84.3,
+        "mean_per_uploader": 5.8,
         "median_per_uploader": 3,
-        "max_per_uploader": 28,
-        "top_uploader_share": 9.4,
+        "max_per_uploader": 35,
+        "top_uploader_share": 11.8,
         "single_upload_uploaders": 16,
-        "gini": 0.566,
+        "gini": 0.583,
         "users": [
           {
             "user": "AliceW2017",
-            "uploads": 28,
+            "uploads": 35,
             "newcomer": true,
             "registered": "2017-01-29"
           },
@@ -11411,16 +11264,22 @@
             "registered": "2017-01-12"
           },
           {
-            "user": "Embedded Data Bot",
+            "user": "Marinda.Mostert",
             "uploads": 8,
             "newcomer": true,
-            "registered": "2016-12-29"
+            "registered": "2017-01-06"
           },
           {
             "user": "Figuo82",
             "uploads": 7,
             "newcomer": false,
             "registered": "2015-05-24"
+          },
+          {
+            "user": "Ndzali",
+            "uploads": 7,
+            "newcomer": true,
+            "registered": "2017-01-26"
           },
           {
             "user": "Xolanene",
@@ -11435,12 +11294,6 @@
             "registered": "2017-01-01"
           },
           {
-            "user": "Ndzali",
-            "uploads": 6,
-            "newcomer": true,
-            "registered": "2017-01-26"
-          },
-          {
             "user": "Twomw",
             "uploads": 6,
             "newcomer": true,
@@ -11451,12 +11304,6 @@
             "uploads": 5,
             "newcomer": true,
             "registered": "2017-01-09"
-          },
-          {
-            "user": "Marinda.Mostert",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2017-01-06"
           },
           {
             "user": "Bmonale",
@@ -11481,12 +11328,6 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2016-12-06"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 4,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Dwighmegon22",
@@ -11603,12 +11444,6 @@
             "registered": "2016-12-21"
           },
           {
-            "user": "Ground Zero",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2015-01-28"
-          },
-          {
             "user": "Gvmore",
             "uploads": 1,
             "newcomer": true,
@@ -11651,6 +11486,12 @@
             "registered": "2015-09-06"
           },
           {
+            "user": "NewBrian",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-12"
+          },
+          {
             "user": "Niven A. Nolte",
             "uploads": 1,
             "newcomer": true,
@@ -11678,16 +11519,16 @@
       },
       {
         "name": "Morocco",
-        "uploaders": 76,
+        "uploaders": 74,
         "uploads": 250,
         "newcomers": 59,
-        "newcomer_percentage": 77.6,
-        "mean_per_uploader": 3.3,
+        "newcomer_percentage": 79.7,
+        "mean_per_uploader": 3.4,
         "median_per_uploader": 2.0,
         "max_per_uploader": 22,
         "top_uploader_share": 8.8,
         "single_upload_uploaders": 34,
-        "gini": 0.501,
+        "gini": 0.506,
         "users": [
           {
             "user": "Metalldinger0th",
@@ -11750,6 +11591,12 @@
             "registered": "2016-12-23"
           },
           {
+            "user": "Youssef toubri",
+            "uploads": 8,
+            "newcomer": true,
+            "registered": "2017-01-31"
+          },
+          {
             "user": "Abdo fathi",
             "uploads": 7,
             "newcomer": true,
@@ -11768,16 +11615,22 @@
             "registered": "2016-12-19"
           },
           {
-            "user": "Youssef toubri",
-            "uploads": 6,
+            "user": "Mouadmoutaoukil",
+            "uploads": 5,
             "newcomer": true,
-            "registered": "2017-01-31"
+            "registered": "2016-12-07"
           },
           {
             "user": "Z-aourid",
             "uploads": 5,
             "newcomer": true,
             "registered": "2016-12-26"
+          },
+          {
+            "user": "Babic nj",
+            "uploads": 4,
+            "newcomer": true,
+            "registered": "2016-12-15"
           },
           {
             "user": "Er-rady bassma",
@@ -11790,12 +11643,6 @@
             "uploads": 4,
             "newcomer": true,
             "registered": "2017-01-08"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 4,
-            "newcomer": false,
-            "registered": "2014-04-22"
           },
           {
             "user": "Tezzane",
@@ -11822,18 +11669,6 @@
             "registered": "2016-12-25"
           },
           {
-            "user": "Babic nj",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2016-12-15"
-          },
-          {
-            "user": "Embedded Data Bot",
-            "uploads": 3,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "Hakim-agh",
             "uploads": 3,
             "newcomer": false,
@@ -11850,6 +11685,12 @@
             "uploads": 3,
             "newcomer": true,
             "registered": "2017-01-25"
+          },
+          {
+            "user": "Zouhairswitzerland",
+            "uploads": 3,
+            "newcomer": true,
+            "registered": "2017-01-14"
           },
           {
             "user": "Aliheros96",
@@ -11912,12 +11753,6 @@
             "registered": "2016-05-08"
           },
           {
-            "user": "Mouadmoutaoukil",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2016-12-07"
-          },
-          {
             "user": "Omar elhachmi",
             "uploads": 2,
             "newcomer": false,
@@ -11934,12 +11769,6 @@
             "uploads": 2,
             "newcomer": true,
             "registered": "2017-01-25"
-          },
-          {
-            "user": "Zouhairswitzerland",
-            "uploads": 2,
-            "newcomer": true,
-            "registered": "2017-01-14"
           },
           {
             "user": "Abdelkhiar",
@@ -11988,12 +11817,6 @@
             "uploads": 1,
             "newcomer": false,
             "registered": "2016-07-27"
-          },
-          {
-            "user": "Dyolf77",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2010-04-03"
           },
           {
             "user": "Fatima Ez-zahra moussafir",
@@ -12090,6 +11913,12 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-25"
+          },
+          {
+            "user": "Oulyazid",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-05"
           },
           {
             "user": "Reda benkhadra",
@@ -12368,34 +12197,34 @@
       },
       {
         "name": "Algeria",
-        "uploaders": 45,
+        "uploaders": 41,
         "uploads": 202,
         "newcomers": 27,
-        "newcomer_percentage": 60.0,
-        "mean_per_uploader": 4.5,
+        "newcomer_percentage": 65.9,
+        "mean_per_uploader": 4.9,
         "median_per_uploader": 2,
-        "max_per_uploader": 40,
-        "top_uploader_share": 19.8,
-        "single_upload_uploaders": 22,
-        "gini": 0.602,
+        "max_per_uploader": 39,
+        "top_uploader_share": 19.3,
+        "single_upload_uploaders": 18,
+        "gini": 0.615,
         "users": [
           {
             "user": "Dezedien",
-            "uploads": 40,
+            "uploads": 39,
             "newcomer": false,
             "registered": "2006-12-08"
           },
           {
-            "user": "Mustapha BRAHIM DJELLOUL",
-            "uploads": 21,
+            "user": "Great11",
+            "uploads": 28,
             "newcomer": false,
-            "registered": "2008-09-11"
+            "registered": "2015-05-23"
           },
           {
-            "user": "FlickreviewR 2",
-            "uploads": 18,
+            "user": "Mustapha BRAHIM DJELLOUL",
+            "uploads": 23,
             "newcomer": false,
-            "registered": "2013-11-13"
+            "registered": "2008-09-11"
           },
           {
             "user": "BRAHIM DJELLOUL Mustapha",
@@ -12410,16 +12239,16 @@
             "registered": "2017-01-24"
           },
           {
-            "user": "Great11",
-            "uploads": 10,
-            "newcomer": false,
-            "registered": "2015-05-23"
-          },
-          {
             "user": "DjahiiD",
             "uploads": 6,
             "newcomer": false,
             "registered": "2016-09-09"
+          },
+          {
+            "user": "Fayçal Rezkallah",
+            "uploads": 6,
+            "newcomer": true,
+            "registered": "2017-01-31"
           },
           {
             "user": "Kebel",
@@ -12432,12 +12261,6 @@
             "uploads": 5,
             "newcomer": true,
             "registered": "2016-12-20"
-          },
-          {
-            "user": "Fayçal Rezkallah",
-            "uploads": 5,
-            "newcomer": true,
-            "registered": "2017-01-31"
           },
           {
             "user": "Hamdanmourad",
@@ -12506,6 +12329,12 @@
             "registered": "2017-01-30"
           },
           {
+            "user": "Kamila ould larbi",
+            "uploads": 2,
+            "newcomer": false,
+            "registered": "2015-11-27"
+          },
+          {
             "user": "Kaouter.rdi",
             "uploads": 2,
             "newcomer": true,
@@ -12542,12 +12371,6 @@
             "registered": "2016-12-02"
           },
           {
-            "user": "Dyolf77",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2010-04-03"
-          },
-          {
             "user": "Faiza Hamdad",
             "uploads": 1,
             "newcomer": true,
@@ -12576,12 +12399,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-19"
-          },
-          {
-            "user": "Kamila ould larbi",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2015-11-27"
           },
           {
             "user": "Kawtar yagoubi",
@@ -12620,22 +12437,10 @@
             "registered": "2017-01-18"
           },
           {
-            "user": "Reda Kerbouche",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2010-01-14"
-          },
-          {
             "user": "Selenoum",
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-22"
-          },
-          {
-            "user": "User-duck",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-06-16"
           },
           {
             "user": "Yeey me",
@@ -12773,16 +12578,16 @@
       },
       {
         "name": "Ethiopia",
-        "uploaders": 23,
-        "uploads": 100,
-        "newcomers": 20,
-        "newcomer_percentage": 87.0,
-        "mean_per_uploader": 4.3,
+        "uploaders": 21,
+        "uploads": 99,
+        "newcomers": 19,
+        "newcomer_percentage": 90.5,
+        "mean_per_uploader": 4.7,
         "median_per_uploader": 2,
         "max_per_uploader": 25,
-        "top_uploader_share": 25.0,
-        "single_upload_uploaders": 10,
-        "gini": 0.562,
+        "top_uploader_share": 25.3,
+        "single_upload_uploaders": 7,
+        "gini": 0.544,
         "users": [
           {
             "user": "Amhat",
@@ -12815,10 +12620,10 @@
             "registered": "2017-01-17"
           },
           {
-            "user": "Embedded Data Bot",
+            "user": "Alexamanuel9",
             "uploads": 5,
             "newcomer": true,
-            "registered": "2016-12-29"
+            "registered": "2017-01-03"
           },
           {
             "user": "Tifsihit",
@@ -12857,16 +12662,16 @@
             "registered": "2016-12-19"
           },
           {
+            "user": "Wodaj",
+            "uploads": 2,
+            "newcomer": true,
+            "registered": "2017-01-04"
+          },
+          {
             "user": "Woyne",
             "uploads": 2,
             "newcomer": true,
             "registered": "2017-01-11"
-          },
-          {
-            "user": "Alexamanuel9",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2017-01-03"
           },
           {
             "user": "Bersamo",
@@ -12909,33 +12714,21 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-05"
-          },
-          {
-            "user": "Tricholome",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2020-01-21"
-          },
-          {
-            "user": "Wodaj",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2017-01-04"
           }
         ]
       },
       {
         "name": "Liberia",
-        "uploaders": 4,
+        "uploaders": 3,
         "uploads": 88,
-        "newcomers": 4,
+        "newcomers": 3,
         "newcomer_percentage": 100.0,
-        "mean_per_uploader": 22.0,
-        "median_per_uploader": 20.5,
+        "mean_per_uploader": 29.3,
+        "median_per_uploader": 41,
         "max_per_uploader": 44,
         "top_uploader_share": 50.0,
         "single_upload_uploaders": 0,
-        "gini": 0.381,
+        "gini": 0.311,
         "users": [
           {
             "user": "Lane1146",
@@ -12944,14 +12737,8 @@
             "registered": "2016-12-09"
           },
           {
-            "user": "Embedded Data Bot",
-            "uploads": 26,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
             "user": "Menyea",
-            "uploads": 15,
+            "uploads": 41,
             "newcomer": true,
             "registered": "2016-12-19"
           },
@@ -13076,16 +12863,16 @@
       },
       {
         "name": "Zimbabwe",
-        "uploaders": 12,
+        "uploaders": 11,
         "uploads": 72,
         "newcomers": 10,
-        "newcomer_percentage": 83.3,
-        "mean_per_uploader": 6.0,
-        "median_per_uploader": 4.0,
+        "newcomer_percentage": 90.9,
+        "mean_per_uploader": 6.5,
+        "median_per_uploader": 4,
         "max_per_uploader": 19,
         "top_uploader_share": 26.4,
-        "single_upload_uploaders": 4,
-        "gini": 0.516,
+        "single_upload_uploaders": 3,
+        "gini": 0.497,
         "users": [
           {
             "user": "TJ Maposhere",
@@ -13095,7 +12882,7 @@
           },
           {
             "user": "Amandanyoni",
-            "uploads": 17,
+            "uploads": 18,
             "newcomer": false,
             "registered": "2016-04-25"
           },
@@ -13148,12 +12935,6 @@
             "registered": "2016-12-08"
           },
           {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
-          },
-          {
             "user": "Tmaidza",
             "uploads": 1,
             "newcomer": true,
@@ -13163,16 +12944,16 @@
       },
       {
         "name": "Benin",
-        "uploaders": 12,
-        "uploads": 71,
+        "uploaders": 10,
+        "uploads": 70,
         "newcomers": 8,
-        "newcomer_percentage": 66.7,
-        "mean_per_uploader": 5.9,
+        "newcomer_percentage": 80.0,
+        "mean_per_uploader": 7.0,
         "median_per_uploader": 2.0,
         "max_per_uploader": 48,
-        "top_uploader_share": 67.6,
-        "single_upload_uploaders": 5,
-        "gini": 0.694,
+        "top_uploader_share": 68.6,
+        "single_upload_uploaders": 3,
+        "gini": 0.683,
         "users": [
           {
             "user": "Prillytee",
@@ -13188,7 +12969,7 @@
           },
           {
             "user": "Enzo d9",
-            "uploads": 4,
+            "uploads": 5,
             "newcomer": true,
             "registered": "2016-12-02"
           },
@@ -13233,18 +13014,6 @@
             "uploads": 1,
             "newcomer": true,
             "registered": "2017-01-27"
-          },
-          {
-            "user": "Mrkstvns",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-01-01"
-          },
-          {
-            "user": "SteinsplitterBot",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2014-04-22"
           }
         ]
       },
@@ -13556,26 +13325,20 @@
       },
       {
         "name": "South Sudan",
-        "uploaders": 4,
+        "uploaders": 3,
         "uploads": 32,
-        "newcomers": 3,
-        "newcomer_percentage": 75.0,
-        "mean_per_uploader": 8.0,
-        "median_per_uploader": 5.5,
-        "max_per_uploader": 19,
-        "top_uploader_share": 59.4,
+        "newcomers": 2,
+        "newcomer_percentage": 66.7,
+        "mean_per_uploader": 10.7,
+        "median_per_uploader": 4,
+        "max_per_uploader": 26,
+        "top_uploader_share": 81.2,
         "single_upload_uploaders": 0,
-        "gini": 0.422,
+        "gini": 0.5,
         "users": [
           {
             "user": "Rafiki Theatre",
-            "uploads": 19,
-            "newcomer": true,
-            "registered": "2016-12-29"
-          },
-          {
-            "user": "Embedded Data Bot",
-            "uploads": 7,
+            "uploads": 26,
             "newcomer": true,
             "registered": "2016-12-29"
           },
@@ -13790,16 +13553,16 @@
       },
       {
         "name": "Angola",
-        "uploaders": 4,
-        "uploads": 22,
+        "uploaders": 3,
+        "uploads": 20,
         "newcomers": 0,
         "newcomer_percentage": 0.0,
-        "mean_per_uploader": 5.5,
-        "median_per_uploader": 5.0,
+        "mean_per_uploader": 6.7,
+        "median_per_uploader": 8,
         "max_per_uploader": 11,
-        "top_uploader_share": 50.0,
+        "top_uploader_share": 55.0,
         "single_upload_uploaders": 1,
-        "gini": 0.409,
+        "gini": 0.333,
         "users": [
           {
             "user": "Mayada Marrom",
@@ -13812,12 +13575,6 @@
             "uploads": 8,
             "newcomer": false,
             "registered": "2014-12-24"
-          },
-          {
-            "user": "Cristiano Tomás",
-            "uploads": 2,
-            "newcomer": false,
-            "registered": "2015-03-14"
           },
           {
             "user": "Manuel Fuca",
@@ -14024,46 +13781,34 @@
       },
       {
         "name": "Chad",
-        "uploaders": 5,
-        "uploads": 13,
+        "uploaders": 3,
+        "uploads": 12,
         "newcomers": 2,
-        "newcomer_percentage": 40.0,
-        "mean_per_uploader": 2.6,
+        "newcomer_percentage": 66.7,
+        "mean_per_uploader": 4.0,
         "median_per_uploader": 1,
-        "max_per_uploader": 9,
-        "top_uploader_share": 69.2,
-        "single_upload_uploaders": 4,
-        "gini": 0.492,
+        "max_per_uploader": 10,
+        "top_uploader_share": 83.3,
+        "single_upload_uploaders": 2,
+        "gini": 0.5,
         "users": [
           {
             "user": "Chrisrosenk",
-            "uploads": 9,
+            "uploads": 10,
             "newcomer": true,
             "registered": "2017-01-24"
           },
           {
-            "user": "Aboubacarkhoraa",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2017-04-01"
-          },
-          {
-            "user": "Embedded Data Bot",
+            "user": "Mayafthecool",
             "uploads": 1,
             "newcomer": true,
-            "registered": "2016-12-29"
+            "registered": "2016-12-30"
           },
           {
             "user": "Meneliq",
             "uploads": 1,
             "newcomer": false,
             "registered": "2014-10-01"
-          },
-          {
-            "user": "Mitar",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2009-05-10"
           }
         ]
       },
@@ -14131,8 +13876,8 @@
         "name": "Mozambique",
         "uploaders": 7,
         "uploads": 11,
-        "newcomers": 6,
-        "newcomer_percentage": 85.7,
+        "newcomers": 7,
+        "newcomer_percentage": 100.0,
         "mean_per_uploader": 1.6,
         "median_per_uploader": 1,
         "max_per_uploader": 3,
@@ -14165,16 +13910,16 @@
             "registered": "2017-01-16"
           },
           {
-            "user": "JMK",
-            "uploads": 1,
-            "newcomer": false,
-            "registered": "2007-05-30"
-          },
-          {
             "user": "Lidhuwa",
             "uploads": 1,
             "newcomer": true,
             "registered": "2016-12-05"
+          },
+          {
+            "user": "Prillytee",
+            "uploads": 1,
+            "newcomer": true,
+            "registered": "2017-01-24"
           },
           {
             "user": "TJ Maposhere",
@@ -14209,8 +13954,8 @@
         "name": "Burkina Faso",
         "uploaders": 2,
         "uploads": 5,
-        "newcomers": 1,
-        "newcomer_percentage": 50.0,
+        "newcomers": 2,
+        "newcomer_percentage": 100.0,
         "mean_per_uploader": 2.5,
         "median_per_uploader": 2.5,
         "max_per_uploader": 4,
@@ -14225,10 +13970,10 @@
             "registered": "2017-01-26"
           },
           {
-            "user": "Ji-Elle",
+            "user": "Nomwindé",
             "uploads": 1,
-            "newcomer": false,
-            "registered": "2006-03-03"
+            "newcomer": true,
+            "registered": "2017-01-24"
           }
         ]
       },
@@ -14261,28 +14006,22 @@
       },
       {
         "name": "Mauritania",
-        "uploaders": 3,
+        "uploaders": 2,
         "uploads": 4,
-        "newcomers": 3,
+        "newcomers": 2,
         "newcomer_percentage": 100.0,
-        "mean_per_uploader": 1.3,
-        "median_per_uploader": 1,
-        "max_per_uploader": 2,
-        "top_uploader_share": 50.0,
-        "single_upload_uploaders": 2,
-        "gini": 0.167,
+        "mean_per_uploader": 2.0,
+        "median_per_uploader": 2.0,
+        "max_per_uploader": 3,
+        "top_uploader_share": 75.0,
+        "single_upload_uploaders": 1,
+        "gini": 0.25,
         "users": [
           {
             "user": "At2106",
-            "uploads": 2,
+            "uploads": 3,
             "newcomer": true,
             "registered": "2017-01-30"
-          },
-          {
-            "user": "Embedded Data Bot",
-            "uploads": 1,
-            "newcomer": true,
-            "registered": "2016-12-29"
           },
           {
             "user": "Youneshb",
@@ -46092,281 +45831,5 @@
   "pageview_lookups_failed": 0,
   "api_requests_failed": 0,
   "views_definition": "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included.",
-  "elapsed_seconds": 107.2,
-  "media_types": {
-    "image": 7665,
-    "video": 117,
-    "audio": 14,
-    "other": 0
-  },
-  "top_media": {
-    "video": [
-      {
-        "title": "File:Mumuye flutes.webm",
-        "country": "Nigeria",
-        "views": 34864,
-        "commons_views": 34864,
-        "total_views": 34864,
-        "used_on_count": 2,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mumuye_flutes.webm/500px-Mumuye_flutes.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Lawal sani kona",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Wurkum Gada with drum.webm",
-        "country": "Nigeria",
-        "views": 7078,
-        "commons_views": 7078,
-        "total_views": 7078,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wurkum_Gada_with_drum.webm/500px-Wurkum_Gada_with_drum.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Lawal sani kona",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Kuduro - One of the Angolan National Dances.webm",
-        "country": "Angola",
-        "views": 2195,
-        "commons_views": 2195,
-        "total_views": 2195,
-        "used_on_count": 5,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm/500px-Kuduro_-_One_of_the_Angolan_National_Dances.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Dorivaldo de C. M. dos Santos",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Krindjabo- Where Michael Jackson was crowned \"King Sani\".webm",
-        "country": "Ivory Coast",
-        "views": 2109,
-        "commons_views": 2109,
-        "total_views": 2109,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Krindjabo-_Where_Michael_Jackson_was_crowned_%22King_Sani%22.webm/500px-Krindjabo-_Where_Michael_Jackson_was_crowned_%22King_Sani%22.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Ekeoba",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:More wurkum Gada Dance.webm",
-        "country": "Nigeria",
-        "views": 1003,
-        "commons_views": 1003,
-        "total_views": 1003,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/More_wurkum_Gada_Dance.webm/500px-More_wurkum_Gada_Dance.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Lawal sani kona",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Female Makossa Dancer - Enugu State - Nigeria.webm",
-        "country": "Nigeria",
-        "views": 789,
-        "commons_views": 789,
-        "total_views": 789,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Female_Makossa_Dancer_-_Enugu_State_-_Nigeria.webm/500px-Female_Makossa_Dancer_-_Enugu_State_-_Nigeria.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Live Band Performing at a Funeral (Burial) Ceremony - Nike, Local Government Area - Enugu State - Nigeria.webm",
-        "country": "Nigeria",
-        "views": 761,
-        "commons_views": 761,
-        "total_views": 761,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Live_Band_Performing_at_a_Funeral_%28Burial%29_Ceremony_-_Nike%2C_Local_Government_Area_-_Enugu_State_-_Nigeria.webm/500px-Live_Band_Performing_at_a_Funeral_%28Burial%29_Ceremony_-_Nike%2C_Local_Government_Area_-_Enugu_State_-_Nigeria.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Southern Ndebele music video .ogv",
-        "country": "South Africa",
-        "views": 641,
-        "commons_views": 641,
-        "total_views": 641,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Southern_Ndebele_music_video_.ogv/500px-Southern_Ndebele_music_video_.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "PIERRE ANDRE LECLERCQ",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Zarna.webm",
-        "country": "Algeria",
-        "views": 633,
-        "commons_views": 633,
-        "total_views": 633,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Faiza Hamdad",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Zulu dancing in Mantenga Village.ogv",
-        "country": "Eswatini",
-        "views": 503,
-        "commons_views": 503,
-        "total_views": 503,
-        "used_on_count": 1,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zulu_dancing_in_Mantenga_Village.ogv/500px-Zulu_dancing_in_Mantenga_Village.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "PIERRE ANDRE LECLERCQ",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Dance music North Africa.webm",
-        "country": "Tunisia",
-        "views": 496,
-        "commons_views": 496,
-        "total_views": 496,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Dance_music_North_Africa.webm/500px-Dance_music_North_Africa.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "Nizar Louhichi",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Kenyan grandmother in rural kitchen.webm",
-        "country": "Kenya",
-        "views": 465,
-        "commons_views": 465,
-        "total_views": 465,
-        "used_on_count": 0,
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kenyan_grandmother_in_rural_kitchen.webm/500px-Kenyan_grandmother_in_rural_kitchen.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
-        "author": "AUGUSTINE KIAGO",
-        "license": "CC BY-SA 4.0"
-      }
-    ],
-    "audio": [
-      {
-        "title": "File:Traditional Sounds - Igbo Language - Nsukka - Enugu State - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 1047,
-        "commons_views": 1047,
-        "total_views": 1047,
-        "used_on_count": 8,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Praise and Worship - Igbo Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria (2).ogg",
-        "country": "Nigeria",
-        "views": 788,
-        "commons_views": 788,
-        "total_views": 788,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:The sound of the talking drum when its been played.ogg",
-        "country": "Nigeria",
-        "views": 648,
-        "commons_views": 648,
-        "total_views": 648,
-        "used_on_count": 10,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Bamidele S. Ajayi",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Youths Gyration - Igbo Language - Nike - Enugu State - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 440,
-        "commons_views": 440,
-        "total_views": 440,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Praise and Worship - Ibibio Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 305,
-        "commons_views": 305,
-        "total_views": 305,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Praise and Worship - Hausa Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 269,
-        "commons_views": 269,
-        "total_views": 269,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Blekete rhythm.wav",
-        "country": "Togo",
-        "views": 216,
-        "commons_views": 216,
-        "total_views": 216,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Natascia Silverio",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Live Band at a Traditional Marriage - Igbo Tribe - Imo State - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 214,
-        "commons_views": 214,
-        "total_views": 214,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Praise and Worship - Igbo Tribe - Nike - Enugu State - Nigeria.ogg",
-        "country": "Nigeria",
-        "views": 185,
-        "commons_views": 185,
-        "total_views": 185,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Ngambay traditionalsong.ogg",
-        "country": "Chad",
-        "views": 178,
-        "commons_views": 178,
-        "total_views": 178,
-        "used_on_count": 1,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Mayaf",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Ibassa.wav",
-        "country": "Cameroon",
-        "views": 133,
-        "commons_views": 133,
-        "total_views": 133,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "MBATAKA",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "title": "File:Praise and Worship - Igbo Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria (4).ogg",
-        "country": "Nigeria",
-        "views": 130,
-        "commons_views": 130,
-        "total_views": 130,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Arch-Angel Raphael the Artist",
-        "license": "CC BY-SA 4.0"
-      }
-    ]
-  }
+  "elapsed_seconds": 100.9
 }
