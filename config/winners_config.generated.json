@@ -1,51 +1,82 @@
 {
-  "2022": {
+  "2023": {
     "international": [
-      "Category:Wiki Loves Africa 2022 winning pictures"
+      "Category:Wiki Loves Africa 2023 winning pictures"
     ],
     "national": {
+      "Botswana": [
+        "File:Maun - Botswana.jpg",
+        "File:Plumeria Plant.jpg",
+        "File:The sunset dawn.jpg"
+      ],
       "Burundi": [
-        "File:A home at Musave.jpg",
-        "File:A cote de NTAHANGWA 2.jpg",
-        "File:Chambre 8.jpg"
+        "File:Climat de pluie à Muramvya ville.jpg",
+        "File:Le coucher du soleil sur le lac Tanganyika.jpg",
+        "File:Ibarabara rija I Rwasazi.jpg"
       ],
       "Cameroon": [
-        "File:Symphonie de couleur Place de l'indépendance hypodrome Yaoundé (20).jpg",
-        "File:VILLAGE SOMIÉ 1.jpg",
-        "File:A pigsty.jpg"
+        "File:Des enfants rentrent des classes.png",
+        "File:Les parapluies envahissent la rue 05.jpg",
+        "File:Dans le sable.jpg"
       ],
       "Democratic Republic of the Congo": [
-        "File:Bitobolo Village.jpg",
-        "File:Houses in Bukavu.jpg",
-        "File:Bâtiment de la SNEL-Kisangani.jpg"
+        "File:Eaux stagnantes suite aux pluies abondantes à Goma.jpg",
+        "File:PXL 20230331 124851528.jpg",
+        "File:Gauging rainfall in Kinshasa.jpg",
+        "File:PXL 20221231 113427087.jpg",
+        "File:Lac vert RDC.jpg",
+        "File:Congo River views.jpg"
       ],
-      "Guinea": [
-        "File:Église de Kindia g.jpg",
-        "File:Les toits de Manquepas2.jpg",
-        "File:Case de Télimélé (Missidé lenguéwi).jpg"
+      "Fulfulde Community": [
+        "File:Borno Boy Canoeing in the River in Maiduguri (1).jpg",
+        "File:Beautiful clear blue sky.jpg",
+        "File:Fallen tree on hilltop.jpg"
+      ],
+      "Ghana": [
+        "File:ANKOMAH 20221122-009.jpg",
+        "File:View of the Volta Lake on the Adomi Bridge.jpg",
+        "File:Early morning in Ghana at Labadi Beach Accra.jpg"
+      ],
+      "Igbo Community": [
+        "File:Rained again 02.jpg",
+        "File:Setting sun 3.jpg",
+        "File:Sunset in veritas university boys hostel.jpg",
+        "File:Umbrellas on a mission.jpg"
+      ],
+      "Namibia": [
+        "File:The Avis dam.jpg",
+        "File:The life-Giver by Fredrick Leica.jpg",
+        "File:Ponds covered with clouds and lilies in Northern Namibia.jpg"
+      ],
+      "Niger": [
+        "File:Un véhicule embourbé.jpg",
+        "File:La grotte de Hyènes de Karou Gorou 06.jpg",
+        "File:Fleuve Niger à Niamey.jpg"
       ],
       "Nigeria": [
-        "File:Anthill 7.jpg",
-        "File:A palwine tapper home and shop.jpg",
-        "File:Epiphytes growing on tree.jpg",
-        "File:An African Woman, happily engaged in her palm oil processing 01.jpg",
-        "File:Man watering the lawn beside the huts on Almat farm.jpg",
-        "File:Ile Oodua - Directed by Adekolu Mojuba; Photographed by Adekunle Akapo.jpg"
+        "File:Flood survival.jpg",
+        "File:Water harvest.jpg",
+        "File:Plastic sea 3.jpg"
       ],
       "Senegal": [
-        "File:Maison monumentale.jpg",
-        "File:NDAR, la Venice africaine 5.jpg",
-        "File:Bienvenue dans le Sénégal Oriental.jpg"
+        "File:Des cocotiers sous le vent 03.jpg",
+        "File:Sunrise after the first rains.jpg",
+        "File:Malibu Glof Sud.jpg"
       ],
-      "Haiti": [
-        "File:La douane du cap haïtien.jpg",
-        "File:Kafe peyi.jpg",
-        "File:Des femmes qui font de la lessive dans la rivière de Hinquite.jpg"
+      "Wiki For Senior Citizens Network": [
+        "File:A cloudy weather indicating rain.jpg",
+        "File:A photo of preserved environment from Climate change.jpg",
+        "File:DRYING WATER WAY.jpg"
       ],
       "Uganda": [
-        "File:Homestead3.jpg",
-        "File:Up and playing.jpg",
-        "File:A white colubus monkey looks on while nestled in the tree. Their natural habitats are forests and they can be found in Kibale National Forest in Uganda.jpg"
+        "File:Home from a distance.jpg",
+        "File:Moment of a life saver at the right time.jpg",
+        "File:Irrigation Dam1.jpg"
+      ],
+      "Yoruba Community": [
+        "File:Flood over flow road.jpg",
+        "File:Photo of a laden lorry transporting woods.jpg",
+        "File:Waste Hill at Agbara.jpg"
       ]
     }
   }

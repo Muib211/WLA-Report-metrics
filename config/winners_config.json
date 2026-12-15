@@ -302,55 +302,106 @@
   },
   "2023": {
     "international": [
-      "Category:Wiki Loves Africa 2023 winning pictures"
+      {
+        "file": "File:Auyo village flood 06.jpg",
+        "prize": "1st prize"
+      },
+      {
+        "file": "File:Stormy day in somalia.jpg",
+        "prize": "2nd prize"
+      },
+      {
+        "file": "File:Kids and the river.jpg",
+        "prize": "3rd prize"
+      },
+      {
+        "file": "File:Change-immersion.ogg",
+        "prize": "Best audio"
+      },
+      {
+        "file": "File:GOOD YESTERDAYS WIKI LOVES AFRICA 2023 By Green Wilfred Somoni.webm",
+        "prize": "Best video"
+      },
+      {
+        "file": "File:Last Stand.webm",
+        "prize": "Africa Environment video prize"
+      },
+      {
+        "file": "File:Climat et Météo Atelier Wiki Loves Africa Côte d'ivoire Fan Club 2023.webm",
+        "prize": "Africa Environment special collection (13 videos)"
+      }
     ],
     "national": {
+      "Botswana": [
+        "File:Maun - Botswana.jpg",
+        "File:Plumeria Plant.jpg",
+        "File:The sunset dawn.jpg"
+      ],
+      "Burundi": [
+        "File:Climat de pluie à Muramvya ville.jpg",
+        "File:Le coucher du soleil sur le lac Tanganyika.jpg",
+        "File:Ibarabara rija I Rwasazi.jpg"
+      ],
       "Cameroon": [
         "File:Des enfants rentrent des classes.png",
         "File:Les parapluies envahissent la rue 05.jpg",
-        "File:Dans le sable.jpg",
+        "File:Dans le sable.jpg"
+      ],
+      "Democratic Republic of the Congo": [
         "File:Eaux stagnantes suite aux pluies abondantes à Goma.jpg",
         "File:PXL 20230331 124851528.jpg",
         "File:Gauging rainfall in Kinshasa.jpg",
-        "File:Lac Kivu1.jpg",
-        "File:Pénurie d'eau suite au réchauffement climatique.jpg",
         "File:PXL 20221231 113427087.jpg",
         "File:Lac vert RDC.jpg",
-        "File:Congo River views.jpg",
-        "File:Overlooking the Brazzaville bridge from Kinshasa.jpg",
-        "File:Bukavu at Sunrise.jpg",
-        "File:Nyiragongo volcano.jpg",
+        "File:Congo River views.jpg"
+      ],
+      "Fulfulde Community": [
         "File:Borno Boy Canoeing in the River in Maiduguri (1).jpg",
         "File:Beautiful clear blue sky.jpg",
-        "File:Fallen tree on hilltop.jpg",
+        "File:Fallen tree on hilltop.jpg"
+      ],
+      "Ghana": [
         "File:ANKOMAH 20221122-009.jpg",
         "File:View of the Volta Lake on the Adomi Bridge.jpg",
-        "File:Early morning in Ghana at Labadi Beach Accra.jpg",
+        "File:Early morning in Ghana at Labadi Beach Accra.jpg"
+      ],
+      "Igbo Community": [
         "File:Rained again 02.jpg",
         "File:Setting sun 3.jpg",
         "File:Sunset in veritas university boys hostel.jpg",
-        "File:Umbrellas on a mission.jpg",
+        "File:Umbrellas on a mission.jpg"
+      ],
+      "Namibia": [
         "File:The Avis dam.jpg",
         "File:The life-Giver by Fredrick Leica.jpg",
-        "File:Ponds covered with clouds and lilies in Northern Namibia.jpg",
-        "File:A river flowed here - Fredrick Leica.jpg",
-        "File:Cap clouds on the mountains of Windhoek.jpg",
-        "File:Rainy day at Avis Airport.jpg",
+        "File:Ponds covered with clouds and lilies in Northern Namibia.jpg"
+      ],
+      "Niger": [
         "File:Un véhicule embourbé.jpg",
         "File:La grotte de Hyènes de Karou Gorou 06.jpg",
-        "File:Fleuve Niger à Niamey.jpg",
+        "File:Fleuve Niger à Niamey.jpg"
+      ],
+      "Nigeria": [
         "File:Flood survival.jpg",
         "File:Water harvest.jpg",
-        "File:Plastic sea 3.jpg",
+        "File:Plastic sea 3.jpg"
+      ],
+      "Senegal": [
         "File:Des cocotiers sous le vent 03.jpg",
         "File:Sunrise after the first rains.jpg",
-        "File:Malibu Glof Sud.jpg",
+        "File:Malibu Glof Sud.jpg"
+      ],
+      "Wiki For Senior Citizens Network": [
         "File:A cloudy weather indicating rain.jpg",
         "File:A photo of preserved environment from Climate change.jpg",
-        "File:DRYING WATER WAY.jpg",
+        "File:DRYING WATER WAY.jpg"
+      ],
+      "Uganda": [
         "File:Home from a distance.jpg",
         "File:Moment of a life saver at the right time.jpg",
-        "File:Irrigation Dam1.jpg",
+        "File:Irrigation Dam1.jpg"
+      ],
+      "Yoruba Community": [
         "File:Flood over flow road.jpg",
         "File:Photo of a laden lorry transporting woods.jpg",
         "File:Waste Hill at Agbara.jpg"

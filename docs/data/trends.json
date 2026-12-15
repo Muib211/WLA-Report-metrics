@@ -263,414 +263,447 @@
       "top_uploader_share": 15.7,
       "generated_at": "2026-12-11T21:30:19.574885+00:00",
       "views_refreshed_at": null
+    },
+    {
+      "year": 2023,
+      "total_submissions": 14367,
+      "media_types": {
+        "image": 14105,
+        "video": 226,
+        "audio": 36,
+        "other": 0
+      },
+      "countries_count": 49,
+      "top_country": "Nigeria",
+      "top_country_count": 3505,
+      "sample_method": "full_census",
+      "sample_total_views": 353498,
+      "top_viewed_max_views": 975,
+      "contributors_count": 772,
+      "usage_total": 1967,
+      "article_usage_total": 1850,
+      "files_used_article_percentage": 5.88,
+      "files_used_percentage": 6.27,
+      "new_account_before_campaign_count": 458,
+      "new_account_before_campaign_percentage": 59.33,
+      "new_contributors_count": 645,
+      "new_contributors_percentage": 83.5,
+      "returning_contributors_count": 127,
+      "returning_contributors_percentage": 16.5,
+      "winners_count": 53,
+      "median_per_uploader": 4.0,
+      "gini": 0.758,
+      "top_uploader_share": 5.9,
+      "generated_at": "2026-12-15T05:28:24.286484+00:00",
+      "views_refreshed_at": null
     }
   ],
-  "grand_total_sample_views": 7441782,
-  "grand_total_unique_contributors": 9261,
-  "grand_total_usage_entries": 42130,
-  "grand_article_usage_entries": 39763,
-  "grand_incubator_usage_entries": 462,
-  "grand_docs_usage_entries": 1905,
+  "grand_total_sample_views": 7795280,
+  "grand_total_unique_contributors": 9906,
+  "grand_total_usage_entries": 44097,
+  "grand_article_usage_entries": 41613,
+  "grand_incubator_usage_entries": 482,
+  "grand_docs_usage_entries": 2002,
   "grand_usage_by_wiki": [
     {
       "wiki": "fr.wikipedia.org",
-      "count": 6835,
+      "count": 6916,
       "group": "article",
-      "percentage": 16.22
+      "percentage": 15.68
     },
     {
       "wiki": "en.wikipedia.org",
-      "count": 4203,
+      "count": 4443,
       "group": "article",
-      "percentage": 9.98
-    },
-    {
-      "wiki": "meta.wikimedia.org",
-      "count": 1843,
-      "group": "docs",
-      "percentage": 4.37
+      "percentage": 10.08
     },
     {
       "wiki": "www.wikidata.org",
-      "count": 1803,
+      "count": 1985,
       "group": "article",
-      "percentage": 4.28
+      "percentage": 4.5
+    },
+    {
+      "wiki": "meta.wikimedia.org",
+      "count": 1940,
+      "group": "docs",
+      "percentage": 4.4
     },
     {
       "wiki": "ha.wikipedia.org",
-      "count": 1620,
+      "count": 1782,
       "group": "article",
-      "percentage": 3.85
+      "percentage": 4.04
     },
     {
       "wiki": "ar.wikipedia.org",
-      "count": 1230,
+      "count": 1366,
       "group": "article",
-      "percentage": 2.92
-    },
-    {
-      "wiki": "es.wikipedia.org",
-      "count": 1162,
-      "group": "article",
-      "percentage": 2.76
+      "percentage": 3.1
     },
     {
       "wiki": "rw.wikipedia.org",
-      "count": 1100,
+      "count": 1328,
       "group": "article",
-      "percentage": 2.61
+      "percentage": 3.01
+    },
+    {
+      "wiki": "es.wikipedia.org",
+      "count": 1203,
+      "group": "article",
+      "percentage": 2.73
     },
     {
       "wiki": "de.wikipedia.org",
-      "count": 857,
+      "count": 884,
       "group": "article",
-      "percentage": 2.03
+      "percentage": 2.0
     },
     {
       "wiki": "it.wikipedia.org",
-      "count": 766,
+      "count": 787,
       "group": "article",
-      "percentage": 1.82
+      "percentage": 1.78
     },
     {
       "wiki": "ru.wikipedia.org",
-      "count": 562,
+      "count": 578,
       "group": "article",
-      "percentage": 1.33
+      "percentage": 1.31
     },
     {
-      "wiki": "pt.wikipedia.org",
-      "count": 521,
+      "wiki": "ig.wikipedia.org",
+      "count": 545,
       "group": "article",
       "percentage": 1.24
     },
     {
-      "wiki": "uk.wikipedia.org",
-      "count": 510,
+      "wiki": "pt.wikipedia.org",
+      "count": 530,
       "group": "article",
-      "percentage": 1.21
+      "percentage": 1.2
+    },
+    {
+      "wiki": "uk.wikipedia.org",
+      "count": 522,
+      "group": "article",
+      "percentage": 1.18
     },
     {
       "wiki": "ko.wikipedia.org",
-      "count": 509,
+      "count": 512,
       "group": "article",
-      "percentage": 1.21
-    },
-    {
-      "wiki": "ig.wikipedia.org",
-      "count": 508,
-      "group": "article",
-      "percentage": 1.21
-    },
-    {
-      "wiki": "sw.wikipedia.org",
-      "count": 468,
-      "group": "article",
-      "percentage": 1.11
+      "percentage": 1.16
     },
     {
       "wiki": "incubator.wikimedia.org",
-      "count": 462,
+      "count": 482,
       "group": "incubator",
-      "percentage": 1.1
+      "percentage": 1.09
+    },
+    {
+      "wiki": "sw.wikipedia.org",
+      "count": 471,
+      "group": "article",
+      "percentage": 1.07
     },
     {
       "wiki": "arz.wikipedia.org",
-      "count": 396,
+      "count": 412,
       "group": "article",
-      "percentage": 0.94
-    },
-    {
-      "wiki": "en.wiktionary.org",
-      "count": 372,
-      "group": "article",
-      "percentage": 0.88
-    },
-    {
-      "wiki": "nl.wikipedia.org",
-      "count": 369,
-      "group": "article",
-      "percentage": 0.88
+      "percentage": 0.93
     },
     {
       "wiki": "en.wikivoyage.org",
-      "count": 362,
+      "count": 391,
+      "group": "article",
+      "percentage": 0.89
+    },
+    {
+      "wiki": "nl.wikipedia.org",
+      "count": 385,
+      "group": "article",
+      "percentage": 0.87
+    },
+    {
+      "wiki": "en.wiktionary.org",
+      "count": 380,
       "group": "article",
       "percentage": 0.86
     },
     {
       "wiki": "ca.wikipedia.org",
-      "count": 340,
+      "count": 354,
       "group": "article",
-      "percentage": 0.81
+      "percentage": 0.8
     },
     {
-      "wiki": "fr.wiktionary.org",
-      "count": 314,
+      "wiki": "ceb.wikipedia.org",
+      "count": 329,
       "group": "article",
       "percentage": 0.75
     },
     {
-      "wiki": "ja.wikipedia.org",
-      "count": 305,
+      "wiki": "fr.wiktionary.org",
+      "count": 322,
       "group": "article",
-      "percentage": 0.72
+      "percentage": 0.73
     },
     {
       "wiki": "pl.wikipedia.org",
-      "count": 305,
+      "count": 320,
       "group": "article",
-      "percentage": 0.72
+      "percentage": 0.73
     },
     {
-      "wiki": "fa.wikipedia.org",
-      "count": 301,
+      "wiki": "ja.wikipedia.org",
+      "count": 314,
       "group": "article",
       "percentage": 0.71
     },
     {
-      "wiki": "id.wikipedia.org",
-      "count": 295,
+      "wiki": "fa.wikipedia.org",
+      "count": 306,
       "group": "article",
-      "percentage": 0.7
+      "percentage": 0.69
     },
     {
-      "wiki": "zh.wikipedia.org",
-      "count": 286,
+      "wiki": "id.wikipedia.org",
+      "count": 302,
       "group": "article",
       "percentage": 0.68
     },
     {
-      "wiki": "ceb.wikipedia.org",
-      "count": 282,
+      "wiki": "zh.wikipedia.org",
+      "count": 291,
       "group": "article",
-      "percentage": 0.67
+      "percentage": 0.66
     },
     {
       "wiki": "yo.wikipedia.org",
-      "count": 267,
+      "count": 276,
       "group": "article",
       "percentage": 0.63
     },
     {
       "wiki": "fi.wikipedia.org",
-      "count": 260,
+      "count": 269,
       "group": "article",
-      "percentage": 0.62
+      "percentage": 0.61
+    },
+    {
+      "wiki": "eo.wikipedia.org",
+      "count": 256,
+      "group": "article",
+      "percentage": 0.58
+    },
+    {
+      "wiki": "af.wikipedia.org",
+      "count": 253,
+      "group": "article",
+      "percentage": 0.57
     },
     {
       "wiki": "dga.wikipedia.org",
       "count": 250,
       "group": "article",
-      "percentage": 0.59
-    },
-    {
-      "wiki": "af.wikipedia.org",
-      "count": 245,
-      "group": "article",
-      "percentage": 0.58
-    },
-    {
-      "wiki": "eo.wikipedia.org",
-      "count": 244,
-      "group": "article",
-      "percentage": 0.58
-    },
-    {
-      "wiki": "simple.wikipedia.org",
-      "count": 235,
-      "group": "article",
-      "percentage": 0.56
+      "percentage": 0.57
     },
     {
       "wiki": "cs.wikipedia.org",
-      "count": 234,
+      "count": 240,
       "group": "article",
-      "percentage": 0.56
+      "percentage": 0.54
     },
     {
-      "wiki": "fr.wikivoyage.org",
-      "count": 225,
+      "wiki": "simple.wikipedia.org",
+      "count": 236,
+      "group": "article",
+      "percentage": 0.54
+    },
+    {
+      "wiki": "mdf.wikipedia.org",
+      "count": 235,
       "group": "article",
       "percentage": 0.53
     },
     {
-      "wiki": "mdf.wikipedia.org",
-      "count": 217,
+      "wiki": "fr.wikivoyage.org",
+      "count": 229,
       "group": "article",
       "percentage": 0.52
     },
     {
-      "wiki": "vi.wikipedia.org",
-      "count": 211,
-      "group": "article",
-      "percentage": 0.5
-    },
-    {
       "wiki": "ro.wikipedia.org",
-      "count": 211,
+      "count": 223,
       "group": "article",
-      "percentage": 0.5
+      "percentage": 0.51
     },
     {
-      "wiki": "eu.wikipedia.org",
-      "count": 209,
+      "wiki": "vi.wikipedia.org",
+      "count": 213,
       "group": "article",
-      "percentage": 0.5
+      "percentage": 0.48
     },
     {
       "wiki": "he.wikipedia.org",
-      "count": 208,
+      "count": 212,
       "group": "article",
-      "percentage": 0.49
+      "percentage": 0.48
     },
     {
-      "wiki": "tr.wikipedia.org",
-      "count": 203,
+      "wiki": "eu.wikipedia.org",
+      "count": 212,
       "group": "article",
       "percentage": 0.48
     },
     {
       "wiki": "bn.wikipedia.org",
-      "count": 202,
-      "group": "article",
-      "percentage": 0.48
-    },
-    {
-      "wiki": "hy.wikipedia.org",
-      "count": 198,
-      "group": "article",
-      "percentage": 0.47
-    },
-    {
-      "wiki": "sv.wikipedia.org",
-      "count": 195,
+      "count": 204,
       "group": "article",
       "percentage": 0.46
     },
     {
-      "wiki": "sr.wikipedia.org",
-      "count": 173,
+      "wiki": "tr.wikipedia.org",
+      "count": 203,
       "group": "article",
-      "percentage": 0.41
+      "percentage": 0.46
     },
     {
-      "wiki": "de.wikivoyage.org",
-      "count": 166,
+      "wiki": "hy.wikipedia.org",
+      "count": 202,
       "group": "article",
-      "percentage": 0.39
-    },
-    {
-      "wiki": "dag.wikipedia.org",
-      "count": 163,
-      "group": "article",
-      "percentage": 0.39
+      "percentage": 0.46
     },
     {
       "wiki": "lg.wikipedia.org",
-      "count": 160,
+      "count": 202,
       "group": "article",
-      "percentage": 0.38
+      "percentage": 0.46
+    },
+    {
+      "wiki": "sv.wikipedia.org",
+      "count": 198,
+      "group": "article",
+      "percentage": 0.45
+    },
+    {
+      "wiki": "dag.wikipedia.org",
+      "count": 177,
+      "group": "article",
+      "percentage": 0.4
+    },
+    {
+      "wiki": "sr.wikipedia.org",
+      "count": 175,
+      "group": "article",
+      "percentage": 0.4
+    },
+    {
+      "wiki": "de.wikivoyage.org",
+      "count": 172,
+      "group": "article",
+      "percentage": 0.39
     },
     {
       "wiki": "jv.wikipedia.org",
       "count": 154,
       "group": "article",
-      "percentage": 0.37
+      "percentage": 0.35
     },
     {
       "wiki": "da.wikipedia.org",
-      "count": 142,
+      "count": 154,
+      "group": "article",
+      "percentage": 0.35
+    },
+    {
+      "wiki": "ff.wikipedia.org",
+      "count": 153,
+      "group": "article",
+      "percentage": 0.35
+    },
+    {
+      "wiki": "lt.wikipedia.org",
+      "count": 151,
       "group": "article",
       "percentage": 0.34
     },
     {
-      "wiki": "lt.wikipedia.org",
-      "count": 141,
-      "group": "article",
-      "percentage": 0.33
-    },
-    {
       "wiki": "no.wikipedia.org",
-      "count": 136,
-      "group": "article",
-      "percentage": 0.32
-    },
-    {
-      "wiki": "ms.wikipedia.org",
-      "count": 134,
-      "group": "article",
-      "percentage": 0.32
-    },
-    {
-      "wiki": "it.wikivoyage.org",
-      "count": 134,
+      "count": 143,
       "group": "article",
       "percentage": 0.32
     },
     {
       "wiki": "ur.wikipedia.org",
-      "count": 131,
+      "count": 140,
+      "group": "article",
+      "percentage": 0.32
+    },
+    {
+      "wiki": "ms.wikipedia.org",
+      "count": 137,
       "group": "article",
       "percentage": 0.31
     },
     {
       "wiki": "gpe.wikipedia.org",
-      "count": 129,
+      "count": 136,
+      "group": "article",
+      "percentage": 0.31
+    },
+    {
+      "wiki": "it.wikivoyage.org",
+      "count": 135,
       "group": "article",
       "percentage": 0.31
     },
     {
       "wiki": "hu.wikipedia.org",
-      "count": 125,
-      "group": "article",
-      "percentage": 0.3
-    },
-    {
-      "wiki": "so.wikipedia.org",
-      "count": 121,
+      "count": 128,
       "group": "article",
       "percentage": 0.29
     },
     {
-      "wiki": "ff.wikipedia.org",
-      "count": 120,
+      "wiki": "so.wikipedia.org",
+      "count": 126,
       "group": "article",
-      "percentage": 0.28
-    },
-    {
-      "wiki": "uz.wikipedia.org",
-      "count": 115,
-      "group": "article",
-      "percentage": 0.27
+      "percentage": 0.29
     },
     {
       "wiki": "mk.wikipedia.org",
-      "count": 112,
+      "count": 118,
       "group": "article",
       "percentage": 0.27
+    },
+    {
+      "wiki": "mg.wikipedia.org",
+      "count": 118,
+      "group": "article",
+      "percentage": 0.27
+    },
+    {
+      "wiki": "uz.wikipedia.org",
+      "count": 117,
+      "group": "article",
+      "percentage": 0.27
+    },
+    {
+      "wiki": "tn.wikipedia.org",
+      "count": 115,
+      "group": "article",
+      "percentage": 0.26
     },
     {
       "wiki": "en.wikibooks.org",
       "count": 111,
       "group": "article",
-      "percentage": 0.26
+      "percentage": 0.25
     },
     {
       "wiki": "zu.wikipedia.org",
       "count": 110,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "mg.wikipedia.org",
-      "count": 110,
-      "group": "article",
-      "percentage": 0.26
-    },
-    {
-      "wiki": "tn.wikipedia.org",
-      "count": 107,
       "group": "article",
       "percentage": 0.25
     },
@@ -678,145 +711,157 @@
       "wiki": "pl.wiktionary.org",
       "count": 106,
       "group": "article",
-      "percentage": 0.25
+      "percentage": 0.24
     },
     {
       "wiki": "sl.wikipedia.org",
-      "count": 102,
+      "count": 103,
       "group": "article",
-      "percentage": 0.24
+      "percentage": 0.23
     },
     {
       "wiki": "sg.wiktionary.org",
       "count": 98,
       "group": "article",
-      "percentage": 0.23
+      "percentage": 0.22
     },
     {
       "wiki": "fon.wikipedia.org",
       "count": 93,
       "group": "article",
-      "percentage": 0.22
+      "percentage": 0.21
+    },
+    {
+      "wiki": "gl.wikipedia.org",
+      "count": 93,
+      "group": "article",
+      "percentage": 0.21
     },
     {
       "wiki": "nn.wikipedia.org",
-      "count": 90,
+      "count": 91,
       "group": "article",
       "percentage": 0.21
     },
     {
       "wiki": "el.wikipedia.org",
-      "count": 88,
-      "group": "article",
-      "percentage": 0.21
-    },
-    {
-      "wiki": "gl.wikipedia.org",
-      "count": 88,
-      "group": "article",
-      "percentage": 0.21
-    },
-    {
-      "wiki": "bn.wikivoyage.org",
-      "count": 87,
+      "count": 91,
       "group": "article",
       "percentage": 0.21
     },
     {
       "wiki": "tum.wikipedia.org",
-      "count": 87,
+      "count": 90,
       "group": "article",
-      "percentage": 0.21
+      "percentage": 0.2
+    },
+    {
+      "wiki": "bn.wikivoyage.org",
+      "count": 89,
+      "group": "article",
+      "percentage": 0.2
+    },
+    {
+      "wiki": "be.wikipedia.org",
+      "count": 85,
+      "group": "article",
+      "percentage": 0.19
+    },
+    {
+      "wiki": "si.wikipedia.org",
+      "count": 84,
+      "group": "article",
+      "percentage": 0.19
     },
     {
       "wiki": "ht.wikipedia.org",
       "count": 84,
       "group": "article",
-      "percentage": 0.2
-    },
-    {
-      "wiki": "si.wikipedia.org",
-      "count": 82,
-      "group": "article",
-      "percentage": 0.19
-    },
-    {
-      "wiki": "be.wikipedia.org",
-      "count": 80,
-      "group": "article",
       "percentage": 0.19
     },
     {
       "wiki": "tr.wiktionary.org",
-      "count": 76,
-      "group": "article",
-      "percentage": 0.18
-    },
-    {
-      "wiki": "kk.wikipedia.org",
-      "count": 76,
-      "group": "article",
-      "percentage": 0.18
-    },
-    {
-      "wiki": "mt.wikipedia.org",
-      "count": 75,
-      "group": "article",
-      "percentage": 0.18
-    },
-    {
-      "wiki": "ka.wikipedia.org",
-      "count": 74,
-      "group": "article",
-      "percentage": 0.18
-    },
-    {
-      "wiki": "hr.wikipedia.org",
-      "count": 74,
+      "count": 81,
       "group": "article",
       "percentage": 0.18
     },
     {
       "wiki": "ig.wiktionary.org",
-      "count": 74,
+      "count": 80,
       "group": "article",
       "percentage": 0.18
     },
     {
-      "wiki": "as.wikipedia.org",
-      "count": 74,
+      "wiki": "ary.wikipedia.org",
+      "count": 78,
       "group": "article",
       "percentage": 0.18
     },
     {
-      "wiki": "ru.wiktionary.org",
-      "count": 73,
+      "wiki": "mt.wikipedia.org",
+      "count": 78,
+      "group": "article",
+      "percentage": 0.18
+    },
+    {
+      "wiki": "hr.wikipedia.org",
+      "count": 77,
       "group": "article",
       "percentage": 0.17
     },
     {
-      "wiki": "oc.wikipedia.org",
-      "count": 71,
+      "wiki": "kk.wikipedia.org",
+      "count": 77,
+      "group": "article",
+      "percentage": 0.17
+    },
+    {
+      "wiki": "kcg.wiktionary.org",
+      "count": 77,
+      "group": "article",
+      "percentage": 0.17
+    },
+    {
+      "wiki": "ka.wikipedia.org",
+      "count": 76,
       "group": "article",
       "percentage": 0.17
     },
     {
       "wiki": "bg.wikipedia.org",
-      "count": 71,
+      "count": 75,
+      "group": "article",
+      "percentage": 0.17
+    },
+    {
+      "wiki": "as.wikipedia.org",
+      "count": 75,
+      "group": "article",
+      "percentage": 0.17
+    },
+    {
+      "wiki": "ru.wiktionary.org",
+      "count": 75,
       "group": "article",
       "percentage": 0.17
     },
     {
       "wiki": "sh.wikipedia.org",
-      "count": 71,
+      "count": 72,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.16
     },
     {
-      "wiki": "ary.wikipedia.org",
-      "count": 70,
+      "wiki": "oc.wikipedia.org",
+      "count": 71,
       "group": "article",
-      "percentage": 0.17
+      "percentage": 0.16
+    },
+    {
+      "wiki": "es.wikivoyage.org",
+      "count": 71,
+      "group": "article",
+      "percentage": 0.16
     },
     {
       "wiki": "wa.wikipedia.org",
@@ -825,19 +870,19 @@
       "percentage": 0.16
     },
     {
-      "wiki": "es.wikivoyage.org",
+      "wiki": "tw.wikipedia.org",
       "count": 69,
       "group": "article",
       "percentage": 0.16
     },
     {
-      "wiki": "tw.wikipedia.org",
-      "count": 68,
+      "wiki": "sn.wikipedia.org",
+      "count": 65,
       "group": "article",
-      "percentage": 0.16
+      "percentage": 0.15
     },
     {
-      "wiki": "sn.wikipedia.org",
+      "wiki": "lv.wikipedia.org",
       "count": 65,
       "group": "article",
       "percentage": 0.15
@@ -855,44 +900,38 @@
       "percentage": 0.15
     },
     {
-      "wiki": "lv.wikipedia.org",
+      "wiki": "sd.wikipedia.org",
       "count": 63,
       "group": "article",
-      "percentage": 0.15
-    },
-    {
-      "wiki": "sd.wikipedia.org",
-      "count": 62,
-      "group": "article",
-      "percentage": 0.15
+      "percentage": 0.14
     },
     {
       "wiki": "th.wikipedia.org",
-      "count": 58,
+      "count": 59,
       "group": "article",
-      "percentage": 0.14
+      "percentage": 0.13
     },
     {
       "wiki": "avk.wikipedia.org",
       "count": 57,
       "group": "article",
-      "percentage": 0.14
-    },
-    {
-      "wiki": "de.wiktionary.org",
-      "count": 54,
-      "group": "article",
       "percentage": 0.13
     },
     {
       "wiki": "et.wikipedia.org",
-      "count": 53,
+      "count": 56,
       "group": "article",
       "percentage": 0.13
     },
     {
-      "wiki": "kcg.wiktionary.org",
-      "count": 52,
+      "wiki": "de.wiktionary.org",
+      "count": 56,
+      "group": "article",
+      "percentage": 0.13
+    },
+    {
+      "wiki": "igl.wikipedia.org",
+      "count": 53,
       "group": "article",
       "percentage": 0.12
     },
@@ -903,20 +942,14 @@
       "percentage": 0.12
     },
     {
-      "wiki": "igl.wikipedia.org",
-      "count": 51,
-      "group": "article",
-      "percentage": 0.12
-    },
-    {
       "wiki": "en.wikiversity.org",
       "count": 50,
       "group": "article",
-      "percentage": 0.12
+      "percentage": 0.11
     },
     {
       "wiki": "io.wikipedia.org",
-      "count": 48,
+      "count": 49,
       "group": "article",
       "percentage": 0.11
     },
@@ -942,19 +975,19 @@
       "wiki": "zh-min-nan.wikipedia.org",
       "count": 45,
       "group": "article",
-      "percentage": 0.11
+      "percentage": 0.1
     },
     {
       "wiki": "tl.wikipedia.org",
       "count": 45,
       "group": "article",
-      "percentage": 0.11
+      "percentage": 0.1
     },
     {
       "wiki": "cdo.wikipedia.org",
       "count": 45,
       "group": "article",
-      "percentage": 0.11
+      "percentage": 0.1
     },
     {
       "wiki": "ast.wikipedia.org",
@@ -978,10 +1011,22 @@
       "wiki": "ky.wikipedia.org",
       "count": 41,
       "group": "article",
-      "percentage": 0.1
+      "percentage": 0.09
     },
     {
       "wiki": "hi.wikipedia.org",
+      "count": 39,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "ru.wikivoyage.org",
+      "count": 39,
+      "group": "article",
+      "percentage": 0.09
+    },
+    {
+      "wiki": "fi.wiktionary.org",
       "count": 39,
       "group": "article",
       "percentage": 0.09
@@ -999,7 +1044,7 @@
       "percentage": 0.09
     },
     {
-      "wiki": "ru.wikivoyage.org",
+      "wiki": "kcg.wikipedia.org",
       "count": 38,
       "group": "article",
       "percentage": 0.09
@@ -1008,22 +1053,28 @@
       "wiki": "tt.wikipedia.org",
       "count": 37,
       "group": "article",
-      "percentage": 0.09
+      "percentage": 0.08
     },
     {
-      "wiki": "fi.wiktionary.org",
+      "wiki": "bol.wikipedia.org",
       "count": 37,
       "group": "article",
-      "percentage": 0.09
+      "percentage": 0.08
     },
     {
       "wiki": "pt.wikivoyage.org",
       "count": 36,
       "group": "article",
-      "percentage": 0.09
+      "percentage": 0.08
     },
     {
       "wiki": "nl.wiktionary.org",
+      "count": 35,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "zh-yue.wikipedia.org",
       "count": 35,
       "group": "article",
       "percentage": 0.08
@@ -1035,7 +1086,13 @@
       "percentage": 0.08
     },
     {
-      "wiki": "zh-yue.wikipedia.org",
+      "wiki": "bcl.wiktionary.org",
+      "count": 34,
+      "group": "article",
+      "percentage": 0.08
+    },
+    {
+      "wiki": "es.wiktionary.org",
       "count": 34,
       "group": "article",
       "percentage": 0.08
@@ -1047,40 +1104,28 @@
       "percentage": 0.08
     },
     {
-      "wiki": "es.wiktionary.org",
-      "count": 33,
-      "group": "article",
-      "percentage": 0.08
-    },
-    {
       "wiki": "azb.wikipedia.org",
-      "count": 33,
+      "count": 34,
       "group": "article",
       "percentage": 0.08
     },
     {
       "wiki": "el.wiktionary.org",
-      "count": 32,
+      "count": 33,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.07
     },
     {
       "wiki": "pl.wikivoyage.org",
-      "count": 32,
+      "count": 33,
       "group": "article",
-      "percentage": 0.08
+      "percentage": 0.07
     },
     {
       "wiki": "nqo.wikipedia.org",
       "count": 32,
       "group": "article",
-      "percentage": 0.08
-    },
-    {
-      "wiki": "bol.wikipedia.org",
-      "count": 32,
-      "group": "article",
-      "percentage": 0.08
+      "percentage": 0.07
     },
     {
       "wiki": "wo.wikipedia.org",
@@ -1101,7 +1146,13 @@
       "percentage": 0.07
     },
     {
-      "wiki": "bcl.wiktionary.org",
+      "wiki": "ki.wikipedia.org",
+      "count": 30,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
+      "wiki": "la.wikipedia.org",
       "count": 29,
       "group": "article",
       "percentage": 0.07
@@ -1113,40 +1164,40 @@
       "percentage": 0.07
     },
     {
+      "wiki": "en.wikiquote.org",
+      "count": 29,
+      "group": "article",
+      "percentage": 0.07
+    },
+    {
       "wiki": "kab.wikipedia.org",
       "count": 29,
       "group": "article",
       "percentage": 0.07
     },
     {
-      "wiki": "ki.wikipedia.org",
-      "count": 29,
-      "group": "article",
-      "percentage": 0.07
-    },
-    {
-      "wiki": "la.wikipedia.org",
+      "wiki": "pnb.wikipedia.org",
       "count": 28,
       "group": "article",
-      "percentage": 0.07
+      "percentage": 0.06
     },
     {
       "wiki": "ja.wikivoyage.org",
       "count": 28,
       "group": "article",
-      "percentage": 0.07
+      "percentage": 0.06
     },
     {
-      "wiki": "en.wikiquote.org",
+      "wiki": "nia.wiktionary.org",
       "count": 28,
       "group": "article",
-      "percentage": 0.07
+      "percentage": 0.06
     },
     {
       "wiki": "nl.wikivoyage.org",
       "count": 28,
       "group": "article",
-      "percentage": 0.07
+      "percentage": 0.06
     },
     {
       "wiki": "ta.wikipedia.org",
@@ -1155,7 +1206,7 @@
       "percentage": 0.06
     },
     {
-      "wiki": "nia.wiktionary.org",
+      "wiki": "zgh.wikipedia.org",
       "count": 27,
       "group": "article",
       "percentage": 0.06
@@ -1185,7 +1236,13 @@
       "percentage": 0.06
     },
     {
-      "wiki": "pnb.wikipedia.org",
+      "wiki": "pa.wikipedia.org",
+      "count": 25,
+      "group": "article",
+      "percentage": 0.06
+    },
+    {
+      "wiki": "oc.wiktionary.org",
       "count": 25,
       "group": "article",
       "percentage": 0.06
@@ -1203,50 +1260,38 @@
       "percentage": 0.06
     },
     {
-      "wiki": "kcg.wikipedia.org",
-      "count": 25,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
       "wiki": "zh.wiktionary.org",
       "count": 24,
       "group": "article",
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
-      "wiki": "pa.wikipedia.org",
+      "wiki": "eo.wikivoyage.org",
       "count": 24,
       "group": "article",
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
-      "wiki": "oc.wiktionary.org",
+      "wiki": "sq.wikipedia.org",
       "count": 24,
       "group": "article",
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
       "wiki": "guw.wikipedia.org",
       "count": 24,
       "group": "article",
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
       "wiki": "ckb.wikipedia.org",
       "count": 24,
       "group": "article",
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
       "wiki": "nso.wikipedia.org",
       "count": 24,
-      "group": "article",
-      "percentage": 0.06
-    },
-    {
-      "wiki": "eo.wikivoyage.org",
-      "count": 23,
       "group": "article",
       "percentage": 0.05
     },
@@ -1263,7 +1308,19 @@
       "percentage": 0.05
     },
     {
+      "wiki": "ml.wikipedia.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
       "wiki": "guw.wiktionary.org",
+      "count": 22,
+      "group": "article",
+      "percentage": 0.05
+    },
+    {
+      "wiki": "rn.wikipedia.org",
       "count": 22,
       "group": "article",
       "percentage": 0.05
@@ -1293,14 +1350,14 @@
       "percentage": 0.05
     },
     {
-      "wiki": "ml.wikipedia.org",
+      "wiki": "ia.wikipedia.org",
       "count": 21,
       "group": "article",
       "percentage": 0.05
     },
     {
-      "wiki": "zgh.wikipedia.org",
-      "count": 21,
+      "wiki": "hyw.wikipedia.org",
+      "count": 20,
       "group": "article",
       "percentage": 0.05
     },
@@ -1311,14 +1368,8 @@
       "percentage": 0.05
     },
     {
-      "wiki": "ia.wikipedia.org",
+      "wiki": "kai.wikipedia.org",
       "count": 20,
-      "group": "article",
-      "percentage": 0.05
-    },
-    {
-      "wiki": "rn.wikipedia.org",
-      "count": 19,
       "group": "article",
       "percentage": 0.05
     },
@@ -1326,19 +1377,25 @@
       "wiki": "min.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.05
+      "percentage": 0.04
+    },
+    {
+      "wiki": "ban.wikipedia.org",
+      "count": 19,
+      "group": "article",
+      "percentage": 0.04
     },
     {
       "wiki": "shi.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.05
+      "percentage": 0.04
     },
     {
       "wiki": "vep.wikipedia.org",
       "count": 19,
       "group": "article",
-      "percentage": 0.05
+      "percentage": 0.04
     },
     {
       "wiki": "fat.wikipedia.org",
@@ -1348,12 +1405,6 @@
     },
     {
       "wiki": "ce.wikipedia.org",
-      "count": 18,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "hyw.wikipedia.org",
       "count": 18,
       "group": "article",
       "percentage": 0.04
@@ -1371,7 +1422,7 @@
       "percentage": 0.04
     },
     {
-      "wiki": "sq.wikipedia.org",
+      "wiki": "kg.wikipedia.org",
       "count": 18,
       "group": "article",
       "percentage": 0.04
@@ -1383,20 +1434,20 @@
       "percentage": 0.04
     },
     {
-      "wiki": "ban.wikipedia.org",
-      "count": 18,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
       "wiki": "be-tarask.wikipedia.org",
       "count": 18,
       "group": "article",
       "percentage": 0.04
     },
     {
-      "wiki": "kai.wikipedia.org",
+      "wiki": "ext.wikipedia.org",
       "count": 18,
+      "group": "article",
+      "percentage": 0.04
+    },
+    {
+      "wiki": "xh.wikipedia.org",
+      "count": 17,
       "group": "article",
       "percentage": 0.04
     },
@@ -1413,7 +1464,7 @@
       "percentage": 0.04
     },
     {
-      "wiki": "kg.wikipedia.org",
+      "wiki": "cv.wikipedia.org",
       "count": 17,
       "group": "article",
       "percentage": 0.04
@@ -1425,25 +1476,7 @@
       "percentage": 0.04
     },
     {
-      "wiki": "ext.wikipedia.org",
-      "count": 17,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "xh.wikipedia.org",
-      "count": 16,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
       "wiki": "kw.wikipedia.org",
-      "count": 16,
-      "group": "article",
-      "percentage": 0.04
-    },
-    {
-      "wiki": "cv.wikipedia.org",
       "count": 16,
       "group": "article",
       "percentage": 0.04
@@ -1452,34 +1485,40 @@
       "wiki": "st.wikipedia.org",
       "count": 15,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "wiki": "kaa.wikipedia.org",
       "count": 15,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "wiki": "an.wikipedia.org",
       "count": 15,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "wiki": "it.wikiquote.org",
       "count": 15,
       "group": "article",
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
-      "wiki": "ru.wikinews.org",
-      "count": 14,
+      "wiki": "sat.wikipedia.org",
+      "count": 15,
       "group": "article",
       "percentage": 0.03
     },
     {
       "wiki": "csb.wikipedia.org",
+      "count": 15,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "ru.wikinews.org",
       "count": 14,
       "group": "article",
       "percentage": 0.03
@@ -1515,6 +1554,12 @@
       "percentage": 0.03
     },
     {
+      "wiki": "sw.wiktionary.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
       "wiki": "sat.wiktionary.org",
       "count": 13,
       "group": "article",
@@ -1522,6 +1567,12 @@
     },
     {
       "wiki": "ss.wikipedia.org",
+      "count": 13,
+      "group": "article",
+      "percentage": 0.03
+    },
+    {
+      "wiki": "it.wiktionary.org",
       "count": 13,
       "group": "article",
       "percentage": 0.03
@@ -1540,18 +1591,6 @@
     },
     {
       "wiki": "ar.wikiquote.org",
-      "count": 12,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "sat.wikipedia.org",
-      "count": 12,
-      "group": "article",
-      "percentage": 0.03
-    },
-    {
-      "wiki": "it.wiktionary.org",
       "count": 12,
       "group": "article",
       "percentage": 0.03
@@ -1590,37 +1629,49 @@
       "wiki": "lt.wiktionary.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pcm.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.02
     },
     {
       "wiki": "hif.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "lfn.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
+    },
+    {
+      "wiki": "knc.wikipedia.org",
+      "count": 11,
+      "group": "article",
+      "percentage": 0.02
     },
     {
       "wiki": "sah.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "sco.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "pap.wikipedia.org",
       "count": 11,
       "group": "article",
-      "percentage": 0.03
+      "percentage": 0.02
     },
     {
       "wiki": "ar.wikibooks.org",
@@ -1636,6 +1687,12 @@
     },
     {
       "wiki": "nr.wikipedia.org",
+      "count": 10,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
+      "wiki": "pt.wikinews.org",
       "count": 10,
       "group": "article",
       "percentage": 0.02
@@ -1683,12 +1740,6 @@
       "percentage": 0.02
     },
     {
-      "wiki": "pcm.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
       "wiki": "scn.wikipedia.org",
       "count": 9,
       "group": "article",
@@ -1702,12 +1753,6 @@
     },
     {
       "wiki": "xmf.wikipedia.org",
-      "count": 9,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "knc.wikipedia.org",
       "count": 9,
       "group": "article",
       "percentage": 0.02
@@ -1761,19 +1806,7 @@
       "percentage": 0.02
     },
     {
-      "wiki": "sw.wiktionary.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
       "wiki": "bm.wikipedia.org",
-      "count": 8,
-      "group": "article",
-      "percentage": 0.02
-    },
-    {
-      "wiki": "pt.wikinews.org",
       "count": 8,
       "group": "article",
       "percentage": 0.02
@@ -1845,6 +1878,12 @@
       "percentage": 0.02
     },
     {
+      "wiki": "ps.wikipedia.org",
+      "count": 7,
+      "group": "article",
+      "percentage": 0.02
+    },
+    {
       "wiki": "hi.wikibooks.org",
       "count": 7,
       "group": "article",
@@ -1893,7 +1932,19 @@
       "percentage": 0.01
     },
     {
+      "wiki": "ts.wikipedia.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
       "wiki": "ta.wiktionary.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "es.wikibooks.org",
       "count": 6,
       "group": "article",
       "percentage": 0.01
@@ -1941,12 +1992,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "ps.wikipedia.org",
-      "count": 6,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "crh.wikipedia.org",
       "count": 6,
       "group": "article",
@@ -1977,6 +2022,12 @@
       "percentage": 0.01
     },
     {
+      "wiki": "zh.wikinews.org",
+      "count": 6,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
       "wiki": "ms.wikibooks.org",
       "count": 5,
       "group": "article",
@@ -1996,12 +2047,6 @@
     },
     {
       "wiki": "min.wiktionary.org",
-      "count": 5,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "ts.wikipedia.org",
       "count": 5,
       "group": "article",
       "percentage": 0.01
@@ -2031,7 +2076,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "es.wikibooks.org",
+      "wiki": "iba.wikipedia.org",
       "count": 5,
       "group": "article",
       "percentage": 0.01
@@ -2062,6 +2107,12 @@
     },
     {
       "wiki": "bat-smg.wikipedia.org",
+      "count": 5,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "ve.wikipedia.org",
       "count": 5,
       "group": "article",
       "percentage": 0.01
@@ -2145,12 +2196,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "iba.wikipedia.org",
-      "count": 4,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "hi.wiktionary.org",
       "count": 4,
       "group": "article",
@@ -2175,7 +2220,7 @@
       "percentage": 0.01
     },
     {
-      "wiki": "ve.wikipedia.org",
+      "wiki": "rki.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.01
@@ -2229,13 +2274,19 @@
       "percentage": 0.01
     },
     {
-      "wiki": "el.wikivoyage.org",
+      "wiki": "zh-classical.wikipedia.org",
       "count": 4,
       "group": "article",
       "percentage": 0.01
     },
     {
-      "wiki": "zh.wikinews.org",
+      "wiki": "lld.wikipedia.org",
+      "count": 4,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "el.wikivoyage.org",
       "count": 4,
       "group": "article",
       "percentage": 0.01
@@ -2272,12 +2323,6 @@
     },
     {
       "wiki": "din.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
-      "wiki": "rki.wikipedia.org",
       "count": 3,
       "group": "article",
       "percentage": 0.01
@@ -2343,12 +2388,6 @@
       "percentage": 0.01
     },
     {
-      "wiki": "zh-classical.wikipedia.org",
-      "count": 3,
-      "group": "article",
-      "percentage": 0.01
-    },
-    {
       "wiki": "mni.wikipedia.org",
       "count": 3,
       "group": "article",
@@ -2361,6 +2400,12 @@
       "percentage": 0.01
     },
     {
+      "wiki": "sh.wiktionary.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
       "wiki": "vi.wikiquote.org",
       "count": 3,
       "group": "article",
@@ -2368,6 +2413,12 @@
     },
     {
       "wiki": "roa-rup.wikipedia.org",
+      "count": 3,
+      "group": "article",
+      "percentage": 0.01
+    },
+    {
+      "wiki": "kaj.wikipedia.org",
       "count": 3,
       "group": "article",
       "percentage": 0.01
@@ -2463,6 +2514,12 @@
       "percentage": 0.0
     },
     {
+      "wiki": "eo.wikinews.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
       "wiki": "as.wikiquote.org",
       "count": 2,
       "group": "article",
@@ -2529,12 +2586,6 @@
       "percentage": 0.0
     },
     {
-      "wiki": "lld.wikipedia.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.0
-    },
-    {
       "wiki": "mnw.wiktionary.org",
       "count": 2,
       "group": "article",
@@ -2548,12 +2599,6 @@
     },
     {
       "wiki": "eo.wiktionary.org",
-      "count": 2,
-      "group": "article",
-      "percentage": 0.0
-    },
-    {
-      "wiki": "sh.wiktionary.org",
       "count": 2,
       "group": "article",
       "percentage": 0.0
@@ -2626,6 +2671,12 @@
     },
     {
       "wiki": "hak.wikipedia.org",
+      "count": 2,
+      "group": "article",
+      "percentage": 0.0
+    },
+    {
+      "wiki": "uz.wikiquote.org",
       "count": 2,
       "group": "article",
       "percentage": 0.0
@@ -2740,12 +2791,6 @@
     },
     {
       "wiki": "pl.wikiquote.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.0
-    },
-    {
-      "wiki": "eo.wikinews.org",
       "count": 1,
       "group": "article",
       "percentage": 0.0
@@ -3033,12 +3078,6 @@
       "percentage": 0.0
     },
     {
-      "wiki": "kaj.wikipedia.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.0
-    },
-    {
       "wiki": "bug.wikipedia.org",
       "count": 1,
       "group": "article",
@@ -3123,12 +3162,6 @@
       "percentage": 0.0
     },
     {
-      "wiki": "uz.wikiquote.org",
-      "count": 1,
-      "group": "article",
-      "percentage": 0.0
-    },
-    {
       "wiki": "uz.wiktionary.org",
       "count": 1,
       "group": "article",
@@ -3163,16 +3196,22 @@
       "count": 1,
       "group": "article",
       "percentage": 0.0
+    },
+    {
+      "wiki": "zh.wikibooks.org",
+      "count": 1,
+      "group": "article",
+      "percentage": 0.0
     }
   ],
   "grand_countries": [
     {
       "name": "Nigeria",
-      "count": 13025,
+      "count": 16530,
       "types": {
-        "image": 12872,
-        "video": 126,
-        "audio": 22,
+        "image": 16324,
+        "video": 173,
+        "audio": 28,
         "other": 5
       },
       "categories": [
@@ -3223,16 +3262,22 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Nigeria"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Nigeria"
+          ]
         }
       ]
     },
     {
       "name": "Ghana",
-      "count": 6858,
+      "count": 8062,
       "types": {
-        "image": 6760,
-        "video": 97,
-        "audio": 1,
+        "image": 7908,
+        "video": 144,
+        "audio": 10,
         "other": 0
       },
       "categories": [
@@ -3283,15 +3328,147 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Ghana"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Ghana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivory Coast",
+      "count": 6764,
+      "types": {
+        "image": 6721,
+        "video": 28,
+        "audio": 15,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Ivory Coast"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Ivory Coast"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burundi",
+      "count": 6740,
+      "types": {
+        "image": 6731,
+        "video": 9,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Burundi"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Burundi"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Burundi"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Burundi"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burundi"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Burundi"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Burundi"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Burundi"
+          ]
         }
       ]
     },
     {
       "name": "Cameroon",
-      "count": 6084,
+      "count": 6539,
       "types": {
-        "image": 6053,
-        "video": 29,
+        "image": 6498,
+        "video": 39,
         "audio": 2,
         "other": 0
       },
@@ -3343,16 +3520,22 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Cameroon"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Cameroon"
+          ]
         }
       ]
     },
     {
       "name": "Egypt",
-      "count": 5937,
+      "count": 6457,
       "types": {
-        "image": 5906,
-        "video": 31,
-        "audio": 0,
+        "image": 6410,
+        "video": 46,
+        "audio": 1,
         "other": 0
       },
       "categories": [
@@ -3403,129 +3586,21 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Egypt"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Ivory Coast",
-      "count": 5752,
-      "types": {
-        "image": 5738,
-        "video": 14,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Ivory Coast"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Ivory Coast"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Ivory Coast"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Burundi",
-      "count": 4948,
-      "types": {
-        "image": 4947,
-        "video": 1,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Burundi"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Burundi"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Burundi"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Burundi"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Burundi"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Burundi"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Burundi"
+            "Category:Images from Wiki Loves Africa 2023 in Egypt"
           ]
         }
       ]
     },
     {
       "name": "Uganda",
-      "count": 4841,
+      "count": 5925,
       "types": {
-        "image": 4820,
-        "video": 18,
+        "image": 5880,
+        "video": 42,
         "audio": 1,
         "other": 2
       },
@@ -3577,16 +3652,22 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Uganda"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Uganda"
+          ]
         }
       ]
     },
     {
       "name": "Kenya",
-      "count": 4586,
+      "count": 4913,
       "types": {
-        "image": 4555,
+        "image": 4880,
         "video": 31,
-        "audio": 0,
+        "audio": 2,
         "other": 0
       },
       "categories": [
@@ -3637,14 +3718,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Kenya"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Kenya"
+          ]
         }
       ]
     },
     {
       "name": "Tunisia",
-      "count": 4200,
+      "count": 4223,
       "types": {
-        "image": 4199,
+        "image": 4222,
         "video": 1,
         "audio": 0,
         "other": 0
@@ -3697,16 +3784,22 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Tunisia"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Tunisia"
+          ]
         }
       ]
     },
     {
       "name": "Tanzania",
-      "count": 3945,
+      "count": 3976,
       "types": {
-        "image": 3895,
+        "image": 3924,
         "video": 49,
-        "audio": 1,
+        "audio": 3,
         "other": 0
       },
       "categories": [
@@ -3757,16 +3850,22 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Tanzania"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Tanzania"
+          ]
         }
       ]
     },
     {
       "name": "Benin",
-      "count": 3096,
+      "count": 3491,
       "types": {
-        "image": 3020,
-        "video": 75,
-        "audio": 1,
+        "image": 3412,
+        "video": 77,
+        "audio": 2,
         "other": 0
       },
       "categories": [
@@ -3817,14 +3916,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Benin"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Benin"
+          ]
         }
       ]
     },
     {
       "name": "South Africa",
-      "count": 3003,
+      "count": 3175,
       "types": {
-        "image": 2985,
+        "image": 3157,
         "video": 17,
         "audio": 0,
         "other": 1
@@ -3877,15 +3982,21 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in South Africa"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in South Africa"
+          ]
         }
       ]
     },
     {
       "name": "Morocco",
-      "count": 2632,
+      "count": 2812,
       "types": {
-        "image": 2623,
-        "video": 8,
+        "image": 2802,
+        "video": 9,
         "audio": 0,
         "other": 1
       },
@@ -3937,15 +4048,21 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Morocco"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Morocco"
+          ]
         }
       ]
     },
     {
       "name": "Senegal",
-      "count": 1857,
+      "count": 2535,
       "types": {
-        "image": 1848,
-        "video": 8,
+        "image": 2525,
+        "video": 9,
         "audio": 1,
         "other": 0
       },
@@ -3997,14 +4114,86 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Senegal"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Senegal"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "the Democratic Republic of the Congo",
+      "count": 1792,
+      "types": {
+        "image": 1777,
+        "video": 15,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in the Democratic Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in the Democratic Republic of the Congo"
+          ]
         }
       ]
     },
     {
       "name": "Algeria",
-      "count": 1733,
+      "count": 1756,
       "types": {
-        "image": 1723,
+        "image": 1746,
         "video": 10,
         "audio": 0,
         "other": 0
@@ -4057,135 +4246,21 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Algeria"
           ]
-        }
-      ]
-    },
-    {
-      "name": "the Democratic Republic of the Congo",
-      "count": 1577,
-      "types": {
-        "image": 1565,
-        "video": 12,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in the Democratic Republic of the Congo"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in the Democratic Republic of the Congo"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in the Democratic Republic of the Congo"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Zambia",
-      "count": 1409,
-      "types": {
-        "image": 1405,
-        "video": 3,
-        "audio": 1,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Zambia"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Zambia"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Zambia"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Zambia"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Zambia"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Zambia"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Zambia"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Zambia"
+            "Category:Images from Wiki Loves Africa 2023 in Algeria"
           ]
         }
       ]
     },
     {
       "name": "Rwanda",
-      "count": 1269,
+      "count": 1740,
       "types": {
-        "image": 1264,
-        "video": 5,
+        "image": 1734,
+        "video": 6,
         "audio": 0,
         "other": 0
       },
@@ -4237,14 +4312,152 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Rwanda"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Rwanda"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Botswana",
+      "count": 1583,
+      "types": {
+        "image": 1560,
+        "video": 23,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Botswana"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Botswana"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Botswana"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Botswana"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Botswana"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Botswana"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Botswana"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Botswana"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Botswana"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zambia",
+      "count": 1455,
+      "types": {
+        "image": 1450,
+        "video": 4,
+        "audio": 1,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Zambia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Zambia"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Zambia"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Zambia"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Zambia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Zambia"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Zambia"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Zambia"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Zambia"
+          ]
         }
       ]
     },
     {
       "name": "Guinea",
-      "count": 1087,
+      "count": 1216,
       "types": {
-        "image": 1085,
+        "image": 1214,
         "video": 2,
         "audio": 0,
         "other": 0
@@ -4297,14 +4510,86 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Guinea"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Guinea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sudan",
+      "count": 1165,
+      "types": {
+        "image": 1149,
+        "video": 16,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Sudan"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Sudan"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Sudan"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Sudan"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Sudan"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Sudan"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Sudan"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Sudan"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Sudan"
+          ]
         }
       ]
     },
     {
       "name": "Ethiopia",
-      "count": 1077,
+      "count": 1104,
       "types": {
-        "image": 1072,
+        "image": 1099,
         "video": 4,
         "audio": 1,
         "other": 0
@@ -4357,125 +4642,11 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Ethiopia"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Botswana",
-      "count": 1039,
-      "types": {
-        "image": 1039,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Botswana"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Botswana"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Botswana"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Botswana"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Botswana"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Botswana"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Botswana"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Botswana"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Sudan",
-      "count": 763,
-      "types": {
-        "image": 763,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Sudan"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Sudan"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Sudan"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Sudan"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Sudan"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Sudan"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Sudan"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Sudan"
+            "Category:Images from Wiki Loves Africa 2023 in Ethiopia"
           ]
         }
       ]
@@ -4542,10 +4713,10 @@
     },
     {
       "name": "Togo",
-      "count": 709,
+      "count": 724,
       "types": {
-        "image": 706,
-        "video": 2,
+        "image": 720,
+        "video": 3,
         "audio": 1,
         "other": 0
       },
@@ -4597,14 +4768,86 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Togo"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Togo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Namibia",
+      "count": 669,
+      "types": {
+        "image": 668,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Namibia"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Namibia"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Namibia"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Namibia"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Namibia"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Namibia"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Namibia"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Namibia"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Namibia"
+          ]
         }
       ]
     },
     {
       "name": "Mali",
-      "count": 662,
+      "count": 665,
       "types": {
-        "image": 662,
+        "image": 665,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -4657,14 +4900,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Mali"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Mali"
+          ]
         }
       ]
     },
     {
       "name": "Zimbabwe",
-      "count": 612,
+      "count": 629,
       "types": {
-        "image": 608,
+        "image": 625,
         "video": 4,
         "audio": 0,
         "other": 0
@@ -4717,74 +4966,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Zimbabwe"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Burkina Faso",
-      "count": 592,
-      "types": {
-        "image": 592,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Burkina Faso"
-          ]
         },
         {
-          "year": 2015,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Burkina Faso"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Burkina Faso"
+            "Category:Images from Wiki Loves Africa 2023 in Zimbabwe"
           ]
         }
       ]
     },
     {
       "name": "Madagascar",
-      "count": 590,
+      "count": 622,
       "types": {
-        "image": 584,
+        "image": 616,
         "video": 6,
         "audio": 0,
         "other": 0
@@ -4837,14 +5032,86 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Madagascar"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Madagascar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burkina Faso",
+      "count": 604,
+      "types": {
+        "image": 603,
+        "video": 1,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Burkina Faso"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Burkina Faso"
+          ]
         }
       ]
     },
     {
       "name": "South Sudan",
-      "count": 423,
+      "count": 544,
       "types": {
-        "image": 423,
+        "image": 544,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -4891,74 +5158,38 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in South Sudan"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in South Sudan"
+          ]
         }
       ]
     },
     {
-      "name": "Namibia",
-      "count": 399,
+      "name": "Madeira",
+      "count": 401,
       "types": {
-        "image": 399,
+        "image": 401,
         "video": 0,
         "audio": 0,
         "other": 0
       },
       "categories": [
         {
-          "year": 2014,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Namibia"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Namibia"
-          ]
-        },
-        {
-          "year": 2016,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Namibia"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Namibia"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Namibia"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Namibia"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Namibia"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Namibia"
+            "Category:Images from Wiki Loves Africa 2023 in Madeira"
           ]
         }
       ]
     },
     {
       "name": "Mozambique",
-      "count": 356,
+      "count": 363,
       "types": {
-        "image": 355,
+        "image": 362,
         "video": 1,
         "audio": 0,
         "other": 0
@@ -5011,14 +5242,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Mozambique"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Mozambique"
+          ]
         }
       ]
     },
     {
       "name": "Malawi",
-      "count": 322,
+      "count": 323,
       "types": {
-        "image": 321,
+        "image": 322,
         "video": 1,
         "audio": 0,
         "other": 0
@@ -5070,6 +5307,12 @@
           "year": 2022,
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Malawi"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Malawi"
           ]
         }
       ]
@@ -5195,10 +5438,76 @@
       ]
     },
     {
-      "name": "Somalia",
-      "count": 218,
+      "name": "Niger",
+      "count": 246,
       "types": {
-        "image": 218,
+        "image": 242,
+        "video": 4,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2014,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2014 in Niger"
+          ]
+        },
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in Niger"
+          ]
+        },
+        {
+          "year": 2016,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2016 in Niger"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in Niger"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in Niger"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in Niger"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in Niger"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in Niger"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Niger"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Somalia",
+      "count": 225,
+      "types": {
+        "image": 225,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -5251,14 +5560,62 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Somalia"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Somalia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "the Central African Republic",
+      "count": 210,
+      "types": {
+        "image": 202,
+        "video": 8,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2015,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
+          ]
+        },
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in the Central African Republic"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in the Central African Republic"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in the Central African Republic"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in the Central African Republic"
+          ]
         }
       ]
     },
     {
       "name": "the Republic of the Congo",
-      "count": 189,
+      "count": 191,
       "types": {
-        "image": 188,
+        "image": 190,
         "video": 1,
         "audio": 0,
         "other": 0
@@ -5304,6 +5661,60 @@
           "year": 2022,
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in the Republic of the Congo"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in the Republic of the Congo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "count": 182,
+      "types": {
+        "image": 182,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2017,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2017 in São Tomé and Príncipe"
+          ]
+        },
+        {
+          "year": 2019,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2019 in São Tomé and Príncipe"
+          ]
+        },
+        {
+          "year": 2020,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2020 in São Tomé and Príncipe"
+          ]
+        },
+        {
+          "year": 2021,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2021 in São Tomé and Príncipe"
+          ]
+        },
+        {
+          "year": 2022,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2022 in São Tomé and Príncipe"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in São Tomé and Príncipe"
           ]
         }
       ]
@@ -5369,48 +5780,6 @@
       ]
     },
     {
-      "name": "São Tomé and Príncipe",
-      "count": 178,
-      "types": {
-        "image": 178,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in São Tomé and Príncipe"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in São Tomé and Príncipe"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in São Tomé and Príncipe"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in São Tomé and Príncipe"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in São Tomé and Príncipe"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Brazil",
       "count": 169,
       "types": {
@@ -5429,11 +5798,11 @@
       ]
     },
     {
-      "name": "Niger",
-      "count": 167,
+      "name": "Cape Verde",
+      "count": 143,
       "types": {
-        "image": 163,
-        "video": 4,
+        "image": 143,
+        "video": 0,
         "audio": 0,
         "other": 0
       },
@@ -5441,58 +5810,52 @@
         {
           "year": 2014,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Niger"
-          ]
-        },
-        {
-          "year": 2015,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in Niger"
+            "Category:Images from Wiki Loves Africa 2014 in Cape Verde"
           ]
         },
         {
           "year": 2016,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Niger"
+            "Category:Images from Wiki Loves Africa 2016 in Cape Verde"
           ]
         },
         {
           "year": 2017,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Niger"
+            "Category:Images from Wiki Loves Africa 2017 in Cape Verde"
           ]
         },
         {
           "year": 2019,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Niger"
+            "Category:Images from Wiki Loves Africa 2019 in Cape Verde"
           ]
         },
         {
           "year": 2020,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Niger"
-          ]
-        },
-        {
-          "year": 2021,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2021 in Niger"
+            "Category:Images from Wiki Loves Africa 2020 in Cape Verde"
           ]
         },
         {
           "year": 2022,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Niger"
+            "Category:Images from Wiki Loves Africa 2022 in Cape Verde"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Cape Verde"
           ]
         }
       ]
     },
     {
       "name": "Mauritius",
-      "count": 140,
+      "count": 141,
       "types": {
-        "image": 139,
+        "image": 140,
         "video": 1,
         "audio": 0,
         "other": 0
@@ -5545,62 +5908,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Mauritius"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Cape Verde",
-      "count": 137,
-      "types": {
-        "image": 137,
-        "video": 0,
-        "audio": 0,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2014,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2014 in Cape Verde"
-          ]
         },
         {
-          "year": 2016,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2016 in Cape Verde"
-          ]
-        },
-        {
-          "year": 2017,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in Cape Verde"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in Cape Verde"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in Cape Verde"
-          ]
-        },
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Cape Verde"
+            "Category:Images from Wiki Loves Africa 2023 in Mauritius"
           ]
         }
       ]
     },
     {
       "name": "Mauritania",
-      "count": 125,
+      "count": 132,
       "types": {
-        "image": 125,
+        "image": 132,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -5653,14 +5974,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Mauritania"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Mauritania"
+          ]
         }
       ]
     },
     {
       "name": "Lesotho",
-      "count": 118,
+      "count": 122,
       "types": {
-        "image": 118,
+        "image": 122,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -5695,14 +6022,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Lesotho"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Lesotho"
+          ]
         }
       ]
     },
     {
       "name": "Eswatini",
-      "count": 110,
+      "count": 112,
       "types": {
-        "image": 104,
+        "image": 106,
         "video": 6,
         "audio": 0,
         "other": 0
@@ -5743,41 +6076,35 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2021 in Eswatini"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Eswatini"
+          ]
         }
       ]
     },
     {
-      "name": "the Central African Republic",
-      "count": 100,
+      "name": "Haiti",
+      "count": 97,
       "types": {
-        "image": 100,
+        "image": 94,
         "video": 0,
-        "audio": 0,
+        "audio": 3,
         "other": 0
       },
       "categories": [
         {
-          "year": 2015,
+          "year": 2022,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2015 in the Central African Republic"
+            "Category:Images from Wiki Loves Africa 2022 in Haiti"
           ]
         },
         {
-          "year": 2017,
+          "year": 2023,
           "categories": [
-            "Category:Images from Wiki Loves Africa 2017 in the Central African Republic"
-          ]
-        },
-        {
-          "year": 2019,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2019 in the Central African Republic"
-          ]
-        },
-        {
-          "year": 2020,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2020 in the Central African Republic"
+            "Category:Images from Wiki Loves Africa 2023 in Haiti"
           ]
         }
       ]
@@ -5837,29 +6164,11 @@
       ]
     },
     {
-      "name": "Haiti",
-      "count": 81,
-      "types": {
-        "image": 78,
-        "video": 0,
-        "audio": 3,
-        "other": 0
-      },
-      "categories": [
-        {
-          "year": 2022,
-          "categories": [
-            "Category:Images from Wiki Loves Africa 2022 in Haiti"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Gabon",
-      "count": 75,
+      "count": 90,
       "types": {
-        "image": 75,
-        "video": 0,
+        "image": 88,
+        "video": 2,
         "audio": 0,
         "other": 0
       },
@@ -5910,6 +6219,12 @@
           "year": 2022,
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Gabon"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Gabon"
           ]
         }
       ]
@@ -5970,9 +6285,9 @@
     },
     {
       "name": "the Gambia",
-      "count": 65,
+      "count": 68,
       "types": {
-        "image": 65,
+        "image": 68,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -6019,14 +6334,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in the Gambia"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in the Gambia"
+          ]
         }
       ]
     },
     {
       "name": "Guinea-Bissau",
-      "count": 51,
+      "count": 52,
       "types": {
-        "image": 51,
+        "image": 52,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -6055,14 +6376,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Guinea-Bissau"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Guinea-Bissau"
+          ]
         }
       ]
     },
     {
       "name": "Equatorial Guinea",
-      "count": 44,
+      "count": 50,
       "types": {
-        "image": 43,
+        "image": 49,
         "video": 0,
         "audio": 1,
         "other": 0
@@ -6091,14 +6418,20 @@
           "categories": [
             "Category:Images from Wiki Loves Africa 2021 in Equatorial Guinea"
           ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Equatorial Guinea"
+          ]
         }
       ]
     },
     {
       "name": "Djibouti",
-      "count": 43,
+      "count": 47,
       "types": {
-        "image": 43,
+        "image": 47,
         "video": 0,
         "audio": 0,
         "other": 0
@@ -6144,6 +6477,12 @@
           "year": 2022,
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Djibouti"
+          ]
+        },
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Images from Wiki Loves Africa 2023 in Djibouti"
           ]
         }
       ]
@@ -6306,6 +6645,24 @@
           "year": 2022,
           "categories": [
             "Category:Images from Wiki Loves Africa 2022 in Eritrea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Winners of Wiki Loves Africa 2023 in Africa",
+      "count": 2,
+      "types": {
+        "image": 2,
+        "video": 0,
+        "audio": 0,
+        "other": 0
+      },
+      "categories": [
+        {
+          "year": 2023,
+          "categories": [
+            "Category:Winners of Wiki Loves Africa 2023 in Africa"
           ]
         }
       ]
@@ -6520,6 +6877,18 @@
         "year": 2016
       },
       {
+        "title": "File:Sound of light rainfall.ogg",
+        "country": "Nigeria",
+        "views": 975,
+        "commons_views": 975,
+        "total_views": 975,
+        "used_on_count": 1,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "Mijesty",
+        "license": "CC BY-SA 4.0",
+        "year": 2023
+      },
+      {
         "title": "File:Praise and Worship - Igbo Language - Holy Rosary Catholic Parish - FCT Abuja - Nigeria (2).ogg",
         "country": "Nigeria",
         "views": 788,
@@ -6568,6 +6937,18 @@
         "year": 2016
       },
       {
+        "title": "File:Change-immersion.ogg",
+        "country": "Nigeria",
+        "views": 399,
+        "commons_views": 399,
+        "total_views": 399,
+        "used_on_count": 0,
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "author": "ItzAbdullahi",
+        "license": "CC BY-SA 4.0",
+        "year": 2023
+      },
+      {
         "title": "File:Hard ground the play.ogg",
         "country": "Nigeria",
         "views": 396,
@@ -6614,67 +6995,48 @@
         "author": "Arch-Angel Raphael the Artist",
         "license": "CC BY-SA 4.0",
         "year": 2016
-      },
-      {
-        "title": "File:Audio percusión africana.ogg",
-        "country": "Equatorial Guinea",
-        "views": 259,
-        "commons_views": 259,
-        "total_views": 259,
-        "used_on_count": 1,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Virgilio Brice",
-        "license": "CC BY-SA 4.0",
-        "year": 2017
-      },
-      {
-        "title": "File:Blekete rhythm.wav",
-        "country": "Togo",
-        "views": 216,
-        "commons_views": 216,
-        "total_views": 216,
-        "used_on_count": 0,
-        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
-        "author": "Natascia Silverio",
-        "license": "CC BY-SA 4.0",
-        "year": 2016
       }
     ]
   },
   "contributor_retention": [
     {
       "min_years": 1,
-      "count": 9261,
+      "count": 9906,
       "percentage": 100.0
     },
     {
       "min_years": 2,
-      "count": 401,
-      "percentage": 4.3
+      "count": 477,
+      "percentage": 4.8
     },
     {
       "min_years": 3,
-      "count": 107,
-      "percentage": 1.2
+      "count": 130,
+      "percentage": 1.3
     },
     {
       "min_years": 4,
-      "count": 43,
-      "percentage": 0.5
+      "count": 56,
+      "percentage": 0.6
     },
     {
       "min_years": 5,
-      "count": 20,
-      "percentage": 0.2
+      "count": 28,
+      "percentage": 0.3
     },
     {
       "min_years": 6,
-      "count": 7,
+      "count": 10,
       "percentage": 0.1
     },
     {
       "min_years": 7,
-      "count": 3,
+      "count": 6,
+      "percentage": 0.1
+    },
+    {
+      "min_years": 8,
+      "count": 1,
       "percentage": 0.0
     }
   ],
@@ -6790,28 +7152,42 @@
         "8+": 0
       },
       "most_contests": 7
+    },
+    {
+      "year": 2023,
+      "first_time": 645,
+      "returning": 112,
+      "loyal": 15,
+      "bands": {
+        "1": 645,
+        "2": 76,
+        "3-4": 36,
+        "5-7": 14,
+        "8+": 1
+      },
+      "most_contests": 8
     }
   ],
   "participation_distribution": [
     {
       "contests": 1,
-      "count": 8860
+      "count": 9429
     },
     {
       "contests": 2,
-      "count": 294
+      "count": 347
     },
     {
       "contests": 3,
-      "count": 64
+      "count": 74
     },
     {
       "contests": 4,
-      "count": 23
+      "count": 28
     },
     {
       "contests": 5,
-      "count": 13
+      "count": 18
     },
     {
       "contests": 6,
@@ -6819,7 +7195,11 @@
     },
     {
       "contests": 7,
-      "count": 3
+      "count": 5
+    },
+    {
+      "contests": 8,
+      "count": 1
     }
   ],
   "contest_years": [
@@ -6830,9 +7210,37 @@
     2019,
     2020,
     2021,
-    2022
+    2022,
+    2023
   ],
   "loyal_contributors": [
+    {
+      "user": "IssamBarhoumi",
+      "contests": 8,
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023
+      ]
+    },
+    {
+      "user": "Ahmed Emad H",
+      "contests": 7,
+      "years": [
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
     {
       "user": "Dezedien",
       "contests": 7,
@@ -6847,7 +7255,7 @@
       ]
     },
     {
-      "user": "IssamBarhoumi",
+      "user": "Noomen9",
       "contests": 7,
       "years": [
         2014,
@@ -6856,7 +7264,7 @@
         2017,
         2019,
         2020,
-        2021
+        2023
       ]
     },
     {
@@ -6873,15 +7281,40 @@
       ]
     },
     {
-      "user": "Ahmed Emad H",
-      "contests": 6,
+      "user": "SAgbley",
+      "contests": 7,
       "years": [
         2016,
         2017,
         2019,
         2020,
         2021,
-        2022
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Amuzujoe",
+      "contests": 6,
+      "years": [
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Dotun55",
+      "contests": 6,
+      "years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -6897,38 +7330,37 @@
       ]
     },
     {
-      "user": "Noomen9",
+      "user": "Kwameghana(Bright Kwame Ayisi)",
       "contests": 6,
       "years": [
         2014,
         2015,
-        2016,
-        2017,
         2019,
-        2020
-      ]
-    },
-    {
-      "user": "SAgbley",
-      "contests": 6,
-      "years": [
-        2016,
-        2017,
-        2019,
-        2020,
         2021,
-        2022
+        2022,
+        2023
       ]
     },
     {
-      "user": "Amuzujoe",
+      "user": "Adelbayoumi",
       "contests": 5,
       "years": [
         2017,
         2019,
         2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Adoscam",
+      "contests": 5,
+      "years": [
+        2019,
+        2020,
         2021,
-        2022
+        2022,
+        2023
       ]
     },
     {
@@ -6954,17 +7386,6 @@
       ]
     },
     {
-      "user": "Dotun55",
-      "contests": 5,
-      "years": [
-        2016,
-        2019,
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Farajiibrahim",
       "contests": 5,
       "years": [
@@ -6973,6 +7394,17 @@
         2019,
         2020,
         2021
+      ]
+    },
+    {
+      "user": "Fawaz.tairou",
+      "contests": 5,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7009,6 +7441,17 @@
       ]
     },
     {
+      "user": "Hozyen",
+      "contests": 5,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "Joy Agyepong",
       "contests": 5,
       "years": [
@@ -7020,14 +7463,25 @@
       ]
     },
     {
-      "user": "Kwameghana(Bright Kwame Ayisi)",
+      "user": "Kateregga1",
       "contests": 5,
       "years": [
         2014,
         2015,
+        2017,
+        2020,
+        2023
+      ]
+    },
+    {
+      "user": "Myousry6666",
+      "contests": 5,
+      "years": [
         2019,
+        2020,
         2021,
-        2022
+        2022,
+        2023
       ]
     },
     {
@@ -7053,6 +7507,28 @@
       ]
     },
     {
+      "user": "Serieminou",
+      "contests": 5,
+      "years": [
+        2017,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "SharonDawn",
+      "contests": 5,
+      "years": [
+        2017,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "Thesupermat",
       "contests": 5,
       "years": [
@@ -7074,16 +7550,6 @@
       ]
     },
     {
-      "user": "Adelbayoumi",
-      "contests": 4,
-      "years": [
-        2017,
-        2019,
-        2020,
-        2022
-      ]
-    },
-    {
       "user": "Adil Badreddine",
       "contests": 4,
       "years": [
@@ -7094,13 +7560,63 @@
       ]
     },
     {
-      "user": "Adoscam",
+      "user": "Alvinategyeka",
       "contests": 4,
       "years": [
         2019,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Aminucrus",
+      "contests": 4,
+      "years": [
         2020,
         2021,
-        2022
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Bigfall91",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "BONGINKOSI",
+      "contests": 4,
+      "years": [
+        2019,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "CapitainAfrika",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "DaSupremo",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7114,13 +7630,43 @@
       ]
     },
     {
-      "user": "Fawaz.tairou",
+      "user": "Dumbassman",
       "contests": 4,
       "years": [
         2019,
         2020,
         2021,
-        2022
+        2023
+      ]
+    },
+    {
+      "user": "Fiktube",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Fquasie",
+      "contests": 4,
+      "years": [
+        2017,
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "GATETE Pacifique",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7130,16 +7676,6 @@
         2017,
         2019,
         2020,
-        2022
-      ]
-    },
-    {
-      "user": "Hozyen",
-      "contests": 4,
-      "years": [
-        2019,
-        2020,
-        2021,
         2022
       ]
     },
@@ -7164,13 +7700,13 @@
       ]
     },
     {
-      "user": "Kateregga1",
+      "user": "Kamboo19",
       "contests": 4,
       "years": [
-        2014,
-        2015,
-        2017,
-        2020
+        2020,
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7214,6 +7750,16 @@
       ]
     },
     {
+      "user": "Mona Hassan Abo-Abda",
+      "contests": 4,
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "MrSciComm",
       "contests": 4,
       "years": [
@@ -7221,16 +7767,6 @@
         2015,
         2016,
         2017
-      ]
-    },
-    {
-      "user": "Myousry6666",
-      "contests": 4,
-      "years": [
-        2019,
-        2020,
-        2021,
-        2022
       ]
     },
     {
@@ -7254,23 +7790,13 @@
       ]
     },
     {
-      "user": "Serieminou",
+      "user": "Sayd224",
       "contests": 4,
       "years": [
-        2017,
         2020,
         2021,
-        2022
-      ]
-    },
-    {
-      "user": "SharonDawn",
-      "contests": 4,
-      "years": [
-        2017,
-        2020,
-        2021,
-        2022
+        2022,
+        2023
       ]
     },
     {
@@ -7303,6 +7829,24 @@
       ]
     },
     {
+      "user": "Afek91",
+      "contests": 3,
+      "years": [
+        2016,
+        2017,
+        2023
+      ]
+    },
+    {
+      "user": "Afrib",
+      "contests": 3,
+      "years": [
+        2019,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "African Hope",
       "contests": 3,
       "years": [
@@ -7321,21 +7865,21 @@
       ]
     },
     {
+      "user": "Aimty17",
+      "contests": 3,
+      "years": [
+        2019,
+        2020,
+        2023
+      ]
+    },
+    {
       "user": "Allahya kwada",
       "contests": 3,
       "years": [
         2016,
         2017,
         2019
-      ]
-    },
-    {
-      "user": "Alvinategyeka",
-      "contests": 3,
-      "years": [
-        2019,
-        2021,
-        2022
       ]
     },
     {
@@ -7357,12 +7901,12 @@
       ]
     },
     {
-      "user": "Aminucrus",
+      "user": "Ayorinde Ogundele",
       "contests": 3,
       "years": [
-        2020,
         2021,
-        2022
+        2022,
+        2023
       ]
     },
     {
@@ -7384,15 +7928,6 @@
       ]
     },
     {
-      "user": "Bigfall91",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Bile rene",
       "contests": 3,
       "years": [
@@ -7408,15 +7943,6 @@
         2019,
         2020,
         2021
-      ]
-    },
-    {
-      "user": "BONGINKOSI",
-      "contests": 3,
-      "years": [
-        2019,
-        2021,
-        2022
       ]
     },
     {
@@ -7438,15 +7964,6 @@
       ]
     },
     {
-      "user": "CapitainAfrika",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Charstone Simon",
       "contests": 3,
       "years": [
@@ -7465,21 +7982,39 @@
       ]
     },
     {
-      "user": "DaSupremo",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
-      "user": "Dumbassman",
+      "user": "Danearlaffo",
       "contests": 3,
       "years": [
         2019,
         2020,
-        2021
+        2023
+      ]
+    },
+    {
+      "user": "DarwIn",
+      "contests": 3,
+      "years": [
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Dixon099",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Ecobrown",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7510,24 +8045,6 @@
       ]
     },
     {
-      "user": "Fiktube",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
-      "user": "Fquasie",
-      "contests": 3,
-      "years": [
-        2017,
-        2020,
-        2022
-      ]
-    },
-    {
       "user": "Frederic PAPY",
       "contests": 3,
       "years": [
@@ -7537,21 +8054,21 @@
       ]
     },
     {
-      "user": "GATETE Pacifique",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
-      ]
-    },
-    {
       "user": "Geertivp",
       "contests": 3,
       "years": [
         2016,
         2020,
         2022
+      ]
+    },
+    {
+      "user": "Germain92",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7591,12 +8108,30 @@
       ]
     },
     {
+      "user": "James Moore200",
+      "contests": 3,
+      "years": [
+        2020,
+        2021,
+        2023
+      ]
+    },
+    {
       "user": "Ji-Elle",
       "contests": 3,
       "years": [
         2016,
         2019,
         2020
+      ]
+    },
+    {
+      "user": "Jozef020",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7615,15 +8150,6 @@
         2014,
         2015,
         2016
-      ]
-    },
-    {
-      "user": "Kamboo19",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
       ]
     },
     {
@@ -7654,12 +8180,48 @@
       ]
     },
     {
+      "user": "KODJOME Romaric",
+      "contests": 3,
+      "years": [
+        2019,
+        2020,
+        2023
+      ]
+    },
+    {
+      "user": "Kolobetsoo",
+      "contests": 3,
+      "years": [
+        2020,
+        2021,
+        2023
+      ]
+    },
+    {
       "user": "Locally225",
       "contests": 3,
       "years": [
         2016,
         2017,
         2020
+      ]
+    },
+    {
+      "user": "Manouka",
+      "contests": 3,
+      "years": [
+        2016,
+        2017,
+        2023
+      ]
+    },
+    {
+      "user": "Max MBAKOP",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
       ]
     },
     {
@@ -7696,15 +8258,6 @@
         2016,
         2017,
         2020
-      ]
-    },
-    {
-      "user": "Mona Hassan Abo-Abda",
-      "contests": 3,
-      "years": [
-        2020,
-        2021,
-        2022
       ]
     },
     {
@@ -7753,6 +8306,15 @@
       ]
     },
     {
+      "user": "Mwintirew",
+      "contests": 3,
+      "years": [
+        2016,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "Natnael Tadele",
       "contests": 3,
       "years": [
@@ -7762,12 +8324,39 @@
       ]
     },
     {
+      "user": "Ndahiro derrick",
+      "contests": 3,
+      "years": [
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "user": "Ngostary2k",
+      "contests": 3,
+      "years": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
       "user": "Ngumenawesamson",
       "contests": 3,
       "years": [
         2015,
         2016,
         2017
+      ]
+    },
+    {
+      "user": "Omagxii",
+      "contests": 3,
+      "years": [
+        2019,
+        2020,
+        2023
       ]
     },
     {
@@ -7807,6 +8396,15 @@
       ]
     },
     {
+      "user": "Sagiomhza",
+      "contests": 3,
+      "years": [
+        2017,
+        2019,
+        2023
+      ]
+    },
+    {
       "user": "Saliousoft",
       "contests": 3,
       "years": [
@@ -7816,12 +8414,12 @@
       ]
     },
     {
-      "user": "Sayd224",
+      "user": "Shoodho",
       "contests": 3,
       "years": [
         2020,
         2021,
-        2022
+        2023
       ]
     },
     {
@@ -7831,6 +8429,15 @@
         2017,
         2019,
         2020
+      ]
+    },
+    {
+      "user": "Solasly",
+      "contests": 3,
+      "years": [
+        2020,
+        2021,
+        2023
       ]
     },
     {
@@ -7849,6 +8456,15 @@
         2016,
         2017,
         2019
+      ]
+    },
+    {
+      "user": "VALENTIN NVJ",
+      "contests": 3,
+      "years": [
+        2019,
+        2022,
+        2023
       ]
     },
     {
@@ -15517,6 +16133,961 @@
       "license": "CC BY-SA 4.0",
       "author": "Vanmulondo",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/A_white_colubus_monkey_looks_on_while_nestled_in_the_tree._Their_natural_habitats_are_forests_and_they_can_be_found_in_Kibale_National_Forest_in_Uganda.jpg/500px-A_white_colubus_monkey_looks_on_while_nestled_in_the_tree._Their_natural_habitats_are_forests_and_they_can_be_found_in_Kibale_National_Forest_in_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Auyo village flood 06.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "1st prize",
+      "uploader": "SMMIMAGES",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "SMMIMAGES",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Auyo_village_flood_06.jpg/500px-Auyo_village_flood_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Auyo"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2024/Communication/Ten_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2025/Communication/Eleven_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2026/Communication/Twelve_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Loves_Africa_2027/Communication/Thirteen_Years_of_Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q122927021"
+        }
+      ],
+      "core_usage_count": 2
+    },
+    {
+      "title": "File:Stormy day in somalia.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "2nd prize",
+      "uploader": "Negonasr",
+      "country": "Somalia",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Negonasr",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stormy_day_in_somalia.jpg/500px-Stormy_day_in_somalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "es.wikipedia.org",
+          "title": "Estabilización_de_países_frágiles"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Kids and the river.jpg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "3rd prize",
+      "uploader": "MOHAMEDOSMAN27",
+      "country": "Sudan",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "MOHAMEDOSMAN27",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kids_and_the_river.jpg/500px-Kids_and_the_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Change-immersion.ogg",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "Best audio",
+      "uploader": "ItzAbdullahi",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "ItzAbdullahi",
+      "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:GOOD YESTERDAYS WIKI LOVES AFRICA 2023 By Green Wilfred Somoni.webm",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "Best video",
+      "uploader": "Green Wilfred Somoni",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Green Wilfred Somoni",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/GOOD_YESTERDAYS_WIKI_LOVES_AFRICA_2023_By_Green_Wilfred_Somoni.webm/500px-GOOD_YESTERDAYS_WIKI_LOVES_AFRICA_2023_By_Green_Wilfred_Somoni.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Last Stand.webm",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "Africa Environment video prize",
+      "uploader": "Aminucrus",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Aminucrus",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Last_Stand.webm/500px-Last_Stand.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/en"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/ko"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/fr"
+        },
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_In_Africa/Wiki_Loves_Africa/de"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Climat et Météo Atelier Wiki Loves Africa Côte d'ivoire Fan Club 2023.webm",
+      "scope": "international",
+      "prize_country": null,
+      "prize": "Africa Environment special collection (13 videos)",
+      "uploader": "Kamboo19",
+      "country": null,
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Kamboo19",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Climat_et_M%C3%A9t%C3%A9o_Atelier_Wiki_Loves_Africa_C%C3%B4te_d%27ivoire_Fan_Club_2023.webm/500px-Climat_et_M%C3%A9t%C3%A9o_Atelier_Wiki_Loves_Africa_C%C3%B4te_d%27ivoire_Fan_Club_2023.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Maun - Botswana.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Monamodi74",
+      "country": "Botswana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Monamodi74",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Maun_-_Botswana.jpg/500px-Maun_-_Botswana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Plumeria Plant.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Abbie David",
+      "country": "Botswana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Abbie David",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Plumeria_Plant.jpg/500px-Plumeria_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:The sunset dawn.jpg",
+      "scope": "national",
+      "prize_country": "Botswana",
+      "prize": null,
+      "uploader": "Christian Baffy",
+      "country": "Botswana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Christian Baffy",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/The_sunset_dawn.jpg/500px-The_sunset_dawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Climat de pluie à Muramvya ville.jpg",
+      "scope": "national",
+      "prize_country": "Burundi",
+      "prize": null,
+      "uploader": "NIHEREWENIMANA Richard",
+      "country": "Burundi",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "NIHEREWENIMANA Richard",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Climat_de_pluie_%C3%A0_Muramvya_ville.jpg/500px-Climat_de_pluie_%C3%A0_Muramvya_ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Le coucher du soleil sur le lac Tanganyika.jpg",
+      "scope": "national",
+      "prize_country": "Burundi",
+      "prize": null,
+      "uploader": "Ntahonsigaye",
+      "country": "Burundi",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Ntahonsigaye",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Le_coucher_du_soleil_sur_le_lac_Tanganyika.jpg/500px-Le_coucher_du_soleil_sur_le_lac_Tanganyika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Ibarabara rija I Rwasazi.jpg",
+      "scope": "national",
+      "prize_country": "Burundi",
+      "prize": null,
+      "uploader": "NZISABIRA Léopold",
+      "country": "Burundi",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "NZISABIRA Léopold",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ibarabara_rija_I_Rwasazi.jpg/500px-Ibarabara_rija_I_Rwasazi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Des enfants rentrent des classes.png",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "HAMIDOU KAOU 6767",
+      "country": "Cameroon",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "HAMIDOU KAOU 6767",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Des_enfants_rentrent_des_classes.png/500px-Des_enfants_rentrent_des_classes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Les parapluies envahissent la rue 05.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "Sidoine MBOGNI",
+      "country": "Cameroon",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Sidoine Mbogni",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Les_parapluies_envahissent_la_rue_05.jpg/500px-Les_parapluies_envahissent_la_rue_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Dans le sable.jpg",
+      "scope": "national",
+      "prize_country": "Cameroon",
+      "prize": null,
+      "uploader": "MEKEM Z. Prosper",
+      "country": "Cameroon",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "MEKEM Z. Prosper",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dans_le_sable.jpg/500px-Dans_le_sable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Eaux stagnantes suite aux pluies abondantes à Goma.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Patient Rwamigabo",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Patient Rwamigabo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Eaux_stagnantes_suite_aux_pluies_abondantes_%C3%A0_Goma.jpg/500px-Eaux_stagnantes_suite_aux_pluies_abondantes_%C3%A0_Goma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:PXL 20230331 124851528.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Lydie maliki",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Lydie maliki",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/PXL_20230331_124851528.jpg/500px-PXL_20230331_124851528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Gauging rainfall in Kinshasa.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Kimmyfari",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Kimmyfari",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Gauging_rainfall_in_Kinshasa.jpg/500px-Gauging_rainfall_in_Kinshasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:PXL 20221231 113427087.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Lydie maliki",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Lydie maliki",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/PXL_20221231_113427087.jpg/500px-PXL_20221231_113427087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Lac vert RDC.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Josue Joe Makuta",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Josue Joe Makuta",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lac_vert_RDC.jpg/500px-Lac_vert_RDC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Goma"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Congo River views.jpg",
+      "scope": "national",
+      "prize_country": "Democratic Republic of the Congo",
+      "prize": null,
+      "uploader": "Kimmyfari",
+      "country": "the Democratic Republic of the Congo",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Kimmyfari",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Congo_River_views.jpg/500px-Congo_River_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Borno Boy Canoeing in the River in Maiduguri (1).jpg",
+      "scope": "national",
+      "prize_country": "Fulfulde Community",
+      "prize": null,
+      "uploader": "Zarerh",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Zarerh",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Borno_Boy_Canoeing_in_the_River_in_Maiduguri_%281%29.jpg/500px-Borno_Boy_Canoeing_in_the_River_in_Maiduguri_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Maiduguri"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Beautiful clear blue sky.jpg",
+      "scope": "national",
+      "prize_country": "Fulfulde Community",
+      "prize": null,
+      "uploader": "Awwerl",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Awwerl",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Beautiful_clear_blue_sky.jpg/500px-Beautiful_clear_blue_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Fallen tree on hilltop.jpg",
+      "scope": "national",
+      "prize_country": "Fulfulde Community",
+      "prize": null,
+      "uploader": "Fatheema",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Fatheema",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Fallen_tree_on_hilltop.jpg/500px-Fallen_tree_on_hilltop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:ANKOMAH 20221122-009.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Ernest Ankomah Frimpong",
+      "country": "Ghana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Ernest Ankomah Frimpong",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ANKOMAH_20221122-009.jpg/500px-ANKOMAH_20221122-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Coastal_erosion"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Sea_level_rise"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Climate_change_in_Africa"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Canjin_yanayi_a_Afirka"
+        },
+        {
+          "wiki": "tn.wikipedia.org",
+          "title": "Phetogo_ya_seemo_sa_loapi_mo_Aforika"
+        },
+        {
+          "wiki": "zh.wikipedia.org",
+          "title": "海平面上升"
+        },
+        {
+          "wiki": "zh.wikipedia.org",
+          "title": "海岸侵蝕"
+        }
+      ],
+      "core_usage_count": 7
+    },
+    {
+      "title": "File:View of the Volta Lake on the Adomi Bridge.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Afimaame",
+      "country": "Ghana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Afimaame",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/View_of_the_Volta_Lake_on_the_Adomi_Bridge.jpg/500px-View_of_the_Volta_Lake_on_the_Adomi_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Early morning in Ghana at Labadi Beach Accra.jpg",
+      "scope": "national",
+      "prize_country": "Ghana",
+      "prize": null,
+      "uploader": "Mr Khal",
+      "country": "Ghana",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Mr Khal",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Early_morning_in_Ghana_at_Labadi_Beach_Accra.jpg/500px-Early_morning_in_Ghana_at_Labadi_Beach_Accra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Rained again 02.jpg",
+      "scope": "national",
+      "prize_country": "Igbo Community",
+      "prize": null,
+      "uploader": "Ogalihillary",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Ogalihillary",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Rained_again_02.jpg/500px-Rained_again_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Setting sun 3.jpg",
+      "scope": "national",
+      "prize_country": "Igbo Community",
+      "prize": null,
+      "uploader": "Nwonwu Uchechukwu P",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Nwonwu Uchechukwu P",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Setting_sun_3.jpg/500px-Setting_sun_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Sunset in veritas university boys hostel.jpg",
+      "scope": "national",
+      "prize_country": "Igbo Community",
+      "prize": null,
+      "uploader": "Solomonwada",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Solomonwada",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sunset_in_veritas_university_boys_hostel.jpg/500px-Sunset_in_veritas_university_boys_hostel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Umbrellas on a mission.jpg",
+      "scope": "national",
+      "prize_country": "Igbo Community",
+      "prize": null,
+      "uploader": null,
+      "country": null,
+      "year": 2023,
+      "license": "Unknown",
+      "author": null,
+      "thumb": "",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:The Avis dam.jpg",
+      "scope": "national",
+      "prize_country": "Namibia",
+      "prize": null,
+      "uploader": "Pekondjelo Himufe",
+      "country": "Namibia",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Pekondjelo Himufe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/The_Avis_dam.jpg/500px-The_Avis_dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:The life-Giver by Fredrick Leica.jpg",
+      "scope": "national",
+      "prize_country": "Namibia",
+      "prize": null,
+      "uploader": "Fredrickleica",
+      "country": "Namibia",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Fredrickleica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_life-Giver_by_Fredrick_Leica.jpg/500px-The_life-Giver_by_Fredrick_Leica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Ponds covered with clouds and lilies in Northern Namibia.jpg",
+      "scope": "national",
+      "prize_country": "Namibia",
+      "prize": null,
+      "uploader": "Shikoha Tautiko",
+      "country": "Namibia",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Shikoha Tautiko",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ponds_covered_with_clouds_and_lilies_in_Northern_Namibia.jpg/500px-Ponds_covered_with_clouds_and_lilies_in_Northern_Namibia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Un véhicule embourbé.jpg",
+      "scope": "national",
+      "prize_country": "Niger",
+      "prize": null,
+      "uploader": "Faride.boureima",
+      "country": "Niger",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Faride.boureima",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Un_v%C3%A9hicule_embourb%C3%A9.jpg/500px-Un_v%C3%A9hicule_embourb%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Wake_Up_Afrique/Projets/Wiki_Loves_Africa_2023_in_Niger"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:La grotte de Hyènes de Karou Gorou 06.jpg",
+      "scope": "national",
+      "prize_country": "Niger",
+      "prize": null,
+      "uploader": "Constantin BLAM DIMOUGNA KADEBE",
+      "country": "Niger",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Constantin BLAM DIMOUGNA KADEBE",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_grotte_de_Hy%C3%A8nes_de_Karou_Gorou_06.jpg/500px-La_grotte_de_Hy%C3%A8nes_de_Karou_Gorou_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Wake_Up_Afrique/Projets/Wiki_Loves_Africa_2023_in_Niger"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Fleuve Niger à Niamey.jpg",
+      "scope": "national",
+      "prize_country": "Niger",
+      "prize": null,
+      "uploader": "Djida jida",
+      "country": "Niger",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Djida jida",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Fleuve_Niger_%C3%A0_Niamey.jpg/500px-Fleuve_Niger_%C3%A0_Niamey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_Wake_Up_Afrique/Projets/Wiki_Loves_Africa_2023_in_Niger"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Flood survival.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Hansel ohioma",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Hansel ohioma",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Flood_survival.jpg/500px-Flood_survival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ar.wikipedia.org",
+          "title": "فيضانات_إفريقيا_2022"
+        },
+        {
+          "wiki": "dag.wikipedia.org",
+          "title": "2022_Africa_floods"
+        },
+        {
+          "wiki": "en.wikipedia.org",
+          "title": "Natural_disasters_in_Nigeria"
+        },
+        {
+          "wiki": "fr.wikipedia.org",
+          "title": "Inondations_en_Afrique_en_2022"
+        },
+        {
+          "wiki": "ha.wikipedia.org",
+          "title": "Ambaliyar_Afirka_ta_2022"
+        },
+        {
+          "wiki": "ig.wikipedia.org",
+          "title": "Idei_mmiri_n'Africa_n'afọ_2022"
+        },
+        {
+          "wiki": "rw.wikipedia.org",
+          "title": "Umwuzure"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q110772098"
+        }
+      ],
+      "core_usage_count": 8
+    },
+    {
+      "title": "File:Water harvest.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "Sadiq Mustapha",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Sadiq Mustapha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Water_harvest.jpg/500px-Water_harvest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "ff.wikipedia.org",
+          "title": "Mustapha_sule_lamido"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:Plastic sea 3.jpg",
+      "scope": "national",
+      "prize_country": "Nigeria",
+      "prize": null,
+      "uploader": "ItzAbdullahi",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "ItzAbdullahi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Plastic_sea_3.jpg/500px-Plastic_sea_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Des cocotiers sous le vent 03.jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "Bérenger504",
+      "country": "Senegal",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Bérenger504",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Des_cocotiers_sous_le_vent_03.jpg/500px-Des_cocotiers_sous_le_vent_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Sunrise after the first rains.jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "NoahElhardt",
+      "country": "Senegal",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "NoahElhardt",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sunrise_after_the_first_rains.jpg/500px-Sunrise_after_the_first_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikimedia_Community_User_Group_Sénégal/Activités_2023"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Malibu Glof Sud.jpg",
+      "scope": "national",
+      "prize_country": "Senegal",
+      "prize": null,
+      "uploader": "Issiaga0",
+      "country": "Senegal",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Issiaga0",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Malibu_Glof_Sud.jpg/500px-Malibu_Glof_Sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wikimedia_Community_User_Group_Sénégal/Activités_2023"
+        },
+        {
+          "wiki": "www.wikidata.org",
+          "title": "Q30744429"
+        }
+      ],
+      "core_usage_count": 1
+    },
+    {
+      "title": "File:A cloudy weather indicating rain.jpg",
+      "scope": "national",
+      "prize_country": "Wiki For Senior Citizens Network",
+      "prize": null,
+      "uploader": "Chiemezie Atama",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Chiemezie Atama",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_cloudy_weather_indicating_rain.jpg/500px-A_cloudy_weather_indicating_rain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_For_Senior_Citizens_Network/Events"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:A photo of preserved environment from Climate change.jpg",
+      "scope": "national",
+      "prize_country": "Wiki For Senior Citizens Network",
+      "prize": null,
+      "uploader": "Okpashira",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Okpashira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_photo_of_preserved_environment_from_Climate_change.jpg/500px-A_photo_of_preserved_environment_from_Climate_change.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_For_Senior_Citizens_Network/Events"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:DRYING WATER WAY.jpg",
+      "scope": "national",
+      "prize_country": "Wiki For Senior Citizens Network",
+      "prize": null,
+      "uploader": "Obihoja",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Obihoja",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/DRYING_WATER_WAY.jpg/500px-DRYING_WATER_WAY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [
+        {
+          "wiki": "meta.wikimedia.org",
+          "title": "Wiki_For_Senior_Citizens_Network/Events"
+        }
+      ],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Home from a distance.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "Sagiomhza",
+      "country": "Uganda",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Muhumuza Joseph",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Home_from_a_distance.jpg/500px-Home_from_a_distance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Moment of a life saver at the right time.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "Jameswasswa",
+      "country": "Uganda",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Jameswasswa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moment_of_a_life_saver_at_the_right_time.jpg/500px-Moment_of_a_life_saver_at_the_right_time.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Irrigation Dam1.jpg",
+      "scope": "national",
+      "prize_country": "Uganda",
+      "prize": null,
+      "uploader": "Dixon099",
+      "country": "Uganda",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Dixon099",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Irrigation_Dam1.jpg/500px-Irrigation_Dam1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Flood over flow road.jpg",
+      "scope": "national",
+      "prize_country": "Yoruba Community",
+      "prize": null,
+      "uploader": "Tunesh247",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Tunesh247",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Flood_over_flow_road.jpg/500px-Flood_over_flow_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Photo of a laden lorry transporting woods.jpg",
+      "scope": "national",
+      "prize_country": "Yoruba Community",
+      "prize": null,
+      "uploader": "Yemi festus",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Yemi festus",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Photo_of_a_laden_lorry_transporting_woods.jpg/500px-Photo_of_a_laden_lorry_transporting_woods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "usage": [],
+      "core_usage_count": 0
+    },
+    {
+      "title": "File:Waste Hill at Agbara.jpg",
+      "scope": "national",
+      "prize_country": "Yoruba Community",
+      "prize": null,
+      "uploader": "Willytouch",
+      "country": "Nigeria",
+      "year": 2023,
+      "license": "CC BY-SA 4.0",
+      "author": "Willytouch",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Waste_Hill_at_Agbara.jpg/500px-Waste_Hill_at_Agbara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "usage": [],
       "core_usage_count": 0
     }
