@@ -1,16 +1,16 @@
-[2023] international: Category:Wiki Loves Africa 2023 winning pictures (6 files directly in it)
-[2023] national: Commons:Wiki Loves Africa 2023/National winners -> 14 countries, 46 files
+[2024] international: Category:Wiki Loves Africa 2024 winning pictures (8 files directly in it)
+[2024] national: Commons:Wiki Loves Africa 2024/National winners -> 14 countries, 42 files
+        Benin: 3
         Botswana: 3
-        Burundi: 3
-        Cameroon: 3
-        Democratic Republic of the Congo: 6
-        Fulfulde Community: 3
-        Ghana: 3
         Igbo Community: 4
+        Zimbabwe: 3
+        Burundi: 3
+        Madagascar: 3
         Namibia: 3
-        Niger: 3
+        Republic of the Congo: 3
         Nigeria: 3
+        Niger: 3
+        Ghana: 3
         Senegal: 3
-        Wiki For Senior Citizens Network: 3
-        Uganda: 3
-        Yoruba Community: 3
+        Togo: 3
+        Central African Republic: 2

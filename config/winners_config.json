@@ -410,14 +410,54 @@
   },
   "2024": {
     "international": [
-      "Category:Wiki Loves Africa 2024 winning pictures"
+      {
+        "file": "File:L'artisan graveur.jpg",
+        "prize": "1st prize"
+      },
+      {
+        "file": "File:تجفيف زهور عباد القمر.jpg",
+        "prize": "2nd prize (tied)"
+      },
+      {
+        "file": "File:Gusarura Icyayi.jpg",
+        "prize": "2nd prize (tied)"
+      },
+      {
+        "file": "File:MN004.jpg",
+        "prize": "3rd prize"
+      },
+      {
+        "file": "File:Ahmadu Bello University Zaria Students works for Africa create.webm",
+        "prize": "Narrative video prize"
+      },
+      {
+        "file": "File:The Master Carver and a Message - A Documentary By Green Wilfred Somoni.webm",
+        "prize": "Reportage video prize"
+      },
+      {
+        "file": "File:Africa-creates-realisateur-charles-yao-brou-from-wiki-loves-africa-cote-divoire-fan-club.webm",
+        "prize": "Best short clip"
+      },
+      {
+        "file": "File:The African Anthem.ogg",
+        "prize": "Best audio"
+      }
     ],
     "national": {
-      "Igbo Wikimedians": [
+      "Benin": [
+        "File:Village Pottery.jpg",
+        "File:La Pêche Maritime Artisanal au Bénin.jpg",
+        "File:Étape de séchage dans le processus d'étuvage du riz.jpg"
+      ],
+      "Botswana": [
+        "File:Pap ladies preparing a traditional cuisine at cultural festival in Dimawe.jpg",
+        "File:Shoe making in the process of making a shoe.jpg",
+        "File:A man applying finish to his wood work in ZOLA.jpg"
+      ],
+      "Igbo Community": [
         "File:Basket Making An Ancient Craft of Weaving Wonders.jpg",
         "File:Nigerian Local Hand-woven Floor Mat for Sitting and Sleeping.jpg",
         "File:Canoe making.png",
-        "File:A Lady Making a Basket Used for Carrying Goods.jpg",
         "File:A Blacksmith at work.webm"
       ],
       "Zimbabwe": [
@@ -428,8 +468,7 @@
       "Burundi": [
         "File:Fabrication des marmites (Rango).jpg",
         "File:Fabrication de pots.jpg",
-        "File:Un sculpteur.jpg",
-        "File:Ingene bajisha inkoko.jpg"
+        "File:Un sculpteur.jpg"
       ],
       "Madagascar": [
         "File:CASSEUR DE PIERRE MANUELLEMENT.jpg",
@@ -439,11 +478,9 @@
       "Namibia": [
         "File:Weaving traditional baskets.jpg",
         "File:Welding with precision 18.jpg",
-        "File:Cooking the traditional Mahangu porridge.jpg",
-        "File:Girls extracting Marula Juice out of Marula fruits.jpg",
-        "File:Cracking the Marula nuts hard shell inorder to extract the kernels.jpg"
+        "File:Cooking the traditional Mahangu porridge.jpg"
       ],
-      "Republic of Congo": [
+      "Republic of the Congo": [
         "File:Créativité africaine congo 36.jpg",
         "File:Sculpteur sur bois 4.jpg",
         "File:Art afro 02.jpg",
@@ -452,27 +489,29 @@
       "Nigeria": [
         "File:The Flower Vase Making.jpg",
         "File:An experienced leather master.jpg",
-        "File:Sculpting in process.jpg",
-        "File:Local tannery 10.jpg"
+        "File:Sculpting in process.jpg"
       ],
       "Niger": [
         "File:Bague en fer.jpg",
         "File:Tannerie 1.jpg",
-        "File:Chaussure en cure.jpg",
-        "File:Conception de lit 04.jpg",
-        "File:Cuire 1.jpg"
+        "File:Chaussure en cure.jpg"
       ],
       "Ghana": [
         "File:A welder putting two metals together by welding.jpg",
         "File:Gari preparation.jpg",
         "File:Fixing of tricycle 03.jpg"
       ],
+      "Senegal": [
+        "File:A Senegalese upholsterer weaving an entirely handmade luxury carpet 12.jpg",
+        "File:Un artisan sénégalais qui coud une sacoche en cuir au village artisanal de Thiès. 2.jpg",
+        "File:Sculpteur travaillant sur une œuvre en bois.jpg"
+      ],
       "Togo": [
         "File:Récolte de maïs jaune.jpg",
         "File:Huile rouge 7.jpg",
         "File:Tissage et couture des pagnes au togo 09.jpg"
       ],
-      "Centrafrique": [
+      "Central African Republic": [
         "File:Cire de miel.jpg",
         "File:Four traditionnel 2.jpg"
       ]
