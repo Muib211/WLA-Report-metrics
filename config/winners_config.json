@@ -519,44 +519,79 @@
   },
   "2025": {
     "international": [
-      "Category:Wiki Loves Africa 2025 winning pictures"
+      {
+        "file": "File:Aerial view of a busy tomato market in Lagos Nigeria.jpg",
+        "prize": "1st prize"
+      },
+      {
+        "file": "File:At the very beginning.jpg",
+        "prize": "2nd prize"
+      },
+      {
+        "file": "File:Abakaliki rice mill 71.jpg",
+        "prize": "3rd prize"
+      },
+      {
+        "file": "File:Le voyage de l'atoukpou.webm",
+        "prize": "Reportage video prize"
+      },
+      {
+        "file": "File:Eeman Saalih Corn to Corn Flour Meal Farm to plate.webm",
+        "prize": "Narrative video prize"
+      },
+      {
+        "file": "File:An aerial view of a 10,000 hectares of rice farm.webm",
+        "prize": "Clip video prize"
+      },
+      {
+        "file": "File:Fabrication de l'attiéké.wav",
+        "prize": "Best audio"
+      },
+      {
+        "file": "File:Tea harvesting 261224.jpg",
+        "prize": "Wilson Oluoha Award: East Africa"
+      },
+      {
+        "file": "File:تمغضال، طبق أمازیغی.jpg",
+        "prize": "Wilson Oluoha Award: North Africa"
+      },
+      {
+        "file": "File:Poudre de gingembre 01.jpg",
+        "prize": "Wilson Oluoha Award: West Africa"
+      },
+      {
+        "file": "File:Concours WLA 2025 06.jpg",
+        "prize": "Wilson Oluoha Award: South and Central Africa"
+      }
     ],
     "national": {
       "Wiki For Senior Citizens Network": [
         "File:SPICES BEING SOLD IN MARKET.jpg",
         "File:Palm kernel in a drum heating with firewood.jpg",
         "File:SELLING OF ONIONS IN MARKET.jpg",
-        "File:From Yam To Plate.webm",
-        "File:Green icon - Video.ZGH.png"
+        "File:From Yam To Plate.webm"
       ],
-      "Wiki Loves Africa 2025 in Togo": [
+      "Togo": [
         "File:Assenite 1.jpg",
         "File:Les crabs 03.jpg",
         "File:Piment vert et oignon 03.jpg"
       ],
-      "20px Niger": [
+      "Niger": [
         "File:Jardinage à Niamey 2025 13.jpg",
         "File:Les plats ( prêt à consommer) 02.jpg",
         "File:L'égrenage du mil au village. 11.jpg"
       ],
-      "20px Nigeria": [
+      "Nigeria": [
         "File:Farmer at harvest.jpg",
         "File:Farm to table 18.jpg",
-        "File:Women making garri.jpg",
-        "File:Abakaliki rice mill 47.jpg",
-        "File:The Rice Millers.jpg",
-        "File:Caterer staring Egusi soup.jpg",
-        "File:Sani maikatanga 3.jpg",
-        "File:Farm tractor.jpg",
-        "File:A woman extracting oil from the palm kernel. 01.jpg",
-        "File:Oil Palm 10.jpg"
+        "File:Women making garri.jpg"
       ],
-      "Wiki Loves Africa 2025 winners from Botswana": [
+      "Botswana": [
         "File:The journey of a meal begins with tradition.jpg",
         "File:Watermelon on the ground in a farm.jpg",
         "File:Rape vegetable farming.jpg"
       ],
-      "Igala Community Nigeria": [
+      "Igala Community": [
         "File:Stewed beans, fried plantains and garri.jpg",
         "File:A boy planting sweet potatoe.jpg",
         "File:Groundnut stone.jpg"
@@ -566,7 +601,7 @@
         "File:Oil mill in Tai local government Rivers state.jpg",
         "File:Oil Palm Fruit Bunch.jpg"
       ],
-      "Wiki Loves Africa in Libya": [
+      "Libya": [
         "File:تمغضال، طبق أمازیغی.jpg",
         "File:هريسة عربية درناوية.jpg",
         "File:714A0211.jpg"
@@ -575,32 +610,28 @@
         "File:Young banana.jpg",
         "File:Frying of the grinded cassava.jpg",
         "File:Washing Scent leaf.jpg",
-        "File:Farm To Plate Nkwobi Video.webm",
-        "File:Green icon - Video.ZGH.png"
+        "File:Farm To Plate Nkwobi Video.webm"
       ],
-      "20px Côte d'Ivoire": [
+      "Ivory Coast": [
         "File:Crabe à Bonoua en 2025.jpg",
-        "File:Crabe %C3%A0 Bonoua en 2025.jpg",
         "File:Tamarin noir.jpg"
       ],
-      "Zimbabwe community": [
+      "Zimbabwe": [
         "File:Tilapia bream, beans, muboora and rice with peanut butter.jpg",
         "File:Off layers.jpg",
         "File:Fresh carrot (makorotsi).jpg"
       ],
-      "20px Gabon": [
+      "Gabon": [
         "File:Bananes vertes en formation sur la plante.Ferllyprince15.jpg",
         "File:Panier de tubercule de manioc.jpg",
         "File:Hannetons blanc ou rongeurs 03.jpg"
       ],
-      "20px Burkina Faso": [
+      "Burkina Faso": [
         "File:Super Babenda.jpg",
         "File:Du champ à la marmite.jpg",
         "File:Chez la dolotière 01.jpg",
         "File:Solidarité féminine.jpg",
-        "File:Le GONRÉ - L'assiette fière du BURKINA.webm",
-        "File:Green icon - Video.ZGH.png",
-        "File:Le GONR%C3%89 - L%27assiette fi%C3%A8re du BURKINA.webm"
+        "File:Le GONRÉ - L'assiette fière du BURKINA.webm"
       ],
       "Tyap Community": [
         "File:Oranges arranged for sale by the seller 03.jpg",
@@ -612,43 +643,46 @@
         "File:Northern Nigeria traditional food.jpg",
         "File:Marori.jpg"
       ],
-      "Wiki Loves Africa 2025 in Egypt": [
+      "Egypt": [
         "File:حصاد القمح بالفيوم 124.jpg",
         "File:Harvesting prickly pear.jpg",
         "File:ملوخيه مصرى.jpg"
       ],
-      "Wiki Loves Africa 2025 in  Sudan": [
+      "Sudan": [
         "File:مطحنة السوق.jpg",
         "File:شية الصاج السودانية 21.jpg",
         "File:كسرة سودانية (معمول من دقيق الذرة).jpg"
       ],
-      "Wiki Loves Africa 2025 in  Rwanda": [
+      "Rwanda": [
         "File:A farmer on a farm.jpg",
         "File:HO2A0221.jpg",
-        "File:Akarima k%27amashu.jpg",
-        "File:Tea harvesting 261224.jpg",
-        "File:HO2A0009.jpg",
-        "File:Amaronji.jpg"
+        "File:Akarima k'amashu.jpg"
       ],
-      "Wiki Loves Africa 2025 in Central Africa Republic": [
+      "Central African Republic": [
         "File:Wali so a vo kougbé ti kassa.jpg",
         "File:Wiki Loves Africa 2025 (140).jpg",
         "File:Wiki loves africa 2025 en Centrafrique (6).jpg"
       ],
-      "Wiki Loves Africa 2025 in Sénégal": [
+      "Senegal": [
         "File:Poudre de gingembre 01.jpg",
         "File:TABLE DE LEGUMES.jpg",
         "File:Sorghum as high as the elephant's eye.jpg"
       ],
-      "Wiki Loves Africa 2025 in Northern Nigeria": [
+      "Northern Nigeria": [
         "File:Gijinya.jpg",
         "File:Business man selling Orange in the market.jpg",
         "File:Rice field in Northern Nigeria.jpg"
       ],
-      "Wiki Loves Africa 2025 in Kenya": [
+      "Kenya": [
         "File:Vegetables and Spices for sale.jpg",
         "File:Tea Harvesting 04.jpg",
         "File:Fresh Spinach and Kale harvest at the farm.jpg"
+      ],
+      "Republic of the Congo": [
+        "File:Récolte poivron vert congolais.jpg",
+        "File:Concours WLA 2025 06.jpg",
+        "File:Derrière Le campus 28.jpg",
+        "File:De la farine à la fabrication et vente des beignets.webm"
       ]
     }
   },
