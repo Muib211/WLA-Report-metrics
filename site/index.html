@@ -429,6 +429,9 @@ body.lb-open { overflow: hidden; }
 .mt-year { font-weight: 600; } .mt-n { text-align: right; color: var(--ink-2); }
 
 .winner-kind-head { font-size: var(--fs-md); font-weight: 600; margin: var(--s5) 0 var(--s2); color: var(--ink-2); display: flex; align-items: baseline; gap: var(--s2); }
+.copy-link-btn { display: inline-block; margin-top: var(--s2); font: inherit; font-size: 12px; font-weight: 600; color: var(--brand); background: transparent; border: 1px solid var(--brand); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+.copy-link-btn:hover, .copy-link-btn:focus-visible { background: var(--brand); color: var(--surface); }
+.copy-link-btn.copied { background: #2e7d4f; border-color: #2e7d4f; color: #fff; }
 .winner-kind-head span { font-weight: 400; font-size: var(--fs-sm); color: var(--ink-3); }
 .play-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; border-radius: 50%; border: 2px solid #fff; background: rgba(8, 20, 24, .62); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; z-index: 3; transition: background .15s, transform .15s; }
 .play-badge:hover, .play-badge:focus-visible { background: var(--brand); transform: translate(-50%, -50%) scale(1.06); outline: none; }
@@ -539,7 +542,7 @@ var FR = {
   "countries with at least one media contribution": "pays avec au moins un fichier média",
   "of all media contributions come from the top five countries": "des fichiers médias viennent des cinq premiers pays",
   "views": "vues", "article uses": "utilisations dans des articles", "returning contributors": "contributeurs récurrents", "countries": "pays",
-  "Photo viewer": "Visionneuse de photos", "Close": "Fermer", "Previous": "Précédent", "Next": "Suivant", "Open on Commons": "Ouvrir sur Commons", "Link copied": "Lien copié", "Copy link to this view": "Copier le lien de cette vue",
+  "Photo viewer": "Visionneuse de photos", "Close": "Fermer", "Previous": "Précédent", "Next": "Suivant", "Open on Commons": "Ouvrir sur Commons", "Link copied": "Lien copié", "Copy link": "Copier le lien", "Copied": "Copié", "Copy failed: select the title link instead": "Échec de la copie : utilisez plutôt le lien du titre", "Copy the Wikimedia Commons link to this video": "Copier le lien Wikimedia Commons de cette vidéo", "Copy the Wikimedia Commons link to this audio": "Copier le lien Wikimedia Commons de cet audio", "Copy link to this view": "Copier le lien de cette vue",
   "Highlights": "Points forts",
   "Picked from the winning photos and from each year’s most-viewed photos, not from every photo submitted. Pages counts only articles on Wikimedia projects, as on the winner cards.": "Choisis parmi les photos primées et les photos les plus vues de chaque année, et non parmi toutes les photos soumises. Les pages ne comptent que les articles des projets Wikimedia, comme sur les fiches des lauréats.",
   "Most widely used": "La plus utilisée", "Widest language reach": "Plus grande portée linguistique", "Most viewed": "La plus vue", "Most viewed and in use": "La plus vue et utilisée",
@@ -1643,7 +1646,8 @@ function winnersIntroHtml() {
 
 // ---- "Download as image" for the main charts ------------------------------------------------
 const winnersDlBtn = (winners, name) => (winnersMode === "national" && winners.some(w => w.scope))
-  ? `<button class="dl-btn" type="button" onclick="printNationalWinners()" title="Open a printable page; choose Save as PDF in the print window">&#11015; PDF</button>` : dlBtn(name);
+  ? `<button class="dl-btn" type="button" onclick="printNationalWinners()" title="Open a printable page; choose Save as PDF in the print window">&#11015; PDF</button>`
+  : (winners.some(w => w.scope) ? winners.filter(w => w.scope === winnersMode) : winners).some(w => kindOf(w.title) === "image") ? dlBtn(name) : "";
 function printNationalWinners() {
   const isOv = activeYearTab === "overview";
   const all = isOv ? (trends.grand_winners || []) : ((yearDataCache[activeYearTab] || {}).winners || []);
@@ -1743,7 +1747,7 @@ document.addEventListener("click", async ev => {
     const pageUrl = location.origin + location.pathname;
     const canvas = await h2c(sec, {
       backgroundColor: getComputedStyle(document.documentElement).getPropertyValue("--surface").trim() || "#ffffff", scale: 2, useCORS: true, logging: false,
-      ignoreElements: el => el.classList && (el.classList.contains("dl-btn") || el.classList.contains("hof-dl") || el.classList.contains("view-toggle") || el.classList.contains("subnav")),
+      ignoreElements: el => el.classList && (el.classList.contains("dl-btn") || el.classList.contains("copy-link-btn") || el.classList.contains("hof-dl") || el.classList.contains("view-toggle") || el.classList.contains("subnav")),
       onclone: (doc, root) => {
         // html2canvas cannot draw a gradient on an element with no width/height (e.g. a 0% bar): drop those backgrounds
         const gcs = doc.defaultView.getComputedStyle.bind(doc.defaultView);
@@ -1767,6 +1771,10 @@ document.addEventListener("click", async ev => {
         });
         root.querySelectorAll(".viz-bar").forEach(el => el.remove());
         root.querySelectorAll("video, audio").forEach(el => el.remove());
+        // winner downloads hold pictures only: video and audio winners are shared by link (Copy link button) instead
+        root.querySelectorAll('.grid-winners .card[data-kind="video"], .grid-winners .card[data-kind="audio"]').forEach(el => el.remove());
+        root.querySelectorAll(".grid-winners").forEach(g => { if (!g.querySelector(".card")) { const h = g.previousElementSibling; if (h && /winner-(kind|country)-head/.test(h.className)) h.remove(); g.remove(); } });
+        root.querySelectorAll(".winner-kind-head").forEach(el => el.remove());
         // winner cards: the picture carries only name, country, year, licence and the "Used on" line
         root.querySelectorAll(".grid-winners .card").forEach(card => {
           card.querySelectorAll(".wu-proj, .winner-usage-list").forEach(el => el.remove());
@@ -1820,7 +1828,7 @@ document.addEventListener("click", async ev => {
 function winnerCardHtml(w) {
   const shortTitle = esc(w.title.replace("File:", "").replace(/\.(jpg|jpeg|png|webm|ogv|ogg|oga|mp4|mp3|wav|flac|opus)$/i, ""));
   const fileUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(w.title.replace(/ /g, "_"))}`;
-  return `<div class="card">
+  return `<div class="card" data-kind="${kindOf(w.title)}">
     <div class="${imgWrapCls(w)}"><a href="${fileUrl}" target="_blank" rel="noopener">${w.thumb ? `<img src="${esc(w.thumb)}" alt="${shortTitle}" loading="lazy" crossorigin="anonymous">` : ""}</a>${playBadgeHtml(w)}</div>
     <div class="card-info">
       <a href="${fileUrl}" target="_blank" rel="noopener" style="color:#fff; font-size:12px; font-weight:600; text-decoration:underline;">${shortTitle}</a>
@@ -1829,6 +1837,7 @@ function winnerCardHtml(w) {
       <div class="winner-field"><b>Photo from:</b> ${esc(w.country || "unknown")}</div>
       <div class="winner-field"><b>Year:</b> ${esc(w.year)}</div>
       <div class="winner-field"><b>Licence:</b> ${esc(w.license || "Unknown")}</div>
+      ${kindOf(w.title) !== "image" ? `<button type="button" class="copy-link-btn" data-copy="${esc(fileUrl.replace(/%3A/gi, ":"))}" title="${esc(T(`Copy the Wikimedia Commons link to this ${kindOf(w.title)}`))}">&#128279; ${T("Copy link")}</button>` : ""}
       ${winnerUsageHtml(w)}
     </div>
   </div>`;
@@ -2266,6 +2275,17 @@ main();
     i.src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + m[1] + "?width=600";
   }, true);
   document.addEventListener("load", e => { const i = e.target; if (i && i.tagName === "IMG" && i.dataset.fb) i.style.display = ""; }, true);
+  /* copy a winner's Commons link (video and audio winners) */
+  document.addEventListener("click", async ev => {
+    const b = ev.target.closest && ev.target.closest(".copy-link-btn");
+    if (!b) return;
+    const url = b.dataset.copy; let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { try { const t = document.createElement("textarea"); t.value = url; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch (e2) {} }
+    if (!b._label) b._label = b.innerHTML;
+    b.innerHTML = ok ? "&#10003; " + T("Copied") : esc(T("Copy failed: select the title link instead"));
+    b.classList.toggle("copied", ok);
+    clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = b._label; b.classList.remove("copied"); }, 2000);
+  });
   /* copy link */
   const toast = document.createElement("div"); toast.id = "toast"; toast.hidden = true; toast.setAttribute("role", "status"); document.body.appendChild(toast);
   const lbtn = document.getElementById("link-btn");
