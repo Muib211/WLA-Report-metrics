@@ -17,6 +17,7 @@ Usage:
     py scripts/build_winners_config.py
     py scripts/build_winners_config.py --years 2022 2023
     py scripts/build_winners_config.py --merge
+    py scripts/build_winners_config.py --years 2026 --replace   # overwrite one year's block
 
 Standard library only.
 """
@@ -429,6 +430,9 @@ def main():
                     help="also save each national page's raw text to config/wikitext_<year>.txt (to inspect odd layouts)")
     ap.add_argument("--merge", action="store_true",
                     help="also add years that are not yet in config/winners_config.json (existing years are never changed)")
+    ap.add_argument("--replace", action="store_true",
+                    help="write the --years given into config/winners_config.json, overwriting those years' blocks "
+                         "(use for a new year that was pre-filled by an older parser; other years are left untouched)")
     args = ap.parse_args()
 
     args.config_dir.mkdir(parents=True, exist_ok=True)
@@ -453,6 +457,14 @@ def main():
             current[y] = generated[y]
         cfg_path.write_text(json.dumps(dict(sorted(current.items())), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"merged years {added or 'none'} into {cfg_path} (years already there were left untouched)", file=sys.stderr)
+
+    if args.replace:
+        cfg_path = args.config_dir / "winners_config.json"
+        current = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
+        for y in generated:
+            current[y] = generated[y]
+        cfg_path.write_text(json.dumps(dict(sorted(current.items())), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"replaced years {list(generated) or 'none'} in {cfg_path} (other years left untouched)", file=sys.stderr)
 
 
 if __name__ == "__main__":
