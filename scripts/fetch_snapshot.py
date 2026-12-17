@@ -67,7 +67,7 @@ LATE_UPLOAD_GRACE_DAYS = 60
 
 # Buckets that are not a country. "maintenance for" is a catch-all that can hold nearly every file of a year (2020), so it
 # must never be treated as a country: it would swallow the real country of each picture.
-SPECIAL_BUCKET_PATTERNS = ["to check", "with unknown country", "unknown country", "country unknown", "unknown", "not sorted", "uncategori", "without categories", "unidentified", "maintenance for", "maintenance of", "photo essay", "xerox"]
+SPECIAL_BUCKET_PATTERNS = ["to check", "with unknown country", "unknown country", "country unknown", "unknown", "not sorted", "uncategori", "without categories", "unidentified", "maintenance for", "maintenance of", "photo essay"]
 # Cross-cutting lists (not a country, not a bucket): their files are already in a country branch.
 IGNORED_INDEX_PATTERNS = ["by country", "by theme", "by year", "by type", "panoramas from", "featured pictures from", "promoted images from", "quality images from", "valued images from"]
 
@@ -79,6 +79,7 @@ HEADERS = {"User-Agent": USER_AGENT}
 # Creatives in Nigeria") is caught automatically by KNOWN_COUNTRIES below.
 MANUAL_ALIASES = {
     "Nigerian Communities": "Nigeria",
+    "Xerox": "Uganda",  # 2026: Uganda's pictures were put in a category named "... in Xerox"
 }
 
 # Every country/territory WLA has seen entries for. Any branch whose cleaned
