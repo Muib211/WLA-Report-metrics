@@ -1,25 +1,23 @@
-[2025] international: Category:Wiki Loves Africa 2025 winning pictures (11 files directly in it)
-[2025] national: Commons:Wiki Loves Africa 2025/National winners -> 22 countries, 69 files
-        NOTE Rwanda: 6 unranked pictures - took the first 3 in page order; please check
-        Wiki For Senior Citizens Network: 4
-        Togo: 3
-        Niger: 3
-        Nigeria: 3
-        Botswana: 3
-        Igala Community: 3
-        Niger Delta Community: 3
-        Libya: 3
-        Igbo Community: 4
-        Ivory Coast: 2
-        Zimbabwe: 3
-        Gabon: 3
-        Burkina Faso: 5
-        Tyap Community: 3
-        Fulfulde Community: 3
-        Egypt: 3
-        Sudan: 3
+[2026] international: Category:Wiki Loves Africa 2026 winning pictures (11 files directly in it)
+[2026] national: Commons:Wiki Loves Africa 2026/National winners -> 21 countries, 63 files
+        Igbo Community: 3
+        Kogi and Benue State: 3
+        Guinea: 3
+        Wiki For Senior Citizens Network: 3
         Rwanda: 3
-        Central African Republic: 3
+        Burundi: 3
+        Republic of the Congo: 3
+        Niger Delta Community: 3
+        Tanzania: 3
+        Niger Delta Heritage Collective: 3
         Senegal: 3
-        Northern Nigeria: 3   <-- not a recognised country: check
-        Kenya: 3
+        Tyap Community: 3
+        Uganda: 3
+        Igala Community: 3
+        Open Creatives Africa: 3
+        Nigeria: 3
+        Burkina Faso: 3
+        Niger: 3
+        Egypt: 3
+        Ghana: 3
+        Sudan: 3
