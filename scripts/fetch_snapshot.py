@@ -391,7 +391,7 @@ class CommonsClient:
                 try:
                     # Long title lists (accents, non-Latin scripts) overflow the URL limit (HTTP 414), so send those as POST.
                     use_post = sum(len(str(v)) for v in params.values()) > 1200
-                    req = self.session.post(base, data=params, headers=HEADERS, timeout=30) if use_post else self.session.get(base, params=params, headers=HEADERS, timeout=30)
+                    req = self.session.post(base, data=params, headers=HEADERS, timeout=aiohttp.ClientTimeout(total=30)) if use_post else self.session.get(base, params=params, headers=HEADERS, timeout=aiohttp.ClientTimeout(total=30))
                     async with req as resp:
                         if resp.status == 200:
                             data = await resp.json()
@@ -618,7 +618,7 @@ class CommonsClient:
         async with self.sem:
             for attempt in range(3):
                 try:
-                    async with self.session.get(url, headers=HEADERS, timeout=20) as resp:
+                    async with self.session.get(url, headers=HEADERS, timeout=aiohttp.ClientTimeout(total=20)) as resp:
                         if resp.status == 200:
                             data = await resp.json()
                             total = sum(item.get("views", 0) for item in data.get("items", []))
@@ -931,7 +931,11 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             try:
                 return await asyncio.wait_for(asyncio.gather(*[client.pageviews(t, year) for t in titles]), timeout=180)
             except asyncio.TimeoutError:
-                print(f"  (a batch stalled for 3 minutes - skipping it for now, it will be retried)", file=sys.stderr)
+                # Lookups that finished are already in the cache; the rest are marked failed so the
+                # retry rounds below (or the next run) pick them up instead of counting them as 0.
+                missing = [t for t in titles if f"u|{t}" not in client.cache]
+                client.failed_commons.update(missing)
+                print(f"  (a batch was slow: {len(missing)} of {len(titles)} lookups left for the retry rounds)", file=sys.stderr)
                 return [client.cache.get(f"u|{t}", 0) for t in titles]
 
         # Each file only needs measuring once, even when it sits in several country lists.
@@ -943,29 +947,31 @@ async def build_snapshot(year: int, sample_cap, full_census: bool, out_dir: Path
             client.save_cache()
             print(f"  ...{min(i + CHUNK, len(unique_titles))}/{len(unique_titles)}", file=sys.stderr)
 
-        for i in range(0, len(pool), CHUNK):
-            chunk = pool[i:i + CHUNK]
-            views = await measure([title for title, _ in chunk])
-            for (title, country), v in zip(chunk, views):
-                results.append({"title": title, "country": country, "views": v})
-            client.save_cache()  # checkpoint so an interrupted run can resume
+        # Every distinct file was measured above, so this only reads the cache (no network, no waiting).
+        for title, country in pool:
+            results.append({"title": title, "country": country, "views": client.cache.get(f"u|{title}", 0)})
 
         # Retry passes: anything that genuinely failed (not zero views) gets
         # up to 3 more rounds, with a cool-down in between, before we give up.
-        by_title = {r["title"]: r for r in results}
-        for round_no in range(1, 4):
+        by_title: dict = {}
+        for r in results:
+            by_title.setdefault(r["title"], []).append(r)
+        for round_no in range(1, 6):
             if not client.failed_commons:
                 break
             retry = sorted(client.failed_commons)
             print(f"[{year}] retry round {round_no}: {len(retry)} Commons pageview lookup(s) failed — cooling down 30s then retrying...", file=sys.stderr)
             await asyncio.sleep(30)
+            client.failed_commons.clear()  # pageviews() / measure() add back whatever fails again
             for i in range(0, len(retry), CHUNK):
                 part = retry[i:i + CHUNK]
-                vals = await asyncio.gather(*[client.pageviews(t, year) for t in part])
+                vals = await measure(part)
                 for t, v in zip(part, vals):
-                    if t not in client.failed_commons and t in by_title:
-                        by_title[t]["views"] = v
-            client.save_cache()
+                    if f"u|{t}" in client.cache:
+                        for r in by_title.get(t, []):
+                            r["views"] = client.cache[f"u|{t}"]
+                client.save_cache()
+                print(f"  ...retry {min(i + CHUNK, len(retry))}/{len(retry)}", file=sys.stderr)
 
         if client.failed_commons:
             print(f"[{year}] WARNING: {len(client.failed_commons)} Commons pageview lookup(s) still failing after retries — they are counted as 0, so totals are slightly undercounted. Re-run the same command to resume and retry only these (successful lookups are cached). Sample reasons: {client.commons_failure_samples}", file=sys.stderr)
