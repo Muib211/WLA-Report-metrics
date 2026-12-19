@@ -1,16 +1,28 @@
 #!/usr/bin/env python3
 """
-refresh_views.py — Re-check views for an existing snapshot, cheaply.
+refresh_views.py: refresh ONLY the page-view figures of existing year snapshots.
 
-Does NOT re-crawl the Commons category tree (that part doesn't change). Reads
-the file list already stored in a snapshot's "sample_pool", re-checks human
-file-page views on Commons for those same files, and rewrites "top_viewed" / "sample_total_views" — leaving
-"countries" and "total_submissions" untouched.
+Does not walk the Commons categories again. It reads the file list already stored in each
+year's "sample_pool", re-measures each file's human Commons file-page views (same method and
+same date range as fetch_snapshot.py), and rewrites only the view-derived fields:
+
+    sample_total_views, top_viewed, top_viewed_useful, top_media,
+    views_refreshed_at, pageview_lookups_failed
+
+Everything else (countries, contributors, winners, usage summary, campaign dates, generated_at)
+is left exactly as it was.
+
+Safety:
+  * A run that cannot measure more than --max-fail (default 0.1%) of the files leaves the year
+    file untouched and exits with code 2.
+  * Views are cumulative, so a new total below 98% of the stored one is treated as a bad run
+    (the year file is left untouched, exit code 2).
+  * Lookups are cached per year and per month in --cache-dir, so a rerun resumes.
 
 Usage:
-    python scripts/refresh_views.py --year 2024 --data-dir docs/data
-    python scripts/refresh_views.py --all --data-dir docs/data
-    python scripts/refresh_views.py --all --skip-year 2025 --data-dir docs/data
+    py scripts/refresh_views.py --year 2024
+    py scripts/refresh_views.py --all
+    py scripts/refresh_views.py --all --concurrency 6 --cache-dir .refresh-cache
 """
 
 import argparse
@@ -19,187 +31,175 @@ import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import quote
 
 import aiohttp
 
-PAGEVIEWS_API = (
-    "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
-    "commons.wikimedia.org/all-access/user/{title}/monthly/{start}/{end}"
-)
-COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-USER_AGENT = "WikiAfroDemics-WLAReport/1.0 (https://github.com/muib211; muibshefiu@gmail.com)"
-HEADERS = {"User-Agent": USER_AGENT}
-PAGEVIEWS_DATA_FLOOR = "20150701"  # the per-article pageviews API has no earlier data
-MAX_FAIL_FRACTION = 0.02  # refuse to overwrite a snapshot if more than 2% of lookups fail
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fetch_snapshot import CommonsClient, media_type_of  # noqa: E402
+
+CHUNK = 200
+TOP_N = 20
+TOP_MEDIA_N = 12
+MIN_TOTAL_RATIO = 0.98  # views only grow; a big drop means the run went wrong
 
 
-class Client:
-    def __init__(self, session, concurrency=6):
-        self.session = session
-        self.sem = asyncio.Semaphore(concurrency)
+async def measure_all(client, titles, year):
+    """Every title's views, using and filling the client's cache. Returns {title: views or None}."""
 
-    async def get_json(self, params):
-        params = dict(params)
-        params.setdefault("format", "json")
-        async with self.sem:
-            try:
-                async with self.session.get(COMMONS_API, params=params, headers=HEADERS, timeout=30) as resp:
-                    if resp.status == 200:
-                        return await resp.json()
-            except (aiohttp.ClientError, asyncio.TimeoutError):
-                pass
-        return {}
+    async def measure(part):
+        try:
+            await asyncio.wait_for(asyncio.gather(*[client.pageviews(t, year) for t in part]), timeout=180)
+        except asyncio.TimeoutError:
+            missing = [t for t in part if f"u|{t}" not in client.cache]
+            client.failed_commons.update(missing)
+            print(f"  (a batch was slow: {len(missing)} of {len(part)} lookups left for the retry rounds)", file=sys.stderr)
 
-    async def pageviews(self, file_title: str, year: int):
-        """Human visits to the file's own Commons page. Returns None on a real failure
-        (so it is never silently confused with zero views)."""
-        encoded = quote(file_title.replace(" ", "_"), safe="")
-        end = datetime.now(timezone.utc).strftime("%Y%m%d00")
-        start = max(f"{year}010100", PAGEVIEWS_DATA_FLOOR + "00")
-        url = PAGEVIEWS_API.format(title=encoded, start=start, end=end)
-        async with self.sem:
-            for attempt in range(3):
-                try:
-                    async with self.session.get(url, headers=HEADERS, timeout=20) as resp:
-                        if resp.status == 200:
-                            data = await resp.json()
-                            return sum(item.get("views", 0) for item in data.get("items", []))
-                        if resp.status == 404:
-                            return 0  # genuinely never viewed
-                except (aiohttp.ClientError, asyncio.TimeoutError):
-                    pass
-                await asyncio.sleep(1.0 * (attempt + 1))
-        return None
+    todo = [t for t in titles if f"u|{t}" not in client.cache]
+    if len(todo) < len(titles):
+        print(f"[{year}] {len(titles) - len(todo)} lookups already cached this month, {len(todo)} to go", file=sys.stderr)
+    for i in range(0, len(todo), CHUNK):
+        await measure(todo[i:i + CHUNK])
+        client.save_cache()
+        done = min(i + CHUNK, len(todo))
+        if done % 2000 == 0 or done == len(todo):
+            print(f"  ...{done}/{len(todo)}", file=sys.stderr)
 
-    async def globalusage_detailed_bulk(self, titles: list) -> dict:
-        async def fetch_batch(batch):
-            data = await self.get_json({"action": "query", "prop": "globalusage", "titles": "|".join(batch), "gulimit": "500", "gunamespace": "0"})
-            out = {}
-            for page in data.get("query", {}).get("pages", {}).values():
-                entries = [{"wiki": g.get("wiki"), "title": g.get("title")} for g in page.get("globalusage", []) if g.get("wiki")]
-                if entries:
-                    out[page["title"]] = entries
-            return out
-        batches = [titles[i:i + 50] for i in range(0, len(titles), 50)]
-        merged = {}
-        for r in await asyncio.gather(*[fetch_batch(b) for b in batches]):
-            merged.update(r)
-        return merged
+    for round_no in range(1, 6):
+        retry = sorted(t for t in client.failed_commons if f"u|{t}" not in client.cache)
+        client.failed_commons.clear()
+        if not retry:
+            break
+        print(f"[{year}] retry round {round_no}: {len(retry)} lookup(s) failed, cooling down 30s...", file=sys.stderr)
+        await asyncio.sleep(30)
+        for i in range(0, len(retry), CHUNK):
+            await measure(retry[i:i + CHUNK])
+            client.save_cache()
 
-    async def thumbnails_bulk(self, titles: list, width: int = 400) -> dict:
-        results = {}
-        for i in range(0, len(titles), 50):
-            batch = titles[i:i + 50]
-            data = await self.get_json({"action": "query", "prop": "imageinfo", "iiprop": "url", "iiurlwidth": str(width), "titles": "|".join(batch)})
-            for page in data.get("query", {}).get("pages", {}).values():
-                info = (page.get("imageinfo") or [{}])[0]
-                url = info.get("thumburl") or info.get("url")
-                if url:
-                    results[page["title"]] = url
-        return results
+    return {t: client.cache.get(f"u|{t}") for t in titles}
 
 
-async def refresh_one(path: Path, client: Client):
+def rank(snap, views, used_on):
+    """Recompute the view-derived fields from fresh per-file views. Pure function (no network)."""
+    seen, rows = set(), []
+    for item in snap["sample_pool"]:
+        t = item["title"]
+        if t in seen:
+            continue
+        seen.add(t)
+        v = views.get(t) or 0
+        rows.append({"title": t, "country": item.get("country"), "views": v, "commons_views": v,
+                     "total_views": v, "used_on_count": used_on.get(t, 0)})
+    ranked = sorted(rows, key=lambda r: r["total_views"], reverse=True)
+    top = ranked[:TOP_N]
+    top_useful = [r for r in ranked if r["used_on_count"] > 0][:TOP_N]
+    top_media = {k: [r for r in ranked if media_type_of(r["title"]) == k][:TOP_MEDIA_N] for k in ("video", "audio")}
+    top_media = {k: v for k, v in top_media.items() if v}
+    return {
+        "sample_total_views": sum(r["total_views"] for r in rows),
+        "top_viewed": top,
+        "top_viewed_useful": top_useful,
+        "top_media": top_media,
+    }
+
+
+def known_details(snap):
+    """thumb/author/license already stored for files in the old top lists and winners."""
+    out = {}
+    lists = [snap.get("top_viewed") or [], snap.get("top_viewed_useful") or [], snap.get("winners") or []]
+    lists += list((snap.get("top_media") or {}).values())
+    for lst in lists:
+        for r in lst:
+            d = out.setdefault(r["title"], {})
+            for k in ("thumb", "author", "license"):
+                if r.get(k) and not d.get(k):
+                    d[k] = r[k]
+    return out
+
+
+async def refresh_one(path: Path, session, args) -> bool:
     snap = json.loads(path.read_text(encoding="utf-8"))
     year = snap["year"]
     pool = snap.get("sample_pool")
     if not pool:
-        print(f"[{year}] no sample_pool stored in {path.name} — skipping. Re-run fetch_snapshot.py for this year to enable refreshes.", file=sys.stderr)
-        return
+        print(f"[{year}] no sample_pool in {path.name}, skipping (run fetch_snapshot.py for this year once).", file=sys.stderr)
+        return True
 
-    print(f"[{year}] refreshing file-page views (human traffic) for {len(pool)} files...", file=sys.stderr)
-    titles = [item["title"] for item in pool]
-    commons_views = list(await asyncio.gather(*[client.pageviews(t, year) for t in titles]))
+    month = datetime.now(timezone.utc).strftime("%Y-%m")
+    cache_path = args.cache_dir / f"{year}_{month}.json"
+    client = CommonsClient(session, concurrency=args.concurrency, cache_path=cache_path)
+    titles = sorted({i["title"] for i in pool})
+    print(f"[{year}] refreshing file-page views for {len(titles)} files...", file=sys.stderr)
+    views = await measure_all(client, titles, year)
 
-    # One retry pass for real failures, after a cool-down.
-    failed_idx = [i for i, v in enumerate(commons_views) if v is None]
-    for round_no in range(1, 4):
-        if not failed_idx:
-            break
-        print(f"[{year}] retry round {round_no}: {len(failed_idx)} lookup(s) failed — cooling down 30s...", file=sys.stderr)
-        await asyncio.sleep(30)
-        vals = await asyncio.gather(*[client.pageviews(titles[i], year) for i in failed_idx])
-        for i, v in zip(failed_idx, vals):
-            commons_views[i] = v
-        failed_idx = [i for i, v in enumerate(commons_views) if v is None]
+    failed = [t for t, v in views.items() if v is None]
+    if len(failed) > args.max_fail * len(titles):
+        print(f"[{year}] NOT UPDATED: {len(failed)}/{len(titles)} lookups still failing. Rerun to resume "
+              f"(successful lookups are cached). Sample reasons: {client.commons_failure_samples}", file=sys.stderr)
+        return False
 
-    fail_fraction = len(failed_idx) / len(titles) if titles else 0
-    if fail_fraction > MAX_FAIL_FRACTION:
-        print(f"[{year}] ABORTED: {len(failed_idx)}/{len(titles)} lookups still failing ({fail_fraction:.1%}). "
-              f"Existing snapshot left untouched — try again later.", file=sys.stderr)
-        return
-    if failed_idx:
-        print(f"[{year}] note: {len(failed_idx)} lookup(s) still failing, counted as 0.", file=sys.stderr)
-    commons_views = [v or 0 for v in commons_views]
+    # "used on" is only needed to rank the "most viewed, in use" list.
+    usage = await client.globalusage_detailed_bulk(titles)
+    if client.api_failures:
+        print(f"[{year}] NOT UPDATED: {client.api_failures} Commons usage request(s) failed. Rerun.", file=sys.stderr)
+        return False
+    fresh = rank(snap, views, {t: len(e) for t, e in usage.items()})
 
-    usage_map = await client.globalusage_detailed_bulk(titles)
+    old_total = snap.get("sample_total_views") or 0
+    if fresh["sample_total_views"] < old_total * MIN_TOTAL_RATIO:
+        print(f"[{year}] NOT UPDATED: new total {fresh['sample_total_views']} is below the stored {old_total}. "
+              f"Views only grow, so this run looks wrong.", file=sys.stderr)
+        return False
 
-    results = []
-    for item, cv in zip(pool, commons_views):
-        results.append({
-            "title": item["title"], "country": item["country"],
-            "commons_views": cv, "total_views": cv,
-            "used_on_count": len(usage_map.get(item["title"], [])),
-        })
+    # Thumbnails, authors and licences: reuse what is stored, fetch only for files new to a top list.
+    known = known_details(snap)
+    top_rows = fresh["top_viewed"] + fresh["top_viewed_useful"] + [r for v in fresh["top_media"].values() for r in v]
+    need = sorted({r["title"] for r in top_rows if r["title"] not in known})
+    thumbs = await client.thumbnails_bulk(need) if need else {}
+    meta = await client.metadata_bulk(need) if need else {}
+    for r in top_rows:
+        k = known.get(r["title"]) or {}
+        m = meta.get(r["title"]) or {}
+        r["thumb"] = k.get("thumb") or thumbs.get(r["title"], "")
+        if k.get("author") or m.get("author"):
+            r["author"] = k.get("author") or m["author"]
+        if k.get("license") or m.get("license"):
+            r["license"] = k.get("license") or m["license"]
 
-    deduped = []
-    seen_titles = set()
-    for r in results:
-        if r["title"] not in seen_titles:
-            seen_titles.add(r["title"])
-            deduped.append(r)
-
-    ranked = sorted(deduped, key=lambda r: r["total_views"], reverse=True)
-    top_ranked = ranked[:20]
-
-    useful_pool = [r for r in deduped if r.get("used_on_count", 0) > 0]
-    ranked_useful = sorted(useful_pool, key=lambda r: r["total_views"], reverse=True)
-    top_useful = ranked_useful[:20]
-
-    thumb_titles = list({r["title"] for r in top_ranked} | {r["title"] for r in top_useful})
-    thumbs = await client.thumbnails_bulk(thumb_titles)
-    for r in top_ranked:
-        r["thumb"] = thumbs.get(r["title"], "")
-    for r in top_useful:
-        r["thumb"] = thumbs.get(r["title"], "")
-
-    snap["top_viewed"] = top_ranked
-    snap["top_viewed_useful"] = top_useful
-    snap["sample_total_views"] = sum(r["total_views"] for r in deduped)
-    snap["views_definition"] = "Human (agent=user) visits to each file's own Commons page, from max(Jan 1 of year, 2015-07-01) to the run date. Article traffic is not included."
+    snap.update(fresh)
+    snap["pageview_lookups_failed"] = len(failed)
     snap["views_refreshed_at"] = datetime.now(timezone.utc).isoformat()
     path.write_text(json.dumps(snap, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"[{year}] updated — sample_total_views now {snap['sample_total_views']}", file=sys.stderr)
+    print(f"[{year}] updated: views {old_total} -> {fresh['sample_total_views']} "
+          f"({len(failed)} lookup(s) failed, counted as 0)", file=sys.stderr)
+    return True
 
 
-async def main_async(args):
-    data_dir = args.data_dir
+async def main_async(args) -> int:
     if args.all:
-        paths = sorted(data_dir.glob("[0-9][0-9][0-9][0-9].json"))
-        if args.skip_year:
-            paths = [p for p in paths if p.stem != str(args.skip_year)]
+        paths = sorted(args.data_dir.glob("[0-9][0-9][0-9][0-9].json"))
     else:
-        paths = [data_dir / f"{args.year}.json"]
-
+        paths = [args.data_dir / f"{y}.json" for y in args.year]
+    ok = True
     async with aiohttp.ClientSession() as session:
-        client = Client(session)
         for p in paths:
             if not p.exists():
-                print(f"skipping {p} — not found", file=sys.stderr)
+                print(f"skipping {p}: not found", file=sys.stderr)
                 continue
-            await refresh_one(p, client)
+            ok = await refresh_one(p, session, args) and ok
+    return 0 if ok else 2
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     group = ap.add_mutually_exclusive_group(required=True)
-    group.add_argument("--year", type=int)
-    group.add_argument("--all", action="store_true")
-    ap.add_argument("--skip-year", type=int)
-    ap.add_argument("--data-dir", type=Path, default=Path("data"))
+    group.add_argument("--year", type=int, nargs="+", help="One or more years")
+    group.add_argument("--all", action="store_true", help="Every docs/data/<year>.json")
+    ap.add_argument("--data-dir", type=Path, default=Path("docs/data"))
+    ap.add_argument("--cache-dir", type=Path, default=Path(".refresh-cache"))
+    ap.add_argument("--concurrency", type=int, default=4)
+    ap.add_argument("--max-fail", type=float, default=0.001, help="Largest share of failed lookups still accepted")
     args = ap.parse_args()
-    asyncio.run(main_async(args))
+    sys.exit(asyncio.run(main_async(args)))
 
 
 if __name__ == "__main__":

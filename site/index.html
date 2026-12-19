@@ -1655,7 +1655,7 @@ function printNationalWinners() {
   if (!nat.length) return;
   const years = [...new Set(nat.map(w => w.year).filter(Boolean))].sort();
   const span = isOv ? (years.length > 1 ? years[0] + "\u2013" + years[years.length - 1] + " (all contests)" : String(years[0] || "")) : String(activeYearTab);
-  const asOf = ((trends.years || []).map(y => y.generated_at).filter(Boolean).sort().pop() || "").slice(0, 10);
+  const asOf = ((trends.years || []).flatMap(y => [y.generated_at, y.views_refreshed_at]).filter(Boolean).sort().pop() || "").slice(0, 10);
   const byCountry = {};
   nat.forEach(w => (byCountry[w.prize_country || "Unspecified"] = byCountry[w.prize_country || "Unspecified"] || []).push(w));
   const nice = t => esc(t.replace(/^File:/, "").replace(/\.[A-Za-z0-9]+$/, "").replace(/_/g, " "));
@@ -1743,7 +1743,7 @@ document.addEventListener("click", async ev => {
     const scopeLabel = yr === "all-years" ? `${yearsRangeText()} (all contests)` : yr;
     const exTitle = `${info[0]} \u00b7 Wiki Loves Africa ${scopeLabel}`;
     const exSub = [info[1], scopeKey ? WINNER_SCOPE_TEXT[scopeKey] : ""].filter(Boolean).join(" ");
-    const asOf = ((trends.years || []).map(y => y.generated_at).filter(Boolean).sort().pop() || "").slice(0, 10);
+    const asOf = ((trends.years || []).flatMap(y => [y.generated_at, y.views_refreshed_at]).filter(Boolean).sort().pop() || "").slice(0, 10);
     const pageUrl = location.origin + location.pathname;
     const canvas = await h2c(sec, {
       backgroundColor: getComputedStyle(document.documentElement).getPropertyValue("--surface").trim() || "#ffffff", scale: 2, useCORS: true, logging: false,

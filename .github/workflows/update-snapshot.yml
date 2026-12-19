@@ -1,63 +1,147 @@
-name: Update WLA snapshot
+name: Monthly page-view refresh
+
+# Refreshes ONLY the page views (totals, top viewed, top videos/audio) of every year in
+# docs/data, rebuilds trends.json and opens a pull request to merge. Winners, contributors,
+# countries and usage are never touched. A new contest year is still added by hand
+# (see WLA-project-notes.md, "Add a year").
 
 on:
   schedule:
-    # 03:00 UTC on the 1st of every month
-    - cron: "0 3 1 * *"
+    # 04:00 UTC on the 2nd of every month (the previous month's views are complete by then)
+    - cron: "0 4 2 * *"
   workflow_dispatch:
     inputs:
-      year:
-        description: "Year to snapshot (leave blank for current year)"
+      years:
+        description: "Years to refresh, space separated (blank = every year)"
         required: false
         default: ""
-      full_census:
-        description: "Fetch pageviews for every file instead of sampling (slow)"
-        type: boolean
-        required: false
-        default: false
 
 permissions:
   contents: write
+  pull-requests: write
+
+concurrency:
+  group: views-refresh
+  cancel-in-progress: false
 
 jobs:
-  snapshot:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      years: ${{ steps.list.outputs.years }}
+      month: ${{ steps.list.outputs.month }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        env:
+          INPUT_YEARS: ${{ github.event.inputs.years }}
+        run: |
+          if [ -n "$INPUT_YEARS" ]; then
+            years=$(echo "$INPUT_YEARS" | tr -s ' ,' '\n' | grep -E '^[0-9]{4}$')
+          else
+            years=$(ls docs/data | grep -E '^[0-9]{4}\.json$' | cut -c1-4)
+          fi
+          echo "years=$(echo "$years" | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+          echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+
+  refresh:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        year: ${{ fromJson(needs.plan.outputs.years) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      # Lookups already made this month are reused, so "Re-run failed jobs" resumes instead of starting over.
+      - name: Restore this month's lookups
+        uses: actions/cache/restore@v4
+        with:
+          path: .refresh-cache
+          key: views-${{ matrix.year }}-${{ needs.plan.outputs.month }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: views-${{ matrix.year }}-${{ needs.plan.outputs.month }}-
+
+      - name: Refresh page views for ${{ matrix.year }}
+        timeout-minutes: 330
+        run: python scripts/refresh_views.py --year ${{ matrix.year }} --data-dir docs/data --cache-dir .refresh-cache --concurrency 6
+
+      - name: Save lookups
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .refresh-cache
+          key: views-${{ matrix.year }}-${{ needs.plan.outputs.month }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: year-${{ matrix.year }}
+          path: docs/data/${{ matrix.year }}.json
+          retention-days: 7
+
+  open-pr:
+    needs: [plan, refresh]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: refreshed
+          pattern: year-*
+          merge-multiple: true
 
-      - name: Determine year
-        id: year
+      - name: Rebuild trends
+        id: build
+        env:
+          YEARS: ${{ needs.plan.outputs.years }}
         run: |
-          if [ -n "${{ github.event.inputs.year }}" ]; then
-            echo "value=${{ github.event.inputs.year }}" >> "$GITHUB_OUTPUT"
-          else
-            echo "value=$(date -u +%Y)" >> "$GITHUB_OUTPUT"
-          fi
+          mkdir -p refreshed
+          done_years=""; failed_years=""
+          for y in $(echo "$YEARS" | jq -r '.[]'); do
+            if [ -f "refreshed/$y.json" ]; then cp "refreshed/$y.json" "docs/data/$y.json"; done_years="$done_years $y"; else failed_years="$failed_years $y"; fi
+          done
+          python scripts/build_trends.py --data-dir docs/data
+          echo "done=${done_years# }" >> "$GITHUB_OUTPUT"
+          echo "failed=${failed_years# }" >> "$GITHUB_OUTPUT"
 
-      - name: Full snapshot for this run's target year
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MONTH: ${{ needs.plan.outputs.month }}
+          DONE: ${{ steps.build.outputs.done }}
+          FAILED: ${{ steps.build.outputs.failed }}
         run: |
-          FLAG="--full-census"
-          if [ "${{ github.event.inputs.full_census }}" = "false" ]; then
-            FLAG=""
-          fi
-          python scripts/fetch_snapshot.py --year ${{ steps.year.outputs.value }} $FLAG --out-dir docs/data
-      - name: Refresh views for every other stored year
-        run: python scripts/refresh_views.py --all --skip-year ${{ steps.year.outputs.value }} --data-dir docs/data
-
-      - name: Rebuild trends file
-        run: python scripts/build_trends.py --data-dir docs/data
-
-      - name: Commit and push if changed
-        run: |
+          if git diff --quiet -- docs/data; then echo "No changes."; exit 0; fi
+          branch="views-refresh/$MONTH"
           git config user.name "wla-snapshot-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data/
-          git diff --cached --quiet || git commit -m "Monthly snapshot + views refresh (${{ steps.year.outputs.value }})"
-          git push
+          git checkout -B "$branch"
+          git add docs/data/20*.json docs/data/trends.json
+          git commit -m "Refresh page views ($MONTH)"
+          git push --force origin "$branch"
+          body="Monthly page-view refresh. Only view figures changed (totals, top viewed, top videos and audio); winners, contributors, countries and usage are unchanged.
+
+          Refreshed: ${DONE:-none}"
+          if [ -n "$FAILED" ]; then
+            body="$body
+
+          Not refreshed this time (kept last month's figures): $FAILED. Open the workflow run and use \"Re-run failed jobs\" to retry them; this PR updates itself."
+          fi
+          open=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:$branch" --jq 'length')
+          if [ "$open" = "0" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Refresh page views ($MONTH)" -f head="$branch" -f base=main -f body="$body"
+          else
+            echo "PR already open for $branch, branch updated."
+          fi
+          echo "Refreshed: ${DONE:-none}. Not refreshed: ${FAILED:-none}." >> "$GITHUB_STEP_SUMMARY"
