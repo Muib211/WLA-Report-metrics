@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
 """
-refresh_views.py: refresh ONLY the page-view figures of existing year snapshots.
+refresh_views.py: refresh ONLY the page-view and file-usage figures of existing year snapshots.
 
 Does not walk the Commons categories again. It reads the file list already stored in each
-year's "sample_pool", re-measures each file's human Commons file-page views (same method and
-same date range as fetch_snapshot.py), and rewrites only the view-derived fields:
+year's "sample_pool", re-measures each file's human Commons file-page views and cross-wiki usage
+(same method as fetch_snapshot.py), and rewrites only these fields:
 
-    sample_total_views, top_viewed, top_viewed_useful, top_media,
-    views_refreshed_at, pageview_lookups_failed
+    views: sample_total_views, top_viewed, top_viewed_useful, top_media,
+           views_refreshed_at, pageview_lookups_failed
+    usage: usage (files used, wikis, total usages), each winner's "usage" and
+           "core_usage_count", usage_refreshed_at
 
-Everything else (countries, contributors, winners, usage summary, campaign dates, generated_at)
+Everything else (countries, contributors, the list of winners, campaign dates, generated_at)
 is left exactly as it was.
 
 Safety:
   * A run that cannot measure more than --max-fail (default 0.1%) of the files leaves the year
     file untouched and exits with code 2.
   * Views are cumulative, so a new total below 98% of the stored one is treated as a bad run
-    (the year file is left untouched, exit code 2).
+    (the year file is left untouched, exit code 2). The same applies if total usages fall by
+    more than 25% (usage can shrink a little when images are removed, never by that much).
   * Lookups are cached per year and per month in --cache-dir, so a rerun resumes.
 
 Usage:
@@ -35,12 +38,13 @@ from pathlib import Path
 import aiohttp
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_snapshot import CommonsClient, media_type_of  # noqa: E402
+from fetch_snapshot import CommonsClient, is_core_wiki, media_type_of, summarise_usage  # noqa: E402
 
 CHUNK = 200
 TOP_N = 20
 TOP_MEDIA_N = 12
 MIN_TOTAL_RATIO = 0.98  # views only grow; a big drop means the run went wrong
+MIN_USAGE_RATIO = 0.75  # usage can shrink a little, not by a quarter in a month
 
 
 async def measure_all(client, titles, year):
@@ -137,8 +141,9 @@ async def refresh_one(path: Path, session, args) -> bool:
               f"(successful lookups are cached). Sample reasons: {client.commons_failure_samples}", file=sys.stderr)
         return False
 
-    # "used on" is only needed to rank the "most viewed, in use" list.
     usage = await client.globalusage_detailed_bulk(titles)
+    winner_titles = sorted({w["title"] for w in snap.get("winners") or []})
+    w_usage = await client.globalusage_detailed_bulk(winner_titles) if winner_titles else {}
     if client.api_failures:
         print(f"[{year}] NOT UPDATED: {client.api_failures} Commons usage request(s) failed. Rerun.", file=sys.stderr)
         return False
@@ -148,6 +153,13 @@ async def refresh_one(path: Path, session, args) -> bool:
     if fresh["sample_total_views"] < old_total * MIN_TOTAL_RATIO:
         print(f"[{year}] NOT UPDATED: new total {fresh['sample_total_views']} is below the stored {old_total}. "
               f"Views only grow, so this run looks wrong.", file=sys.stderr)
+        return False
+
+    usage_summary = summarise_usage(usage, snap.get("total_submissions") or len(titles))
+    old_usage = (snap.get("usage") or {}).get("total_usage_entries") or 0
+    if usage_summary["total_usage_entries"] < old_usage * MIN_USAGE_RATIO:
+        print(f"[{year}] NOT UPDATED: total usages fell from {old_usage} to {usage_summary['total_usage_entries']}. "
+              f"That is too big a drop for one month, so this run looks wrong.", file=sys.stderr)
         return False
 
     # Thumbnails, authors and licences: reuse what is stored, fetch only for files new to a top list.
@@ -166,10 +178,18 @@ async def refresh_one(path: Path, session, args) -> bool:
             r["license"] = k.get("license") or m["license"]
 
     snap.update(fresh)
+    snap["usage"] = {**(snap.get("usage") or {}), **usage_summary}
+    for w in snap.get("winners") or []:
+        entries = w_usage.get(w["title"], [])
+        w["usage"] = entries
+        w["core_usage_count"] = len([e for e in entries if is_core_wiki(e.get("wiki"))])
+    now = datetime.now(timezone.utc).isoformat()
     snap["pageview_lookups_failed"] = len(failed)
-    snap["views_refreshed_at"] = datetime.now(timezone.utc).isoformat()
+    snap["views_refreshed_at"] = now
+    snap["usage_refreshed_at"] = now
     path.write_text(json.dumps(snap, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"[{year}] updated: views {old_total} -> {fresh['sample_total_views']} "
+    print(f"[{year}] updated: views {old_total} -> {fresh['sample_total_views']}, "
+          f"usages {old_usage} -> {usage_summary['total_usage_entries']} "
           f"({len(failed)} lookup(s) failed, counted as 0)", file=sys.stderr)
     return True
 

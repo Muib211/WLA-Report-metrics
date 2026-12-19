@@ -1,8 +1,9 @@
-name: Monthly page-view refresh
+name: Monthly page-view and usage refresh
 
-# Refreshes ONLY the page views (totals, top viewed, top videos/audio) of every year in
-# docs/data, rebuilds trends.json and opens a pull request to merge. Winners, contributors,
-# countries and usage are never touched. A new contest year is still added by hand
+# Refreshes ONLY the page views (totals, top viewed, top videos/audio) and the cross-wiki file
+# usage (files used, wikis, total usages, each winner's usage) of every year in docs/data,
+# rebuilds trends.json and opens a pull request to merge. The list of winners, contributors and
+# countries are never touched. A new contest year is still added by hand
 # (see WLA-project-notes.md, "Add a year").
 
 on:
@@ -68,7 +69,7 @@ jobs:
           key: views-${{ matrix.year }}-${{ needs.plan.outputs.month }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: views-${{ matrix.year }}-${{ needs.plan.outputs.month }}-
 
-      - name: Refresh page views for ${{ matrix.year }}
+      - name: Refresh page views and usage for ${{ matrix.year }}
         timeout-minutes: 330
         run: python scripts/refresh_views.py --year ${{ matrix.year }} --data-dir docs/data --cache-dir .refresh-cache --concurrency 6
 
@@ -128,9 +129,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git checkout -B "$branch"
           git add docs/data/20*.json docs/data/trends.json
-          git commit -m "Refresh page views ($MONTH)"
+          git commit -m "Refresh page views and usage ($MONTH)"
           git push --force origin "$branch"
-          body="Monthly page-view refresh. Only view figures changed (totals, top viewed, top videos and audio); winners, contributors, countries and usage are unchanged.
+          body="Monthly page-view and usage refresh. Only view figures (totals, top viewed, top videos and audio) and file usage (files used, wikis, total usages, winners' usage) changed; the list of winners, contributors and countries are unchanged.
 
           Refreshed: ${DONE:-none}"
           if [ -n "$FAILED" ]; then
@@ -140,7 +141,7 @@ jobs:
           fi
           open=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:$branch" --jq 'length')
           if [ "$open" = "0" ]; then
-            gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Refresh page views ($MONTH)" -f head="$branch" -f base=main -f body="$body"
+            gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="Refresh page views and usage ($MONTH)" -f head="$branch" -f base=main -f body="$body"
           else
             echo "PR already open for $branch, branch updated."
           fi
